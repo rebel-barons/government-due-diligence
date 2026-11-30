@@ -1,0 +1,3086 @@
+{
+ "id": "420",
+ "name": "地域企業経営人材マッチング促進事業",
+ "ministry": "金融庁",
+ "policyMinistry": "金融庁",
+ "selection": {
+  "rankInMinistry": 1,
+  "metric": 1149370000
+ },
+ "reviewYears": [
+  2024,
+  2025,
+  2026
+ ],
+ "sheets": {
+  "2024": {
+   "name": "地域企業経営人材マッチング促進事業",
+   "ministry": "金融庁",
+   "policyMinistry": "金融庁",
+   "bureau": "監督局 / 総務課 / 人材マッチング推進室",
+   "purpose": "地域金融機関による取引事業者支援を高度化することにより、もって、地域企業の生産性向上を果たし、地域経済活性化を実現すること。",
+   "issues": "金融庁が、地域金融機関をメインバンクとする約１万社の中小・小規模企業から回答を得た企業アンケート調査（令和５年度）において、経営人材の不足状況について「不足している」と回答した企業の割合は全体で56.1％であり、その内「採用を検討している・今後検討予定あり」と回答した企業の割合は50.6％となっており、経営人材のニーズが高まっていることが窺われる。また、新たに経営人材の採用を検討する場合、「メインバンクやそのグループ会社」に紹介してもらいたいと回答した企業の割合が全体で46.0％と最も高く、人材マッチングの担い手として地域金融機関にかかる期待の高さが窺われる。",
+   "overview": "株式会社地域経済活性化支援機構（REVIC）の管理する人材プラットフォーム（以下「人材PF」という。）を活用した人材マッチングを推進する。",
+   "overviewUrl": "https://www.fsa.go.jp/policy/chuukai/jinzai/sankou.pdf",
+   "category": "前年度事業",
+   "startYear": 2020,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     277
+    ]
+   }
+  },
+  "2025": {
+   "name": "地域企業経営人材マッチング促進事業",
+   "ministry": "金融庁",
+   "policyMinistry": "金融庁",
+   "bureau": "監督局 / 総務課 / 人材マッチング推進室",
+   "purpose": "地域金融機関による取引事業者支援を高度化することにより、もって、地域企業の生産性向上を果たし、地域経済活性化を実現すること。",
+   "issues": "金融庁が、地域金融機関をメインバンクとする約１万社の中小・小規模企業から回答を得た企業アンケート調査（令和５年度）において、経営人材の不足状況について「不足している」と回答した企業の割合は全体で56.1％であり、その内「採用を検討している・今後検討予定あり」と回答した企業の割合は50.6％となっており、経営人材のニーズが高まっていることが窺われる。また、新たに経営人材の採用を検討する場合、「メインバンクやそのグループ会社」に紹介してもらいたいと回答した企業の割合が全体で46.0％と最も高く、人材マッチングの担い手として地域金融機関にかかる期待の高さが窺われる。",
+   "overview": "株式会社地域経済活性化支援機構（REVIC）の管理する人材プラットフォーム（以下「人材PF」という。）を活用した人材マッチングを推進する。",
+   "overviewUrl": "https://www.fsa.go.jp/policy/chuukai/jinzai/sankou.pdf",
+   "category": "前年度事業",
+   "startYear": 2020,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": "・更新概要：補正予算額の追記／・更新理由：補正予算が措置されたため／・更新日　：令和７年12月26日",
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     266
+    ]
+   }
+  },
+  "2026": {
+   "name": "地域企業経営人材マッチング促進事業",
+   "ministry": "金融庁",
+   "policyMinistry": "金融庁",
+   "bureau": "銀行・証券監督局 / 総務課 / 銀行・証券監督局　総務課　地域金融企画室",
+   "purpose": "地域金融機関による取引事業者支援を高度化することにより、もって、地域企業の生産性向上を果たし、地域経済活性化を実現すること。",
+   "issues": "金融庁が、地域金融機関をメインバンクとする約１万社の中小・小規模企業から回答を得た企業アンケート調査（令和５年度）において、経営人材の不足状況について「不足している」と回答した企業の割合は全体で56.1％であり、その内「採用を検討している・今後検討予定あり」と回答した企業の割合は50.6％となっており、経営人材のニーズが高まっていることが窺われる。また、新たに経営人材の採用を検討する場合、「メインバンクやそのグループ会社」に紹介してもらいたいと回答した企業の割合が全体で46.0％と最も高く、人材マッチングの担い手として地域金融機関にかかる期待の高さが窺われる。",
+   "overview": "株式会社地域経済活性化支援機構（REVIC）の管理する人材プラットフォーム（以下「人材PF」という。）を活用した人材マッチングを推進する。",
+   "overviewUrl": "https://www.fsa.go.jp/policy/chuukai/jinzai/sankou.pdf",
+   "category": "前年度事業",
+   "startYear": 2020,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     258
+    ]
+   }
+  }
+ },
+ "financials": {
+  "2024": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": null,
+    "supplementaryBudget": 1931046000,
+    "carryoverFromPrevious": 3062500000,
+    "reserveFunds": null,
+    "totalBudget": 4993546000,
+    "expenditure": 410497000,
+    "nextYearRequest": null,
+    "executionRateReported": 8.2,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      1094
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": null,
+    "supplementaryBudget": 837400000,
+    "carryoverFromPrevious": 1931046000,
+    "reserveFunds": null,
+    "totalBudget": 2768446000,
+    "expenditure": 450696000,
+    "nextYearRequest": null,
+    "executionRateReported": 16.3,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      1093
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": null,
+    "supplementaryBudget": 720000000,
+    "carryoverFromPrevious": 837400000,
+    "reserveFunds": 14600000,
+    "totalBudget": 1572000000,
+    "expenditure": 606035000,
+    "nextYearRequest": null,
+    "executionRateReported": 38.6,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      1092
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": null,
+    "supplementaryBudget": 429370000,
+    "carryoverFromPrevious": 720000000,
+    "reserveFunds": null,
+    "totalBudget": 1149370000,
+    "expenditure": null,
+    "nextYearRequest": null,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      1091
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": null,
+    "supplementaryBudget": 1931046000,
+    "carryoverFromPrevious": 3062500000,
+    "reserveFunds": null,
+    "totalBudget": 4993546000,
+    "expenditure": 410497000,
+    "nextYearRequest": null,
+    "executionRateReported": 8.2,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1317
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": null,
+    "supplementaryBudget": 837400000,
+    "carryoverFromPrevious": 1931046000,
+    "reserveFunds": null,
+    "totalBudget": 2768446000,
+    "expenditure": 450696000,
+    "nextYearRequest": null,
+    "executionRateReported": 16.3,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1316
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": null,
+    "supplementaryBudget": 720000000,
+    "carryoverFromPrevious": 837400000,
+    "reserveFunds": 14600000,
+    "totalBudget": 1572000000,
+    "expenditure": 606035000,
+    "nextYearRequest": null,
+    "executionRateReported": 38.6,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1315
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": null,
+    "supplementaryBudget": 429370000,
+    "carryoverFromPrevious": 720000000,
+    "reserveFunds": null,
+    "totalBudget": 1149370000,
+    "expenditure": 689930000,
+    "nextYearRequest": null,
+    "executionRateReported": 60.0,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1314
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 0,
+    "supplementaryBudget": 515855000,
+    "carryoverFromPrevious": 429370000,
+    "reserveFunds": null,
+    "totalBudget": 945225000,
+    "expenditure": null,
+    "nextYearRequest": 120000000,
+    "executionRateReported": null,
+    "changeReason": "○地域企業経営人材マッチング促進事業\n　・「REVICareerデータベース保守・運用関連経費」の新規当初要求（120百万円）",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1313
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": null,
+    "supplementaryBudget": 1931046000,
+    "carryoverFromPrevious": 3062500000,
+    "reserveFunds": null,
+    "totalBudget": 4993546000,
+    "expenditure": 410497000,
+    "nextYearRequest": null,
+    "executionRateReported": 8.2,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1535
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": null,
+    "supplementaryBudget": 837400000,
+    "carryoverFromPrevious": 1931046000,
+    "reserveFunds": null,
+    "totalBudget": 2768446000,
+    "expenditure": 450696000,
+    "nextYearRequest": null,
+    "executionRateReported": 16.3,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1534
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": null,
+    "supplementaryBudget": 720000000,
+    "carryoverFromPrevious": 837400000,
+    "reserveFunds": 14600000,
+    "totalBudget": 1572000000,
+    "expenditure": 606035000,
+    "nextYearRequest": null,
+    "executionRateReported": 38.6,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1533
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": null,
+    "supplementaryBudget": 429370000,
+    "carryoverFromPrevious": 720000000,
+    "reserveFunds": null,
+    "totalBudget": 1149370000,
+    "expenditure": 689930000,
+    "nextYearRequest": null,
+    "executionRateReported": 60.0,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1532
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 0,
+    "supplementaryBudget": 515855000,
+    "carryoverFromPrevious": 429370000,
+    "reserveFunds": null,
+    "totalBudget": 945225000,
+    "expenditure": 378621000,
+    "nextYearRequest": 120000000,
+    "executionRateReported": 40.1,
+    "changeReason": "○地域企業経営人材マッチング促進事業\n　・「REVICareerデータベース保守・運用関連経費」の新規当初要求（120百万円）",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1531
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2026,
+    "initialBudget": null,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 515855000,
+    "reserveFunds": null,
+    "totalBudget": 515855000,
+    "expenditure": null,
+    "nextYearRequest": 515855000,
+    "executionRateReported": null,
+    "changeReason": "本事業を継続的に実施していくため、当初予算を新規で要求することに伴う増",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1530
+     ]
+    }
+   }
+  ]
+ },
+ "kpis": {
+  "2024": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "求職者に対する人材PF登録の働きかけ",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      5602,
+      5605,
+      5606,
+      5607,
+      5608,
+      5617,
+      5618,
+      5619,
+      5620
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "人材マッチング仲介者に対する人材PF登録の働きかけ",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      5603,
+      5609,
+      5610,
+      5611,
+      5612,
+      5621,
+      5622,
+      5623,
+      5624
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "求人企業に対する人材マッチング実施の働きかけ",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      5604,
+      5613,
+      5614,
+      5615,
+      5616
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "求職者に対する人材PF登録の働きかけ",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      5632
+     ]
+    }
+   },
+   {
+    "number": "102",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "人材マッチング仲介者に対する人材PF登録の働きかけ",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      5633
+     ]
+    }
+   },
+   {
+    "number": "103",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "求人企業に対する人材マッチング実施の働きかけ",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      5634
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "大企業及び個人に対する人材PFへの登録働きかけ",
+    "indicator": "人材PFへの登録求職者数",
+    "unit": "人",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      5635,
+      5636,
+      5637,
+      5638
+     ]
+    }
+   },
+   {
+    "number": "202",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "地域金融機関に対する人材PFへの登録働きかけ",
+    "indicator": "人材PFへの登録金融機関数",
+    "unit": "機関",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      5639,
+      5640,
+      5641,
+      5642
+     ]
+    }
+   },
+   {
+    "number": "203",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "地域金融機関に対する求人票の登録働きかけ",
+    "indicator": "人材PFへの登録求人票数",
+    "unit": "件",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      5643,
+      5644,
+      5645,
+      5646
+     ]
+    }
+   },
+   {
+    "number": "402",
+    "type": "アウトカム",
+    "period": "中期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "人材マッチングの仲介を行った金融機関数の増加",
+    "indicator": "人材マッチングの仲介を行った金融機関数",
+    "unit": "機関",
+    "direction": "上がると良い指標",
+    "dataSource": "人材マッチングの仲介を行った金融機関数",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      5647,
+      5648,
+      5649,
+      5650
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "人材マッチング件数の増加",
+    "indicator": "人材マッチング件数",
+    "unit": "件",
+    "direction": "上がると良い指標",
+    "dataSource": "人材マッチング件数",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      5651,
+      5652,
+      5653,
+      5654
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "求職者に対する人材PF登録の働きかけ",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      5763
+     ]
+    }
+   },
+   {
+    "number": "102",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "人材マッチング仲介者に対する人材PF登録の働きかけ",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      5764
+     ]
+    }
+   },
+   {
+    "number": "103",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "求人企業に対する人材マッチング実施の働きかけ",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      5765
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "大企業及び個人に対する人材PFへの登録働きかけ",
+    "indicator": "人材PFへの登録求職者数",
+    "unit": "人",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2021": 5000.0,
+      "2022": 3000.0,
+      "2023": 2000.0,
+      "2024": 1500.0,
+      "2025": 1500.0,
+      "2026": 2000.0
+     },
+     "actual": {
+      "2021": 604.0,
+      "2022": 954.0,
+      "2023": 1331.0,
+      "2024": 1454.0,
+      "2025": 2485.0
+     },
+     "achievement": {
+      "2021": 12.1,
+      "2022": 31.8,
+      "2023": 66.6,
+      "2024": 96.9,
+      "2025": 165.7
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      5766,
+      5767,
+      5768,
+      5769
+     ]
+    }
+   },
+   {
+    "number": "202",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "地域金融機関に対する人材PFへの登録働きかけ",
+    "indicator": "人材PFへの登録金融機関数",
+    "unit": "機関",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2021": 20.0,
+      "2022": 20.0,
+      "2023": 20.0,
+      "2024": 20.0,
+      "2025": 20.0,
+      "2026": 20.0
+     },
+     "actual": {
+      "2021": 82.0,
+      "2022": 30.0,
+      "2023": 16.0,
+      "2024": 28.0,
+      "2025": 96.0
+     },
+     "achievement": {
+      "2021": 410.0,
+      "2022": 150.0,
+      "2023": 80.0,
+      "2024": 140.0,
+      "2025": 480.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      5770,
+      5771,
+      5772,
+      5773
+     ]
+    }
+   },
+   {
+    "number": "203",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "地域金融機関に対する求人票の登録働きかけ",
+    "indicator": "人材PFへの登録求人票数",
+    "unit": "件",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2021": 100.0,
+      "2022": 1000.0,
+      "2023": 1000.0,
+      "2024": 2000.0,
+      "2025": 2000.0,
+      "2026": 2000.0
+     },
+     "actual": {
+      "2021": 10.0,
+      "2022": 1359.0,
+      "2023": 505.0,
+      "2024": 1575.0,
+      "2025": 2531.0
+     },
+     "achievement": {
+      "2021": 10.0,
+      "2022": 135.9,
+      "2023": 50.5,
+      "2024": 78.8,
+      "2025": 126.6
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      5774,
+      5775,
+      5776,
+      5777
+     ]
+    }
+   },
+   {
+    "number": "402",
+    "type": "アウトカム",
+    "period": "中期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "人材マッチングの仲介を行った金融機関数の増加",
+    "indicator": "人材マッチングの仲介を行った金融機関数",
+    "unit": "機関",
+    "direction": "上がると良い指標",
+    "dataSource": "人材マッチングの仲介を行った金融機関数",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2026": 1.0
+     },
+     "target": {
+      "2021": 20.0,
+      "2022": 20.0,
+      "2023": 20.0,
+      "2024": 20.0,
+      "2025": 20.0,
+      "2026": 20.0
+     },
+     "actual": {
+      "2021": 2.0,
+      "2022": 7.0,
+      "2023": 22.0,
+      "2024": 22.0,
+      "2025": 26.0
+     },
+     "achievement": {
+      "2021": 10.0,
+      "2022": 35.0,
+      "2023": 110.0,
+      "2024": 110.0,
+      "2025": 130.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      5778,
+      5779,
+      5780,
+      5781
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "人材マッチング件数の増加",
+    "indicator": "人材マッチング件数",
+    "unit": "件",
+    "direction": "上がると良い指標",
+    "dataSource": "人材マッチング件数",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2026": 1.0
+     },
+     "target": {
+      "2021": 500.0,
+      "2022": 300.0,
+      "2023": 100.0,
+      "2024": 400.0,
+      "2025": 400.0,
+      "2026": 400.0
+     },
+     "actual": {
+      "2021": 1.0,
+      "2022": 16.0,
+      "2023": 55.0,
+      "2024": 106.0,
+      "2025": 206.0
+     },
+     "achievement": {
+      "2021": 0.2,
+      "2022": 5.3,
+      "2023": 55.0,
+      "2024": 26.5,
+      "2025": 51.5
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      5782,
+      5783,
+      5784,
+      5785
+     ]
+    }
+   }
+  ]
+ },
+ "recipients": {
+  "2024": [
+   {
+    "block": "A",
+    "blockName": "株式会社地域経済活性化支援機構",
+    "role": null,
+    "blockTotal": 600580000,
+    "name": "株式会社地域経済活性化支援機構",
+    "corporateNumber": "4010001128190",
+    "isOther": false,
+    "recipientTotal": 600580000,
+    "contractSummary": "中堅・中小企業、その他の事業者の事業再生を支援",
+    "amount": 600580000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7111
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社みらいワークス",
+    "role": null,
+    "blockTotal": 5455000,
+    "name": "株式会社みらいワークス",
+    "corporateNumber": "4011001072890",
+    "isOther": false,
+    "recipientTotal": 5455000,
+    "contractSummary": "周知・広報業務",
+    "amount": 5455000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 5,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7112
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "地域企業（３０社）",
+    "role": null,
+    "blockTotal": 114224000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 66037000,
+    "contractSummary": "給付金支給",
+    "amount": 66037000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7113
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "地域企業（３０社）",
+    "role": null,
+    "blockTotal": null,
+    "name": "地域企業Ａ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 5000000,
+    "contractSummary": "給付金給付",
+    "amount": 5000000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7114
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "地域企業（３０社）",
+    "role": null,
+    "blockTotal": null,
+    "name": "地域企業Ｂ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 5000000,
+    "contractSummary": "給付金給付",
+    "amount": 5000000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7115
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "地域企業（３０社）",
+    "role": null,
+    "blockTotal": null,
+    "name": "地域企業Ｃ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 4989000,
+    "contractSummary": "給付金支給",
+    "amount": 4989000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7116
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "地域企業（３０社）",
+    "role": null,
+    "blockTotal": null,
+    "name": "地域企業Ｄ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 4980000,
+    "contractSummary": "給付金支給",
+    "amount": 4980000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7117
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "地域企業（３０社）",
+    "role": null,
+    "blockTotal": null,
+    "name": "地域企業Ｅ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 4859000,
+    "contractSummary": "給付金支給",
+    "amount": 4859000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7118
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "地域企業（３０社）",
+    "role": null,
+    "blockTotal": null,
+    "name": "地域企業Ｆ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 4815000,
+    "contractSummary": "給付金支給",
+    "amount": 4815000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7119
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "地域企業（３０社）",
+    "role": null,
+    "blockTotal": null,
+    "name": "地域企業Ｇ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 4800000,
+    "contractSummary": "給付金支給",
+    "amount": 4800000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7120
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "地域企業（３０社）",
+    "role": null,
+    "blockTotal": null,
+    "name": "地域企業Ｈ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 4726000,
+    "contractSummary": "給付金支給",
+    "amount": 4726000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7121
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "地域企業（３０社）",
+    "role": null,
+    "blockTotal": null,
+    "name": "地域企業Ｉ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 4518000,
+    "contractSummary": "給付金支給",
+    "amount": 4518000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7122
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "地域企業（３０社）",
+    "role": null,
+    "blockTotal": null,
+    "name": "地域企業Ｊ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 4500000,
+    "contractSummary": "給付金支給",
+    "amount": 4500000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7123
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社ユー・エス・イー ほか1社",
+    "role": null,
+    "blockTotal": 88968000,
+    "name": "株式会社ユー・エス・イー",
+    "corporateNumber": "6290001049738",
+    "isOther": false,
+    "recipientTotal": 47629000,
+    "contractSummary": "データベース開発・運用業務",
+    "amount": 47629000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7124
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社ユー・エス・イー ほか1社",
+    "role": null,
+    "blockTotal": null,
+    "name": "株式会社セールスフォース・ジャパン",
+    "corporateNumber": "4010401076766",
+    "isOther": false,
+    "recipientTotal": 41339000,
+    "contractSummary": "データベース開発・運用業務",
+    "amount": 41339000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7125
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "ＰｗＣコンサルティング合同会社",
+    "role": null,
+    "blockTotal": 101266000,
+    "name": "ＰｗＣコンサルティング合同会社",
+    "corporateNumber": "1010401023102",
+    "isOther": false,
+    "recipientTotal": 101266000,
+    "contractSummary": "大企業人材への研修・ワークショップの企画・運営業務",
+    "amount": 101266000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7126
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社電通ダイレクトほか9社",
+    "role": null,
+    "blockTotal": 150584000,
+    "name": "株式会社電通ダイレクト",
+    "corporateNumber": "4010401084372",
+    "isOther": false,
+    "recipientTotal": 51871000,
+    "contractSummary": "周知広報業務",
+    "amount": 51871000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 3,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7127
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社電通ダイレクトほか9社",
+    "role": null,
+    "blockTotal": null,
+    "name": "ＰｗＣコンサルティング合同会社",
+    "corporateNumber": "1010401023102",
+    "isOther": false,
+    "recipientTotal": 32686000,
+    "contractSummary": "周知広報業務",
+    "amount": 32686000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7128
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社電通ダイレクトほか9社",
+    "role": null,
+    "blockTotal": null,
+    "name": "株式会社電通ダイレクト",
+    "corporateNumber": "4010401084372",
+    "isOther": false,
+    "recipientTotal": 24200000,
+    "contractSummary": "周知広報業務",
+    "amount": 24200000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7129
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社電通ダイレクトほか9社",
+    "role": null,
+    "blockTotal": null,
+    "name": "ヒューレックス株式会社",
+    "corporateNumber": "2370001012724",
+    "isOther": false,
+    "recipientTotal": 17025000,
+    "contractSummary": "周知広報業務",
+    "amount": 17025000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7130
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社電通ダイレクトほか9社",
+    "role": null,
+    "blockTotal": null,
+    "name": "株式会社みらいワークス",
+    "corporateNumber": "4011001072890",
+    "isOther": false,
+    "recipientTotal": 7590000,
+    "contractSummary": "周知広報業務",
+    "amount": 7590000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7131
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社電通ダイレクトほか9社",
+    "role": null,
+    "blockTotal": null,
+    "name": "全日空商事株式会社",
+    "corporateNumber": "3010401036985",
+    "isOther": false,
+    "recipientTotal": 5841000,
+    "contractSummary": "周知広報業務",
+    "amount": 5841000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7132
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社電通ダイレクトほか9社",
+    "role": null,
+    "blockTotal": null,
+    "name": "株式会社プレジデント社",
+    "corporateNumber": "8010001072492",
+    "isOther": false,
+    "recipientTotal": 5335000,
+    "contractSummary": "周知広報業務",
+    "amount": 5335000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7133
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社電通ダイレクトほか9社",
+    "role": null,
+    "blockTotal": null,
+    "name": "株式会社東洋経済新報社",
+    "corporateNumber": "1010001051874",
+    "isOther": false,
+    "recipientTotal": 4026000,
+    "contractSummary": "周知広報業務",
+    "amount": 4026000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7134
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社電通ダイレクトほか9社",
+    "role": null,
+    "blockTotal": null,
+    "name": "株式会社講談社",
+    "corporateNumber": "5010001002592",
+    "isOther": false,
+    "recipientTotal": 1980000,
+    "contractSummary": "周知広報業務",
+    "amount": 1980000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7135
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社電通ダイレクトほか9社",
+    "role": null,
+    "blockTotal": null,
+    "name": "株式会社読売新聞東京本社",
+    "corporateNumber": "8010001079224",
+    "isOther": false,
+    "recipientTotal": 17000,
+    "contractSummary": "周知広報業務",
+    "amount": 17000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7136
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社電通ダイレクトほか9社",
+    "role": null,
+    "blockTotal": null,
+    "name": "ＰｒｏＦｕｔｕｒｅ株式会社",
+    "corporateNumber": "7010001110765",
+    "isOther": false,
+    "recipientTotal": 13000,
+    "contractSummary": "周知広報業務",
+    "amount": 13000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7137
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "株式会社アズディップ ほか３社",
+    "role": null,
+    "blockTotal": 4858000,
+    "name": "株式会社アズディップ",
+    "corporateNumber": "6012401017046",
+    "isOther": false,
+    "recipientTotal": 2060000,
+    "contractSummary": "その他関連業務",
+    "amount": 2060000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7138
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "株式会社アズディップ ほか３社",
+    "role": null,
+    "blockTotal": null,
+    "name": "株式会社ＴＲＵＳＴＤＯＣＫ",
+    "corporateNumber": "3010001187411",
+    "isOther": false,
+    "recipientTotal": 1787000,
+    "contractSummary": "その他関連業務",
+    "amount": 1787000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7139
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "株式会社アズディップ ほか３社",
+    "role": null,
+    "blockTotal": null,
+    "name": "株式会社ＳＨＩＦＴ",
+    "corporateNumber": "8010401073462",
+    "isOther": false,
+    "recipientTotal": 429000,
+    "contractSummary": "その他関連業務",
+    "amount": 429000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 3,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7140
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "株式会社アズディップ ほか３社",
+    "role": null,
+    "blockTotal": null,
+    "name": "株式会社ＳＨＩＦＴ",
+    "corporateNumber": "8010401073462",
+    "isOther": false,
+    "recipientTotal": 330000,
+    "contractSummary": "その他関連業務",
+    "amount": 330000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7141
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "株式会社アズディップ ほか３社",
+    "role": null,
+    "blockTotal": null,
+    "name": "個人Ａ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 140000,
+    "contractSummary": "その他関連業務",
+    "amount": 140000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7142
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "株式会社アズディップ ほか３社",
+    "role": null,
+    "blockTotal": null,
+    "name": "株式会社ブレーンセンター",
+    "corporateNumber": "5120001070083",
+    "isOther": false,
+    "recipientTotal": 98000,
+    "contractSummary": "その他関連業務",
+    "amount": 98000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7143
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "株式会社アズディップ ほか３社",
+    "role": null,
+    "blockTotal": null,
+    "name": "Ａ税務署",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 14000,
+    "contractSummary": "-",
+    "amount": 14000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7144
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "株式会社ＵＮＩＷＯＲＸ",
+    "role": null,
+    "blockTotal": 330000,
+    "name": "株式会社ＵＮＩＷＯＲＸ",
+    "corporateNumber": "7011001131875",
+    "isOther": false,
+    "recipientTotal": 330000,
+    "contractSummary": "周知広報資料作成業務",
+    "amount": 330000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7145
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "block": "A",
+    "blockName": "株式会社地域経済活性化支援機構",
+    "role": "補助事業者",
+    "blockTotal": 689930000,
+    "name": "株式会社地域経済活性化支援機構",
+    "corporateNumber": "4010001128190",
+    "isOther": false,
+    "recipientTotal": 689930000,
+    "contractSummary": "地域金融機関取引事業者支援高度化事業費補助金",
+    "amount": 689930000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7053
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地域企業",
+    "role": "給付金の交付対象地域企業",
+    "blockTotal": 307541000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 257541000,
+    "contractSummary": "給付金給付",
+    "amount": 257541000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7054
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地域企業",
+    "role": "給付金の交付対象地域企業",
+    "blockTotal": null,
+    "name": "地域企業Ａ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 5000000,
+    "contractSummary": "給付金給付",
+    "amount": 5000000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7055
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地域企業",
+    "role": "給付金の交付対象地域企業",
+    "blockTotal": null,
+    "name": "地域企業Ｂ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 5000000,
+    "contractSummary": "給付金給付",
+    "amount": 5000000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7056
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地域企業",
+    "role": "給付金の交付対象地域企業",
+    "blockTotal": null,
+    "name": "地域企業Ｃ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 5000000,
+    "contractSummary": "給付金給付",
+    "amount": 5000000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7057
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地域企業",
+    "role": "給付金の交付対象地域企業",
+    "blockTotal": null,
+    "name": "地域企業Ｄ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 5000000,
+    "contractSummary": "給付金給付",
+    "amount": 5000000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7058
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地域企業",
+    "role": "給付金の交付対象地域企業",
+    "blockTotal": null,
+    "name": "地域企業Ｅ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 5000000,
+    "contractSummary": "給付金給付",
+    "amount": 5000000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7059
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地域企業",
+    "role": "給付金の交付対象地域企業",
+    "blockTotal": null,
+    "name": "地域企業Ｆ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 5000000,
+    "contractSummary": "給付金給付",
+    "amount": 5000000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7060
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地域企業",
+    "role": "給付金の交付対象地域企業",
+    "blockTotal": null,
+    "name": "地域企業Ｇ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 5000000,
+    "contractSummary": "給付金給付",
+    "amount": 5000000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7061
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地域企業",
+    "role": "給付金の交付対象地域企業",
+    "blockTotal": null,
+    "name": "地域企業Ｈ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 5000000,
+    "contractSummary": "給付金給付",
+    "amount": 5000000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7062
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地域企業",
+    "role": "給付金の交付対象地域企業",
+    "blockTotal": null,
+    "name": "地域企業Ｉ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 5000000,
+    "contractSummary": "給付金給付",
+    "amount": 5000000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7063
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地域企業",
+    "role": "給付金の交付対象地域企業",
+    "blockTotal": null,
+    "name": "地域企業Ｊ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 5000000,
+    "contractSummary": "給付金給付",
+    "amount": 5000000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7064
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社セールスフォース・ジャパンほか",
+    "role": "委託事業者（データベース開発・運用）",
+    "blockTotal": 81664000,
+    "name": "株式会社セールスフォース・ジャパン",
+    "corporateNumber": "4010401076766",
+    "isOther": false,
+    "recipientTotal": 62902000,
+    "contractSummary": "データベース開発・運用業務",
+    "amount": 62902000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7065
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社セールスフォース・ジャパンほか",
+    "role": "委託事業者（データベース開発・運用）",
+    "blockTotal": null,
+    "name": "株式会社ユー・エス・イー",
+    "corporateNumber": "6290001049738",
+    "isOther": false,
+    "recipientTotal": 18762000,
+    "contractSummary": "データベース開発・運用業務",
+    "amount": 18762000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7066
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "ＰｗＣコンサルティング合同会社",
+    "role": "委託事業者（大企業人材への研修・ワークショップの企画・運営）",
+    "blockTotal": 34346000,
+    "name": "ＰｗＣコンサルティング合同会社",
+    "corporateNumber": "1010401023102",
+    "isOther": false,
+    "recipientTotal": 34346000,
+    "contractSummary": "大企業人材への研修・ワークショップの企画・運営業務",
+    "amount": 34346000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7067
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社電通ダイレクトほか",
+    "role": "委託事業者（周知広報）",
+    "blockTotal": 127492000,
+    "name": "株式会社電通ダイレクト",
+    "corporateNumber": "4010401084372",
+    "isOther": false,
+    "recipientTotal": 93835000,
+    "contractSummary": "周知広報業務",
+    "amount": 93835000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7068
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社電通ダイレクトほか",
+    "role": "委託事業者（周知広報）",
+    "blockTotal": null,
+    "name": "ヒューレックス株式会社",
+    "corporateNumber": "2370001012724",
+    "isOther": false,
+    "recipientTotal": 18891000,
+    "contractSummary": "周知広報業務",
+    "amount": 18891000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7069
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社電通ダイレクトほか",
+    "role": "委託事業者（周知広報）",
+    "blockTotal": null,
+    "name": "全日空商事株式会社",
+    "corporateNumber": "3010401036985",
+    "isOther": false,
+    "recipientTotal": 6941000,
+    "contractSummary": "周知広報業務",
+    "amount": 6941000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7070
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社電通ダイレクトほか",
+    "role": "委託事業者（周知広報）",
+    "blockTotal": null,
+    "name": "株式会社プレジデント社",
+    "corporateNumber": "8010001072492",
+    "isOther": false,
+    "recipientTotal": 3000000,
+    "contractSummary": "周知広報業務",
+    "amount": 3000000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7071
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社電通ダイレクトほか",
+    "role": "委託事業者（周知広報）",
+    "blockTotal": null,
+    "name": "株式会社金融ジャーナル社",
+    "corporateNumber": "5010001014316",
+    "isOther": false,
+    "recipientTotal": 2785000,
+    "contractSummary": "周知広報業務",
+    "amount": 2785000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7072
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社電通ダイレクトほか",
+    "role": "委託事業者（周知広報）",
+    "blockTotal": null,
+    "name": "株式会社みらいワークス",
+    "corporateNumber": "4011001072890",
+    "isOther": false,
+    "recipientTotal": 1254000,
+    "contractSummary": "周知広報業務",
+    "amount": 1254000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7073
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社電通ダイレクトほか",
+    "role": "委託事業者（周知広報）",
+    "blockTotal": null,
+    "name": "竹田印刷株式会社",
+    "corporateNumber": "1180001150742",
+    "isOther": false,
+    "recipientTotal": 489000,
+    "contractSummary": "周知広報業務",
+    "amount": 489000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7074
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社電通ダイレクトほか",
+    "role": "委託事業者（周知広報）",
+    "blockTotal": null,
+    "name": "株式会社メトロアドエージェンシー",
+    "corporateNumber": "1010401067272",
+    "isOther": false,
+    "recipientTotal": 143000,
+    "contractSummary": "周知広報業務",
+    "amount": 143000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7075
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社電通ダイレクトほか",
+    "role": "委託事業者（周知広報）",
+    "blockTotal": null,
+    "name": "株式会社東洋経済新報社",
+    "corporateNumber": "1010001051874",
+    "isOther": false,
+    "recipientTotal": 121000,
+    "contractSummary": "周知広報業務",
+    "amount": 121000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7076
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社電通ダイレクトほか",
+    "role": "委託事業者（周知広報）",
+    "blockTotal": null,
+    "name": "株式会社ＰＲ　ＴＩＭＥＳ",
+    "corporateNumber": "4010401060191",
+    "isOther": false,
+    "recipientTotal": 33000,
+    "contractSummary": "周知広報業務",
+    "amount": 33000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7077
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社アズディップ ほか",
+    "role": "その他関連業務（外注費）",
+    "blockTotal": 5690000,
+    "name": "株式会社アズディップ",
+    "corporateNumber": "6012401017046",
+    "isOther": false,
+    "recipientTotal": 3414000,
+    "contractSummary": "その他関連業務",
+    "amount": 3414000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7078
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社アズディップ ほか",
+    "role": "その他関連業務（外注費）",
+    "blockTotal": null,
+    "name": "株式会社ＴＲＵＳＴＤＯＣＫ",
+    "corporateNumber": "3010001187411",
+    "isOther": false,
+    "recipientTotal": 1776000,
+    "contractSummary": "その他関連業務",
+    "amount": 1776000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7079
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社アズディップ ほか",
+    "role": "その他関連業務（外注費）",
+    "blockTotal": null,
+    "name": "個人Ａ",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 500000,
+    "contractSummary": "その他関連業務",
+    "amount": 500000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7080
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "block": "A",
+    "blockName": "株式会社地域経済活性化支援機構",
+    "role": "補助事業者",
+    "blockTotal": 378621000,
+    "name": "株式会社地域経済活性化支援機構",
+    "corporateNumber": "4010001128190",
+    "isOther": false,
+    "recipientTotal": 378621000,
+    "contractSummary": "地域金融機関取引事業者支援高度化事業費補助金",
+    "amount": 378621000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7245
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社セールスフォース・ジャパンほか",
+    "role": "委託事業者（データベース開発・運用）",
+    "blockTotal": 112063000,
+    "name": "株式会社セールスフォース・ジャパン",
+    "corporateNumber": "4010401076766",
+    "isOther": false,
+    "recipientTotal": 89660000,
+    "contractSummary": "データベース開発・運用業務",
+    "amount": 89660000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7246
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社セールスフォース・ジャパンほか",
+    "role": "委託事業者（データベース開発・運用）",
+    "blockTotal": null,
+    "name": "株式会社ユー・エス・イー",
+    "corporateNumber": "8011001062161",
+    "isOther": false,
+    "recipientTotal": 22403000,
+    "contractSummary": "データベース開発・運用業務",
+    "amount": 22403000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7247
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社プロシーズほか",
+    "role": "委託事業者（大企業人材への研修・ワークショップの企画・運営）",
+    "blockTotal": 14918000,
+    "name": "株式会社あいちＦＧマーケティング",
+    "corporateNumber": "1180001162762",
+    "isOther": false,
+    "recipientTotal": 4279000,
+    "contractSummary": "大企業人材への研修・ワークショップの企画・運営業務",
+    "amount": 4279000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7248
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社プロシーズほか",
+    "role": "委託事業者（大企業人材への研修・ワークショップの企画・運営）",
+    "blockTotal": null,
+    "name": "マジセミ株式会社",
+    "corporateNumber": "9010401136061",
+    "isOther": false,
+    "recipientTotal": 3938000,
+    "contractSummary": "大企業人材への研修・ワークショップの企画・運営業務",
+    "amount": 3938000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7249
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社プロシーズほか",
+    "role": "委託事業者（大企業人材への研修・ワークショップの企画・運営）",
+    "blockTotal": null,
+    "name": "株式会社プロシーズ",
+    "corporateNumber": "3120901002856",
+    "isOther": false,
+    "recipientTotal": 3251000,
+    "contractSummary": "大企業人材への研修・ワークショップの企画・運営業務",
+    "amount": 3251000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7250
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社プロシーズほか",
+    "role": "委託事業者（大企業人材への研修・ワークショップの企画・運営）",
+    "blockTotal": null,
+    "name": "東京セミナースタジオ株式会社",
+    "corporateNumber": "5010001221341",
+    "isOther": false,
+    "recipientTotal": 2575000,
+    "contractSummary": "大企業人材への研修・ワークショップの企画・運営業務",
+    "amount": 2575000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7251
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社プロシーズほか",
+    "role": "委託事業者（大企業人材への研修・ワークショップの企画・運営）",
+    "blockTotal": null,
+    "name": "一般社団法人キャリアコンサルティング振興協会",
+    "corporateNumber": "8010005024176",
+    "isOther": false,
+    "recipientTotal": 528000,
+    "contractSummary": "大企業人材への研修・ワークショップの企画・運営",
+    "amount": 528000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7252
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社プロシーズほか",
+    "role": "委託事業者（大企業人材への研修・ワークショップの企画・運営）",
+    "blockTotal": null,
+    "name": "株式会社ＣＡＲＥＡＲ",
+    "corporateNumber": "6011103012363",
+    "isOther": false,
+    "recipientTotal": 209000,
+    "contractSummary": "大企業人材への研修・ワークショップの企画・運営業務",
+    "amount": 209000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7253
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社プロシーズほか",
+    "role": "委託事業者（大企業人材への研修・ワークショップの企画・運営）",
+    "blockTotal": null,
+    "name": "独立行政法人中小企業基盤整備機構",
+    "corporateNumber": "2010405004147",
+    "isOther": false,
+    "recipientTotal": 138000,
+    "contractSummary": "大企業人材への研修・ワークショップの企画・運営業務",
+    "amount": 138000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7254
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社電通ダイレクトほか",
+    "role": "委託事業者（周知広報）",
+    "blockTotal": 106337000,
+    "name": "株式会社電通ダイレクト",
+    "corporateNumber": "4010401084372",
+    "isOther": false,
+    "recipientTotal": 70669000,
+    "contractSummary": "周知広報業務",
+    "amount": 70669000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7255
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社電通ダイレクトほか",
+    "role": "委託事業者（周知広報）",
+    "blockTotal": null,
+    "name": "ヒューレックス株式会社",
+    "corporateNumber": "2370001012724",
+    "isOther": false,
+    "recipientTotal": 12210000,
+    "contractSummary": "周知広報業務",
+    "amount": 12210000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7256
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社電通ダイレクトほか",
+    "role": "委託事業者（周知広報）",
+    "blockTotal": null,
+    "name": "株式会社共和企画",
+    "corporateNumber": "8010001014370",
+    "isOther": false,
+    "recipientTotal": 7326000,
+    "contractSummary": "周知広報業務",
+    "amount": 7326000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7257
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社電通ダイレクトほか",
+    "role": "委託事業者（周知広報）",
+    "blockTotal": null,
+    "name": "株式会社プレジデント社",
+    "corporateNumber": "8010001072492",
+    "isOther": false,
+    "recipientTotal": 6730000,
+    "contractSummary": "周知広報業務",
+    "amount": 6730000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7258
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社電通ダイレクトほか",
+    "role": "委託事業者（周知広報）",
+    "blockTotal": null,
+    "name": "株式会社日本金融通信社",
+    "corporateNumber": "2010001033021",
+    "isOther": false,
+    "recipientTotal": 3800000,
+    "contractSummary": "周知広報業務",
+    "amount": 3800000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7259
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社電通ダイレクトほか",
+    "role": "委託事業者（周知広報）",
+    "blockTotal": null,
+    "name": "株式会社メトロアドエージェンシー",
+    "corporateNumber": "1010401067272",
+    "isOther": false,
+    "recipientTotal": 1358000,
+    "contractSummary": "周知広報業務",
+    "amount": 1358000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7260
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社電通ダイレクトほか",
+    "role": "委託事業者（周知広報）",
+    "blockTotal": null,
+    "name": "株式会社みらいワークス",
+    "corporateNumber": "4011001072890",
+    "isOther": false,
+    "recipientTotal": 1254000,
+    "contractSummary": "周知広報業務",
+    "amount": 1254000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7261
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社電通ダイレクトほか",
+    "role": "委託事業者（周知広報）",
+    "blockTotal": null,
+    "name": "株式会社講談社",
+    "corporateNumber": "5010001002592",
+    "isOther": false,
+    "recipientTotal": 1100000,
+    "contractSummary": "周知広報業務",
+    "amount": 1100000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7262
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社電通ダイレクトほか",
+    "role": "委託事業者（周知広報）",
+    "blockTotal": null,
+    "name": "株式会社ＳＭＢＣデジタルマーケティング",
+    "corporateNumber": "5010001219682",
+    "isOther": false,
+    "recipientTotal": 1100000,
+    "contractSummary": "周知広報業務",
+    "amount": 1100000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7263
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社電通ダイレクトほか",
+    "role": "委託事業者（周知広報）",
+    "blockTotal": null,
+    "name": "株式会社時事通信社",
+    "corporateNumber": "7010001018703",
+    "isOther": false,
+    "recipientTotal": 396000,
+    "contractSummary": "周知広報業務",
+    "amount": 396000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7264
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社電通ダイレクトほか",
+    "role": "委託事業者（周知広報）",
+    "blockTotal": null,
+    "name": "株式会社新日本海新聞社",
+    "corporateNumber": "5270001000307",
+    "isOther": false,
+    "recipientTotal": 386000,
+    "contractSummary": "周知広報業務",
+    "amount": 386000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7265
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社電通ダイレクトほか",
+    "role": "委託事業者（周知広報）",
+    "blockTotal": null,
+    "name": "株式会社プリントパック",
+    "corporateNumber": "5130001024625",
+    "isOther": false,
+    "recipientTotal": 8000,
+    "contractSummary": "周知広報業務",
+    "amount": 8000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7266
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社アズディップほか",
+    "role": "その他関連業務（外注費）",
+    "blockTotal": 7522000,
+    "name": "株式会社アズディップ",
+    "corporateNumber": "6012401017046",
+    "isOther": false,
+    "recipientTotal": 4285000,
+    "contractSummary": "その他関連業務",
+    "amount": 4285000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7267
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社アズディップほか",
+    "role": "その他関連業務（外注費）",
+    "blockTotal": null,
+    "name": "株式会社ＴＲＵＳＴＤＯＣＫ",
+    "corporateNumber": "3010001187411",
+    "isOther": false,
+    "recipientTotal": 2335000,
+    "contractSummary": "その他関連業務",
+    "amount": 2335000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7268
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社アズディップほか",
+    "role": "その他関連業務（外注費）",
+    "blockTotal": null,
+    "name": "株式会社ＳＨＩＦＴ",
+    "corporateNumber": "8010401073462",
+    "isOther": false,
+    "recipientTotal": 660000,
+    "contractSummary": "その他関連業務",
+    "amount": 660000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7269
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社アズディップほか",
+    "role": "その他関連業務（外注費）",
+    "blockTotal": null,
+    "name": "個人Ａ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 242000,
+    "contractSummary": "その他関連業務",
+    "amount": 242000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7270
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "人件費ほか",
+    "role": "補助事業者の人件費等",
+    "blockTotal": 137781000,
+    "name": "株式会社地域経済活性化支援機構",
+    "corporateNumber": "4010001128190",
+    "isOther": false,
+    "recipientTotal": 137781000,
+    "contractSummary": "事務局運営のための人件費等",
+    "amount": 137781000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7271
+     ]
+    }
+   }
+  ]
+ },
+ "inspection": {
+  "2024": {
+   "selfCheck": "アクティビティ①のアウトカムについて、令和5年度はSNS広告等の効果的な周知・広報施策により、特に個人登録が著しく伸び、大企業人材の登録者数（累計）は令和4年度末と比較し約２倍まで増加した。本事業の認知度向上に伴うこうした登録者数の増加や人材仲介を手掛ける地域金融機関の裾野の広がりにより、内定ベースのマッチング成約件数も72件（累計）と令和4年度末と比較し約4倍まで増加した。なお、実際に成約に至ってから入社～給付申請に至るまでのタイムラグも存在することから給付金支給ベースでの目標値と成果実績には引き続き乖離がある。アクティビティ②のアウトカムについて、令和4年度と比較し研修・ワークショッププログラムの受講者数は減少した。これは、前年度までの登録者は大企業人事部が関与する者が中心であり、故に研修・ワークショッププログラム受講までの導線が一定程度存在していたが、令和5年度の登録者の多くを占める個人登録者が能動的に研修・ワークショッププログラムを受講するまでの導線を確立できなかったことも一因であると考えられる。アクティビティ③のアウトカムについて、目標値には僅かに届かなかったものの、人材マッチングの仲介を行う地域金融機関数の裾野は確実に広がっている。",
+   "improvementDirection": "アクティビティ①について、効果的な周知・広報を行い大企業人材の登録者数を伸ばしていくとともに、これまで直接的に周知する機会が少なかった地域の中堅・中小企業に対しても関係省庁や経済団体等と連携し積極的に本事業の活用を促していく。アクティビティ②について、受講者のニーズに合った研修・ワークショッププログラムになるよう随時見直しを行うとともに、登録人材の受講に繋がるような周知を行っていく。アクティビティ③について、仲介を行う地域金融機関の裾野の拡大に引き続き努めるとともに、特にこれまで働きかけの機会が少なかった信用金庫に対して意識醸成を図っていく。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "○引き続き、事業を実施するため、真に必要な経費について適切に予算要求を行うこと。〇事業の状況を踏まえ、引き続き各アクティビティを通じた事業の改善施策の実施を行うこと。",
+   "reflection": "現状通り",
+   "reflectionDetail": "人材ＰＦを通じたマッチングを推進するため、補助事業者とも連携しつつ、人材PFの登録者 及び登録地域金融機関 の拡大、地域の中堅・中小企業における活用の促進、 そのためのより効果的な周知広報といった改善施策について検討を進め、人材マッチングに係る支給件数の増加も鑑み、事業の実施に必要な経費の予算要求を行っていく。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2024-4-1",
+    "sha256": "73aa5512b664cb78499c381e6fa3bc786e95500c166bc94f1f3def07f9f388db",
+    "records": [
+     270
+    ]
+   }
+  },
+  "2025": {
+   "selfCheck": "アクティビティ101「求職者に対する人材PF登録の働きかけ」のアウトカムについて、令和６年度においては令和５年度に引き続きSNS広告等の効果的な周知・広報施策により、大企業人材の登録者数（累計）は令和５年度の増加幅を上回り、累計4,300人超の登録者を獲得した。アクティビティ102「人材マッチング仲介者に対する人材PF登録の働きかけ」のアウトカムについて、令和６年度は人材仲介を手掛ける地域金融機関の裾野の広がりが、これまでの地域銀行だけではなく、信用金庫・信用組合といった業態に拡大しており、目標値を上回ることができた。人材マッチング仲介者が増加することにより、更なる人材マッチング数の増加が見込める。アクティビティ103「求人企業に対する人材マッチング実施の働きかけ」のアウトカムについて、令和６年度においては令和５年度の増加幅の約３倍となる求人票登録があった。長期アウトカムである「人材マッチング件数の増加」についても、令和６年度はマッチング成約件数が178件（累計）と、令和５年度末と比較し約２倍、単年度だけで100件超の成約件数を達成したことは、上記３つのアクティビティが順調に成果を上げていることが要因と考えられる。",
+   "improvementDirection": "アクティビティ101について、効果的な周知・広報を行い大企業人材の登録者数を伸ばしていくとともに、これまで直接的に周知する機会が少なかった地域の中堅・中小企業に対しても関係省庁や経済団体等と連携し積極的に本事業の活用を促していく。アクティビティ102について、仲介を行う地域金融機関の裾野の拡大のため、特に登録が進んでいない信用金庫・信用組合を中心に、引き続き意識醸成を図っていく。アクティビティ103について、経営人材の不足は依然として地域の中堅・中小企業の課題として認識しているところ、その課題解決に向け地域金融機関が果たす役割の重要性を説いていく。",
+   "externalReviewTarget": null,
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "○引き続き、事業を実施するため、真に必要な経費について適切に予算要求を行うこと。〇事業の状況を踏まえ、引き続き各アクティビティを通じた事業の改善施策の実施を行うこと。",
+   "reflection": "現状通り",
+   "reflectionDetail": "人材ＰＦを通じたマッチングを推進するため、引き続き、補助事業者とも連携しつつ、人材PFの登録者 及び登録地域金融機関の拡大、地域の中堅・中小企業における活用の促進、そのためのより効果的な周知広報といった改善施策について検討を進め、人材マッチングに係る支給件数の増加も鑑み、事業の実施に必要な経費の予算要求を行っていく。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2025-4-1",
+    "sha256": "93248128997ba9cef4ada8f49c4d012dcb5f6fbb72a9a3148e9c07d1ae98184d",
+    "records": [
+     259
+    ]
+   }
+  },
+  "2026": {
+   "selfCheck": "アクティビティ101「求職者に対する人材PF登録の働きかけ」のアウトカムについて、令和７年度においては令和６年度に引き続きSNS広告等の効果的な周知・広報施策により、大企業人材は目標値を大幅に上回る登録者を獲得した。\nアクティビティ102「人材マッチング仲介者に対する人材PF登録の働きかけ」のアウトカムについて、令和７年度は地方銀行及び第二地方銀行が全て登録済みとなり、信用金庫・信用組合の登録も増え、目標値を大幅に上回ることができた。人材マッチング仲介者が増加することにより、更なる人材マッチング数の増加が見込める。\nアクティビティ103「求人企業に対する人材マッチング実施の働きかけ」のアウトカムについて、令和７年度は人材マッチング仲介者の人材PF登録が飛躍的に増加したこと等を背景に、目標値を大幅に上回る求人票登録があった。\n長期アウトカムである「人材マッチング件数の増加」についても、令和７年度のマッチング成約件数は206件と、令和６年度と比較し約２倍となり、上記３つのアクティビティが順調に成果を上げていることが要因と考えられる。",
+   "improvementDirection": "アクティビティ101について、効果的な周知・広報を行い大企業人材の登録者数を伸ばしていくとともに、これまで直接的に周知する機会が少なかった地域の中堅・中小企業に対しても関係省庁や経済団体等と連携し積極的に本事業の活用を促していく。\nアクティビティ102について、仲介を行う地域金融機関の裾野の拡大のため、登録が進んでいない信用金庫・信用組合に対して、引き続き意識醸成を図っていく。\nアクティビティ103について、経営人材の不足は依然として地域の中堅・中小企業の課題として認識しているところ、その課題解決に向け地域金融機関が果たす役割の重要性を説いていく。",
+   "externalReviewTarget": "公開プロセス",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "○公開プロセスの指摘を踏まえた事業の改善を行い、その結果を具体的に明記すること。\n○各段階におけるアウトカムが当初見込み未達のものについて、その要因を分析したうえで、より効果的な事業実施につながるような改善方策を検討すること。\n○これまでの執行実績を踏まえ、適切な予算額となっているか精査し、R9概算要求への反映を検討すること。",
+   "reflection": "現状通り",
+   "reflectionDetail": "○本事業と他の類似事業の関係について、本事業の特長や役割を分かりやすく周知・広報するため、関係省庁とも連携した周知広報を実施していく。\n○本事業の政策効果を検証するための手法について検討し、関係省庁とも連携しながら、令和9年度レビューシート作成までに成果指標の更新を検討していく。\n○事業運営の効率性や合理性の確保を前提として、令和9年度当初予算について、データベース利用者の増加を重視しつつも、その他事務費の見直しを図りながら事業実施に必要な予算を要求していく。\n○公開プロセスでの指摘及び本事業の進捗や成果等を踏まえ、政府目標である令和9年度中の大企業人材1万人の登録達成後を見据えた出口戦略について検討していく。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2026-4-1",
+    "sha256": "6abc32bdc32f8e658d1c040d4bbb4ac0aaaf7c6589000292090a63b58877e242",
+    "records": [
+     252
+    ]
+   }
+  }
+ }
+}

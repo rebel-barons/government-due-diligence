@@ -1,0 +1,636 @@
+{
+ "id": "500",
+ "financialSeries": [
+  {
+   "initialBudget": 72070000000,
+   "supplementaryBudget": -5952000000,
+   "carryoverFromPrevious": 22393000000,
+   "reserveFunds": null,
+   "totalBudget": 88511000000,
+   "expenditure": 73095000000,
+   "nextYearRequest": 70814000000,
+   "fiscalYear": 2021,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 82.6,
+   "executionRateReported": 82.6,
+   "unexecuted": 15416000000,
+   "changeReason": "対象地域の地方公共団体における事業の進捗を踏まえた申請見込みを積み上げたものであり、結果として前年度に比べ減額となったもの。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1912
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": 70084000000,
+   "supplementaryBudget": -14483000000,
+   "carryoverFromPrevious": 9292000000,
+   "reserveFunds": -230000000,
+   "totalBudget": 64663000000,
+   "expenditure": 40416000000,
+   "nextYearRequest": 62109000000,
+   "fiscalYear": 2022,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 62.5,
+   "executionRateReported": 62.5,
+   "unexecuted": 24247000000,
+   "changeReason": "対象地域の地方公共団体における事業の進捗を踏まえた申請見込みを積み上げたものであり、結果として前年度に比べ減額となったもの。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1911
+    ]
+   },
+   "initialBudgetChangePct": -2.8
+  },
+  {
+   "initialBudget": 60179000000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": 19845000000,
+   "reserveFunds": null,
+   "totalBudget": 80024000000,
+   "expenditure": 63230000000,
+   "nextYearRequest": 60710000000,
+   "fiscalYear": 2023,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 79.0,
+   "executionRateReported": 79.0,
+   "unexecuted": 16794000000,
+   "changeReason": "対象地域の地方公共団体における事業の進捗等を踏まえた申請見込みを積み上げたものであり、結果として前年度に比べ増額となったもの。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1909,
+     1910
+    ]
+   },
+   "initialBudgetChangePct": -14.1
+  },
+  {
+   "initialBudget": 60149719000,
+   "supplementaryBudget": -2247852000,
+   "carryoverFromPrevious": 14253688000,
+   "reserveFunds": null,
+   "totalBudget": 72155555000,
+   "expenditure": 56899580000,
+   "nextYearRequest": 60192374000,
+   "fiscalYear": 2024,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 78.9,
+   "executionRateReported": 78.9,
+   "unexecuted": 15255975000,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1908
+    ]
+   },
+   "initialBudgetChangePct": -0.0
+  },
+  {
+   "initialBudget": 59936895000,
+   "supplementaryBudget": -3612250000,
+   "carryoverFromPrevious": 12491694000,
+   "reserveFunds": null,
+   "totalBudget": 68816339000,
+   "expenditure": 52677655000,
+   "nextYearRequest": 60555674000,
+   "fiscalYear": 2025,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 76.5,
+   "executionRateReported": 76.5,
+   "unexecuted": 16138684000,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1907
+    ]
+   },
+   "initialBudgetChangePct": -0.4
+  },
+  {
+   "initialBudget": 59061942000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": 12351481276,
+   "reserveFunds": null,
+   "totalBudget": 71413423276,
+   "expenditure": null,
+   "nextYearRequest": 41986533000,
+   "fiscalYear": 2026,
+   "reportedIn": 2026,
+   "completed": false,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1906
+    ]
+   },
+   "initialBudgetChangePct": -1.5
+  }
+ ],
+ "restatements": [],
+ "textChanges": [
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2024,
+   "to": 2025,
+   "changed": true,
+   "similarity": 0.4167,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "長期避難者への支援から早期帰還への対応までの施策や、新たな住民の移住・定住の促進、地域の魅力等の情報発信等の施策を一括した、使い勝手がよく、よりきめ細やかなニーズに対応できる交付金を地方公共団体に交付することにより、福島再生の加速化を図る。"
+    },
+    {
+     "op": "+",
+     "text": "長期避難者の生活拠点整備、避難住民の帰還のための生活拠点整備等に加え、移住・定住の促進、交流人口・関係人口の拡大等に資する施策を一括して支援することにより、被災地域の復興・再生の加速化を図る。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     344
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     327
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2024,
+   "to": 2025,
+   "changed": true,
+   "similarity": 0.4457,
+   "added": 2,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "福島においては、避難指示解除区域における生活環境の整備が進むなど、復興・再生に向けた動きが本格的に始まっているが、一方で、未だ多くの方々が避難生活を余儀なくされているなど、原子力災害被災地域における復興・再生は中長期的な対応が必要であり、復興のステージが進むにつれて生じる新たな課題や多様なニーズにきめ細かく対応していくことが重要であり、引き続き、国が前面に立って、福島の本格的な復興・再生に向け取り組んでいく必要がある。"
+    },
+    {
+     "op": "+",
+     "text": "福島の復興・再生には中長期的な対応が必要であり、第２期復興・創生期間以降も引き続き国が前面に立って取り組む。"
+    },
+    {
+     "op": "+",
+     "text": "こうした状況に鑑み、令和３年度からの当面10年間、復興のステージが進むにつれて生じる新たな課題や多様なニーズにきめ細かく対応しつつ、本格的な復興・再生に向けた取組を行う。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     344
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     327
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2024,
+   "to": 2025,
+   "changed": true,
+   "similarity": 0.9679,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "原子力災害被災12市町村等が復興・再生の加速化のために実施する、帰還・移住等環境整備（生活拠点整備、農林水産業・商工業再開に向けた環境の整備、移住・定住の促進等）、長期避難者生活拠点形成（長期避難者向けの災害公営住宅整備等）、福島定住等緊急支援（子育て世帯が早期に帰還し安心して定住できる環境整備、放射性薬剤の研究・開発支援を通じたがん等への健康不安の解消、地域の魅力等の情報発信を持続的に実施できる体制づくり及び福島県産品等への風評払拭の促進）、既存ストック活用まちづくり支援（既存ストック（空き地・空き家等）を活用した被災12市町村のまちづくり支援）、浜通り地域等産業発展環境整備事業（福島浜通り地域等における産業発展に向けた環境整備）及び水産業共同利用施設復興促進整備事業（本格的な水産業の復興に向け、被災した市町村等が所有する水産業共同利用施設等の整備に対して支援）（以上の基幹事業のほか、効果促進事業（基幹事業と一体となって効果を増大させるソフト施策等の事業））について、交付金の交付を行うもの。"
+    },
+    {
+     "op": "+",
+     "text": "原子力災害被災12市町村等が復興・再生の加速化のために実施する、帰還・移住等環境整備（生活拠点整備、農林水産業・商工業再開に向けた環境の整備、移住・定住の促進等）、長期避難者生活拠点形成（長期避難者向けの災害公営住宅整備等）、福島定住等緊急支援（子育て世帯が早期に帰還し安心して定住できる環境整備、放射性薬剤の研究・開発支援を通じたがん等への健康不安の解消、地域の魅力等の情報発信を持続的に実施できる体制づくり及び福島県産品等への風評払拭の促進）、既存ストック活用まちづくり支援（既存ストック（空き地・空き家等）を活用した被災12市町村のまちづくり支援）、浜通り地域等産業発展環境整備事業（福島浜通り地域等における産業発展に向けた環境整備）及び水産業共同利用施設復興促進整備事業（本格的な水産業の復興に向け、被災した市町村等が所有する水産業共同利用施設等の整備に対して支援）に係る基幹事業及び効果促進事業（基幹事業と一体となってその効果を増大させるために必要な事業）について、交付金の交付を行うもの。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     344
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     327
+    ]
+   }
+  },
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "長期避難者の生活拠点整備、避難住民の帰還のための生活拠点整備等に加え、移住・定住の促進、交流人口・関係人口の拡大等に資する施策を一括して支援することにより、被災地域の復興・再生の加速化を図る。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     327
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     320
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "福島の復興・再生には中長期的な対応が必要であり、第２期復興・創生期間以降も引き続き国が前面に立って取り組む。"
+    },
+    {
+     "op": " ",
+     "text": "こうした状況に鑑み、令和３年度からの当面10年間、復興のステージが進むにつれて生じる新たな課題や多様なニーズにきめ細かく対応しつつ、本格的な復興・再生に向けた取組を行う。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     327
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     320
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "原子力災害被災12市町村等が復興・再生の加速化のために実施する、帰還・移住等環境整備（生活拠点整備、農林水産業・商工業再開に向けた環境の整備、移住・定住の促進等）、長期避難者生活拠点形成（長期避難者向けの災害公営住宅整備等）、福島定住等緊急支援（子育て世帯が早期に帰還し安心して定住できる環境整備、放射性薬剤の研究・開発支援を通じたがん等への健康不安の解消、地域の魅力等の情報発信を持続的に実施できる体制づくり及び福島県産品等への風評払拭の促進）、既存ストック活用まちづくり支援（既存ストック（空き地・空き家等）を活用した被災12市町村のまちづくり支援）、浜通り地域等産業発展環境整備事業（福島浜通り地域等における産業発展に向けた環境整備）及び水産業共同利用施設復興促進整備事業（本格的な水産業の復興に向け、被災した市町村等が所有する水産業共同利用施設等の整備に対して支援）に係る基幹事業及び効果促進事業（基幹事業と一体となってその効果を増大させるために必要な事業）について、交付金の交付を行うもの。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     327
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     320
+    ]
+   }
+  }
+ ],
+ "schedule": [
+  {
+   "reviewYear": 2024,
+   "startYear": 2013,
+   "endYear": 2025,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     344
+    ]
+   }
+  },
+  {
+   "reviewYear": 2025,
+   "startYear": 2013,
+   "endYear": 2030,
+   "noEndPlanned": false,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     327
+    ]
+   }
+  },
+  {
+   "reviewYear": 2026,
+   "startYear": 2013,
+   "endYear": 2030,
+   "noEndPlanned": false,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     320
+    ]
+   }
+  }
+ ],
+ "kpiChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "removed": [],
+   "added": [],
+   "targetChanges": [
+    {
+     "kpi": "交付対象項目毎に参照",
+     "goalTypeFrom": "定量的",
+     "goalTypeTo": "定性的",
+     "sourceFrom": {
+      "documentId": "rs-2024-3-1",
+      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+      "records": [
+       7310,
+       7311,
+       7312,
+       7313
+      ]
+     },
+     "sourceTo": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       7258,
+       7259,
+       7260,
+       7261
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "removed": [],
+   "added": [],
+   "targetChanges": []
+  }
+ ],
+ "recipients": {
+  "2024": {
+   "recipientCount": 66,
+   "total": 125836628000,
+   "hhi": 1495,
+   "top": [
+    {
+     "name": "福島県",
+     "amount": 31294967000,
+     "share": 24.9
+    },
+    {
+     "name": "農林水産省",
+     "amount": 30885146000,
+     "share": 24.5
+    },
+    {
+     "name": "国土交通省",
+     "amount": 12695333000,
+     "share": 10.1
+    },
+    {
+     "name": "経済産業省",
+     "amount": 9677171000,
+     "share": 7.7
+    },
+    {
+     "name": "南相馬市",
+     "amount": 7496198000,
+     "share": 6.0
+    },
+    {
+     "name": "大熊町",
+     "amount": 7050705000,
+     "share": 5.6
+    },
+    {
+     "name": "復興庁",
+     "amount": 4599501000,
+     "share": 3.7
+    },
+    {
+     "name": "浪江町",
+     "amount": 4421316000,
+     "share": 3.5
+    },
+    {
+     "name": "いわき市",
+     "amount": 3741440000,
+     "share": 3.0
+    },
+    {
+     "name": "飯舘村",
+     "amount": 2403482000,
+     "share": 1.9
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2025": {
+   "recipientCount": 60,
+   "total": 116942626000,
+   "hhi": 1409,
+   "top": [
+    {
+     "name": "国土交通省",
+     "amount": 25431473000,
+     "share": 21.7
+    },
+    {
+     "name": "福島県",
+     "amount": 24450082000,
+     "share": 20.9
+    },
+    {
+     "name": "農林水産省",
+     "amount": 22657805000,
+     "share": 19.4
+    },
+    {
+     "name": "大熊町",
+     "amount": 6985589000,
+     "share": 6.0
+    },
+    {
+     "name": "浪江町",
+     "amount": 6022250000,
+     "share": 5.1
+    },
+    {
+     "name": "双葉町",
+     "amount": 5027680000,
+     "share": 4.3
+    },
+    {
+     "name": "復興庁",
+     "amount": 4447062000,
+     "share": 3.8
+    },
+    {
+     "name": "南相馬市",
+     "amount": 3188215000,
+     "share": 2.7
+    },
+    {
+     "name": "経済産業省",
+     "amount": 2830732000,
+     "share": 2.4
+    },
+    {
+     "name": "飯舘村",
+     "amount": 2347846000,
+     "share": 2.0
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2026": {
+   "recipientCount": 67,
+   "total": 116958854000,
+   "hhi": 1351,
+   "top": [
+    {
+     "name": "国土交通省",
+     "amount": 26883717000,
+     "share": 23.0
+    },
+    {
+     "name": "福島県",
+     "amount": 23152341000,
+     "share": 19.8
+    },
+    {
+     "name": "農林水産省",
+     "amount": 19431068000,
+     "share": 16.6
+    },
+    {
+     "name": "浪江町",
+     "amount": 9304857000,
+     "share": 8.0
+    },
+    {
+     "name": "経済産業省",
+     "amount": 5492228000,
+     "share": 4.7
+    },
+    {
+     "name": "双葉町",
+     "amount": 5126221000,
+     "share": 4.4
+    },
+    {
+     "name": "大熊町",
+     "amount": 4959697000,
+     "share": 4.2
+    },
+    {
+     "name": "復興庁",
+     "amount": 3880243000,
+     "share": 3.3
+    },
+    {
+     "name": "楢葉町",
+     "amount": 2819952000,
+     "share": 2.4
+    },
+    {
+     "name": "南相馬市",
+     "amount": 2320478000,
+     "share": 2.0
+    }
+   ],
+   "rowsWithoutName": 0
+  }
+ },
+ "recipientChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "enteredTop5": [
+    "大熊町",
+    "浪江町"
+   ],
+   "leftTop5": [
+    "南相馬市",
+    "経済産業省"
+   ]
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "enteredTop5": [
+    "経済産業省"
+   ],
+   "leftTop5": [
+    "大熊町"
+   ]
+  }
+ ]
+}

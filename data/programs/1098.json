@@ -1,0 +1,6870 @@
+{
+ "id": "1098",
+ "name": "独立行政法人国際協力機構運営費交付金",
+ "ministry": "外務省",
+ "policyMinistry": "外務省",
+ "selection": {
+  "rankInMinistry": 2,
+  "metric": 167141389000
+ },
+ "reviewYears": [
+  2024,
+  2025,
+  2026
+ ],
+ "sheets": {
+  "2024": {
+   "name": "独立行政法人国際協力機構運営費交付金",
+   "ministry": "外務省",
+   "policyMinistry": "外務省",
+   "bureau": "国際協力局 / 政策課",
+   "purpose": "独立行政法人国際協力機構法第3条（機構の目的）に基づき、機構は、開発途上にある海外の地域に対する技術協力の実施、有償及び無償の資金供与による協力の実施並びに開発途上地域の住民を対象とする国民等の協力活動の促進に必要な業務を行い、中南米地域等への移住者の定着に必要な業務を行い、並びに開発途上地域等における大規模な災害に対する緊急援助の実施に必要な業務を行い、もってこれらの地域の経済及び社会の開発若しくは復興又は経済の安定に寄与することを通じて、国際協力の促進並びに我が国及び国際経済社会の健全な発展に資することを目的とする。",
+   "issues": "ODA事業は、開発途上地域の経済及び社会の開発若しくは復興又は経済の安定に寄与することを通じて、国際協力を促進し、我が国及び国際経済社会の健全な発展に資することを目的としている。国際社会の繁栄と安定を支えてきた国際秩序に係る構造的変化が加速し、自由、民主主義、基本的な人権の尊重、法の支配といった普遍的価値の重要性が増している。また感染症や気候変動といった、我が国の持続的繁栄のために対応が不可欠な国際社会共通の課題も顕在化している。この現状を踏まえ、本事業においては、開発協力大綱が示す政策を実現し、政府の重要政策へ適切に貢献するとともに、開発協力の実施を通じて、政府、関係機関、民間企業等と連携し、我が国企業の海外展開や地方をはじめとする日本社会の国際化・活性化にも貢献することが期待される。",
+   "overview": "・開発途上地域からの技術研修員に対し技術の研修を行い、並びにこれらの技術研修員のための研修施設及び宿泊施設を設置し、及び運営すること。 ／・開発途上地域に対する技術協力のため人員を派遣すること。 ／・上記に掲げる業務に係る技術協力その他開発途上地域に対する技術協力のための機材を供与すること。 ／・開発途上地域に設置される技術協力センターに必要な人員の派遣、機械設備の調達等その設置及び運営に必要な業務を行うこと。 ／・開発途上地域における公共的な開発計画に関し基礎的調査を行うこと。／・海外移住に関し、調査及び知識の普及を行うこと。／・海外において、移住者の事業、職業その他移住者の生活一般について相談対応や指導を行い、また、移住者の定着のために必要な福祉施設の整備その他の援助を行うこと。／・国民等の協力活動に関し、知識を普及し、及び国民の理解を増進すること。",
+   "overviewUrl": "https://www.jica.go.jp/about/disc/report/2023/digest/index.html",
+   "category": "前年度事業",
+   "startYear": 2003,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "経済協力費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     793
+    ]
+   }
+  },
+  "2025": {
+   "name": "独立行政法人国際協力機構運営費交付金",
+   "ministry": "外務省",
+   "policyMinistry": "外務省",
+   "bureau": "国際協力局 / 政策課",
+   "purpose": "独立行政法人国際協力機構法第3条（機構の目的）に基づき、機構は、開発途上にある海外の地域に対する技術協力の実施、有償及び無償の資金供与による協力の実施並びに開発途上地域の住民を対象とする国民等の協力活動の促進に必要な業務を行い、中南米地域等への移住者の定着に必要な業務を行い、並びに開発途上地域等における大規模な災害に対する緊急援助の実施に必要な業務を行い、もってこれらの地域の経済及び社会の開発若しくは復興又は経済の安定に寄与することを通じて、国際協力の促進並びに我が国及び国際経済社会の健全な発展に資することを目的とする。",
+   "issues": "ODA事業は、開発途上地域の経済及び社会の開発若しくは復興又は経済の安定に寄与することを通じて、国際協力を促進し、我が国及び国際経済社会の健全な発展に資することを目的としている。国際社会の繁栄と安定を支えてきた国際秩序に係る構造的変化が加速し、自由、民主主義、基本的な人権の尊重、法の支配といった普遍的価値の重要性が増している。また感染症や気候変動といった、我が国の持続的繁栄のために対応が不可欠な国際社会共通の課題も顕在化している。この現状を踏まえ、本事業においては、開発協力大綱が示す政策を実現し、政府の重要政策へ適切に貢献するとともに、開発協力の実施を通じて、政府、関係機関、民間企業等と連携し、我が国企業の海外展開や地方をはじめとする日本社会の国際化・活性化にも貢献することが期待される。",
+   "overview": "・開発途上地域からの技術研修員に対し技術の研修を行い、並びにこれらの技術研修員のための研修施設及び宿泊施設を設置し、及び運営すること。 ／・開発途上地域に対する技術協力のため人員を派遣すること。 ／・上記に掲げる業務に係る技術協力その他開発途上地域に対する技術協力のための機材を供与すること。 ／・開発途上地域に設置される技術協力センターに必要な人員の派遣、機械設備の調達等その設置及び運営に必要な業務を行うこと。 ／・開発途上地域における公共的な開発計画に関し基礎的調査を行うこと。／・海外移住に関し、調査及び知識の普及を行うこと。／・海外において、移住者の事業、職業その他移住者の生活一般について相談対応や指導を行い、また、移住者の定着のために必要な福祉施設の整備その他の援助を行うこと。／・国民等の協力活動に関し、知識を普及し、及び国民の理解を増進すること。",
+   "overviewUrl": "https://www.jica.go.jp/about/disc/report/2024/index.html",
+   "category": "前年度事業",
+   "startYear": 2003,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "経済協力費",
+   "methods": [],
+   "note": "①更新概要：R7補正予算の追記等／②更新理由：R7補正予算の追記等／③更新日：2025年12月25日",
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     756
+    ]
+   }
+  },
+  "2026": {
+   "name": "独立行政法人国際協力機構運営費交付金",
+   "ministry": "外務省",
+   "policyMinistry": "外務省",
+   "bureau": "国際協力局 / 政策課",
+   "purpose": "独立行政法人国際協力機構法第3条（機構の目的）に基づき、機構は、開発途上にある海外の地域に対する技術協力の実施、有償及び無償の資金供与による協力の実施並びに開発途上地域の住民を対象とする国民等の協力活動の促進に必要な業務を行い、中南米地域等への移住者の定着に必要な業務を行い、並びに開発途上地域等における大規模な災害に対する緊急援助の実施に必要な業務を行い、もってこれらの地域の経済及び社会の開発若しくは復興又は経済の安定に寄与することを通じて、国際協力の促進並びに我が国及び国際経済社会の健全な発展に資することを目的とする。",
+   "issues": "ODA事業は、開発途上地域の経済及び社会の開発若しくは復興又は経済の安定に寄与することを通じて、国際協力を促進し、我が国及び国際経済社会の健全な発展に資することを目的としている。国際社会の繁栄と安定を支えてきた国際秩序に係る構造的変化が加速し、自由、民主主義、基本的な人権の尊重、法の支配といった普遍的価値の重要性が増している。また感染症や気候変動といった、我が国の持続的繁栄のために対応が不可欠な国際社会共通の課題も顕在化している。この現状を踏まえ、本事業においては、開発協力大綱が示す政策を実現し、政府の重要政策へ適切に貢献するとともに、開発協力の実施を通じて、政府、関係機関、民間企業等と連携し、我が国企業の海外展開や地方をはじめとする日本社会の国際化・活性化にも貢献することが期待される。",
+   "overview": "・開発途上地域からの技術研修員に対し技術の研修を行い、並びにこれらの技術研修員のための研修施設及び宿泊施設を設置し、及び運営すること。 \n・開発途上地域に対する技術協力のため人員を派遣すること。 \n・上記に掲げる業務に係る技術協力その他開発途上地域に対する技術協力のための機材を供与すること。 \n・開発途上地域に設置される技術協力センターに必要な人員の派遣、機械設備の調達等その設置及び運営に必要な業務を行うこと。 \n・開発途上地域における公共的な開発計画に関し基礎的調査を行うこと。\n・海外移住に関し、調査及び知識の普及を行うこと。\n・海外において、移住者の事業、職業その他移住者の生活一般について相談対応や指導を行い、また、移住者の定着のために必要な福祉施設の整備その他の援助を行うこと。\n・国民等の協力活動に関し、知識を普及し、及び国民の理解を増進すること。",
+   "overviewUrl": "https://www.jica.go.jp/about/disc/report/2024/index.html",
+   "category": "前年度事業",
+   "startYear": 2003,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "経済協力費",
+   "methods": [],
+   "note": "①更新概要：一部指標の修正、執行額の更新\n②更新理由：情報更新のため\n③更新日：2026年9月1日",
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     723
+    ]
+   }
+  }
+ },
+ "financials": {
+  "2024": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 150660000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 150660000000,
+    "expenditure": 150660000000,
+    "nextYearRequest": 163458848000,
+    "executionRateReported": 100.0,
+    "changeReason": "「新たな成長推進枠（要望枠）」25,197,6",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      3230
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 150139000000,
+    "supplementaryBudget": 21196000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 171335000000,
+    "expenditure": 171335000000,
+    "nextYearRequest": 163538470000,
+    "executionRateReported": 100.0,
+    "changeReason": "「重要政策推進枠（要望枠）」35,623",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      3229
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 150301561000,
+    "supplementaryBudget": 22972773000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 173274334000,
+    "expenditure": 173274334000,
+    "nextYearRequest": 156269615000,
+    "executionRateReported": 100.0,
+    "changeReason": "「重要政策推進枠（要望枠）」 17,555",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      3228
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 147413066000,
+    "supplementaryBudget": 19728323000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 167141389000,
+    "expenditure": null,
+    "nextYearRequest": 150463087000,
+    "executionRateReported": null,
+    "changeReason": "開発協力大綱や政府方針（骨太方針等）をふまえ適切な事業を実施する為。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      3227
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 150660000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 150660000000,
+    "expenditure": 150660000000,
+    "nextYearRequest": 163458848000,
+    "executionRateReported": 100.0,
+    "changeReason": "「新たな成長推進枠（要望枠）」25,197,6",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      3845
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 150139000000,
+    "supplementaryBudget": 21196000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 171335000000,
+    "expenditure": 171335000000,
+    "nextYearRequest": 163538470000,
+    "executionRateReported": 100.0,
+    "changeReason": "「重要政策推進枠（要望枠）」35,623",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      3844
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 150301561000,
+    "supplementaryBudget": 22972773000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 173274334000,
+    "expenditure": 173274334000,
+    "nextYearRequest": 156269615000,
+    "executionRateReported": 100.0,
+    "changeReason": "「重要政策推進枠（要望枠）」 17,555",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      3843
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 147413066000,
+    "supplementaryBudget": 19728323000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 167141389000,
+    "expenditure": 167141389000,
+    "nextYearRequest": 150463087000,
+    "executionRateReported": 100.0,
+    "changeReason": "開発協力大綱や政府方針（骨太方針等）をふまえ適切な事業を実施する為。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      3842
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 147842903000,
+    "supplementaryBudget": 8209048000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 156051951000,
+    "expenditure": null,
+    "nextYearRequest": 154195717000,
+    "executionRateReported": null,
+    "changeReason": "開発協力大綱や政府方針（骨太方針等）をふまえ適切な事業を実施する為。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      3841
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 150660000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 150660000000,
+    "expenditure": 150660000000,
+    "nextYearRequest": 163458848000,
+    "executionRateReported": 100.0,
+    "changeReason": "「新たな成長推進枠（要望枠）」25,197,6",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      4374
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 150139000000,
+    "supplementaryBudget": 21196000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 171335000000,
+    "expenditure": 171335000000,
+    "nextYearRequest": 163538470000,
+    "executionRateReported": 100.0,
+    "changeReason": "「重要政策推進枠（要望枠）」35,623",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      4373
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 150301561000,
+    "supplementaryBudget": 22972773000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 173274334000,
+    "expenditure": 173274334000,
+    "nextYearRequest": 156269615000,
+    "executionRateReported": 100.0,
+    "changeReason": "「重要政策推進枠（要望枠）」 17,555",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      4372
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 147413066000,
+    "supplementaryBudget": 19728323000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 167141389000,
+    "expenditure": 167141389000,
+    "nextYearRequest": 150463087000,
+    "executionRateReported": 100.0,
+    "changeReason": "開発協力大綱や政府方針（骨太方針等）をふまえ適切な事業を実施する為。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      4371
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 147842903000,
+    "supplementaryBudget": 8209048000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 156051951000,
+    "expenditure": 156051951000,
+    "nextYearRequest": 154195717000,
+    "executionRateReported": 100.0,
+    "changeReason": "開発協力大綱や政府方針（骨太方針等）をふまえ適切な事業を実施する為。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      4370
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2026,
+    "initialBudget": 148061608000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 148061608000,
+    "expenditure": null,
+    "nextYearRequest": 177185517000,
+    "executionRateReported": null,
+    "changeReason": "開発協力大綱や政府方針（骨太方針等）をふまえ適切な事業を実施する為。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      4369
+     ]
+    }
+   }
+  ]
+ },
+ "kpis": {
+  "2024": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "開発途上地域の経済成長の基礎及び原動力の確保（「質の高い成長」とそれを通じた貧困撲滅）",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      16307,
+      16313,
+      16314,
+      16315,
+      16316
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "地球規模課題への取組を通じた持続可能で強じんな国際社会の構築",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      16308,
+      16317,
+      16318,
+      16319,
+      16320
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "JICA開発大学院連携・JICAチェアを通じた親日派・知日派リーダーの育成に向けた留学生の受入れと教育の提供",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      16309,
+      16321,
+      16322,
+      16323,
+      16324
+     ]
+    }
+   },
+   {
+    "number": "4",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "民間企業等との連携を通じた開発課題の解決への貢献",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      16310,
+      16325,
+      16326,
+      16327,
+      16328
+     ]
+    }
+   },
+   {
+    "number": "5",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "多様な担い手と開発途上地域との結びつきの強化及び外国人材受入・多文化共生への貢献",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      16311,
+      16329,
+      16330,
+      16331,
+      16332
+     ]
+    }
+   },
+   {
+    "number": "6",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "事業実施基盤の強化",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      16312,
+      16333,
+      16334,
+      16335,
+      16336
+     ]
+    }
+   },
+   {
+    "number": "7",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "開発途上地域の企業が競争力強化のための支援を受ける",
+    "indicator": "競争力強化のための支援サービスを享受した企業数",
+    "unit": "社",
+    "direction": "上がると良い指標",
+    "dataSource": "第5期中期目標の定量指標。実績値は機構内で取り纏めた結果を集計。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      16337,
+      16338,
+      16339,
+      16340
+     ]
+    }
+   },
+   {
+    "number": "8",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "開発途上地域における水供給分野の人材育成",
+    "indicator": "水供給分野の人材の育成数",
+    "unit": "人",
+    "direction": "上がると良い指標",
+    "dataSource": "第5期中期目標の定量指標。実績値は機構内で取り纏めた結果を集計。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      16341,
+      16342,
+      16343,
+      16344
+     ]
+    }
+   },
+   {
+    "number": "9",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "開発途上地域においてJICA開発大学院連携・JICAチェアを実施",
+    "indicator": "JICA開発大学院連携・JICAチェアの実施国数",
+    "unit": "カ国",
+    "direction": "上がると良い指標",
+    "dataSource": "目標値は、第5期中期目標期間（令和4年度～8年度）における実施国数の延べ数を表記。実績値は機構内で取り纏めた結果を集計。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      16345,
+      16346,
+      16347,
+      16348
+     ]
+    }
+   },
+   {
+    "number": "10",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "中小企業・SDGｓビジネス支援事業を活用される",
+    "indicator": "中小企業・SDGｓビジネス支援事業採択件数",
+    "unit": "件",
+    "direction": "上がると良い指標",
+    "dataSource": "第5期中期目標の定量指標の一部(第5期中期目標期間（令和4年度～令和8年度）の累計の目標値を300件と想定)。実績値は機構内で取り纏めた結果を集計。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      16349,
+      16350,
+      16351,
+      16352
+     ]
+    }
+   },
+   {
+    "number": "11",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "JICA海外協力隊を派遣する",
+    "indicator": "JICA海外協力隊派遣者数",
+    "unit": "人",
+    "direction": "上がると良い指標",
+    "dataSource": "第5期中期目標の定性指標。2023年度計画において、令和6年度（2024年度）の目標値を設定。実績値は機構内で取り纏めた結果を集計。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      16353,
+      16354,
+      16355,
+      16356
+     ]
+    }
+   },
+   {
+    "number": "12",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "プレスリリース等を通じた広報により国内メディア及び海外主要メディア報道に掲載される",
+    "indicator": "プレスリリース等を通じた広報により掲載された国内メディア及び海外主要メディア報道件数",
+    "unit": "件",
+    "direction": "上がると良い指標",
+    "dataSource": "第5期中期目標の定量指標。実績値は機構内で取り纏めた結果を集計。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      16357,
+      16358,
+      16359,
+      16360
+     ]
+    }
+   },
+   {
+    "number": "13",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "開発途上地域における産業人材（民間セクター人材）が育成される",
+    "indicator": "産業人材（民間セクター人材）の育成数",
+    "unit": "人",
+    "direction": "上がると良い指標",
+    "dataSource": "第5期中期目標の定量指標。実績値は機構内で取り纏めた結果を集計。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      16361,
+      16362,
+      16363,
+      16364
+     ]
+    }
+   },
+   {
+    "number": "14",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "開発途上地域における給水人口の増加",
+    "indicator": "水供給によって増加した給水人口数",
+    "unit": "万人",
+    "direction": "上がると良い指標",
+    "dataSource": "第5期中期目標の定量指標。実績値は機構内で取り纏めた結果を集計。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      16365,
+      16366,
+      16367,
+      16368
+     ]
+    }
+   },
+   {
+    "number": "15",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "JICA開発大学院連携・JICAチェアを通じて、開発途上地域において親日派・知日派リーダーを育成",
+    "indicator": "JICA開発大学院連携・JICAチェアを通じた親日派・知日派リーダーの育成数",
+    "unit": "人",
+    "direction": "上がると良い指標",
+    "dataSource": "第5期中期目標の定量指標。実績値は機構内で取り纏めた結果を集計。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      16369,
+      16370,
+      16371,
+      16372
+     ]
+    }
+   },
+   {
+    "number": "16",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "中小企業・SDGｓビジネス支援事業を活用した結果、法人・団体のビジネスプランが策定される",
+    "indicator": "策定されたビジネスプランの件数",
+    "unit": "件",
+    "direction": "上がると良い指標",
+    "dataSource": "集計対象となるビジネスプランは、第5期中期目標期間（令和4年度～令和8年度）に開始された中小企業・SDGｓビジネス支援事業。目標値は中小企業・SDGｓビジネス支援事業を活用した法人・団体の9割が集計対象期間（令和4年度～令和8年度）内にビジネスプランを策定することを想定。実績値は機構内で取り纏めた結果を集計。令和4年度は第5期中期目標期間（令和4年度～令和8年度）の初年度であり、制度改編が行われた中小企業・SDGｓビジネス支援事業が開始された直後であるため、令和4年度の成果実績は0件。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      16373,
+      16374,
+      16375,
+      16376
+     ]
+    }
+   },
+   {
+    "number": "17",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "外国人材受入支援・多文化共生社会構築に向け、JICA海外協力隊経験者、国際協力推進員、JICA国内拠点等を通じて団体・企業に支援がなされる",
+    "indicator": "外国人材受入支援・多文化共生社会構築に向け、JICA海外協力隊経験者、国際協力推進員、JICA国内拠点等を通じた支援の対象となった団体・企業数",
+    "unit": "法人・団体",
+    "direction": "上がると良い指標",
+    "dataSource": "第5期中期目標の定量指標。実績値は機構内で取り纏めた結果を集計。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      16377,
+      16378,
+      16379,
+      16380
+     ]
+    }
+   },
+   {
+    "number": "18",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "SNSアカウント（日本語・英語）へのエンゲージメントが高まる",
+    "indicator": "SNSアカウント（日本語・英語）エンゲージメント数",
+    "unit": "万件",
+    "direction": "上がると良い指標",
+    "dataSource": "第5期中期目標の定量指標。実績値は機構内で取り纏めた結果を集計。令和4年度は、同年度に発生したトルコ地震に関するSNS投稿で多くのインプレッション数が確認され、令和5年度と比較して実績値の底上げ要因になった。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      16381,
+      16382,
+      16383,
+      16384
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "開発途上地域の経済成長の基礎及び原動力の確保（「質の高い成長」とそれを通じた貧困撲滅）",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      16421,
+      16427,
+      16428,
+      16429,
+      16430
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "地球規模課題への取組を通じた持続可能で強じんな国際社会の構築",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      16422,
+      16431,
+      16432,
+      16433,
+      16434
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "JICA開発大学院連携・JICAチェアを通じた親日派・知日派リーダーの育成に向けた留学生の受入れと教育の提供",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      16423,
+      16435,
+      16436,
+      16437,
+      16438
+     ]
+    }
+   },
+   {
+    "number": "4",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "民間企業等との連携を通じた開発課題の解決への貢献",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      16424,
+      16439,
+      16440,
+      16441,
+      16442
+     ]
+    }
+   },
+   {
+    "number": "5",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "多様な担い手と開発途上地域との結びつきの強化及び外国人材受入・多文化共生への貢献",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      16425,
+      16443,
+      16444,
+      16445,
+      16446
+     ]
+    }
+   },
+   {
+    "number": "6",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "事業実施基盤の強化",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      16426,
+      16447,
+      16448,
+      16449,
+      16450
+     ]
+    }
+   },
+   {
+    "number": "7",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "開発途上地域の企業が競争力強化のための支援を受ける",
+    "indicator": "競争力強化のための支援サービスを享受した企業数",
+    "unit": "社",
+    "direction": "上がると良い指標",
+    "dataSource": "第5期中期目標の定量指標。2022年度~2025年度目標値は各年度計画の目標値を記入。目標年度（2026年度）の目標値は未設定。実績値は機構内で取り纏めた結果を集計。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      16451,
+      16452,
+      16453,
+      16454
+     ]
+    }
+   },
+   {
+    "number": "8",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "開発途上地域における水供給分野の人材育成",
+    "indicator": "水供給分野の人材の育成数",
+    "unit": "人",
+    "direction": "上がると良い指標",
+    "dataSource": "第5期中期目標の定量指標。2022年度~2025年度目標値は各年度計画の目標値を記入。目標年度（2026年度）の目標値は未設定。実績値は機構内で取り纏めた結果を集計。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      16455,
+      16456,
+      16457,
+      16458
+     ]
+    }
+   },
+   {
+    "number": "9",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "開発途上地域においてJICA開発大学院連携・JICAチェアを実施",
+    "indicator": "JICA開発大学院連携・JICAチェアの実施国数",
+    "unit": "カ国",
+    "direction": "上がると良い指標",
+    "dataSource": "目標値は未設定のため便宜上実績値を入力。実績値は機構内で取り纏めた結果を集計。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      16459,
+      16460,
+      16461,
+      16462
+     ]
+    }
+   },
+   {
+    "number": "10",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "中小企業・SDGｓビジネス支援事業を活用される",
+    "indicator": "中小企業・SDGｓビジネス支援事業採択件数",
+    "unit": "件",
+    "direction": "上がると良い指標",
+    "dataSource": "第5期中期目標の定量指標の一部。2022年度～2025年度の目標値は第5期中期目標に基づき設定。目標年度（2026年度）の目標値は未設定。実績値は機構内で取り纏めた結果を集計。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      16463,
+      16464,
+      16465,
+      16466
+     ]
+    }
+   },
+   {
+    "number": "11",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "JICA海外協力隊を派遣する",
+    "indicator": "JICA海外協力隊派遣者数",
+    "unit": "人",
+    "direction": "上がると良い指標",
+    "dataSource": "目標値は未設定のため便宜上実績値を入力。実績値は機構内で取り纏めた当該年度の新規派遣隊員数を集計。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      16467,
+      16468,
+      16469,
+      16470
+     ]
+    }
+   },
+   {
+    "number": "12",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "プレスリリース等を通じた広報により国内メディア及び海外主要メディア報道に掲載される",
+    "indicator": "プレスリリース等を通じた広報により掲載された国内メディア及び海外主要メディア報道件数",
+    "unit": "件",
+    "direction": "上がると良い指標",
+    "dataSource": "第5期中期目標の定量指標。2022年度~2025年度目標値は各年度計画の目標値を記入。目標年度（2026年度）の目標値は未設定。実績値は機構内で取り纏めた結果を集計。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      16471,
+      16472,
+      16473,
+      16474
+     ]
+    }
+   },
+   {
+    "number": "13",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "開発途上地域における産業人材（民間セクター人材）が育成される",
+    "indicator": "産業人材（民間セクター人材）の育成数",
+    "unit": "人",
+    "direction": "上がると良い指標",
+    "dataSource": "第5期中期目標の定量指標。2022年度~2025年度目標値は各年度計画の目標値を記入。目標年度（2026年度）の目標値は未設定。実績値は機構内で取り纏めた結果を集計。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      16475,
+      16476,
+      16477,
+      16478
+     ]
+    }
+   },
+   {
+    "number": "14",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "開発途上地域における給水人口の増加",
+    "indicator": "水供給によって増加した給水人口数",
+    "unit": "万人",
+    "direction": "上がると良い指標",
+    "dataSource": "第5期中期目標の定量指標。目標値は未設定のため、便宜上実績値を入力。実績値は機構内で取り纏めた結果を集計。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      16479,
+      16480,
+      16481,
+      16482
+     ]
+    }
+   },
+   {
+    "number": "15",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "JICA開発大学院連携・JICAチェアを通じて、開発途上地域において親日派・知日派リーダーを育成",
+    "indicator": "JICA開発大学院連携・JICAチェアを通じた親日派・知日派リーダーの育成数",
+    "unit": "人",
+    "direction": "上がると良い指標",
+    "dataSource": "第5期中期目標の定量指標。2022年度~2025年度目標値は各年度計画の目標値を記入。目標年度（2026年度）の目標値は未設定。実績値は機構内で取り纏めた結果を集計。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      16483,
+      16484,
+      16485,
+      16486
+     ]
+    }
+   },
+   {
+    "number": "16",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "中小企業・SDGｓビジネス支援事業を活用した結果、法人・団体のビジネスプランが策定される",
+    "indicator": "策定されたビジネスプランの件数",
+    "unit": "件",
+    "direction": "上がると良い指標",
+    "dataSource": "集計対象となるビジネスプランは、第5期中期目標期間（2022年度～2026年度）に開始された中小企業・SDGｓビジネス支援事業で策定されたもの。目標値は未設定のため便宜上実績値を入力。実績値は機構内で取り纏めた結果を集計。2022年度は第5期中期目標期間の初年度であり、制度改編が行われた中小企業・SDGｓビジネス支援事業が開始された直後であるため、2022年度の実績は0件。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      16487,
+      16488,
+      16489,
+      16490
+     ]
+    }
+   },
+   {
+    "number": "17",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "外国人材受入支援・多文化共生社会構築に向け、JICA海外協力隊経験者、国際協力推進員、JICA国内拠点等を通じて団体・企業に支援がなされる",
+    "indicator": "外国人材受入支援・多文化共生社会構築に向け、JICA海外協力隊経験者、国際協力推進員、JICA国内拠点等を通じた支援の対象となった団体・企業数",
+    "unit": "法人・団体",
+    "direction": "上がると良い指標",
+    "dataSource": "第5期中期目標の定量指標。2022年度~2025年度目標値は各年度計画の目標値を記入。目標年度（2026年度）の目標値は未設定。実績値は機構内で取り纏めた結果を集計。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      16491,
+      16492,
+      16493,
+      16494
+     ]
+    }
+   },
+   {
+    "number": "18",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "SNSアカウント（日本語・英語）へのエンゲージメントが高まる",
+    "indicator": "SNSアカウント（日本語・英語）エンゲージメント数",
+    "unit": "万件",
+    "direction": "上がると良い指標",
+    "dataSource": "第5期中期目標の定量指標。2022年度~2025年度目標値は各年度計画の目標値を記入。目標年度（2026年度）の目標値は未設定。実績値は機構内で取り纏めた結果を集計。なお、2022年度は、同年度に発生したトルコ地震に関するSNS投稿で多くのインプレッション数が確認され、また2024年度はSNS用のショート動画を例年よりも多数制作し、若年層への訴求をはかったことが実績値の底上げ要因になった。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      16495,
+      16496,
+      16497,
+      16498
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "開発途上地域の経済成長の基礎及び原動力の確保（「質の高い成長」とそれを通じた貧困撲滅）",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2021": 186.0,
+      "2022": 221.0,
+      "2023": 607.0,
+      "2024": 167.0,
+      "2025": 132.0,
+      "2026": 0.0
+     },
+     "actual": {
+      "2021": 186.0,
+      "2022": 221.0,
+      "2023": 607.0,
+      "2024": 167.0,
+      "2025": 132.0
+     },
+     "achievement": {
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      16552,
+      16558,
+      16559,
+      16560,
+      16561
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "地球規模課題への取組を通じた持続可能で強じんな国際社会の構築",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2021": 139.0,
+      "2022": 252.0,
+      "2023": 242.0,
+      "2024": 61.0,
+      "2025": 35.0,
+      "2026": 0.0
+     },
+     "actual": {
+      "2021": 139.0,
+      "2022": 252.0,
+      "2023": 242.0,
+      "2024": 61.0,
+      "2025": 35.0
+     },
+     "achievement": {
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      16553,
+      16562,
+      16563,
+      16564,
+      16565
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "JICA開発大学院連携・JICAチェアを通じた親日派・知日派リーダーの育成に向けた留学生の受入れと教育の提供",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2022": 160.0,
+      "2023": 157.0,
+      "2024": 140.0,
+      "2025": 140.0,
+      "2026": 0.0
+     },
+     "actual": {
+      "2022": 160.0,
+      "2023": 157.0,
+      "2024": 140.0,
+      "2025": 140.0
+     },
+     "achievement": {
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      16554,
+      16566,
+      16567,
+      16568,
+      16569
+     ]
+    }
+   },
+   {
+    "number": "4",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "民間企業等との連携を通じた開発課題の解決への貢献",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2022": 800.0,
+      "2023": 840.0,
+      "2024": 880.0,
+      "2025": 700.0,
+      "2026": 700.0
+     },
+     "actual": {
+      "2022": 1021.0,
+      "2023": 1014.0,
+      "2024": 1240.0,
+      "2025": 1092.0
+     },
+     "achievement": {
+      "2022": 127.6,
+      "2023": 120.7,
+      "2024": 140.9,
+      "2025": 156.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      16555,
+      16570,
+      16571,
+      16572,
+      16573
+     ]
+    }
+   },
+   {
+    "number": "5",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "多様な担い手と開発途上地域との結びつきの強化及び外国人材受入・多文化共生への貢献",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2022": 10000.0,
+      "2023": 12000.0,
+      "2024": 13000.0,
+      "2025": 13000.0,
+      "2026": 13000.0
+     },
+     "actual": {
+      "2022": 11736.0,
+      "2023": 17330.0,
+      "2024": 16251.0,
+      "2025": 16450.0
+     },
+     "achievement": {
+      "2022": 117.4,
+      "2023": 144.4,
+      "2024": 125.0,
+      "2025": 126.5
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      16556,
+      16574,
+      16575,
+      16576,
+      16577
+     ]
+    }
+   },
+   {
+    "number": "6",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "事業実施基盤の強化",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2021": 54.0,
+      "2022": 91.0,
+      "2023": 103.0,
+      "2024": 109.0,
+      "2025": 67.0,
+      "2026": 0.0
+     },
+     "actual": {
+      "2021": 54.0,
+      "2022": 91.0,
+      "2023": 103.0,
+      "2024": 109.0,
+      "2025": 67.0
+     },
+     "achievement": {
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      16557,
+      16578,
+      16579,
+      16580,
+      16581
+     ]
+    }
+   },
+   {
+    "number": "7",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "開発途上地域の企業が競争力強化のための支援を受ける",
+    "indicator": "競争力強化のための支援サービスを享受した企業数",
+    "unit": "社",
+    "direction": "上がると良い指標",
+    "dataSource": "第5期中期目標の定量指標。\n2022年度~2025年度目標値は各年度計画の目標値を記入。目標年度（2026年度）の目標値は未設定。\n実績値は機構内で取り纏めた結果を集計。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2026": 1.0
+     },
+     "target": {
+      "2021": 616.0,
+      "2022": 700.0,
+      "2023": 700.0,
+      "2024": 700.0,
+      "2025": 700.0,
+      "2026": 700.0
+     },
+     "actual": {
+      "2021": 616.0,
+      "2022": 994.0,
+      "2023": 1492.0,
+      "2024": 967.0,
+      "2025": 1277.0
+     },
+     "achievement": {
+      "2021": 100.0,
+      "2022": 142.0,
+      "2023": 213.1,
+      "2024": 138.1,
+      "2025": 182.4
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      16582,
+      16583,
+      16584,
+      16585
+     ]
+    }
+   },
+   {
+    "number": "8",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "開発途上地域における水供給分野の人材育成",
+    "indicator": "水供給分野の人材の育成数",
+    "unit": "人",
+    "direction": "上がると良い指標",
+    "dataSource": "第5期中期目標の定量指標。\n2022年度~2025年度目標値は各年度計画の目標値を記入。目標年度（2026年度）の目標値は未設定。\n実績値は機構内で取り纏めた結果を集計。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2026": 1.0
+     },
+     "target": {
+      "2021": 13246.0,
+      "2022": 7000.0,
+      "2023": 7000.0,
+      "2024": 7000.0,
+      "2025": 4000.0,
+      "2026": 4000.0
+     },
+     "actual": {
+      "2021": 13246.0,
+      "2022": 14837.0,
+      "2023": 10662.0,
+      "2024": 9547.0,
+      "2025": 7957.0
+     },
+     "achievement": {
+      "2021": 100.0,
+      "2022": 212.0,
+      "2023": 152.3,
+      "2024": 136.4,
+      "2025": 198.9
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      16586,
+      16587,
+      16588,
+      16589
+     ]
+    }
+   },
+   {
+    "number": "9",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "開発途上地域においてJICA開発大学院連携・JICAチェアを実施",
+    "indicator": "JICA開発大学院連携・JICAチェアの実施国数",
+    "unit": "カ国",
+    "direction": "上がると良い指標",
+    "dataSource": "目標値は未設定のため便宜上実績値を入力。\n実績値は機構内で取り纏めた結果を集計。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2026": 1.0
+     },
+     "target": {
+      "2021": 95.0,
+      "2022": 97.0,
+      "2023": 110.0,
+      "2024": 95.0,
+      "2025": 95.0,
+      "2026": 0.0
+     },
+     "actual": {
+      "2021": 95.0,
+      "2022": 97.0,
+      "2023": 110.0,
+      "2024": 95.0,
+      "2025": 95.0
+     },
+     "achievement": {
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      16590,
+      16591,
+      16592,
+      16593
+     ]
+    }
+   },
+   {
+    "number": "10",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "中小企業・SDGｓビジネス支援事業を活用される",
+    "indicator": "中小企業・SDGｓビジネス支援事業採択件数",
+    "unit": "件",
+    "direction": "上がると良い指標",
+    "dataSource": "第5期中期目標の定量指標の一部。\n2022年度～2025年度の目標値は第5期中期目標に基づき設定。目標年度（2026年度）の目標値は未設定。\n実績値は機構内で取り纏めた結果を集計。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2026": 1.0
+     },
+     "target": {
+      "2021": 56.0,
+      "2022": 60.0,
+      "2023": 60.0,
+      "2024": 60.0,
+      "2025": 60.0,
+      "2026": 60.0
+     },
+     "actual": {
+      "2021": 56.0,
+      "2022": 59.0,
+      "2023": 68.0,
+      "2024": 57.0,
+      "2025": 62.0
+     },
+     "achievement": {
+      "2021": 100.0,
+      "2022": 98.3,
+      "2023": 113.3,
+      "2024": 95.0,
+      "2025": 103.3
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      16594,
+      16595,
+      16596,
+      16597
+     ]
+    }
+   },
+   {
+    "number": "11",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "JICA海外協力隊を派遣する",
+    "indicator": "JICA海外協力隊派遣者数",
+    "unit": "人",
+    "direction": "上がると良い指標",
+    "dataSource": "目標値は未設定のため便宜上実績値を入力。\n実績値は機構内で取り纏めた当該年度の新規派遣隊員数を集計。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2026": 1.0
+     },
+     "target": {
+      "2021": 344.0,
+      "2022": 613.0,
+      "2023": 1017.0,
+      "2024": 1040.0,
+      "2025": 877.0,
+      "2026": 0.0
+     },
+     "actual": {
+      "2021": 344.0,
+      "2022": 613.0,
+      "2023": 1017.0,
+      "2024": 1040.0,
+      "2025": 877.0
+     },
+     "achievement": {
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      16598,
+      16599,
+      16600,
+      16601
+     ]
+    }
+   },
+   {
+    "number": "12",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "プレスリリース等を通じた広報により国内メディア及び海外主要メディア報道に掲載される",
+    "indicator": "プレスリリース等を通じた広報により掲載された国内メディア及び海外主要メディア報道件数",
+    "unit": "件",
+    "direction": "上がると良い指標",
+    "dataSource": "第5期中期目標の定量指標。\n2022年度~2025年度目標値は各年度計画の目標値を記入。目標年度（2026年度）の目標値は未設定。\n実績値は機構内で取り纏めた結果を集計。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2026": 1.0
+     },
+     "target": {
+      "2021": 411.0,
+      "2022": 130.0,
+      "2023": 130.0,
+      "2024": 130.0,
+      "2025": 600.0,
+      "2026": 600.0
+     },
+     "actual": {
+      "2021": 411.0,
+      "2022": 583.0,
+      "2023": 624.0,
+      "2024": 565.0,
+      "2025": 799.0
+     },
+     "achievement": {
+      "2021": 100.0,
+      "2022": 448.5,
+      "2023": 480.0,
+      "2024": 434.6,
+      "2025": 133.2
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      16602,
+      16603,
+      16604,
+      16605
+     ]
+    }
+   },
+   {
+    "number": "13",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "開発途上地域における産業人材（民間セクター人材）が育成される",
+    "indicator": "産業人材（民間セクター人材）の育成数",
+    "unit": "人",
+    "direction": "上がると良い指標",
+    "dataSource": "第5期中期目標の定量指標。\n2022年度~2025年度目標値は各年度計画の目標値を記入。目標年度（2026年度）の目標値は未設定。\n実績値は機構内で取り纏めた結果を集計。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2026": 1.0
+     },
+     "target": {
+      "2021": 52914.0,
+      "2022": 18500.0,
+      "2023": 18500.0,
+      "2024": 18500.0,
+      "2025": 18500.0,
+      "2026": 18500.0
+     },
+     "actual": {
+      "2021": 52914.0,
+      "2022": 30555.0,
+      "2023": 54329.0,
+      "2024": 43208.0,
+      "2025": 25638.0
+     },
+     "achievement": {
+      "2021": 100.0,
+      "2022": 165.2,
+      "2023": 293.7,
+      "2024": 233.6,
+      "2025": 138.6
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      16606,
+      16607,
+      16608,
+      16609
+     ]
+    }
+   },
+   {
+    "number": "14",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "開発途上地域における給水人口の増加",
+    "indicator": "水供給によって増加した給水人口数",
+    "unit": "万人",
+    "direction": "上がると良い指標",
+    "dataSource": "第5期中期目標の定量指標。\n目標値は未設定のため、便宜上実績値を入力。実績値は機構内で取り纏めた結果を集計。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2026": 1.0
+     },
+     "target": {
+      "2021": 76.0,
+      "2022": 45.0,
+      "2023": 76.0,
+      "2024": 149.0,
+      "2025": 1000.0,
+      "2026": 0.0
+     },
+     "actual": {
+      "2021": 76.0,
+      "2022": 45.0,
+      "2023": 76.0,
+      "2024": 149.0,
+      "2025": 1000.0
+     },
+     "achievement": {
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      16610,
+      16611,
+      16612,
+      16613
+     ]
+    }
+   },
+   {
+    "number": "15",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "JICA開発大学院連携・JICAチェアを通じて、開発途上地域において親日派・知日派リーダーを育成",
+    "indicator": "JICA開発大学院連携・JICAチェアを通じた親日派・知日派リーダーの育成数",
+    "unit": "人",
+    "direction": "上がると良い指標",
+    "dataSource": "第5期中期目標の定量指標。\n2022年度~2025年度目標値は各年度計画の目標値を記入。目標年度（2026年度）の目標値は未設定。\n実績値は機構内で取り纏めた結果を集計。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2026": 1.0
+     },
+     "target": {
+      "2021": 1128.0,
+      "2022": 1100.0,
+      "2023": 1200.0,
+      "2024": 1300.0,
+      "2025": 1400.0,
+      "2026": 1500.0
+     },
+     "actual": {
+      "2021": 1128.0,
+      "2022": 1819.0,
+      "2023": 2056.0,
+      "2024": 2439.0,
+      "2025": 2327.0
+     },
+     "achievement": {
+      "2021": 100.0,
+      "2022": 165.4,
+      "2023": 171.3,
+      "2024": 187.6,
+      "2025": 166.2
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      16614,
+      16615,
+      16616,
+      16617
+     ]
+    }
+   },
+   {
+    "number": "16",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "中小企業・SDGｓビジネス支援事業を活用した結果、法人・団体のビジネスプランが策定される",
+    "indicator": "策定されたビジネスプランの件数",
+    "unit": "件",
+    "direction": "上がると良い指標",
+    "dataSource": "集計対象となるビジネスプランは、第5期中期目標期間（2022年度～2026年度）に開始された中小企業・SDGｓビジネス支援事業で策定されたもの。\n目標値は未設定のため便宜上実績値を入力。\n実績値は機構内で取り纏めた結果を集計。2022年度は第5期中期目標期間の初年度であり、制度改編が行われた中小企業・SDGｓビジネス支援事業が開始された直後であるため、2022年度の実績は0件。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2026": 1.0
+     },
+     "target": {
+      "2022": 0.0,
+      "2023": 20.0,
+      "2024": 57.0,
+      "2025": 50.0,
+      "2026": 59.0
+     },
+     "actual": {
+      "2022": 0.0,
+      "2023": 20.0,
+      "2024": 57.0,
+      "2025": 26.0
+     },
+     "achievement": {
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 52.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      16618,
+      16619,
+      16620,
+      16621
+     ]
+    }
+   },
+   {
+    "number": "17",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "外国人材受入支援・多文化共生社会構築に向け、JICA海外協力隊経験者、国際協力推進員、JICA国内拠点等を通じて団体・企業に支援がなされる",
+    "indicator": "外国人材受入支援・多文化共生社会構築に向け、JICA海外協力隊経験者、国際協力推進員、JICA国内拠点等を通じた支援の対象となった団体・企業数",
+    "unit": "法人・団体",
+    "direction": "上がると良い指標",
+    "dataSource": "第5期中期目標の定量指標。\n2022年度~2025年度目標値は各年度計画の目標値を記入。目標年度（2026年度）の目標値は未設定。\n実績値は機構内で取り纏めた結果を集計。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2026": 1.0
+     },
+     "target": {
+      "2022": 40.0,
+      "2023": 40.0,
+      "2024": 40.0,
+      "2025": 40.0,
+      "2026": 40.0
+     },
+     "actual": {
+      "2022": 49.0,
+      "2023": 56.0,
+      "2024": 53.0,
+      "2025": 62.0
+     },
+     "achievement": {
+      "2022": 122.5,
+      "2023": 140.0,
+      "2024": 132.5,
+      "2025": 155.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      16622,
+      16623,
+      16624,
+      16625
+     ]
+    }
+   },
+   {
+    "number": "18",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "SNSアカウント（日本語・英語）へのエンゲージメントが高まる",
+    "indicator": "SNSアカウント（日本語・英語）エンゲージメント数",
+    "unit": "万件",
+    "direction": "上がると良い指標",
+    "dataSource": "第5期中期目標の定量指標。\n2022年度~2025年度目標値は各年度計画の目標値を記入。目標年度（2026年度）の目標値は未設定。\n実績値は機構内で取り纏めた結果を集計。\nなお、2022年度は、同年度に発生したトルコ地震に関するSNS投稿で多くのインプレッション数が確認され、また2024年度はSNS用のショート動画を例年よりも多数制作し、若年層への訴求をはかったことが実績値の底上げ要因になった。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2026": 1.0
+     },
+     "target": {
+      "2022": 34.2,
+      "2023": 34.2,
+      "2024": 34.2,
+      "2025": 186.9,
+      "2026": 186.9
+     },
+     "actual": {
+      "2022": 251.9,
+      "2023": 77.2,
+      "2024": 231.7,
+      "2025": 327.7
+     },
+     "achievement": {
+      "2022": 736.5,
+      "2023": 225.7,
+      "2024": 677.5,
+      "2025": 175.3
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      16626,
+      16627,
+      16628,
+      16629
+     ]
+    }
+   }
+  ]
+ },
+ "recipients": {
+  "2024": [
+   {
+    "block": "A",
+    "blockName": "コンサルタント法人",
+    "role": "・技術協力プロジェクト等の実施に係る経費としてコンサルタントやＮＧＯなどに支出する経費。\n・現地での活動経費・受注者の人件費・機材費・旅費等が含まれる。",
+    "blockTotal": 56776664000,
+    "name": "その他支出先",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 54615177000,
+    "contractSummary": "その他支出",
+    "amount": 54615177000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17799
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "コンサルタント法人",
+    "role": "・技術協力プロジェクト等の実施に係る経費としてコンサルタントやＮＧＯなどに支出する経費。\n・現地での活動経費・受注者の人件費・機材費・旅費等が含まれる。",
+    "blockTotal": null,
+    "name": "日本テクノ株式会社",
+    "corporateNumber": "8011001056683",
+    "isOther": false,
+    "recipientTotal": 273209000,
+    "contractSummary": "モザンビークに対する技術協力に係る実施業務",
+    "amount": 273209000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 1,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17800
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "コンサルタント法人",
+    "role": "・技術協力プロジェクト等の実施に係る経費としてコンサルタントやＮＧＯなどに支出する経費。\n・現地での活動経費・受注者の人件費・機材費・旅費等が含まれる。",
+    "blockTotal": null,
+    "name": "株式会社日水コン",
+    "corporateNumber": "3011101015783",
+    "isOther": false,
+    "recipientTotal": 247749000,
+    "contractSummary": "ルワンダに対する技術協力に係る実施業務",
+    "amount": 247749000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 4,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17801
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "コンサルタント法人",
+    "role": "・技術協力プロジェクト等の実施に係る経費としてコンサルタントやＮＧＯなどに支出する経費。\n・現地での活動経費・受注者の人件費・機材費・旅費等が含まれる。",
+    "blockTotal": null,
+    "name": "国際航業株式会社",
+    "corporateNumber": "9010001008669",
+    "isOther": false,
+    "recipientTotal": 245668000,
+    "contractSummary": "ウクライナに対する技術協力に係る実施業務",
+    "amount": 245668000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 1,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17802
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "コンサルタント法人",
+    "role": "・技術協力プロジェクト等の実施に係る経費としてコンサルタントやＮＧＯなどに支出する経費。\n・現地での活動経費・受注者の人件費・機材費・旅費等が含まれる。",
+    "blockTotal": null,
+    "name": "丸紅プロテックス株式会社",
+    "corporateNumber": "9011101020381",
+    "isOther": false,
+    "recipientTotal": 232000000,
+    "contractSummary": "ウクライナに対する技術協力に係る実施業務",
+    "amount": 232000000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 1,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17803
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "コンサルタント法人",
+    "role": "・技術協力プロジェクト等の実施に係る経費としてコンサルタントやＮＧＯなどに支出する経費。\n・現地での活動経費・受注者の人件費・機材費・旅費等が含まれる。",
+    "blockTotal": null,
+    "name": "株式会社数理計画",
+    "corporateNumber": "9010001020285",
+    "isOther": false,
+    "recipientTotal": 218370000,
+    "contractSummary": "コソボに対する技術協力に係る実施業務",
+    "amount": 218370000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 1,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17804
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "コンサルタント法人",
+    "role": "・技術協力プロジェクト等の実施に係る経費としてコンサルタントやＮＧＯなどに支出する経費。\n・現地での活動経費・受注者の人件費・機材費・旅費等が含まれる。",
+    "blockTotal": null,
+    "name": "株式会社三祐コンサルタンツ",
+    "corporateNumber": "6180001036144",
+    "isOther": false,
+    "recipientTotal": 200287000,
+    "contractSummary": "ザンビアに対する技術協力に係る実施業務",
+    "amount": 200287000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 1,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17805
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "コンサルタント法人",
+    "role": "・技術協力プロジェクト等の実施に係る経費としてコンサルタントやＮＧＯなどに支出する経費。\n・現地での活動経費・受注者の人件費・機材費・旅費等が含まれる。",
+    "blockTotal": null,
+    "name": "株式会社フジタプランニング",
+    "corporateNumber": "5011101039806",
+    "isOther": false,
+    "recipientTotal": 198316000,
+    "contractSummary": "ガーナに対する技術協力に係る実施業務",
+    "amount": 198316000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 1,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17806
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "コンサルタント法人",
+    "role": "・技術協力プロジェクト等の実施に係る経費としてコンサルタントやＮＧＯなどに支出する経費。\n・現地での活動経費・受注者の人件費・機材費・旅費等が含まれる。",
+    "blockTotal": null,
+    "name": "一般財団法人ＮＨＫインターナショナル",
+    "corporateNumber": "7011005000168",
+    "isOther": false,
+    "recipientTotal": 197836000,
+    "contractSummary": "南スーダンに対する技術協力に係る実施業務",
+    "amount": 197836000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 1,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17807
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "コンサルタント法人",
+    "role": "・技術協力プロジェクト等の実施に係る経費としてコンサルタントやＮＧＯなどに支出する経費。\n・現地での活動経費・受注者の人件費・機材費・旅費等が含まれる。",
+    "blockTotal": null,
+    "name": "アイ・シー・ネット株式会社",
+    "corporateNumber": "6030001000271",
+    "isOther": false,
+    "recipientTotal": 175342000,
+    "contractSummary": "ガーナに対する技術協力に係る実施業務",
+    "amount": 175342000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 1,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17808
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "コンサルタント法人",
+    "role": "・技術協力プロジェクト等の実施に係る経費としてコンサルタントやＮＧＯなどに支出する経費。\n・現地での活動経費・受注者の人件費・機材費・旅費等が含まれる。",
+    "blockTotal": null,
+    "name": "株式会社かいはつマネジメント・コンサルティング",
+    "corporateNumber": "6010401078736",
+    "isOther": false,
+    "recipientTotal": 172710000,
+    "contractSummary": "パキスタンに対する技術協力に係る実施業務",
+    "amount": 172710000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 1,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17809
+     ]
+    }
+   },
+   {
+    "block": "AA",
+    "blockName": "国際協力機構（一般勘定）",
+    "role": null,
+    "blockTotal": 173274334000,
+    "name": "独立行政法人国際協力機構",
+    "corporateNumber": "9010005014408",
+    "isOther": false,
+    "recipientTotal": 173274334000,
+    "contractSummary": "運営費交付金",
+    "amount": 173274334000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17810
+     ]
+    }
+   },
+   {
+    "block": "AB",
+    "blockName": "業務経費",
+    "role": null,
+    "blockTotal": 161371108000,
+    "name": "業務経費",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 161371108000,
+    "contractSummary": "業務経費",
+    "amount": 161371108000,
+    "contractMethod": "運営費交付金交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17811
+     ]
+    }
+   },
+   {
+    "block": "AC",
+    "blockName": "一般管理費",
+    "role": null,
+    "blockTotal": 11903226000,
+    "name": "一般管理費",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 11903226000,
+    "contractSummary": "一般管理費",
+    "amount": 11903226000,
+    "contractMethod": "運営費交付金交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17812
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間業者等",
+    "role": "・技術協力プロジェクト等の実施に際し、本邦事業者等に支出する経費。\n・供与機材費・研修監理費・航空賃等が含まれる。",
+    "blockTotal": 54848051000,
+    "name": "その他支出先",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 50542035000,
+    "contractSummary": "その他支出",
+    "amount": 50542035000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17813
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間業者等",
+    "role": "・技術協力プロジェクト等の実施に際し、本邦事業者等に支出する経費。\n・供与機材費・研修監理費・航空賃等が含まれる。",
+    "blockTotal": null,
+    "name": "ＮＥＣネクサソリューションズ株式会社",
+    "corporateNumber": "7010401022924",
+    "isOther": false,
+    "recipientTotal": 716344000,
+    "contractSummary": "新派遣システムの設計開発及び運用保守業務",
+    "amount": 716344000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 56.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17814
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間業者等",
+    "role": "・技術協力プロジェクト等の実施に際し、本邦事業者等に支出する経費。\n・供与機材費・研修監理費・航空賃等が含まれる。",
+    "blockTotal": null,
+    "name": "株式会社電通",
+    "corporateNumber": "5010401143788",
+    "isOther": false,
+    "recipientTotal": 555858000,
+    "contractSummary": "JICA海外協力隊募集広報関係業務",
+    "amount": 555858000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 4,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17815
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間業者等",
+    "role": "・技術協力プロジェクト等の実施に際し、本邦事業者等に支出する経費。\n・供与機材費・研修監理費・航空賃等が含まれる。",
+    "blockTotal": null,
+    "name": "学校法人国際大学",
+    "corporateNumber": "2110005013133",
+    "isOther": false,
+    "recipientTotal": 550339000,
+    "contractSummary": "研修員受入に係る実施業務",
+    "amount": 550339000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17816
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間業者等",
+    "role": "・技術協力プロジェクト等の実施に際し、本邦事業者等に支出する経費。\n・供与機材費・研修監理費・航空賃等が含まれる。",
+    "blockTotal": null,
+    "name": "沖電気工業株式会社",
+    "corporateNumber": "7010401006126",
+    "isOther": false,
+    "recipientTotal": 508174000,
+    "contractSummary": "渡航管理システム導入に係る設計開発及び運用保守業務",
+    "amount": 508174000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 56.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17817
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間業者等",
+    "role": "・技術協力プロジェクト等の実施に際し、本邦事業者等に支出する経費。\n・供与機材費・研修監理費・航空賃等が含まれる。",
+    "blockTotal": null,
+    "name": "ボストン・コンサルティング・グループ合同会社",
+    "corporateNumber": "2010001029085",
+    "isOther": false,
+    "recipientTotal": 478148000,
+    "contractSummary": "DXLab支援業務（第2期）",
+    "amount": 478148000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 7,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17818
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間業者等",
+    "role": "・技術協力プロジェクト等の実施に際し、本邦事業者等に支出する経費。\n・供与機材費・研修監理費・航空賃等が含まれる。",
+    "blockTotal": null,
+    "name": "東京ビジネスサービス株式会社",
+    "corporateNumber": "6011101015161",
+    "isOther": false,
+    "recipientTotal": 343070000,
+    "contractSummary": "JICA東京施設管理・運営業務",
+    "amount": 343070000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17819
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間業者等",
+    "role": "・技術協力プロジェクト等の実施に際し、本邦事業者等に支出する経費。\n・供与機材費・研修監理費・航空賃等が含まれる。",
+    "blockTotal": null,
+    "name": "公益社団法人青年海外協力協会",
+    "corporateNumber": "8010005019069",
+    "isOther": false,
+    "recipientTotal": 340289000,
+    "contractSummary": "JICA海外協力隊募集関連業務",
+    "amount": 340289000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 4,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17820
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間業者等",
+    "role": "・技術協力プロジェクト等の実施に際し、本邦事業者等に支出する経費。\n・供与機材費・研修監理費・航空賃等が含まれる。",
+    "blockTotal": null,
+    "name": "一般財団法人日本国際協力センター",
+    "corporateNumber": "6011105000218",
+    "isOther": false,
+    "recipientTotal": 277348000,
+    "contractSummary": "JICA留学生への付加的教育等提供業務",
+    "amount": 277348000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17821
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間業者等",
+    "role": "・技術協力プロジェクト等の実施に際し、本邦事業者等に支出する経費。\n・供与機材費・研修監理費・航空賃等が含まれる。",
+    "blockTotal": null,
+    "name": "株式会社バークレーハウス",
+    "corporateNumber": "5010001026385",
+    "isOther": false,
+    "recipientTotal": 268653000,
+    "contractSummary": "駒ヶ根青年海外協力隊訓練所語学訓練業",
+    "amount": 268653000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 94.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17822
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間業者等",
+    "role": "・技術協力プロジェクト等の実施に際し、本邦事業者等に支出する経費。\n・供与機材費・研修監理費・航空賃等が含まれる。",
+    "blockTotal": null,
+    "name": "学校法人立命館",
+    "corporateNumber": "9130005004289",
+    "isOther": false,
+    "recipientTotal": 267793000,
+    "contractSummary": "研修員受入に係る実施業務",
+    "amount": 267793000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17823
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "専門家等",
+    "role": "・現地で活動する専門家・ボランティア等に支出する経費。\n・在勤基本手当・住居手当・国内俸等が含まれる。",
+    "blockTotal": 22578832000,
+    "name": "その他支出先",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 22336289000,
+    "contractSummary": "その他支出",
+    "amount": 22336289000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17824
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "専門家等",
+    "role": "・現地で活動する専門家・ボランティア等に支出する経費。\n・在勤基本手当・住居手当・国内俸等が含まれる。",
+    "blockTotal": null,
+    "name": "個人１",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 29005000,
+    "contractSummary": "途上国等に派遣した専門家の手当・活動に必要な経費",
+    "amount": 29005000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17825
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "専門家等",
+    "role": "・現地で活動する専門家・ボランティア等に支出する経費。\n・在勤基本手当・住居手当・国内俸等が含まれる。",
+    "blockTotal": null,
+    "name": "個人２",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 27006000,
+    "contractSummary": "途上国等に派遣した専門家の手当・活動に必要な経費",
+    "amount": 27006000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17826
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "専門家等",
+    "role": "・現地で活動する専門家・ボランティア等に支出する経費。\n・在勤基本手当・住居手当・国内俸等が含まれる。",
+    "blockTotal": null,
+    "name": "個人３",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 24712000,
+    "contractSummary": "途上国等に派遣した専門家の手当・活動に必要な経費",
+    "amount": 24712000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17827
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "専門家等",
+    "role": "・現地で活動する専門家・ボランティア等に支出する経費。\n・在勤基本手当・住居手当・国内俸等が含まれる。",
+    "blockTotal": null,
+    "name": "個人４",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 24556000,
+    "contractSummary": "途上国等に派遣した専門家の手当・活動に必要な経費",
+    "amount": 24556000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17828
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "専門家等",
+    "role": "・現地で活動する専門家・ボランティア等に支出する経費。\n・在勤基本手当・住居手当・国内俸等が含まれる。",
+    "blockTotal": null,
+    "name": "個人５",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 24031000,
+    "contractSummary": "途上国等に派遣した専門家の手当・活動に必要な経費",
+    "amount": 24031000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17829
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "専門家等",
+    "role": "・現地で活動する専門家・ボランティア等に支出する経費。\n・在勤基本手当・住居手当・国内俸等が含まれる。",
+    "blockTotal": null,
+    "name": "個人６",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 23343000,
+    "contractSummary": "途上国等に派遣した専門家の手当・活動に必要な経費",
+    "amount": 23343000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17830
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "専門家等",
+    "role": "・現地で活動する専門家・ボランティア等に支出する経費。\n・在勤基本手当・住居手当・国内俸等が含まれる。",
+    "blockTotal": null,
+    "name": "個人７",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 22904000,
+    "contractSummary": "途上国等に派遣した専門家の手当・活動に必要な経費",
+    "amount": 22904000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17831
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "専門家等",
+    "role": "・現地で活動する専門家・ボランティア等に支出する経費。\n・在勤基本手当・住居手当・国内俸等が含まれる。",
+    "blockTotal": null,
+    "name": "個人８",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 22450000,
+    "contractSummary": "途上国等に派遣した専門家の手当・活動に必要な経費",
+    "amount": 22450000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17832
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "専門家等",
+    "role": "・現地で活動する専門家・ボランティア等に支出する経費。\n・在勤基本手当・住居手当・国内俸等が含まれる。",
+    "blockTotal": null,
+    "name": "個人９",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 22374000,
+    "contractSummary": "途上国等に派遣した専門家の手当・活動に必要な経費",
+    "amount": 22374000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17833
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "専門家等",
+    "role": "・現地で活動する専門家・ボランティア等に支出する経費。\n・在勤基本手当・住居手当・国内俸等が含まれる。",
+    "blockTotal": null,
+    "name": "個人１０",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 22162000,
+    "contractSummary": "途上国等に派遣した専門家の手当・活動に必要な経費",
+    "amount": 22162000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17834
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "研修員",
+    "role": "・研修コースへの海外からの参加者に支出する経費。\n・生活費・宿泊費等が含まれる。",
+    "blockTotal": 1476746000,
+    "name": "その他支出先",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 1459968000,
+    "contractSummary": "その他支出",
+    "amount": 1459968000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17835
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "研修員",
+    "role": "・研修コースへの海外からの参加者に支出する経費。\n・生活費・宿泊費等が含まれる。",
+    "blockTotal": null,
+    "name": "個人１",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 1894000,
+    "contractSummary": "途上国政府等から受入れる本邦での専門分野での技術研修",
+    "amount": 1894000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17836
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "研修員",
+    "role": "・研修コースへの海外からの参加者に支出する経費。\n・生活費・宿泊費等が含まれる。",
+    "blockTotal": null,
+    "name": "個人２",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 1813000,
+    "contractSummary": "途上国政府等から受入れる本邦での専門分野での技術研修",
+    "amount": 1813000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17837
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "研修員",
+    "role": "・研修コースへの海外からの参加者に支出する経費。\n・生活費・宿泊費等が含まれる。",
+    "blockTotal": null,
+    "name": "個人３",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 1717000,
+    "contractSummary": "途上国政府等から受入れる本邦での専門分野での技術研修",
+    "amount": 1717000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17838
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "研修員",
+    "role": "・研修コースへの海外からの参加者に支出する経費。\n・生活費・宿泊費等が含まれる。",
+    "blockTotal": null,
+    "name": "個人４",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 1710000,
+    "contractSummary": "途上国政府等から受入れる本邦での専門分野での技術研修",
+    "amount": 1710000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17839
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "研修員",
+    "role": "・研修コースへの海外からの参加者に支出する経費。\n・生活費・宿泊費等が含まれる。",
+    "blockTotal": null,
+    "name": "個人５",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 1667000,
+    "contractSummary": "途上国政府等から受入れる本邦での専門分野での技術研修",
+    "amount": 1667000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17840
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "研修員",
+    "role": "・研修コースへの海外からの参加者に支出する経費。\n・生活費・宿泊費等が含まれる。",
+    "blockTotal": null,
+    "name": "個人６",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 1667000,
+    "contractSummary": "途上国政府等から受入れる本邦での専門分野での技術研修",
+    "amount": 1667000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17841
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "研修員",
+    "role": "・研修コースへの海外からの参加者に支出する経費。\n・生活費・宿泊費等が含まれる。",
+    "blockTotal": null,
+    "name": "個人７",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 1629000,
+    "contractSummary": "途上国政府等から受入れる本邦での専門分野での技術研修",
+    "amount": 1629000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17842
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "研修員",
+    "role": "・研修コースへの海外からの参加者に支出する経費。\n・生活費・宿泊費等が含まれる。",
+    "blockTotal": null,
+    "name": "個人８",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 1569000,
+    "contractSummary": "途上国政府等から受入れる本邦での専門分野での技術研修",
+    "amount": 1569000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17843
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "研修員",
+    "role": "・研修コースへの海外からの参加者に支出する経費。\n・生活費・宿泊費等が含まれる。",
+    "blockTotal": null,
+    "name": "個人９",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 1556000,
+    "contractSummary": "途上国政府等から受入れる本邦での専門分野での技術研修",
+    "amount": 1556000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17844
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "研修員",
+    "role": "・研修コースへの海外からの参加者に支出する経費。\n・生活費・宿泊費等が含まれる。",
+    "blockTotal": null,
+    "name": "個人１０",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 1556000,
+    "contractSummary": "途上国政府等から受入れる本邦での専門分野での技術研修",
+    "amount": 1556000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17845
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "在外での支出等",
+    "role": "・技術協力の実施のために現地で支出する経費。\n・専門家・ボランティアや在外事務所運営や安全対策等、現地での活動に必要な経費が含まれる。",
+    "blockTotal": 25690814000,
+    "name": "その他支出先",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 17937636000,
+    "contractSummary": "その他支出",
+    "amount": 17937636000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17846
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "在外での支出等",
+    "role": "・技術協力の実施のために現地で支出する経費。\n・専門家・ボランティアや在外事務所運営や安全対策等、現地での活動に必要な経費が含まれる。",
+    "blockTotal": null,
+    "name": "ベトナム事務所",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 1336349000,
+    "contractSummary": "技術協力案件実施に必要な経費。支出先事務所の全支出実績。",
+    "amount": 1336349000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17847
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "在外での支出等",
+    "role": "・技術協力の実施のために現地で支出する経費。\n・専門家・ボランティアや在外事務所運営や安全対策等、現地での活動に必要な経費が含まれる。",
+    "blockTotal": null,
+    "name": "ケニア事務所",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 1047081000,
+    "contractSummary": "技術協力案件実施に必要な経費。支出先事務所の全支出実績。",
+    "amount": 1047081000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17848
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "在外での支出等",
+    "role": "・技術協力の実施のために現地で支出する経費。\n・専門家・ボランティアや在外事務所運営や安全対策等、現地での活動に必要な経費が含まれる。",
+    "blockTotal": null,
+    "name": "ブラジル事務所",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 810888000,
+    "contractSummary": "技術協力案件実施に必要な経費。支出先事務所の全支出実績。",
+    "amount": 810888000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17849
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "在外での支出等",
+    "role": "・技術協力の実施のために現地で支出する経費。\n・専門家・ボランティアや在外事務所運営や安全対策等、現地での活動に必要な経費が含まれる。",
+    "blockTotal": null,
+    "name": "インドネシア事務所",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 804544000,
+    "contractSummary": "技術協力案件実施に必要な経費。支出先事務所の全支出実績。",
+    "amount": 804544000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17850
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "在外での支出等",
+    "role": "・技術協力の実施のために現地で支出する経費。\n・専門家・ボランティアや在外事務所運営や安全対策等、現地での活動に必要な経費が含まれる。",
+    "blockTotal": null,
+    "name": "セネガル事務所",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 730124000,
+    "contractSummary": "技術協力案件実施に必要な経費。支出先事務所の全支出実績。",
+    "amount": 730124000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17851
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "在外での支出等",
+    "role": "・技術協力の実施のために現地で支出する経費。\n・専門家・ボランティアや在外事務所運営や安全対策等、現地での活動に必要な経費が含まれる。",
+    "blockTotal": null,
+    "name": "タイ事務所",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 727175000,
+    "contractSummary": "技術協力案件実施に必要な経費。支出先事務所の全支出実績。",
+    "amount": 727175000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17852
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "在外での支出等",
+    "role": "・技術協力の実施のために現地で支出する経費。\n・専門家・ボランティアや在外事務所運営や安全対策等、現地での活動に必要な経費が含まれる。",
+    "blockTotal": null,
+    "name": "コートジボワール事務所",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 640429000,
+    "contractSummary": "技術協力案件実施に必要な経費。支出先事務所の全支出実績。",
+    "amount": 640429000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17853
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "在外での支出等",
+    "role": "・技術協力の実施のために現地で支出する経費。\n・専門家・ボランティアや在外事務所運営や安全対策等、現地での活動に必要な経費が含まれる。",
+    "blockTotal": null,
+    "name": "イラク事務所",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 607877000,
+    "contractSummary": "技術協力案件実施に必要な経費。支出先事務所の全支出実績。",
+    "amount": 607877000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17854
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "在外での支出等",
+    "role": "・技術協力の実施のために現地で支出する経費。\n・専門家・ボランティアや在外事務所運営や安全対策等、現地での活動に必要な経費が含まれる。",
+    "blockTotal": null,
+    "name": "カンボジア事務所",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 527431000,
+    "contractSummary": "技術協力案件実施に必要な経費。支出先事務所の全支出実績。",
+    "amount": 527431000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17855
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "在外での支出等",
+    "role": "・技術協力の実施のために現地で支出する経費。\n・専門家・ボランティアや在外事務所運営や安全対策等、現地での活動に必要な経費が含まれる。",
+    "blockTotal": null,
+    "name": "パキスタン事務所",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 521280000,
+    "contractSummary": "技術協力案件実施に必要な経費。支出先事務所の全支出実績。",
+    "amount": 521280000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17856
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "一般管理費",
+    "role": "・人件費\n・物件費",
+    "blockTotal": 11903226000,
+    "name": "その他支出先",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 7545640000,
+    "contractSummary": "その他支出",
+    "amount": 7545640000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17857
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "一般管理費",
+    "role": "・人件費\n・物件費",
+    "blockTotal": null,
+    "name": "アクセンチュア株式会社",
+    "corporateNumber": "7010401001556",
+    "isOther": false,
+    "recipientTotal": 1342071000,
+    "contractSummary": "コンピュータシステム運用業務",
+    "amount": 1342071000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 0,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17858
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "一般管理費",
+    "role": "・人件費\n・物件費",
+    "blockTotal": null,
+    "name": "エヌ・ティ・ティ・コミュニケーションズ株式会社",
+    "corporateNumber": "7010001064648",
+    "isOther": false,
+    "recipientTotal": 1253811000,
+    "contractSummary": "JICA情報通信網の更改業務",
+    "amount": 1253811000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17859
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "一般管理費",
+    "role": "・人件費\n・物件費",
+    "blockTotal": null,
+    "name": "アクセンチュア株式会社",
+    "corporateNumber": "7010401001556",
+    "isOther": false,
+    "recipientTotal": 438219000,
+    "contractSummary": "共通DB（クラウド版）の導入及び運用保守業務",
+    "amount": 438219000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17860
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "一般管理費",
+    "role": "・人件費\n・物件費",
+    "blockTotal": null,
+    "name": "株式会社大塚商会",
+    "corporateNumber": "1010001012983",
+    "isOther": false,
+    "recipientTotal": 368760000,
+    "contractSummary": "Microsoftライセンス購入（更新）及びライセンス保守購入",
+    "amount": 368760000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17861
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "一般管理費",
+    "role": "・人件費\n・物件費",
+    "blockTotal": null,
+    "name": "アクセンチュア株式会社",
+    "corporateNumber": "7010401001556",
+    "isOther": false,
+    "recipientTotal": 235767000,
+    "contractSummary": "コンピュータシステム運用業務",
+    "amount": 235767000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 94.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17862
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "一般管理費",
+    "role": "・人件費\n・物件費",
+    "blockTotal": null,
+    "name": "アクセンチュア株式会社",
+    "corporateNumber": "7010401001556",
+    "isOther": false,
+    "recipientTotal": 209940000,
+    "contractSummary": "経理業務統合システム運用・保守業務",
+    "amount": 209940000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17863
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "一般管理費",
+    "role": "・人件費\n・物件費",
+    "blockTotal": null,
+    "name": "ソフトバンク株式会社",
+    "corporateNumber": "9010401052465",
+    "isOther": false,
+    "recipientTotal": 172600000,
+    "contractSummary": "モバイルデバイス及びTeams電話サービス基盤の導入業務",
+    "amount": 172600000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17864
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "一般管理費",
+    "role": "・人件費\n・物件費",
+    "blockTotal": null,
+    "name": "アクセンチュア株式会社",
+    "corporateNumber": "7010401001556",
+    "isOther": false,
+    "recipientTotal": 133483000,
+    "contractSummary": "共通DBの運用保守業務",
+    "amount": 133483000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17865
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "一般管理費",
+    "role": "・人件費\n・物件費",
+    "blockTotal": null,
+    "name": "株式会社プランテック",
+    "corporateNumber": "7010001214194",
+    "isOther": false,
+    "recipientTotal": 103497000,
+    "contractSummary": "国内施設整備に係る支援業務",
+    "amount": 103497000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 99.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17866
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "一般管理費",
+    "role": "・人件費\n・物件費",
+    "blockTotal": null,
+    "name": "ＫＰＭＧコンサルティング株式会社",
+    "corporateNumber": "8010001144647",
+    "isOther": false,
+    "recipientTotal": 99438000,
+    "contractSummary": "次期IT基盤要件定義及び調達支援業務",
+    "amount": 99438000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 98.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      17867
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "block": "A",
+    "blockName": "コンサルタント法人",
+    "role": "・技術協力プロジェクト等の実施に係る経費としてコンサルタントやＮＧＯなどに支出する経費。\n・現地での活動経費・受注者の人件費・機材費・旅費等が含まれる。",
+    "blockTotal": 55606602000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 53222144000,
+    "contractSummary": "その他支出先",
+    "amount": 53222144000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17706
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "コンサルタント法人",
+    "role": "・技術協力プロジェクト等の実施に係る経費としてコンサルタントやＮＧＯなどに支出する経費。\n・現地での活動経費・受注者の人件費・機材費・旅費等が含まれる。",
+    "blockTotal": null,
+    "name": "丸紅プロテックス株式会社",
+    "corporateNumber": "9011101020381",
+    "isOther": false,
+    "recipientTotal": 444839000,
+    "contractSummary": "ウクライナに対する技術協力に係る実施業務",
+    "amount": 444839000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17707
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "コンサルタント法人",
+    "role": "・技術協力プロジェクト等の実施に係る経費としてコンサルタントやＮＧＯなどに支出する経費。\n・現地での活動経費・受注者の人件費・機材費・旅費等が含まれる。",
+    "blockTotal": null,
+    "name": "有限責任あずさ監査法人",
+    "corporateNumber": "3011105000996",
+    "isOther": false,
+    "recipientTotal": 328152000,
+    "contractSummary": "ウクライナに対する技術協力に係る実施業務",
+    "amount": 328152000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 3,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17708
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "コンサルタント法人",
+    "role": "・技術協力プロジェクト等の実施に係る経費としてコンサルタントやＮＧＯなどに支出する経費。\n・現地での活動経費・受注者の人件費・機材費・旅費等が含まれる。",
+    "blockTotal": null,
+    "name": "国際航業株式会社",
+    "corporateNumber": "9010001008669",
+    "isOther": false,
+    "recipientTotal": 257685000,
+    "contractSummary": "ルワンダに対する技術協力に係る実施業務",
+    "amount": 257685000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 7,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17709
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "コンサルタント法人",
+    "role": "・技術協力プロジェクト等の実施に係る経費としてコンサルタントやＮＧＯなどに支出する経費。\n・現地での活動経費・受注者の人件費・機材費・旅費等が含まれる。",
+    "blockTotal": null,
+    "name": "株式会社ドリームインキュベータ",
+    "corporateNumber": "6010001141902",
+    "isOther": false,
+    "recipientTotal": 250351000,
+    "contractSummary": "アジア地域に対する技術協力に係る実施業務",
+    "amount": 250351000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 3,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17710
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "コンサルタント法人",
+    "role": "・技術協力プロジェクト等の実施に係る経費としてコンサルタントやＮＧＯなどに支出する経費。\n・現地での活動経費・受注者の人件費・機材費・旅費等が含まれる。",
+    "blockTotal": null,
+    "name": "デロイトトーマツファイナンシャルアドバイザリー合同会社",
+    "corporateNumber": "3010001076738",
+    "isOther": false,
+    "recipientTotal": 194267000,
+    "contractSummary": "インドネシアに対する技術協力に係る実施業務",
+    "amount": 194267000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 4,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17711
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "コンサルタント法人",
+    "role": "・技術協力プロジェクト等の実施に係る経費としてコンサルタントやＮＧＯなどに支出する経費。\n・現地での活動経費・受注者の人件費・機材費・旅費等が含まれる。",
+    "blockTotal": null,
+    "name": "株式会社パデコ",
+    "corporateNumber": "5010401095154",
+    "isOther": false,
+    "recipientTotal": 193292000,
+    "contractSummary": "ウクライナに対する技術協力に係る実施業務",
+    "amount": 193292000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 3,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17712
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "コンサルタント法人",
+    "role": "・技術協力プロジェクト等の実施に係る経費としてコンサルタントやＮＧＯなどに支出する経費。\n・現地での活動経費・受注者の人件費・機材費・旅費等が含まれる。",
+    "blockTotal": null,
+    "name": "アイ・シー・ネット株式会社",
+    "corporateNumber": "6030001000271",
+    "isOther": false,
+    "recipientTotal": 186106000,
+    "contractSummary": "カメルーンに対する技術協力に係る実施業務",
+    "amount": 186106000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 1,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17713
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "コンサルタント法人",
+    "role": "・技術協力プロジェクト等の実施に係る経費としてコンサルタントやＮＧＯなどに支出する経費。\n・現地での活動経費・受注者の人件費・機材費・旅費等が含まれる。",
+    "blockTotal": null,
+    "name": "株式会社ニュージェック",
+    "corporateNumber": "2120001086883",
+    "isOther": false,
+    "recipientTotal": 177762000,
+    "contractSummary": "クリーンエネルギー導入計画フォローアップ協力に係る業務",
+    "amount": 177762000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 2,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17714
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "コンサルタント法人",
+    "role": "・技術協力プロジェクト等の実施に係る経費としてコンサルタントやＮＧＯなどに支出する経費。\n・現地での活動経費・受注者の人件費・機材費・旅費等が含まれる。",
+    "blockTotal": null,
+    "name": "一般社団法人海外環境協力センター",
+    "corporateNumber": "8010405010569",
+    "isOther": false,
+    "recipientTotal": 176637000,
+    "contractSummary": "ベトナムに対する技術協力に係る実施業務",
+    "amount": 176637000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 1,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17715
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "コンサルタント法人",
+    "role": "・技術協力プロジェクト等の実施に係る経費としてコンサルタントやＮＧＯなどに支出する経費。\n・現地での活動経費・受注者の人件費・機材費・旅費等が含まれる。",
+    "blockTotal": null,
+    "name": "アイ・シー・ネット株式会社",
+    "corporateNumber": "6030001000271",
+    "isOther": false,
+    "recipientTotal": 175367000,
+    "contractSummary": "人間開発分野の課題解決推進に係る調査業務",
+    "amount": 175367000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 2,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17716
+     ]
+    }
+   },
+   {
+    "block": "AA",
+    "blockName": "国際協力機構（一般勘定）",
+    "role": "各支出先に関連する事業を実施。",
+    "blockTotal": 167141389000,
+    "name": "独立行政法人国際協力機構",
+    "corporateNumber": "9010005014408",
+    "isOther": false,
+    "recipientTotal": 167141389000,
+    "contractSummary": "運営費交付金",
+    "amount": 167141389000,
+    "contractMethod": "運営費交付金交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17717
+     ]
+    }
+   },
+   {
+    "block": "AB",
+    "blockName": "業務経費",
+    "role": "本運営費交付金内訳の補足情報ブロック。",
+    "blockTotal": 155098349000,
+    "name": "業務経費",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 155098349000,
+    "contractSummary": "業務経費",
+    "amount": 155098349000,
+    "contractMethod": "運営費交付金交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17718
+     ]
+    }
+   },
+   {
+    "block": "AC",
+    "blockName": "一般管理費",
+    "role": "本運営費交付金内訳の補足情報ブロック。",
+    "blockTotal": 12043040000,
+    "name": "一般管理費",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 12043040000,
+    "contractSummary": "一般管理費",
+    "amount": 12043040000,
+    "contractMethod": "運営費交付金交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17719
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間業者等",
+    "role": "・技術協力プロジェクト等の実施に際し、本邦事業者等に支出する経費。\n・供与機材費・研修監理費・航空賃等が含まれる。",
+    "blockTotal": 59152410000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 54581495000,
+    "contractSummary": "その他",
+    "amount": 54581495000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17720
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間業者等",
+    "role": "・技術協力プロジェクト等の実施に際し、本邦事業者等に支出する経費。\n・供与機材費・研修監理費・航空賃等が含まれる。",
+    "blockTotal": null,
+    "name": "日本電子計算株式会社",
+    "corporateNumber": "2010601038584",
+    "isOther": false,
+    "recipientTotal": 803839000,
+    "contractSummary": "ボランティアシステム移行前対応業務",
+    "amount": 803839000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17721
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間業者等",
+    "role": "・技術協力プロジェクト等の実施に際し、本邦事業者等に支出する経費。\n・供与機材費・研修監理費・航空賃等が含まれる。",
+    "blockTotal": null,
+    "name": "ボストン・コンサルティング・グループ合同会社",
+    "corporateNumber": "2010001029085",
+    "isOther": false,
+    "recipientTotal": 683376000,
+    "contractSummary": "DXLab支援業務 第2期(1)",
+    "amount": 683376000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17722
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間業者等",
+    "role": "・技術協力プロジェクト等の実施に際し、本邦事業者等に支出する経費。\n・供与機材費・研修監理費・航空賃等が含まれる。",
+    "blockTotal": null,
+    "name": "株式会社電通",
+    "corporateNumber": "5010401143788",
+    "isOther": false,
+    "recipientTotal": 468596000,
+    "contractSummary": "JICA海外協力隊募集広報関係業務",
+    "amount": 468596000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 4,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17723
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間業者等",
+    "role": "・技術協力プロジェクト等の実施に際し、本邦事業者等に支出する経費。\n・供与機材費・研修監理費・航空賃等が含まれる。",
+    "blockTotal": null,
+    "name": "ＧＷ　Ｃｏｎｓｕｌｔｉｎｇ　Ｍｉｄｄｌｅ　Ｅａｓｔ　Ｌｉｍｉｔｅｄ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 467258000,
+    "contractSummary": "ウクライナにおける警護サービス包括業務",
+    "amount": 467258000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 2,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17724
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間業者等",
+    "role": "・技術協力プロジェクト等の実施に際し、本邦事業者等に支出する経費。\n・供与機材費・研修監理費・航空賃等が含まれる。",
+    "blockTotal": null,
+    "name": "ボストン・コンサルティング・グループ合同会社",
+    "corporateNumber": "2010001029085",
+    "isOther": false,
+    "recipientTotal": 461514000,
+    "contractSummary": "DXLab支援業務 第2期(2)",
+    "amount": 461514000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17725
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間業者等",
+    "role": "・技術協力プロジェクト等の実施に際し、本邦事業者等に支出する経費。\n・供与機材費・研修監理費・航空賃等が含まれる。",
+    "blockTotal": null,
+    "name": "ボストン・コンサルティング・グループ合同会社",
+    "corporateNumber": "2010001029085",
+    "isOther": false,
+    "recipientTotal": 414206000,
+    "contractSummary": "DXLab支援業務 第2期(3)",
+    "amount": 414206000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17726
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間業者等",
+    "role": "・技術協力プロジェクト等の実施に際し、本邦事業者等に支出する経費。\n・供与機材費・研修監理費・航空賃等が含まれる。",
+    "blockTotal": null,
+    "name": "東京ビジネスサービス株式会社",
+    "corporateNumber": "6011101015161",
+    "isOther": false,
+    "recipientTotal": 343070000,
+    "contractSummary": "JICA東京施設管理・運営業務",
+    "amount": 343070000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17727
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間業者等",
+    "role": "・技術協力プロジェクト等の実施に際し、本邦事業者等に支出する経費。\n・供与機材費・研修監理費・航空賃等が含まれる。",
+    "blockTotal": null,
+    "name": "一般財団法人日本国際協力センター",
+    "corporateNumber": "6011105000218",
+    "isOther": false,
+    "recipientTotal": 340771000,
+    "contractSummary": "JICA留学生への付加的教育等提供業務",
+    "amount": 340771000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17728
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間業者等",
+    "role": "・技術協力プロジェクト等の実施に際し、本邦事業者等に支出する経費。\n・供与機材費・研修監理費・航空賃等が含まれる。",
+    "blockTotal": null,
+    "name": "ボストン・コンサルティング・グループ合同会社",
+    "corporateNumber": "2010001029085",
+    "isOther": false,
+    "recipientTotal": 309884000,
+    "contractSummary": "DXLab支援業務 第2期(4)",
+    "amount": 309884000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17729
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間業者等",
+    "role": "・技術協力プロジェクト等の実施に際し、本邦事業者等に支出する経費。\n・供与機材費・研修監理費・航空賃等が含まれる。",
+    "blockTotal": null,
+    "name": "公益社団法人青年海外協力協会",
+    "corporateNumber": "8010005019069",
+    "isOther": false,
+    "recipientTotal": 278401000,
+    "contractSummary": "JICA海外協力隊募集関連業務",
+    "amount": 278401000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 4,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17730
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "専門家等",
+    "role": "・現地で活動する専門家・ボランティア等に支出する経費。\n・在勤基本手当・住居手当・国内俸等が含まれる。",
+    "blockTotal": 14663944000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 14382796000,
+    "contractSummary": "その他",
+    "amount": 14382796000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17731
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "専門家等",
+    "role": "・現地で活動する専門家・ボランティア等に支出する経費。\n・在勤基本手当・住居手当・国内俸等が含まれる。",
+    "blockTotal": null,
+    "name": "個人１",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 34572000,
+    "contractSummary": "途上国等に派遣した専門家の手当・活動に必要が経費",
+    "amount": 34572000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17732
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "専門家等",
+    "role": "・現地で活動する専門家・ボランティア等に支出する経費。\n・在勤基本手当・住居手当・国内俸等が含まれる。",
+    "blockTotal": null,
+    "name": "個人２",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 31226000,
+    "contractSummary": "途上国等に派遣した専門家の手当・活動に必要が経費",
+    "amount": 31226000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17733
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "専門家等",
+    "role": "・現地で活動する専門家・ボランティア等に支出する経費。\n・在勤基本手当・住居手当・国内俸等が含まれる。",
+    "blockTotal": null,
+    "name": "個人３",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 30026000,
+    "contractSummary": "途上国等に派遣した専門家の手当・活動に必要が経費",
+    "amount": 30026000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17734
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "専門家等",
+    "role": "・現地で活動する専門家・ボランティア等に支出する経費。\n・在勤基本手当・住居手当・国内俸等が含まれる。",
+    "blockTotal": null,
+    "name": "個人４",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 28105000,
+    "contractSummary": "途上国等に派遣した専門家の手当・活動に必要が経費",
+    "amount": 28105000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17735
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "専門家等",
+    "role": "・現地で活動する専門家・ボランティア等に支出する経費。\n・在勤基本手当・住居手当・国内俸等が含まれる。",
+    "blockTotal": null,
+    "name": "個人５",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 27712000,
+    "contractSummary": "途上国等に派遣した専門家の手当・活動に必要が経費",
+    "amount": 27712000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17736
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "専門家等",
+    "role": "・現地で活動する専門家・ボランティア等に支出する経費。\n・在勤基本手当・住居手当・国内俸等が含まれる。",
+    "blockTotal": null,
+    "name": "個人６",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 27394000,
+    "contractSummary": "途上国等に派遣した専門家の手当・活動に必要が経費",
+    "amount": 27394000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17737
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "専門家等",
+    "role": "・現地で活動する専門家・ボランティア等に支出する経費。\n・在勤基本手当・住居手当・国内俸等が含まれる。",
+    "blockTotal": null,
+    "name": "個人７",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 26859000,
+    "contractSummary": "途上国等に派遣した専門家の手当・活動に必要が経費",
+    "amount": 26859000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17738
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "専門家等",
+    "role": "・現地で活動する専門家・ボランティア等に支出する経費。\n・在勤基本手当・住居手当・国内俸等が含まれる。",
+    "blockTotal": null,
+    "name": "個人８",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 26340000,
+    "contractSummary": "途上国等に派遣した専門家の手当・活動に必要が経費",
+    "amount": 26340000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17739
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "専門家等",
+    "role": "・現地で活動する専門家・ボランティア等に支出する経費。\n・在勤基本手当・住居手当・国内俸等が含まれる。",
+    "blockTotal": null,
+    "name": "個人９",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 24523000,
+    "contractSummary": "途上国等に派遣した専門家の手当・活動に必要が経費",
+    "amount": 24523000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17740
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "専門家等",
+    "role": "・現地で活動する専門家・ボランティア等に支出する経費。\n・在勤基本手当・住居手当・国内俸等が含まれる。",
+    "blockTotal": null,
+    "name": "個人１０",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 24391000,
+    "contractSummary": "途上国等に派遣した専門家の手当・活動に必要が経費",
+    "amount": 24391000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17741
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "研修員",
+    "role": "・研修コースへの海外からの参加者に支出する経費。\n・生活費・宿泊費等が含まれる。",
+    "blockTotal": 1547574000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 1526110000,
+    "contractSummary": "その他",
+    "amount": 1526110000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17742
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "研修員",
+    "role": "・研修コースへの海外からの参加者に支出する経費。\n・生活費・宿泊費等が含まれる。",
+    "blockTotal": null,
+    "name": "個人１",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 2152000,
+    "contractSummary": "途上国政府等から受入れる本邦での専門分野に係る技術研修",
+    "amount": 2152000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17743
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "研修員",
+    "role": "・研修コースへの海外からの参加者に支出する経費。\n・生活費・宿泊費等が含まれる。",
+    "blockTotal": null,
+    "name": "個人２",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 2152000,
+    "contractSummary": "途上国政府等から受入れる本邦での専門分野に係る技術研修",
+    "amount": 2152000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17744
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "研修員",
+    "role": "・研修コースへの海外からの参加者に支出する経費。\n・生活費・宿泊費等が含まれる。",
+    "blockTotal": null,
+    "name": "個人３",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 2152000,
+    "contractSummary": "途上国政府等から受入れる本邦での専門分野に係る技術研修",
+    "amount": 2152000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17745
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "研修員",
+    "role": "・研修コースへの海外からの参加者に支出する経費。\n・生活費・宿泊費等が含まれる。",
+    "blockTotal": null,
+    "name": "個人４",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 2152000,
+    "contractSummary": "途上国政府等から受入れる本邦での専門分野に係る技術研修",
+    "amount": 2152000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17746
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "研修員",
+    "role": "・研修コースへの海外からの参加者に支出する経費。\n・生活費・宿泊費等が含まれる。",
+    "blockTotal": null,
+    "name": "個人５",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 2152000,
+    "contractSummary": "途上国政府等から受入れる本邦での専門分野に係る技術研修",
+    "amount": 2152000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17747
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "研修員",
+    "role": "・研修コースへの海外からの参加者に支出する経費。\n・生活費・宿泊費等が含まれる。",
+    "blockTotal": null,
+    "name": "個人６",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 2152000,
+    "contractSummary": "途上国政府等から受入れる本邦での専門分野に係る技術研修",
+    "amount": 2152000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17748
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "研修員",
+    "role": "・研修コースへの海外からの参加者に支出する経費。\n・生活費・宿泊費等が含まれる。",
+    "blockTotal": null,
+    "name": "個人７",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 2152000,
+    "contractSummary": "途上国政府等から受入れる本邦での専門分野に係る技術研修",
+    "amount": 2152000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17749
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "研修員",
+    "role": "・研修コースへの海外からの参加者に支出する経費。\n・生活費・宿泊費等が含まれる。",
+    "blockTotal": null,
+    "name": "個人８",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 2152000,
+    "contractSummary": "途上国政府等から受入れる本邦での専門分野に係る技術研修",
+    "amount": 2152000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17750
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "研修員",
+    "role": "・研修コースへの海外からの参加者に支出する経費。\n・生活費・宿泊費等が含まれる。",
+    "blockTotal": null,
+    "name": "個人９",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 2138000,
+    "contractSummary": "途上国政府等から受入れる本邦での専門分野に係る技術研修",
+    "amount": 2138000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17751
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "研修員",
+    "role": "・研修コースへの海外からの参加者に支出する経費。\n・生活費・宿泊費等が含まれる。",
+    "blockTotal": null,
+    "name": "個人１０",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 2110000,
+    "contractSummary": "途上国政府等から受入れる本邦での専門分野に係る技術研修",
+    "amount": 2110000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17752
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "在外での支出等",
+    "role": "・技術協力の実施のために現地で支出する経費。\n・専門家・ボランティアや在外事務所運営や安全対策等、現地での活動に必要な経費が含まれる。",
+    "blockTotal": 24127819000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 16842723000,
+    "contractSummary": "その他",
+    "amount": 16842723000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17753
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "在外での支出等",
+    "role": "・技術協力の実施のために現地で支出する経費。\n・専門家・ボランティアや在外事務所運営や安全対策等、現地での活動に必要な経費が含まれる。",
+    "blockTotal": null,
+    "name": "ベトナム事務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1060475000,
+    "contractSummary": "技術協力案件実施に必要な経費。支出先事務所の全支出実績。",
+    "amount": 1060475000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17754
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "在外での支出等",
+    "role": "・技術協力の実施のために現地で支出する経費。\n・専門家・ボランティアや在外事務所運営や安全対策等、現地での活動に必要な経費が含まれる。",
+    "blockTotal": null,
+    "name": "ケニア事務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1030686000,
+    "contractSummary": "技術協力案件実施に必要な経費。支出先事務所の全支出実績。",
+    "amount": 1030686000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17755
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "在外での支出等",
+    "role": "・技術協力の実施のために現地で支出する経費。\n・専門家・ボランティアや在外事務所運営や安全対策等、現地での活動に必要な経費が含まれる。",
+    "blockTotal": null,
+    "name": "インドネシア事務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 773218000,
+    "contractSummary": "技術協力案件実施に必要な経費。支出先事務所の全支出実績。",
+    "amount": 773218000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17756
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "在外での支出等",
+    "role": "・技術協力の実施のために現地で支出する経費。\n・専門家・ボランティアや在外事務所運営や安全対策等、現地での活動に必要な経費が含まれる。",
+    "blockTotal": null,
+    "name": "セネガル事務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 771250000,
+    "contractSummary": "技術協力案件実施に必要な経費。支出先事務所の全支出実績。",
+    "amount": 771250000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17757
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "在外での支出等",
+    "role": "・技術協力の実施のために現地で支出する経費。\n・専門家・ボランティアや在外事務所運営や安全対策等、現地での活動に必要な経費が含まれる。",
+    "blockTotal": null,
+    "name": "タイ事務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 686289000,
+    "contractSummary": "技術協力案件実施に必要な経費。支出先事務所の全支出実績。",
+    "amount": 686289000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17758
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "在外での支出等",
+    "role": "・技術協力の実施のために現地で支出する経費。\n・専門家・ボランティアや在外事務所運営や安全対策等、現地での活動に必要な経費が含まれる。",
+    "blockTotal": null,
+    "name": "ブラジル事務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 657831000,
+    "contractSummary": "技術協力案件実施に必要な経費。支出先事務所の全支出実績。",
+    "amount": 657831000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17759
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "在外での支出等",
+    "role": "・技術協力の実施のために現地で支出する経費。\n・専門家・ボランティアや在外事務所運営や安全対策等、現地での活動に必要な経費が含まれる。",
+    "blockTotal": null,
+    "name": "イラク事務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 635553000,
+    "contractSummary": "技術協力案件実施に必要な経費。支出先事務所の全支出実績。",
+    "amount": 635553000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17760
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "在外での支出等",
+    "role": "・技術協力の実施のために現地で支出する経費。\n・専門家・ボランティアや在外事務所運営や安全対策等、現地での活動に必要な経費が含まれる。",
+    "blockTotal": null,
+    "name": "カンボジア事務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 633870000,
+    "contractSummary": "技術協力案件実施に必要な経費。支出先事務所の全支出実績。",
+    "amount": 633870000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17761
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "在外での支出等",
+    "role": "・技術協力の実施のために現地で支出する経費。\n・専門家・ボランティアや在外事務所運営や安全対策等、現地での活動に必要な経費が含まれる。",
+    "blockTotal": null,
+    "name": "バングラデシュ事務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 519591000,
+    "contractSummary": "技術協力案件実施に必要な経費。支出先事務所の全支出実績。",
+    "amount": 519591000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17762
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "在外での支出等",
+    "role": "・技術協力の実施のために現地で支出する経費。\n・専門家・ボランティアや在外事務所運営や安全対策等、現地での活動に必要な経費が含まれる。",
+    "blockTotal": null,
+    "name": "モンゴル事務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 516333000,
+    "contractSummary": "技術協力案件実施に必要な経費。支出先事務所の全支出実績。",
+    "amount": 516333000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17763
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "一般管理費",
+    "role": "・人件費\n・物件費",
+    "blockTotal": 12043040000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 7126327000,
+    "contractSummary": "その他",
+    "amount": 7126327000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17764
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "一般管理費",
+    "role": "・人件費\n・物件費",
+    "blockTotal": null,
+    "name": "アクセンチュア株式会社",
+    "corporateNumber": "7010401001556",
+    "isOther": false,
+    "recipientTotal": 1372054000,
+    "contractSummary": "コンピュータシステム運用業務(1)",
+    "amount": 1372054000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 89.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17765
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "一般管理費",
+    "role": "・人件費\n・物件費",
+    "blockTotal": null,
+    "name": "エヌ・ティ・ティ・コミュニケーションズ株式会社",
+    "corporateNumber": "7010001064648",
+    "isOther": false,
+    "recipientTotal": 1127449000,
+    "contractSummary": "JICA情報通信網の更改業務",
+    "amount": 1127449000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 91.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17766
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "一般管理費",
+    "role": "・人件費\n・物件費",
+    "blockTotal": null,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": 754374000,
+    "contractSummary": "JICA情報通信網の更改業務",
+    "amount": 754374000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 84.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17767
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "一般管理費",
+    "role": "・人件費\n・物件費",
+    "blockTotal": null,
+    "name": "アクセンチュア株式会社",
+    "corporateNumber": "7010401001556",
+    "isOther": false,
+    "recipientTotal": 526113000,
+    "contractSummary": "共通DB（クラウド版）の導入及び運用保守業務（設計・構築フェーズ）",
+    "amount": 526113000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 74.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17768
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "一般管理費",
+    "role": "・人件費\n・物件費",
+    "blockTotal": null,
+    "name": "株式会社大塚商会",
+    "corporateNumber": "1010001012983",
+    "isOther": false,
+    "recipientTotal": 361050000,
+    "contractSummary": "Microsoftライセンス購入（更新）及びライセンス保守購入",
+    "amount": 361050000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 88.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17769
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "一般管理費",
+    "role": "・人件費\n・物件費",
+    "blockTotal": null,
+    "name": "アクセンチュア株式会社",
+    "corporateNumber": "7010401001556",
+    "isOther": false,
+    "recipientTotal": 202639000,
+    "contractSummary": "経理業務統合システム運用・保守業務",
+    "amount": 202639000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17770
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "一般管理費",
+    "role": "・人件費\n・物件費",
+    "blockTotal": null,
+    "name": "アクセンチュア株式会社",
+    "corporateNumber": "7010401001556",
+    "isOther": false,
+    "recipientTotal": 189562000,
+    "contractSummary": "共通DB（クラウド版）の導入及び運用保守業務（運用フェーズ）",
+    "amount": 189562000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17771
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "一般管理費",
+    "role": "・人件費\n・物件費",
+    "blockTotal": null,
+    "name": "ソフトバンク株式会社",
+    "corporateNumber": "9010401052465",
+    "isOther": false,
+    "recipientTotal": 166570000,
+    "contractSummary": "モバイルデバイスおよびTeams電話サービス基盤の導入業務",
+    "amount": 166570000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17772
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "一般管理費",
+    "role": "・人件費\n・物件費",
+    "blockTotal": null,
+    "name": "アクセンチュア株式会社",
+    "corporateNumber": "7010401001556",
+    "isOther": false,
+    "recipientTotal": 116513000,
+    "contractSummary": "コンピュータシステム運用業務(2)",
+    "amount": 116513000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 94.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17773
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "一般管理費",
+    "role": "・人件費\n・物件費",
+    "blockTotal": null,
+    "name": "株式会社ラック",
+    "corporateNumber": "7010001134137",
+    "isOther": false,
+    "recipientTotal": 100389000,
+    "contractSummary": "情報セキュリティ・個人情報保護支援業務",
+    "amount": 100389000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 96.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      17774
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "block": "A",
+    "blockName": "コンサルタント法人等",
+    "role": "・技術協力プロジェクト等の実施に係る経費としてコンサルタントやＮＧＯなどに支出する経費。\n・現地での活動経費・受注者の人件費・機材費・旅費等が含まれる。",
+    "blockTotal": 48745515000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 43787002000,
+    "contractSummary": "その他",
+    "amount": 43787002000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17725
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "コンサルタント法人等",
+    "role": "・技術協力プロジェクト等の実施に係る経費としてコンサルタントやＮＧＯなどに支出する経費。\n・現地での活動経費・受注者の人件費・機材費・旅費等が含まれる。",
+    "blockTotal": null,
+    "name": "西澤株式会社",
+    "corporateNumber": "4120001077518",
+    "isOther": false,
+    "recipientTotal": 1784460000,
+    "contractSummary": "ウクライナに対する技術協力（機材調達）",
+    "amount": 1784460000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 98.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17726
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "コンサルタント法人等",
+    "role": "・技術協力プロジェクト等の実施に係る経費としてコンサルタントやＮＧＯなどに支出する経費。\n・現地での活動経費・受注者の人件費・機材費・旅費等が含まれる。",
+    "blockTotal": null,
+    "name": "兼松株式会社",
+    "corporateNumber": "7140001005647",
+    "isOther": false,
+    "recipientTotal": 515313000,
+    "contractSummary": "ウクライナに対する技術協力（機材調達）",
+    "amount": 515313000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 8,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17727
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "コンサルタント法人等",
+    "role": "・技術協力プロジェクト等の実施に係る経費としてコンサルタントやＮＧＯなどに支出する経費。\n・現地での活動経費・受注者の人件費・機材費・旅費等が含まれる。",
+    "blockTotal": null,
+    "name": "丸紅プロテックス株式会社",
+    "corporateNumber": "9011101020381",
+    "isOther": false,
+    "recipientTotal": 453090000,
+    "contractSummary": "ウクライナに対する技術協力（機材調達）",
+    "amount": 453090000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17728
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "コンサルタント法人等",
+    "role": "・技術協力プロジェクト等の実施に係る経費としてコンサルタントやＮＧＯなどに支出する経費。\n・現地での活動経費・受注者の人件費・機材費・旅費等が含まれる。",
+    "blockTotal": null,
+    "name": "株式会社コーエイリサーチ＆コンサルティング",
+    "corporateNumber": "9011101024804",
+    "isOther": false,
+    "recipientTotal": 392324000,
+    "contractSummary": "ウクライナに対する技術協力に係る実施業務",
+    "amount": 392324000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 3,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17729
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "コンサルタント法人等",
+    "role": "・技術協力プロジェクト等の実施に係る経費としてコンサルタントやＮＧＯなどに支出する経費。\n・現地での活動経費・受注者の人件費・機材費・旅費等が含まれる。",
+    "blockTotal": null,
+    "name": "オガワ精機株式会社",
+    "corporateNumber": "4011101004067",
+    "isOther": false,
+    "recipientTotal": 391879000,
+    "contractSummary": "ウクライナに対する技術協力（機材調達）",
+    "amount": 391879000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 52.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17730
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "コンサルタント法人等",
+    "role": "・技術協力プロジェクト等の実施に係る経費としてコンサルタントやＮＧＯなどに支出する経費。\n・現地での活動経費・受注者の人件費・機材費・旅費等が含まれる。",
+    "blockTotal": null,
+    "name": "スキャン・グローバル・ロジスティックス株式会社",
+    "corporateNumber": "3010501032091",
+    "isOther": false,
+    "recipientTotal": 336836000,
+    "contractSummary": "ウクライナに対する技術協力（機材調達）",
+    "amount": 336836000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 9,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17731
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "コンサルタント法人等",
+    "role": "・技術協力プロジェクト等の実施に係る経費としてコンサルタントやＮＧＯなどに支出する経費。\n・現地での活動経費・受注者の人件費・機材費・旅費等が含まれる。",
+    "blockTotal": null,
+    "name": "一般財団法人ＮＨＫインターナショナル",
+    "corporateNumber": "7011005000168",
+    "isOther": false,
+    "recipientTotal": 300918000,
+    "contractSummary": "南スーダンに対する技術協力に係る実施業務",
+    "amount": 300918000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 1,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17732
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "コンサルタント法人等",
+    "role": "・技術協力プロジェクト等の実施に係る経費としてコンサルタントやＮＧＯなどに支出する経費。\n・現地での活動経費・受注者の人件費・機材費・旅費等が含まれる。",
+    "blockTotal": null,
+    "name": "有限責任あずさ監査法人",
+    "corporateNumber": "3011105000996",
+    "isOther": false,
+    "recipientTotal": 263981000,
+    "contractSummary": "ウクライナに対する技術協力に係る実施業務",
+    "amount": 263981000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 2,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17733
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "コンサルタント法人等",
+    "role": "・技術協力プロジェクト等の実施に係る経費としてコンサルタントやＮＧＯなどに支出する経費。\n・現地での活動経費・受注者の人件費・機材費・旅費等が含まれる。",
+    "blockTotal": null,
+    "name": "応用地質株式会社",
+    "corporateNumber": "2010001034531",
+    "isOther": false,
+    "recipientTotal": 261260000,
+    "contractSummary": "エルサルバドルに対する技術協力に係る実施業務",
+    "amount": 261260000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 78.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17734
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "コンサルタント法人等",
+    "role": "・技術協力プロジェクト等の実施に係る経費としてコンサルタントやＮＧＯなどに支出する経費。\n・現地での活動経費・受注者の人件費・機材費・旅費等が含まれる。",
+    "blockTotal": null,
+    "name": "日世貿易株式会社",
+    "corporateNumber": "9010901009270",
+    "isOther": false,
+    "recipientTotal": 258452000,
+    "contractSummary": "ウクライナに対する技術協力（機材調達）",
+    "amount": 258452000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 7,
+    "winRate": 96.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17735
+     ]
+    }
+   },
+   {
+    "block": "AA",
+    "blockName": "国際協力機構（一般勘定）",
+    "role": "各支出先に関連する事業を実施",
+    "blockTotal": 156051951000,
+    "name": "独立行政法人国際協力機構",
+    "corporateNumber": "9010005014408",
+    "isOther": false,
+    "recipientTotal": 156051951000,
+    "contractSummary": "運営費交付金",
+    "amount": 156051951000,
+    "contractMethod": "運営費交付金交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17736
+     ]
+    }
+   },
+   {
+    "block": "AB",
+    "blockName": "業務経費",
+    "role": "業務経費に充てられるもの",
+    "blockTotal": 145467072000,
+    "name": "業務経費",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 145467072000,
+    "contractSummary": "業務経費",
+    "amount": 145467072000,
+    "contractMethod": "運営費交付金交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17737
+     ]
+    }
+   },
+   {
+    "block": "AC",
+    "blockName": "一般管理費",
+    "role": "一般管理費に充てられるもの",
+    "blockTotal": 10584879000,
+    "name": "一般管理費",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 10584879000,
+    "contractSummary": "一般管理費",
+    "amount": 10584879000,
+    "contractMethod": "運営費交付金交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17738
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間業者等",
+    "role": "・技術協力プロジェクト等の実施に際し、本邦事業者等に支出する経費。\n・供与機材費・研修監理費・航空賃等が含まれる。",
+    "blockTotal": 50806008000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 46907759000,
+    "contractSummary": "その他",
+    "amount": 46907759000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17739
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間業者等",
+    "role": "・技術協力プロジェクト等の実施に際し、本邦事業者等に支出する経費。\n・供与機材費・研修監理費・航空賃等が含まれる。",
+    "blockTotal": null,
+    "name": "ボストン・コンサルティング・グループ合同会社",
+    "corporateNumber": "2010001029085",
+    "isOther": false,
+    "recipientTotal": 1629593000,
+    "contractSummary": "DXLab支援業務（第3期）",
+    "amount": 889076000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 85.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17740
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間業者等",
+    "role": "・技術協力プロジェクト等の実施に際し、本邦事業者等に支出する経費。\n・供与機材費・研修監理費・航空賃等が含まれる。",
+    "blockTotal": null,
+    "name": "ボストン・コンサルティング・グループ合同会社",
+    "corporateNumber": "2010001029085",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "DXLab支援業務（第2期）",
+    "amount": 740517000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17741
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間業者等",
+    "role": "・技術協力プロジェクト等の実施に際し、本邦事業者等に支出する経費。\n・供与機材費・研修監理費・航空賃等が含まれる。",
+    "blockTotal": null,
+    "name": "株式会社電通",
+    "corporateNumber": "5010401143788",
+    "isOther": false,
+    "recipientTotal": 555724000,
+    "contractSummary": "JICA海外協力隊募集広報関連業務",
+    "amount": 555724000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 4,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17742
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間業者等",
+    "role": "・技術協力プロジェクト等の実施に際し、本邦事業者等に支出する経費。\n・供与機材費・研修監理費・航空賃等が含まれる。",
+    "blockTotal": null,
+    "name": "東京ビジネスサービス株式会社",
+    "corporateNumber": "6011101015161",
+    "isOther": false,
+    "recipientTotal": 532888000,
+    "contractSummary": "JICA東京施設管理・運営業務",
+    "amount": 333320000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17743
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間業者等",
+    "role": "・技術協力プロジェクト等の実施に際し、本邦事業者等に支出する経費。\n・供与機材費・研修監理費・航空賃等が含まれる。",
+    "blockTotal": null,
+    "name": "東京ビジネスサービス株式会社",
+    "corporateNumber": "6011101015161",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "JICA筑波施設管理・運営業務",
+    "amount": 199568000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 99.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17744
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間業者等",
+    "role": "・技術協力プロジェクト等の実施に際し、本邦事業者等に支出する経費。\n・供与機材費・研修監理費・航空賃等が含まれる。",
+    "blockTotal": null,
+    "name": "株式会社バークレーハウス",
+    "corporateNumber": "5010001026385",
+    "isOther": false,
+    "recipientTotal": 432549000,
+    "contractSummary": "駒ヶ根訓練所語学訓練業務",
+    "amount": 221169000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 94.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17745
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間業者等",
+    "role": "・技術協力プロジェクト等の実施に際し、本邦事業者等に支出する経費。\n・供与機材費・研修監理費・航空賃等が含まれる。",
+    "blockTotal": null,
+    "name": "株式会社バークレーハウス",
+    "corporateNumber": "5010001026385",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "二本松訓練所語学訓練業務",
+    "amount": 211380000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 98.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17746
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間業者等",
+    "role": "・技術協力プロジェクト等の実施に際し、本邦事業者等に支出する経費。\n・供与機材費・研修監理費・航空賃等が含まれる。",
+    "blockTotal": null,
+    "name": "一般財団法人日本国際協力センター",
+    "corporateNumber": "6011105000218",
+    "isOther": false,
+    "recipientTotal": 333165000,
+    "contractSummary": "JICA研修員付加的教育およびネットワーキング機会提供等業務",
+    "amount": 333165000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17747
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間業者等",
+    "role": "・技術協力プロジェクト等の実施に際し、本邦事業者等に支出する経費。\n・供与機材費・研修監理費・航空賃等が含まれる。",
+    "blockTotal": null,
+    "name": "富士通株式会社",
+    "corporateNumber": "1020001071491",
+    "isOther": false,
+    "recipientTotal": 208873000,
+    "contractSummary": "無償資金協力実施監理システムの保守・運用支援業務",
+    "amount": 208873000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17748
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間業者等",
+    "role": "・技術協力プロジェクト等の実施に際し、本邦事業者等に支出する経費。\n・供与機材費・研修監理費・航空賃等が含まれる。",
+    "blockTotal": null,
+    "name": "学校法人国際大学",
+    "corporateNumber": "2110005013133",
+    "isOther": false,
+    "recipientTotal": 205457000,
+    "contractSummary": "研修受入れに係る実施業務",
+    "amount": 205457000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17749
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "専門家等",
+    "role": "・現地で活動する専門家・ボランティア等に支出する経費。\n・在勤基本手当・住居手当・国内俸等が含まれる。",
+    "blockTotal": 19866471000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 19578058000,
+    "contractSummary": "その他",
+    "amount": 19578058000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17750
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "専門家等",
+    "role": "・現地で活動する専門家・ボランティア等に支出する経費。\n・在勤基本手当・住居手当・国内俸等が含まれる。",
+    "blockTotal": null,
+    "name": "個人１",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 32071000,
+    "contractSummary": "途上国等に派遣した専門家の手当・活動に必要が経費",
+    "amount": 32071000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17751
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "専門家等",
+    "role": "・現地で活動する専門家・ボランティア等に支出する経費。\n・在勤基本手当・住居手当・国内俸等が含まれる。",
+    "blockTotal": null,
+    "name": "個人２",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 32071000,
+    "contractSummary": "途上国等に派遣した専門家の手当・活動に必要が経費",
+    "amount": 32071000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17752
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "専門家等",
+    "role": "・現地で活動する専門家・ボランティア等に支出する経費。\n・在勤基本手当・住居手当・国内俸等が含まれる。",
+    "blockTotal": null,
+    "name": "個人３",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 31848000,
+    "contractSummary": "途上国等に派遣した専門家の手当・活動に必要が経費",
+    "amount": 31848000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17753
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "専門家等",
+    "role": "・現地で活動する専門家・ボランティア等に支出する経費。\n・在勤基本手当・住居手当・国内俸等が含まれる。",
+    "blockTotal": null,
+    "name": "個人４",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 30026000,
+    "contractSummary": "途上国等に派遣した専門家の手当・活動に必要が経費",
+    "amount": 30026000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17754
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "専門家等",
+    "role": "・現地で活動する専門家・ボランティア等に支出する経費。\n・在勤基本手当・住居手当・国内俸等が含まれる。",
+    "blockTotal": null,
+    "name": "個人５",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 27489000,
+    "contractSummary": "途上国等に派遣した専門家の手当・活動に必要が経費",
+    "amount": 27489000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17755
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "専門家等",
+    "role": "・現地で活動する専門家・ボランティア等に支出する経費。\n・在勤基本手当・住居手当・国内俸等が含まれる。",
+    "blockTotal": null,
+    "name": "個人６",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 27170000,
+    "contractSummary": "途上国等に派遣した専門家の手当・活動に必要が経費",
+    "amount": 27170000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17756
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "専門家等",
+    "role": "・現地で活動する専門家・ボランティア等に支出する経費。\n・在勤基本手当・住居手当・国内俸等が含まれる。",
+    "blockTotal": null,
+    "name": "個人７",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 27170000,
+    "contractSummary": "途上国等に派遣した専門家の手当・活動に必要が経費",
+    "amount": 27170000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17757
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "専門家等",
+    "role": "・現地で活動する専門家・ボランティア等に支出する経費。\n・在勤基本手当・住居手当・国内俸等が含まれる。",
+    "blockTotal": null,
+    "name": "個人８",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 26927000,
+    "contractSummary": "途上国等に派遣した専門家の手当・活動に必要が経費",
+    "amount": 26927000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17758
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "専門家等",
+    "role": "・現地で活動する専門家・ボランティア等に支出する経費。\n・在勤基本手当・住居手当・国内俸等が含まれる。",
+    "blockTotal": null,
+    "name": "個人９",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 26927000,
+    "contractSummary": "途上国等に派遣した専門家の手当・活動に必要が経費",
+    "amount": 26927000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17759
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "専門家等",
+    "role": "・現地で活動する専門家・ボランティア等に支出する経費。\n・在勤基本手当・住居手当・国内俸等が含まれる。",
+    "blockTotal": null,
+    "name": "個人１０",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 26714000,
+    "contractSummary": "途上国等に派遣した専門家の手当・活動に必要が経費",
+    "amount": 26714000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17760
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "研修員",
+    "role": "・研修コースへの海外からの参加者に支出する経費。\n・生活費・宿泊費等が含まれる。",
+    "blockTotal": 1464981000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 1446137000,
+    "contractSummary": "その他",
+    "amount": 1446137000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17761
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "研修員",
+    "role": "・研修コースへの海外からの参加者に支出する経費。\n・生活費・宿泊費等が含まれる。",
+    "blockTotal": null,
+    "name": "個人１",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 2248000,
+    "contractSummary": "途上国政府等から受入れる本邦での専門分野に係る技術研修",
+    "amount": 2248000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17762
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "研修員",
+    "role": "・研修コースへの海外からの参加者に支出する経費。\n・生活費・宿泊費等が含まれる。",
+    "blockTotal": null,
+    "name": "個人２",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1844000,
+    "contractSummary": "途上国政府等から受入れる本邦での専門分野に係る技術研修",
+    "amount": 1844000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17763
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "研修員",
+    "role": "・研修コースへの海外からの参加者に支出する経費。\n・生活費・宿泊費等が含まれる。",
+    "blockTotal": null,
+    "name": "個人３",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1844000,
+    "contractSummary": "途上国政府等から受入れる本邦での専門分野に係る技術研修",
+    "amount": 1844000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17764
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "研修員",
+    "role": "・研修コースへの海外からの参加者に支出する経費。\n・生活費・宿泊費等が含まれる。",
+    "blockTotal": null,
+    "name": "個人４",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1844000,
+    "contractSummary": "途上国政府等から受入れる本邦での専門分野に係る技術研修",
+    "amount": 1844000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17765
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "研修員",
+    "role": "・研修コースへの海外からの参加者に支出する経費。\n・生活費・宿泊費等が含まれる。",
+    "blockTotal": null,
+    "name": "個人５",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1844000,
+    "contractSummary": "途上国政府等から受入れる本邦での専門分野に係る技術研修",
+    "amount": 1844000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17766
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "研修員",
+    "role": "・研修コースへの海外からの参加者に支出する経費。\n・生活費・宿泊費等が含まれる。",
+    "blockTotal": null,
+    "name": "個人６",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1844000,
+    "contractSummary": "途上国政府等から受入れる本邦での専門分野に係る技術研修",
+    "amount": 1844000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17767
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "研修員",
+    "role": "・研修コースへの海外からの参加者に支出する経費。\n・生活費・宿泊費等が含まれる。",
+    "blockTotal": null,
+    "name": "個人７",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1844000,
+    "contractSummary": "途上国政府等から受入れる本邦での専門分野に係る技術研修",
+    "amount": 1844000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17768
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "研修員",
+    "role": "・研修コースへの海外からの参加者に支出する経費。\n・生活費・宿泊費等が含まれる。",
+    "blockTotal": null,
+    "name": "個人８",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1844000,
+    "contractSummary": "途上国政府等から受入れる本邦での専門分野に係る技術研修",
+    "amount": 1844000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17769
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "研修員",
+    "role": "・研修コースへの海外からの参加者に支出する経費。\n・生活費・宿泊費等が含まれる。",
+    "blockTotal": null,
+    "name": "個人９",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1844000,
+    "contractSummary": "途上国政府等から受入れる本邦での専門分野に係る技術研修",
+    "amount": 1844000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17770
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "研修員",
+    "role": "・研修コースへの海外からの参加者に支出する経費。\n・生活費・宿泊費等が含まれる。",
+    "blockTotal": null,
+    "name": "個人１０",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1844000,
+    "contractSummary": "途上国政府等から受入れる本邦での専門分野に係る技術研修",
+    "amount": 1844000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17771
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "在外での支出等",
+    "role": "・技術協力の実施のために現地で支出する経費。\n・専門家・ボランティアや在外事務所運営や安全対策等、現地での活動に必要な経費が含まれる。",
+    "blockTotal": 24584098000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 16551170000,
+    "contractSummary": "その他",
+    "amount": 16551170000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17772
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "在外での支出等",
+    "role": "・技術協力の実施のために現地で支出する経費。\n・専門家・ボランティアや在外事務所運営や安全対策等、現地での活動に必要な経費が含まれる。",
+    "blockTotal": null,
+    "name": "ベトナム事務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1094743000,
+    "contractSummary": "技術協力案件実施に必要な経費。支出先事務所の全支出実績。",
+    "amount": 1094743000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17773
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "在外での支出等",
+    "role": "・技術協力の実施のために現地で支出する経費。\n・専門家・ボランティアや在外事務所運営や安全対策等、現地での活動に必要な経費が含まれる。",
+    "blockTotal": null,
+    "name": "ケニア事務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1086017000,
+    "contractSummary": "技術協力案件実施に必要な経費。支出先事務所の全支出実績。",
+    "amount": 1086017000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17774
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "在外での支出等",
+    "role": "・技術協力の実施のために現地で支出する経費。\n・専門家・ボランティアや在外事務所運営や安全対策等、現地での活動に必要な経費が含まれる。",
+    "blockTotal": null,
+    "name": "ブラジル事務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1073896000,
+    "contractSummary": "技術協力案件実施に必要な経費。支出先事務所の全支出実績。",
+    "amount": 1073896000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17775
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "在外での支出等",
+    "role": "・技術協力の実施のために現地で支出する経費。\n・専門家・ボランティアや在外事務所運営や安全対策等、現地での活動に必要な経費が含まれる。",
+    "blockTotal": null,
+    "name": "セネガル事務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 839845000,
+    "contractSummary": "技術協力案件実施に必要な経費。支出先事務所の全支出実績。",
+    "amount": 839845000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17776
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "在外での支出等",
+    "role": "・技術協力の実施のために現地で支出する経費。\n・専門家・ボランティアや在外事務所運営や安全対策等、現地での活動に必要な経費が含まれる。",
+    "blockTotal": null,
+    "name": "インドネシア事務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 741844000,
+    "contractSummary": "技術協力案件実施に必要な経費。支出先事務所の全支出実績。",
+    "amount": 741844000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17777
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "在外での支出等",
+    "role": "・技術協力の実施のために現地で支出する経費。\n・専門家・ボランティアや在外事務所運営や安全対策等、現地での活動に必要な経費が含まれる。",
+    "blockTotal": null,
+    "name": "タイ事務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 646126000,
+    "contractSummary": "技術協力案件実施に必要な経費。支出先事務所の全支出実績。",
+    "amount": 646126000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17778
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "在外での支出等",
+    "role": "・技術協力の実施のために現地で支出する経費。\n・専門家・ボランティアや在外事務所運営や安全対策等、現地での活動に必要な経費が含まれる。",
+    "blockTotal": null,
+    "name": "エジプト事務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 646126000,
+    "contractSummary": "技術協力案件実施に必要な経費。支出先事務所の全支出実績。",
+    "amount": 646126000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17779
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "在外での支出等",
+    "role": "・技術協力の実施のために現地で支出する経費。\n・専門家・ボランティアや在外事務所運営や安全対策等、現地での活動に必要な経費が含まれる。",
+    "blockTotal": null,
+    "name": "イラク事務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 641751000,
+    "contractSummary": "技術協力案件実施に必要な経費。支出先事務所の全支出実績。",
+    "amount": 641751000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17780
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "在外での支出等",
+    "role": "・技術協力の実施のために現地で支出する経費。\n・専門家・ボランティアや在外事務所運営や安全対策等、現地での活動に必要な経費が含まれる。",
+    "blockTotal": null,
+    "name": "パレスチナ事務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 633234000,
+    "contractSummary": "技術協力案件実施に必要な経費。支出先事務所の全支出実績。",
+    "amount": 633234000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17781
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "在外での支出等",
+    "role": "・技術協力の実施のために現地で支出する経費。\n・専門家・ボランティアや在外事務所運営や安全対策等、現地での活動に必要な経費が含まれる。",
+    "blockTotal": null,
+    "name": "南アフリカ共和国事務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 629346000,
+    "contractSummary": "技術協力案件実施に必要な経費。支出先事務所の全支出実績。",
+    "amount": 629346000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17782
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "一般管理費",
+    "role": "・人件費\n・物件費",
+    "blockTotal": 10584879000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 7328433000,
+    "contractSummary": "その他",
+    "amount": 7328433000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17783
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "一般管理費",
+    "role": "・人件費\n・物件費",
+    "blockTotal": null,
+    "name": "アクセンチュア株式会社",
+    "corporateNumber": "7010401001556",
+    "isOther": false,
+    "recipientTotal": 2042664000,
+    "contractSummary": "コンピュータシステム運用等業務",
+    "amount": 1284911000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 88.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17784
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "一般管理費",
+    "role": "・人件費\n・物件費",
+    "blockTotal": null,
+    "name": "アクセンチュア株式会社",
+    "corporateNumber": "7010401001556",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "経理システムへの改修業務",
+    "amount": 348035000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17785
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "一般管理費",
+    "role": "・人件費\n・物件費",
+    "blockTotal": null,
+    "name": "アクセンチュア株式会社",
+    "corporateNumber": "7010401001556",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "共通DB（クラウド版）の導入及び運用保守",
+    "amount": 218700000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17786
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "一般管理費",
+    "role": "・人件費\n・物件費",
+    "blockTotal": null,
+    "name": "アクセンチュア株式会社",
+    "corporateNumber": "7010401001556",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "経理業務統合システム運用・保守業務",
+    "amount": 191018000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17787
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "一般管理費",
+    "role": "・人件費\n・物件費",
+    "blockTotal": null,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": 356153000,
+    "contractSummary": "JICA情報通信網更改業務",
+    "amount": 356153000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 83.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17788
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "一般管理費",
+    "role": "・人件費\n・物件費",
+    "blockTotal": null,
+    "name": "アルファテック・ソリューションズ株式会社",
+    "corporateNumber": "7010001134236",
+    "isOther": false,
+    "recipientTotal": 289169000,
+    "contractSummary": "Microsoftライセンス購入（更新）及びライセンス保守購入",
+    "amount": 289169000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 87.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17789
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "一般管理費",
+    "role": "・人件費\n・物件費",
+    "blockTotal": null,
+    "name": "東芝デジタルソリューションズ株式会社",
+    "corporateNumber": "7010401052137",
+    "isOther": false,
+    "recipientTotal": 170958000,
+    "contractSummary": "業務用パソコンの賃貸借及び入換業務",
+    "amount": 170958000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 48.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17790
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "一般管理費",
+    "role": "・人件費\n・物件費",
+    "blockTotal": null,
+    "name": "ソフトバンク株式会社",
+    "corporateNumber": "9010401052465",
+    "isOther": false,
+    "recipientTotal": 164529000,
+    "contractSummary": "Teams電話サービス基盤における固定電話機用ライセンス切替",
+    "amount": 164529000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17791
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "一般管理費",
+    "role": "・人件費\n・物件費",
+    "blockTotal": null,
+    "name": "株式会社プランテック",
+    "corporateNumber": "7010001214194",
+    "isOther": false,
+    "recipientTotal": 124767000,
+    "contractSummary": "国内施設整備に係る支援業務",
+    "amount": 124767000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 94.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17792
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "一般管理費",
+    "role": "・人件費\n・物件費",
+    "blockTotal": null,
+    "name": "エフサステクノロジーズ株式会社",
+    "corporateNumber": "8010401056384",
+    "isOther": false,
+    "recipientTotal": 108206000,
+    "contractSummary": "本部LAN環境更改作業及び機器賃貸借・保守作業",
+    "amount": 108206000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      17793
+     ]
+    }
+   }
+  ]
+ },
+ "inspection": {
+  "2024": {
+   "selfCheck": "●国費投入の必要性：JICA事業は、開発途上国との二国間関係を強化し、国際社会における我が国の発言力を高める非常に有効かつ重要な外交ツールであり、国民や社会のニーズに合致する。また、日本政府の外交政策の下、相手国政府と日本政府との合意に基づき実施する事業であるため、地方自治体、民間等への移管は困難である。●事業の効率性：調達において競争性を確保するとともに、受益者（相手国政府）の適切な費用負担についても相手国政府との議論を各事業において行っている。●事業の有効性：世界各地での紛争、気候変動、インフレなどの複合危機に起因して、開発途上国では事業実施上の障害となる不確実要素が多数ある。その中で、概ね前年度と同等あるいはそれ以上の規模の活動実績を維持している。事業実施においては、「妥当性・整合性・有効性・インパクト・効率性・持続性」の6つの評価項目による事後評価を実施し、より効果的な事業の実施方法の改善を図っており、成果実績についても所期の目標を達する見込み。",
+   "improvementDirection": "令和5年度における活動はコロナ禍以前と同等規模あるいはそれ以上の水準に戻りつつ順調である。令和6年度以降は、インフレ等による事業コスト増に留意しつつ、事業を実施・推進する。",
+   "externalReviewTarget": "公開プロセス",
+   "externalReviewFinding": null,
+   "teamFinding": "事業内容の一部改善",
+   "teamFindingDetail": "公 開 プ ロ セ ス の 外 部 有 識 者 の コ メ ン ト を 踏 ま え つ つ 、 引 き 続 き 適 切 か つ 効 率 的 な 事 業 実 施 に 努 め る 。",
+   "reflection": "年度内に改善を検討",
+   "reflectionDetail": "●公開プロセス対象事業である「科学技術協力事業」について、「外部有識者の所見」を踏まえて、以下の改善を図る。○日本の科学技術協力の他国との比較：SATREPS対象国における国際共著論文の発表状況（対象国の共著先国、日本との国際共著論文数のシェア及びその変化）について確認することを関係機関に相談しつつ検討する。 ○アウトカムの目標値（ターゲット）設定：本事業は研究領域や研究テーマによって、あるいは相手国研究機関の能力が異なるため期待されるアウトカムについて総合的、統一的な目標値を設定することは難しい面がある。各事業計画において適切なプロジェクト目標を設定しその達成に向けて対応する。 ○社会実装のアウトカム指標の設定：Technical Readiness Level、Societal Readiness Levelといった国際的な概念の適用も念頭におきつつ、各SATREPS事業が目指す社会実装の定義とレベルについて関係機関に相談しつつ検討する。○研究提案と要請書のマッチング向上：期限に遅れて提出されたODA要請書を次回公募に有効とする施策を2024年度公募から導入済みであり、まずはその効果を確認する。○募集選考過程の改善：2024年度公募から、提案研究テーマが開発ニーズに一層合致するよう、募集選考過程においてJICAの20のグローバルアジェンダ（課題戦略）を踏まえた取り組みを行う。具体的には、各研究テーマと地球規模課題や途上国の開発課題との整合性について研究者との事前のすり合わせや、事前コンサルテーションを通じて相手国政府の政策や相手国研究機関の情報等を説明する等の取り組みを行う。 ○研究成果や知的財産権の帰属：引き続き、日本側研究機関に対しては、国際共同研究であることを踏まえ、相手国側研究機関に不利益とならぬ範囲で知的財産権の取得を積極的に行うよう説明していく。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2024-4-1",
+    "sha256": "73aa5512b664cb78499c381e6fa3bc786e95500c166bc94f1f3def07f9f388db",
+    "records": [
+     776
+    ]
+   }
+  },
+  "2025": {
+   "selfCheck": "●国費投入の必要性：JICA事業は、開発途上国との二国間関係を強化し、国際社会における我が国の発言力を高める非常に有効かつ重要な外交ツールであり、国民や社会のニーズに合致する。また、日本政府の外交政策の下、相手国政府と日本政府との合意に基づき実施する事業であるため、地方自治体、民間等への移管は困難である。●事業の効率性：調達において競争性を確保するとともに、受益者（相手国政府）の適切な費用負担についても相手国政府との議論を各事業において行っている。●事業の有効性：世界各地での紛争、気候変動、インフレなどの複合危機に起因して、開発途上国では事業実施上の障害となる不確実要素が多数ある。その中で、概ね前年度と同等あるいはそれ以上の規模の活動実績を維持している。事業実施においては、「妥当性・整合性・有効性・インパクト・効率性・持続性」の6つの評価項目による事後評価を実施し、より効果的な事業の実施方法の改善を図っており、成果実績についても所期の目標を達する見込み。",
+   "improvementDirection": "令和6年度における活動はコロナ禍以前と同等規模あるいはそれ以上の水準に戻りつつ順調である。令和7年度以降も、インフレ等による事業コスト増に留意しつつ、着実な成果発現を目指し事業を実施・推進する。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": "--",
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "引き続き適切かつ効率的な事業実施に努める。",
+   "reflection": "現状通り",
+   "reflectionDetail": "引き続き適切かつ効率的な事業実施に努める。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2025-4-1",
+    "sha256": "93248128997ba9cef4ada8f49c4d012dcb5f6fbb72a9a3148e9c07d1ae98184d",
+    "records": [
+     743
+    ]
+   }
+  },
+  "2026": {
+   "selfCheck": "●国費投入の必要性：対国民総所得（GNI）比でODA額を0.7%とする国際的目標を念頭に、JICA事業は、開発協力大綱に基づき、我が国の重要施策及び各種公約の実現に寄与。事業の実施を通じて開発途上国との二国間関係を強化し、国際社会における我が国の発言力を高める非常に有効かつ重要な外交ツールであり、また、日本政府の外交政策の下、主に相手国政府と日本政府との合意に基づき実施する事業であるため、民間等への移管は困難である。他方で、国際協力の意義およびその成果についての国民の理解・関心をさらに高める必要がある。\n●事業の効率性：調達において競争性を確保するとともに、相手国政府との各事業に関する協議を通じて適切な事業内容・規模を確認し、過去の案件の教訓も活用して効率的な事業運営を行い、各事業の事後評価でも効率性を確認している。 \n●事業の有効性：武力紛争や人道危機、気候変動による自然災害、感染症の脅威などの複合的危機の下にある開発途上国では、事業実施上の障害となる不確実要素が多数ある。その中で、概ね前年度と同等あるいはそれ以上の規模の活動実績を維持している。事業実施においては、主要な事業を対象に「妥当性・整合性・有効性・インパクト・効率性・持続性」の6つの評価項目による事後評価を実施し、効果的な事業の実施方法の改善を継続しており、独法の業績評価においても所期の目標を達する見込み。",
+   "improvementDirection": "我が国の重要施策の実現により一層寄与すべく事業を着実に実施する。透明性を確保し、説明責任を果たすべく、事業の成果についてより積極的な広報を行い国民の理解や納得を高めるよう努める。",
+   "externalReviewTarget": "公開プロセス",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "引き続き適切かつ効率的な事業実施に努める。",
+   "reflection": "現状通り",
+   "reflectionDetail": "引き続き適切かつ効率的な事業実施に努める。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2026-4-1",
+    "sha256": "6abc32bdc32f8e658d1c040d4bbb4ac0aaaf7c6589000292090a63b58877e242",
+    "records": [
+     706
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "fin-low-exec-470",
+  "programId": "470",
+  "programName": "地方消費者行政強化交付金",
+  "ministry": "消費者庁",
+  "rule": "FIN-LOW-EXEC",
+  "category": "financial",
+  "subcategory": "執行率と予算規模 (Execution vs. Budget)",
+  "title": "執行率70%未満が続く一方、予算規模は維持・増額",
+  "summary": "直近の決算年度の執行率は2023年度 54.0%、2024年度 54.2%、2025年度 51.5%。2027年度要求額は33.0億円。",
+  "fiscalYears": [
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "evidence": [
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2026/rs/2-1_RS_2026_%E4%BA%88%E7%AE%97%E3%83%BB%E5%9F%B7%E8%A1%8C_%E3%82%B5%E3%83%9E%E3%83%AA.zip",
+      "documentId": "rs-2026-2-1",
+      "documentTitle": "行政事業レビュー 2026年度 2-1 予算・執行_サマリ（CSV）",
+      "documentSha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+      "reviewYear": 2026,
+      "fiscalYear": 2023,
+      "location": "2-1_RS_2026_予算・執行_サマリ.csv 第1781行（ヘッダー除くデータ行） 項目「執行額（一般会計・特別会計合計） / 計（一般会計・特別会計歳出予算現額合計）」",
+      "records": [
+        1781
+      ],
+      "field": "執行額（一般会計・特別会計合計） / 計（一般会計・特別会計歳出予算現額合計）",
+      "excerpt": "2023年度 執行額 2,749,307,000円 / 歳出予算現額 5,087,000,000円",
+      "comparison": null,
+      "calculation": "執行率 = 2,749,307,000 ÷ 5,087,000,000 = 54.0%",
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2026/rs/2-1_RS_2026_%E4%BA%88%E7%AE%97%E3%83%BB%E5%9F%B7%E8%A1%8C_%E3%82%B5%E3%83%9E%E3%83%AA.zip",
+      "documentId": "rs-2026-2-1",
+      "documentTitle": "行政事業レビュー 2026年度 2-1 予算・執行_サマリ（CSV）",
+      "documentSha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+      "reviewYear": 2026,
+      "fiscalYear": 2024,
+      "location": "2-1_RS_2026_予算・執行_サマリ.csv 第1780行（ヘッダー除くデータ行） 項目「執行額（一般会計・特別会計合計） / 計（一般会計・特別会計歳出予算現額合計）」",
+      "records": [
+        1780
+      ],
+      "field": "執行額（一般会計・特別会計合計） / 計（一般会計・特別会計歳出予算現額合計）",
+      "excerpt": "2024年度 執行額 2,575,134,000円 / 歳出予算現額 4,750,000,000円",
+      "comparison": null,
+      "calculation": "執行率 = 2,575,134,000 ÷ 4,750,000,000 = 54.2%",
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2026/rs/2-1_RS_2026_%E4%BA%88%E7%AE%97%E3%83%BB%E5%9F%B7%E8%A1%8C_%E3%82%B5%E3%83%9E%E3%83%AA.zip",
+      "documentId": "rs-2026-2-1",
+      "documentTitle": "行政事業レビュー 2026年度 2-1 予算・執行_サマリ（CSV）",
+      "documentSha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+      "reviewYear": 2026,
+      "fiscalYear": 2025,
+      "location": "2-1_RS_2026_予算・執行_サマリ.csv 第1779行（ヘッダー除くデータ行） 項目「執行額（一般会計・特別会計合計） / 計（一般会計・特別会計歳出予算現額合計）」",
+      "records": [
+        1779
+      ],
+      "field": "執行額（一般会計・特別会計合計） / 計（一般会計・特別会計歳出予算現額合計）",
+      "excerpt": "2025年度 執行額 2,528,003,000円 / 歳出予算現額 4,910,000,000円",
+      "comparison": null,
+      "calculation": "執行率 = 2,528,003,000 ÷ 4,910,000,000 = 51.5%",
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2026/rs/2-1_RS_2026_%E4%BA%88%E7%AE%97%E3%83%BB%E5%9F%B7%E8%A1%8C_%E3%82%B5%E3%83%9E%E3%83%AA.zip",
+      "documentId": "rs-2026-2-1",
+      "documentTitle": "行政事業レビュー 2026年度 2-1 予算・執行_サマリ（CSV）",
+      "documentSha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+      "reviewYear": 2026,
+      "fiscalYear": 2026,
+      "location": "2-1_RS_2026_予算・執行_サマリ.csv 第1778行（ヘッダー除くデータ行） 項目「当初予算（一般会計・特別会計合計） / 翌年度要求額（一般会計・特別会計合計）」",
+      "records": [
+        1778
+      ],
+      "field": "当初予算（一般会計・特別会計合計） / 翌年度要求額（一般会計・特別会計合計）",
+      "excerpt": "2026年度 当初予算 1,500,000,000円 / 翌年度要求額 3,300,000,000円",
+      "comparison": "2025年度 当初予算 1,550,000,000円",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    }
+  ],
+  "factStatus": "fact",
+  "question": "執行率が低い状態が続く理由（翌年度繰越・不用の内訳を含む）と、それを踏まえた予算額・要求額の算定根拠を示してください。",
+  "possibleExplanations": [
+    "翌年度への繰越（事業の進捗による）で、資金自体は後年度に使われている可能性",
+    "災害・保険・価格対策など、発動条件付きで予め枠を確保する性質の事業である可能性",
+    "複数年度にわたる契約・工事で、単年度の執行率が低く出る可能性"
+  ],
+  "note": "このCSVの「執行額」には翌年度繰越額と不用額の区別がないため、未執行額の内訳は本データからは確認できません。",
+  "detection": {
+    "method": "deterministic-rule",
+    "script": "scripts/analyze.py"
+  },
+  "status": "unreviewed",
+  "createdAt": "2026-11-30T08:17:02+00:00",
+  "updatedAt": "2026-11-30T08:38:36+00:00",
+  "contentHash": "5992ceee7c921df06b7804a49bc4f10d5ec656c6d2e26cc82f576740b4c8c23f"
+}

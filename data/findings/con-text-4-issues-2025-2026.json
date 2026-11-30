@@ -1,0 +1,72 @@
+{
+  "id": "con-text-4-issues-2025-2026",
+  "programId": "4",
+  "programName": "情報システムの整備（情報通信技術調達等適正・効率化推進費）",
+  "ministry": "デジタル庁",
+  "rule": "CON-TEXT",
+  "category": "consistency",
+  "subcategory": "現状・課題の変更 (Narrative Change)",
+  "title": "現状・課題が運用等経費の高止まりへ全面差替",
+  "summary": "前年の「重複や非効率が発生している」という課題が、「運用等経費が高止まる傾向」「整備経費へ十分に回すことが困難」という課題に置き換わった。評価軸として「費用対効果の精緻化と最大化」も加わった。",
+  "fiscalYears": [
+    2025,
+    2026
+  ],
+  "evidence": [
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/1-2_RS_2025_%E5%9F%BA%E6%9C%AC%E6%83%85%E5%A0%B1_%E4%BA%8B%E6%A5%AD%E6%A6%82%E8%A6%81%E7%AD%89.zip",
+      "documentId": "rs-2025-1-2",
+      "documentTitle": "行政事業レビュー 2025年度 1-2 基本情報_事業概要等（CSV）",
+      "documentSha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "1-2_RS_2025_基本情報_事業概要等.csv 第2行（ヘッダー除くデータ行） 項目「現状・課題」",
+      "records": [
+        2
+      ],
+      "field": "現状・課題",
+      "excerpt": "デジタル庁の設置に伴い、各府省庁が整備・運用していた情報システムのうち、各府省庁が共通で利用するシステム、各府省庁がシステムを整備する上で基盤となるシステム、緊急性が高く、かつ、政策的に重要なシステム等がデジタル庁に移管されるとともに、新たな情報システムの検討・整備も始まった。しかし、政府情報システムは、これまでそれぞれ独自の方針等に基づき整備等が行われてきたもので、各情報システム間の関係、統合や機能の共通化の可能性等が十分に整理されておらず、重複や非効率が発生しているという課題がある。このため、各情報システムにおける業務改革（BPR）の推進、共通機能の活用の徹底等を図るため、政府情報システムの整備及び管理に関する共通ルールである「デジタル・ガバメント推進標準ガイドライン」の整備や、国の情報システムの一元的なプロジェクト監理を実施する。",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2026/rs/1-2_RS_2026_%E5%9F%BA%E6%9C%AC%E6%83%85%E5%A0%B1_%E4%BA%8B%E6%A5%AD%E6%A6%82%E8%A6%81%E7%AD%89.zip",
+      "documentId": "rs-2026-1-2",
+      "documentTitle": "行政事業レビュー 2026年度 1-2 基本情報_事業概要等（CSV）",
+      "documentSha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+      "reviewYear": 2026,
+      "fiscalYear": 2026,
+      "location": "1-2_RS_2026_基本情報_事業概要等.csv 第2行（ヘッダー除くデータ行） 項目「現状・課題」",
+      "records": [
+        2
+      ],
+      "field": "現状・課題",
+      "excerpt": "人口減少社会に伴うデジタル化の需要の高まりやデジタル技術の進展により、国の情報システム関係予算は増加の一途をたどる中、現状においては、システムの稼働に必要な運用等経費が高止まる傾向にあり、付加価値の高い行政サービスを提供するための投資（整備経費）へ十分に回すことが困難な状況にあることから、運用等経費の抑制に向けた取組を推進しつつ、整備経費の十分な確保と効果的な活用に向けた支援やプロジェクト監理レビューを実施していく必要がある。\nまた、これまで国の情報システム関係予算全体に対する評価軸が運用等経費の削減割合のみにフォーカスされていたことから、今後は、国民の利便性向上や行政運営の効率化等を目的とした投資により得られる効果もあわせた評価が可能となるよう、費用対効果の精緻化と最大化の取組を進める必要がある。",
+      "comparison": "文字列類似度 0.1073（difflib.SequenceMatcher）",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    }
+  ],
+  "factStatus": "analysis",
+  "whyItMatters": "事業が解決しようとする課題の中身が入れ替わっている。",
+  "question": "課題認識を「重複や非効率」から「運用等経費の高止まり」へ改めた根拠となる状況変化は何か。",
+  "possibleExplanations": [
+    "デジタル庁移管後の状況変化に合わせた課題の更新",
+    "評価軸の見直し"
+  ],
+  "ai": {
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00",
+    "changeType": "problem_restated"
+  },
+  "detection": {
+    "method": "deterministic-diff + ai-semantic-review",
+    "script": "scripts/analyze.py"
+  },
+  "status": "unreviewed",
+  "createdAt": "2026-11-30T08:19:54+00:00",
+  "updatedAt": "2026-11-30T08:38:36+00:00",
+  "contentHash": "6abbb0e4abdb3b04f67488052b7cde71d0c80a06c392de4bb1a2f8776fb0d4bd"
+}

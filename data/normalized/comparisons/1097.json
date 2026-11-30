@@ -1,0 +1,632 @@
+{
+ "id": "1097",
+ "financialSeries": [
+  {
+   "initialBudget": 163197000000,
+   "supplementaryBudget": 290000000,
+   "carryoverFromPrevious": 88224000000,
+   "reserveFunds": null,
+   "totalBudget": 251711000000,
+   "expenditure": 159762000000,
+   "nextYearRequest": 177945000000,
+   "fiscalYear": 2021,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 63.5,
+   "executionRateReported": 63.5,
+   "unexecuted": 91949000000,
+   "changeReason": "新たな成長推進枠：28,709",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     4368
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": 163297000000,
+   "supplementaryBudget": 63567000000,
+   "carryoverFromPrevious": 91922000000,
+   "reserveFunds": 53072000000,
+   "totalBudget": 371858000000,
+   "expenditure": 274521000000,
+   "nextYearRequest": 177945000000,
+   "fiscalYear": 2022,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 73.8,
+   "executionRateReported": 73.8,
+   "unexecuted": 97337000000,
+   "changeReason": "重要政策推進枠：39,151",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     4367
+    ]
+   },
+   "initialBudgetChangePct": 0.1
+  },
+  {
+   "initialBudget": 163403000000,
+   "supplementaryBudget": 39909000000,
+   "carryoverFromPrevious": 96182000000,
+   "reserveFunds": null,
+   "totalBudget": 299494000000,
+   "expenditure": 184767534000,
+   "nextYearRequest": 173903000000,
+   "fiscalYear": 2023,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 61.7,
+   "executionRateReported": 61.7,
+   "unexecuted": 114726466000,
+   "changeReason": "要望枠：68,541",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     4366
+    ]
+   },
+   "initialBudgetChangePct": 0.1
+  },
+  {
+   "initialBudget": 156200000000,
+   "supplementaryBudget": 16492597000,
+   "carryoverFromPrevious": 114713237000,
+   "reserveFunds": null,
+   "totalBudget": 287405834000,
+   "expenditure": 193261025301,
+   "nextYearRequest": 159200000000,
+   "fiscalYear": 2024,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 67.2,
+   "executionRateReported": 67.2,
+   "unexecuted": 94144808699,
+   "changeReason": "開発協力大綱や政府方針（骨太方針等）をふまえ適切な事業を実施する為。\n要望枠：69,994,491",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     4364,
+     4365
+    ]
+   },
+   "initialBudgetChangePct": -4.4
+  },
+  {
+   "initialBudget": 151440000000,
+   "supplementaryBudget": 12705062000,
+   "carryoverFromPrevious": 93154332000,
+   "reserveFunds": null,
+   "totalBudget": 257299394000,
+   "expenditure": 206987744605,
+   "nextYearRequest": 160200000000,
+   "fiscalYear": 2025,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 80.4,
+   "executionRateReported": 80.4,
+   "unexecuted": 50311649395,
+   "changeReason": "開発協力大綱や政府方針（骨太方針等）をふまえ適切な事業を実施する為。\n要望枠：34,784,795",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     4362,
+     4363
+    ]
+   },
+   "initialBudgetChangePct": -3.0
+  },
+  {
+   "initialBudget": 153100000000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 153100000000,
+   "expenditure": null,
+   "nextYearRequest": 196600000000,
+   "fiscalYear": 2026,
+   "reportedIn": 2026,
+   "completed": false,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": "開発協力大綱や政府方針（骨太方針等）をふまえ適切な事業を実施する為。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     4360,
+     4361
+    ]
+   },
+   "initialBudgetChangePct": 1.1
+  }
+ ],
+ "restatements": [],
+ "textChanges": [
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2024,
+   "to": 2025,
+   "changed": true,
+   "similarity": 0.9639,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "無償資金協力は、開発途上地域等の経済社会開発に協力し、国際社会の平和と発展に寄与することで、日本への信頼感を高め、日本の安全と繁栄の確保に寄与することを目的とする。"
+    },
+    {
+     "op": "+",
+     "text": "無償資金協力は、開発途上地域等の経済社会開発に協力し、国際社会の平和と発展に寄与することで、日本に対する信頼感を高め、日本の安全と繁栄の確保に寄与することを目的とする。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     792
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     755
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2024,
+   "to": 2025,
+   "changed": true,
+   "similarity": 0.9905,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "新たな開発協力大綱が掲げる、「新しい時代の『質の高い成長』と貧困削減」、「平和・安全で安定した社会の実現、自由で開かれた国際秩序の維持・強化」、「複雑化・深刻化する地球規模課題への国際的取組の主導」の3つの重点政策に沿って、無償資金協力を実施していく方針。"
+    },
+    {
+     "op": "+",
+     "text": "開発協力大綱が掲げる、「新しい時代の『質の高い成長』と貧困削減」、「平和・安全で安定した社会の実現、自由で開かれた国際秩序の維持・強化」、「複雑化・深刻化する地球規模課題への国際的取組の主導」の3つの重点政策に沿って、無償資金協力を実施していく方針。"
+    },
+    {
+     "op": " ",
+     "text": "また、これらに取り組むに当たり、様々な主体との連携の強化を図る。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     792
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     755
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2024,
+   "to": 2025,
+   "changed": true,
+   "similarity": 0.9782,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "無償資金協力は、開発途上地域等に対し返済義務を課さない資金を供与する開発協力の形態で、被援助国政府等が実施する経済社会開発を目的とした事業に必要な施設、資機材、設備及びサービスを購入するための資金を贈与するもの。"
+    },
+    {
+     "op": "+",
+     "text": "無償資金協力は、被援助国政府等に対し返済義務を課さない資金を供与する開発協力の形態で、被援助国政府等が実施する経済社会開発を目的とした事業に必要な施設、資機材、設備及びサービスを購入するための資金を贈与するもの。"
+    },
+    {
+     "op": " ",
+     "text": "主として、食料、水・衛生、保健・医療、教育等の基礎生活分野や、国づくり及び持続的経済成長に不可欠な経済基盤整備分野等の協力を実施している。"
+    },
+    {
+     "op": " ",
+     "text": "現地のニーズに迅速かつ機動的に対応できる無償資金協力は、開発途上地域等との外交関係を強化し、国際社会における日本の発言力を高める最も有効かつ重要な外交ツールの一つであり、日本外交にとって死活的に重要。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     792
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     755
+    ]
+   }
+  },
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "無償資金協力は、開発途上地域等の経済社会開発に協力し、国際社会の平和と発展に寄与することで、日本に対する信頼感を高め、日本の安全と繁栄の確保に寄与することを目的とする。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     755
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     722
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "開発協力大綱が掲げる、「新しい時代の『質の高い成長』と貧困削減」、「平和・安全で安定した社会の実現、自由で開かれた国際秩序の維持・強化」、「複雑化・深刻化する地球規模課題への国際的取組の主導」の3つの重点政策に沿って、無償資金協力を実施していく方針。"
+    },
+    {
+     "op": " ",
+     "text": "また、これらに取り組むに当たり、様々な主体との連携の強化を図る。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     755
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     722
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "無償資金協力は、被援助国政府等に対し返済義務を課さない資金を供与する開発協力の形態で、被援助国政府等が実施する経済社会開発を目的とした事業に必要な施設、資機材、設備及びサービスを購入するための資金を贈与するもの。"
+    },
+    {
+     "op": " ",
+     "text": "主として、食料、水・衛生、保健・医療、教育等の基礎生活分野や、国づくり及び持続的経済成長に不可欠な経済基盤整備分野等の協力を実施している。"
+    },
+    {
+     "op": " ",
+     "text": "現地のニーズに迅速かつ機動的に対応できる無償資金協力は、開発途上地域等との外交関係を強化し、国際社会における日本の発言力を高める最も有効かつ重要な外交ツールの一つであり、日本外交にとって死活的に重要。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     755
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     722
+    ]
+   }
+  }
+ ],
+ "schedule": [
+  {
+   "reviewYear": 2024,
+   "startYear": 1968,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     792
+    ]
+   }
+  },
+  {
+   "reviewYear": 2025,
+   "startYear": 1968,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     755
+    ]
+   }
+  },
+  {
+   "reviewYear": 2026,
+   "startYear": 1968,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     722
+    ]
+   }
+  }
+ ],
+ "kpiChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "removed": [],
+   "added": [],
+   "targetChanges": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "removed": [],
+   "added": [],
+   "targetChanges": []
+  }
+ ],
+ "recipients": {
+  "2024": {
+   "recipientCount": 62,
+   "total": 244229695898,
+   "hhi": 1697,
+   "top": [
+    {
+     "name": "その他支出先",
+     "amount": 95167743090,
+     "share": 39.0
+    },
+    {
+     "name": "ウクライナ",
+     "amount": 22440000000,
+     "share": 9.2
+    },
+    {
+     "name": "国際連合世界食糧計画",
+     "amount": 12943900000,
+     "share": 5.3
+    },
+    {
+     "name": "カンボジア",
+     "amount": 7237961000,
+     "share": 3.0
+    },
+    {
+     "name": "国際連合開発計画",
+     "amount": 6472000000,
+     "share": 2.6
+    },
+    {
+     "name": "大日本土木株式会社",
+     "amount": 6220415000,
+     "share": 2.5
+    },
+    {
+     "name": "国際連合児童基金",
+     "amount": 5945060000,
+     "share": 2.4
+    },
+    {
+     "name": "特定非営利活動法人ジャパン・プラットフォーム",
+     "amount": 5652433000,
+     "share": 2.3
+    },
+    {
+     "name": "アフガニスタン",
+     "amount": 5094000000,
+     "share": 2.1
+    },
+    {
+     "name": "パキスタン",
+     "amount": 3907125000,
+     "share": 1.6
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2025": {
+   "recipientCount": 52,
+   "total": 274336544301,
+   "hhi": 1994,
+   "top": [
+    {
+     "name": "独立行政法人国際協力機構",
+     "amount": 101002478000,
+     "share": 36.8
+    },
+    {
+     "name": "その他",
+     "amount": 65630623614,
+     "share": 23.9
+    },
+    {
+     "name": "大日本土木株式会社",
+     "amount": 10435805000,
+     "share": 3.8
+    },
+    {
+     "name": "世界食糧計画",
+     "amount": 8852500000,
+     "share": 3.2
+    },
+    {
+     "name": "国際連合開発計画",
+     "amount": 7115000000,
+     "share": 2.6
+    },
+    {
+     "name": "カンボジア",
+     "amount": 6303000000,
+     "share": 2.3
+    },
+    {
+     "name": "国際連合児童基金",
+     "amount": 5472500000,
+     "share": 2.0
+    },
+    {
+     "name": "国際連合難民高等弁務官事務所",
+     "amount": 4952500000,
+     "share": 1.8
+    },
+    {
+     "name": "大成建設株式会社",
+     "amount": 4506003000,
+     "share": 1.6
+    },
+    {
+     "name": "国際移住機関",
+     "amount": 4354000000,
+     "share": 1.6
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2026": {
+   "recipientCount": 52,
+   "total": 280656029605,
+   "hhi": 2192,
+   "top": [
+    {
+     "name": "独立行政法人国際協力機構",
+     "amount": 113566845000,
+     "share": 40.5
+    },
+    {
+     "name": "その他",
+     "amount": 62168425463,
+     "share": 22.2
+    },
+    {
+     "name": "大日本土木株式会社",
+     "amount": 12169768000,
+     "share": 4.3
+    },
+    {
+     "name": "世界食糧計画",
+     "amount": 8181000000,
+     "share": 2.9
+    },
+    {
+     "name": "国際連合児童基金",
+     "amount": 7525062000,
+     "share": 2.7
+    },
+    {
+     "name": "国際連合開発計画",
+     "amount": 7010000000,
+     "share": 2.5
+    },
+    {
+     "name": "国際移住機関",
+     "amount": 5264000000,
+     "share": 1.9
+    },
+    {
+     "name": "ラオス",
+     "amount": 4938000000,
+     "share": 1.8
+    },
+    {
+     "name": "特定非営利活動法人ジャパン・プラットフォーム",
+     "amount": 4105000000,
+     "share": 1.5
+    },
+    {
+     "name": "カンボジア",
+     "amount": 3996000000,
+     "share": 1.4
+    }
+   ],
+   "rowsWithoutName": 0
+  }
+ },
+ "recipientChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "enteredTop5": [
+    "その他",
+    "世界食糧計画",
+    "大日本土木株式会社",
+    "独立行政法人国際協力機構"
+   ],
+   "leftTop5": [
+    "その他支出先",
+    "ウクライナ",
+    "カンボジア",
+    "国際連合世界食糧計画"
+   ]
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "enteredTop5": [
+    "国際連合児童基金"
+   ],
+   "leftTop5": [
+    "国際連合開発計画"
+   ]
+  }
+ ]
+}

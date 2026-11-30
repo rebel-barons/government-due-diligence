@@ -1,0 +1,597 @@
+{
+ "id": "349",
+ "financialSeries": [
+  {
+   "initialBudget": 33454000000,
+   "supplementaryBudget": -963000000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 32491000000,
+   "expenditure": 31385000000,
+   "nextYearRequest": 30269000000,
+   "fiscalYear": 2021,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 96.6,
+   "executionRateReported": 96.6,
+   "unexecuted": 1106000000,
+   "changeReason": "2020年東京オリンピック・パラリンピック競技大会終了に伴う警戒警備関係経費の減",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1326
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": 29727000000,
+   "supplementaryBudget": 812000000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 30539000000,
+   "expenditure": 30006000000,
+   "nextYearRequest": 31009000000,
+   "fiscalYear": 2022,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 98.3,
+   "executionRateReported": 98.3,
+   "unexecuted": 533000000,
+   "changeReason": "主要国首脳会議における警戒警備に関する人件費等の増",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1325
+    ]
+   },
+   "initialBudgetChangePct": -11.1
+  },
+  {
+   "initialBudget": 30903000000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": 193405000,
+   "totalBudget": 31096405000,
+   "expenditure": 30811649573,
+   "nextYearRequest": 30018000000,
+   "fiscalYear": 2023,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 99.1,
+   "executionRateReported": 99.1,
+   "unexecuted": 284755427,
+   "changeReason": "主要国首脳会議における警戒警備の終了に伴う人件費等の減",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1324
+    ]
+   },
+   "initialBudgetChangePct": 4.0
+  },
+  {
+   "initialBudget": 30177599000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 30177599000,
+   "expenditure": 29645787421,
+   "nextYearRequest": 30507422000,
+   "fiscalYear": 2024,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 98.2,
+   "executionRateReported": 98.2,
+   "unexecuted": 531811579,
+   "changeReason": "2025年日本国際博覧会（大阪・関西万博）における警戒警備に関する人件費の増",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1323
+    ]
+   },
+   "initialBudgetChangePct": -2.3
+  },
+  {
+   "initialBudget": 30802723000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 30802723000,
+   "expenditure": 29707512524,
+   "nextYearRequest": 30613877000,
+   "fiscalYear": 2025,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 96.4,
+   "executionRateReported": 96.4,
+   "unexecuted": 1095210476,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1322
+    ]
+   },
+   "initialBudgetChangePct": 2.1
+  },
+  {
+   "initialBudget": 30574200000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 30574200000,
+   "expenditure": null,
+   "nextYearRequest": 31744961000,
+   "fiscalYear": 2026,
+   "reportedIn": 2026,
+   "completed": false,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1321
+    ]
+   },
+   "initialBudgetChangePct": -0.7
+  }
+ ],
+ "restatements": [],
+ "textChanges": [
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "警察事務は、国家的性格と地方的性格を共に有することから、国として治安責任を応分に負担し、また、全国的な治安の均質性を維持するとの考え方に基づき、一般の捜査活動等に要する経費を補助しているもの。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     241
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     231
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "様々な社会情勢を背景として、近年の犯罪情勢は、総数に占める割合の大きい罪種・手口を中心に刑法犯認知件数の総数が増加しているほか、必ずしもこうした指標では捉えられない情勢もあり、依然として厳しい状況にあることから、引き続き都道府県警察における一般の捜査活動等に要する経費を補助する必要がある。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     241
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     231
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "都道府県の支弁する経費のうち、警視以下の階級の警察官その他の警察職員の人件費等警察職員の設置に伴い必要となる経費以外のものについて補助（一般行政費補助金（10分の５））するものであり、具体的には、一般の犯罪捜査、防犯活動、交通取締り、車両の維持費等に要する経費を補助している。"
+    },
+    {
+     "op": " ",
+     "text": "また、大規模な災害等における警備のための出動に係る機動隊の超過勤務手当について補助（機動隊超過勤務手当補助金（10分の10））しているほか、首都における警察の任務の遂行に関する特殊事情を参酌し、警視庁警察官の超過勤務手当について補助（首都警察特別補助金（定額））している。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     241
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     231
+    ]
+   }
+  },
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "警察事務は、国家的性格と地方的性格を共に有することから、国として治安責任を応分に負担し、また、全国的な治安の均質性を維持するとの考え方に基づき、一般の捜査活動等に要する経費を補助しているもの。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     231
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     223
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "様々な社会情勢を背景として、近年の犯罪情勢は、総数に占める割合の大きい罪種・手口を中心に刑法犯認知件数の総数が増加しているほか、必ずしもこうした指標では捉えられない情勢もあり、依然として厳しい状況にあることから、引き続き都道府県警察における一般の捜査活動等に要する経費を補助する必要がある。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     231
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     223
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "都道府県の支弁する経費のうち、警視以下の階級の警察官その他の警察職員の人件費等警察職員の設置に伴い必要となる経費以外のものについて補助（一般行政費補助金（10分の５））するものであり、具体的には、一般の犯罪捜査、防犯活動、交通取締り、車両の維持費等に要する経費を補助している。"
+    },
+    {
+     "op": " ",
+     "text": "また、大規模な災害等における警備のための出動に係る機動隊の超過勤務手当について補助（機動隊超過勤務手当補助金（10分の10））しているほか、首都における警察の任務の遂行に関する特殊事情を参酌し、警視庁警察官の超過勤務手当について補助（首都警察特別補助金（定額））している。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     231
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     223
+    ]
+   }
+  }
+ ],
+ "schedule": [
+  {
+   "reviewYear": 2024,
+   "startYear": 1954,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     241
+    ]
+   }
+  },
+  {
+   "reviewYear": 2025,
+   "startYear": 1954,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     231
+    ]
+   }
+  },
+  {
+   "reviewYear": 2026,
+   "startYear": 1954,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     223
+    ]
+   }
+  }
+ ],
+ "kpiChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "removed": [],
+   "added": [],
+   "targetChanges": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "removed": [],
+   "added": [],
+   "targetChanges": []
+  }
+ ],
+ "recipients": {
+  "2024": {
+   "recipientCount": 36,
+   "total": 36305800000,
+   "hhi": 1920,
+   "top": [
+    {
+     "name": "その他",
+     "amount": 14069416000,
+     "share": 38.8
+    },
+    {
+     "name": "警視庁",
+     "amount": 5494150000,
+     "share": 15.1
+    },
+    {
+     "name": "警察職員",
+     "amount": 2832977000,
+     "share": 7.8
+    },
+    {
+     "name": "大阪府警察",
+     "amount": 2070642000,
+     "share": 5.7
+    },
+    {
+     "name": "北海道警察",
+     "amount": 1591615000,
+     "share": 4.4
+    },
+    {
+     "name": "神奈川県警察",
+     "amount": 1440714000,
+     "share": 4.0
+    },
+    {
+     "name": "愛知県警察",
+     "amount": 1339051000,
+     "share": 3.7
+    },
+    {
+     "name": "兵庫県警察",
+     "amount": 1252144000,
+     "share": 3.4
+    },
+    {
+     "name": "千葉県警察",
+     "amount": 1152946000,
+     "share": 3.2
+    },
+    {
+     "name": "福岡県警察",
+     "amount": 1091332000,
+     "share": 3.0
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2025": {
+   "recipientCount": 34,
+   "total": 54647836000,
+   "hhi": 2159,
+   "top": [
+    {
+     "name": "その他",
+     "amount": 24171156000,
+     "share": 44.2
+    },
+    {
+     "name": "警視庁",
+     "amount": 4997402000,
+     "share": 9.1
+    },
+    {
+     "name": "民間会社ＡＨ",
+     "amount": 2721155000,
+     "share": 5.0
+    },
+    {
+     "name": "警察職員",
+     "amount": 2337825000,
+     "share": 4.3
+    },
+    {
+     "name": "警察職員、外部講師等",
+     "amount": 1995763000,
+     "share": 3.7
+    },
+    {
+     "name": "大阪府警察",
+     "amount": 1978041000,
+     "share": 3.6
+    },
+    {
+     "name": "北海道警察",
+     "amount": 1576085000,
+     "share": 2.9
+    },
+    {
+     "name": "神奈川県警察",
+     "amount": 1400051000,
+     "share": 2.6
+    },
+    {
+     "name": "兵庫県警察",
+     "amount": 1275940000,
+     "share": 2.3
+    },
+    {
+     "name": "愛知県警察",
+     "amount": 1250681000,
+     "share": 2.3
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2026": {
+   "recipientCount": 35,
+   "total": 2725832598113,
+   "hhi": 9605,
+   "top": [
+    {
+     "name": "警察職員、外部講師等",
+     "amount": 2671315181000,
+     "share": 98.0
+    },
+    {
+     "name": "その他",
+     "amount": 21303496238,
+     "share": 0.8
+    },
+    {
+     "name": "警視庁",
+     "amount": 5290150000,
+     "share": 0.2
+    },
+    {
+     "name": "警察職員",
+     "amount": 2624940000,
+     "share": 0.1
+    },
+    {
+     "name": "大阪府警察",
+     "amount": 2356575705,
+     "share": 0.1
+    },
+    {
+     "name": "三井住友トラスト・パナソニックファイナンス株式会社",
+     "amount": 2197714332,
+     "share": 0.1
+    },
+    {
+     "name": "民間会社ＡＢ",
+     "amount": 1619593472,
+     "share": 0.1
+    },
+    {
+     "name": "北海道警察",
+     "amount": 1490427913,
+     "share": 0.1
+    },
+    {
+     "name": "神奈川県警察",
+     "amount": 1420679492,
+     "share": 0.1
+    },
+    {
+     "name": "兵庫県警察",
+     "amount": 1201819044,
+     "share": 0.0
+    }
+   ],
+   "rowsWithoutName": 0
+  }
+ },
+ "recipientChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "enteredTop5": [
+    "民間会社ＡＨ",
+    "警察職員、外部講師等"
+   ],
+   "leftTop5": [
+    "北海道警察",
+    "大阪府警察"
+   ]
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "enteredTop5": [
+    "大阪府警察"
+   ],
+   "leftTop5": [
+    "民間会社ＡＨ"
+   ]
+  }
+ ]
+}

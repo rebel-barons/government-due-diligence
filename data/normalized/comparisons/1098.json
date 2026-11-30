@@ -1,0 +1,691 @@
+{
+ "id": "1098",
+ "financialSeries": [
+  {
+   "initialBudget": 150660000000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 150660000000,
+   "expenditure": 150660000000,
+   "nextYearRequest": 163458848000,
+   "fiscalYear": 2021,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 100.0,
+   "executionRateReported": 100.0,
+   "unexecuted": 0,
+   "changeReason": "「新たな成長推進枠（要望枠）」25,197,6",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     4374
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": 150139000000,
+   "supplementaryBudget": 21196000000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 171335000000,
+   "expenditure": 171335000000,
+   "nextYearRequest": 163538470000,
+   "fiscalYear": 2022,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 100.0,
+   "executionRateReported": 100.0,
+   "unexecuted": 0,
+   "changeReason": "「重要政策推進枠（要望枠）」35,623",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     4373
+    ]
+   },
+   "initialBudgetChangePct": -0.3
+  },
+  {
+   "initialBudget": 150301561000,
+   "supplementaryBudget": 22972773000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 173274334000,
+   "expenditure": 173274334000,
+   "nextYearRequest": 156269615000,
+   "fiscalYear": 2023,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 100.0,
+   "executionRateReported": 100.0,
+   "unexecuted": 0,
+   "changeReason": "「重要政策推進枠（要望枠）」 17,555",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     4372
+    ]
+   },
+   "initialBudgetChangePct": 0.1
+  },
+  {
+   "initialBudget": 147413066000,
+   "supplementaryBudget": 19728323000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 167141389000,
+   "expenditure": 167141389000,
+   "nextYearRequest": 150463087000,
+   "fiscalYear": 2024,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 100.0,
+   "executionRateReported": 100.0,
+   "unexecuted": 0,
+   "changeReason": "開発協力大綱や政府方針（骨太方針等）をふまえ適切な事業を実施する為。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     4371
+    ]
+   },
+   "initialBudgetChangePct": -1.9
+  },
+  {
+   "initialBudget": 147842903000,
+   "supplementaryBudget": 8209048000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 156051951000,
+   "expenditure": 156051951000,
+   "nextYearRequest": 154195717000,
+   "fiscalYear": 2025,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 100.0,
+   "executionRateReported": 100.0,
+   "unexecuted": 0,
+   "changeReason": "開発協力大綱や政府方針（骨太方針等）をふまえ適切な事業を実施する為。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     4370
+    ]
+   },
+   "initialBudgetChangePct": 0.3
+  },
+  {
+   "initialBudget": 148061608000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 148061608000,
+   "expenditure": null,
+   "nextYearRequest": 177185517000,
+   "fiscalYear": 2026,
+   "reportedIn": 2026,
+   "completed": false,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": "開発協力大綱や政府方針（骨太方針等）をふまえ適切な事業を実施する為。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     4369
+    ]
+   },
+   "initialBudgetChangePct": 0.1
+  }
+ ],
+ "restatements": [],
+ "textChanges": [
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "独立行政法人国際協力機構法第3条（機構の目的）に基づき、機構は、開発途上にある海外の地域に対する技術協力の実施、有償及び無償の資金供与による協力の実施並びに開発途上地域の住民を対象とする国民等の協力活動の促進に必要な業務を行い、中南米地域等への移住者の定着に必要な業務を行い、並びに開発途上地域等における大規模な災害に対する緊急援助の実施に必要な業務を行い、もってこれらの地域の経済及び社会の開発若しくは復興又は経済の安定に寄与することを通じて、国際協力の促進並びに我が国及び国際経済社会の健全な発展に資することを目的とする。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     793
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     756
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "ODA事業は、開発途上地域の経済及び社会の開発若しくは復興又は経済の安定に寄与することを通じて、国際協力を促進し、我が国及び国際経済社会の健全な発展に資することを目的としている。"
+    },
+    {
+     "op": " ",
+     "text": "国際社会の繁栄と安定を支えてきた国際秩序に係る構造的変化が加速し、自由、民主主義、基本的な人権の尊重、法の支配といった普遍的価値の重要性が増している。"
+    },
+    {
+     "op": " ",
+     "text": "また感染症や気候変動といった、我が国の持続的繁栄のために対応が不可欠な国際社会共通の課題も顕在化している。"
+    },
+    {
+     "op": " ",
+     "text": "この現状を踏まえ、本事業においては、開発協力大綱が示す政策を実現し、政府の重要政策へ適切に貢献するとともに、開発協力の実施を通じて、政府、関係機関、民間企業等と連携し、我が国企業の海外展開や地方をはじめとする日本社会の国際化・活性化にも貢献することが期待される。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     793
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     756
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "・開発途上地域からの技術研修員に対し技術の研修を行い、並びにこれらの技術研修員のための研修施設及び宿泊施設を設置し、及び運営すること。"
+    },
+    {
+     "op": " ",
+     "text": "／・開発途上地域に対する技術協力のため人員を派遣すること。"
+    },
+    {
+     "op": " ",
+     "text": "／・上記に掲げる業務に係る技術協力その他開発途上地域に対する技術協力のための機材を供与すること。"
+    },
+    {
+     "op": " ",
+     "text": "／・開発途上地域に設置される技術協力センターに必要な人員の派遣、機械設備の調達等その設置及び運営に必要な業務を行うこと。"
+    },
+    {
+     "op": " ",
+     "text": "／・開発途上地域における公共的な開発計画に関し基礎的調査を行うこと。"
+    },
+    {
+     "op": " ",
+     "text": "／・海外移住に関し、調査及び知識の普及を行うこと。"
+    },
+    {
+     "op": " ",
+     "text": "／・海外において、移住者の事業、職業その他移住者の生活一般について相談対応や指導を行い、また、移住者の定着のために必要な福祉施設の整備その他の援助を行うこと。"
+    },
+    {
+     "op": " ",
+     "text": "／・国民等の協力活動に関し、知識を普及し、及び国民の理解を増進すること。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     793
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     756
+    ]
+   }
+  },
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "独立行政法人国際協力機構法第3条（機構の目的）に基づき、機構は、開発途上にある海外の地域に対する技術協力の実施、有償及び無償の資金供与による協力の実施並びに開発途上地域の住民を対象とする国民等の協力活動の促進に必要な業務を行い、中南米地域等への移住者の定着に必要な業務を行い、並びに開発途上地域等における大規模な災害に対する緊急援助の実施に必要な業務を行い、もってこれらの地域の経済及び社会の開発若しくは復興又は経済の安定に寄与することを通じて、国際協力の促進並びに我が国及び国際経済社会の健全な発展に資することを目的とする。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     756
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     723
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "ODA事業は、開発途上地域の経済及び社会の開発若しくは復興又は経済の安定に寄与することを通じて、国際協力を促進し、我が国及び国際経済社会の健全な発展に資することを目的としている。"
+    },
+    {
+     "op": " ",
+     "text": "国際社会の繁栄と安定を支えてきた国際秩序に係る構造的変化が加速し、自由、民主主義、基本的な人権の尊重、法の支配といった普遍的価値の重要性が増している。"
+    },
+    {
+     "op": " ",
+     "text": "また感染症や気候変動といった、我が国の持続的繁栄のために対応が不可欠な国際社会共通の課題も顕在化している。"
+    },
+    {
+     "op": " ",
+     "text": "この現状を踏まえ、本事業においては、開発協力大綱が示す政策を実現し、政府の重要政策へ適切に貢献するとともに、開発協力の実施を通じて、政府、関係機関、民間企業等と連携し、我が国企業の海外展開や地方をはじめとする日本社会の国際化・活性化にも貢献することが期待される。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     756
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     723
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.9817,
+   "added": 7,
+   "removed": 7,
+   "lines": [
+    {
+     "op": " ",
+     "text": "・開発途上地域からの技術研修員に対し技術の研修を行い、並びにこれらの技術研修員のための研修施設及び宿泊施設を設置し、及び運営すること。"
+    },
+    {
+     "op": "-",
+     "text": "／・開発途上地域に対する技術協力のため人員を派遣すること。"
+    },
+    {
+     "op": "-",
+     "text": "／・上記に掲げる業務に係る技術協力その他開発途上地域に対する技術協力のための機材を供与すること。"
+    },
+    {
+     "op": "-",
+     "text": "／・開発途上地域に設置される技術協力センターに必要な人員の派遣、機械設備の調達等その設置及び運営に必要な業務を行うこと。"
+    },
+    {
+     "op": "-",
+     "text": "／・開発途上地域における公共的な開発計画に関し基礎的調査を行うこと。"
+    },
+    {
+     "op": "-",
+     "text": "／・海外移住に関し、調査及び知識の普及を行うこと。"
+    },
+    {
+     "op": "-",
+     "text": "／・海外において、移住者の事業、職業その他移住者の生活一般について相談対応や指導を行い、また、移住者の定着のために必要な福祉施設の整備その他の援助を行うこと。"
+    },
+    {
+     "op": "-",
+     "text": "／・国民等の協力活動に関し、知識を普及し、及び国民の理解を増進すること。"
+    },
+    {
+     "op": "+",
+     "text": "・開発途上地域に対する技術協力のため人員を派遣すること。"
+    },
+    {
+     "op": "+",
+     "text": "・上記に掲げる業務に係る技術協力その他開発途上地域に対する技術協力のための機材を供与すること。"
+    },
+    {
+     "op": "+",
+     "text": "・開発途上地域に設置される技術協力センターに必要な人員の派遣、機械設備の調達等その設置及び運営に必要な業務を行うこと。"
+    },
+    {
+     "op": "+",
+     "text": "・開発途上地域における公共的な開発計画に関し基礎的調査を行うこと。"
+    },
+    {
+     "op": "+",
+     "text": "・海外移住に関し、調査及び知識の普及を行うこと。"
+    },
+    {
+     "op": "+",
+     "text": "・海外において、移住者の事業、職業その他移住者の生活一般について相談対応や指導を行い、また、移住者の定着のために必要な福祉施設の整備その他の援助を行うこと。"
+    },
+    {
+     "op": "+",
+     "text": "・国民等の協力活動に関し、知識を普及し、及び国民の理解を増進すること。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     756
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     723
+    ]
+   }
+  }
+ ],
+ "schedule": [
+  {
+   "reviewYear": 2024,
+   "startYear": 2003,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     793
+    ]
+   }
+  },
+  {
+   "reviewYear": 2025,
+   "startYear": 2003,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     756
+    ]
+   }
+  },
+  {
+   "reviewYear": 2026,
+   "startYear": 2003,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     723
+    ]
+   }
+  }
+ ],
+ "kpiChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "removed": [],
+   "added": [],
+   "targetChanges": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "removed": [],
+   "added": [],
+   "targetChanges": []
+  }
+ ],
+ "recipients": {
+  "2024": {
+   "recipientCount": 50,
+   "total": 518805592000,
+   "hhi": 2975,
+   "top": [
+    {
+     "name": "独立行政法人国際協力機構",
+     "amount": 173274334000,
+     "share": 33.4
+    },
+    {
+     "name": "業務経費",
+     "amount": 161371108000,
+     "share": 31.1
+    },
+    {
+     "name": "その他支出先",
+     "amount": 154436745000,
+     "share": 29.8
+    },
+    {
+     "name": "一般管理費",
+     "amount": 11903226000,
+     "share": 2.3
+    },
+    {
+     "name": "アクセンチュア株式会社",
+     "amount": 1342071000,
+     "share": 0.3
+    },
+    {
+     "name": "ベトナム事務所",
+     "amount": 1336349000,
+     "share": 0.3
+    },
+    {
+     "name": "エヌ・ティ・ティ・コミュニケーションズ株式会社",
+     "amount": 1253811000,
+     "share": 0.2
+    },
+    {
+     "name": "ケニア事務所",
+     "amount": 1047081000,
+     "share": 0.2
+    },
+    {
+     "name": "ブラジル事務所",
+     "amount": 810888000,
+     "share": 0.2
+    },
+    {
+     "name": "インドネシア事務所",
+     "amount": 804544000,
+     "share": 0.2
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2025": {
+   "recipientCount": 46,
+   "total": 499028369000,
+   "hhi": 2970,
+   "top": [
+    {
+     "name": "独立行政法人国際協力機構",
+     "amount": 167141389000,
+     "share": 33.5
+    },
+    {
+     "name": "業務経費",
+     "amount": 155098349000,
+     "share": 31.1
+    },
+    {
+     "name": "その他",
+     "amount": 147681595000,
+     "share": 29.6
+    },
+    {
+     "name": "一般管理費",
+     "amount": 12043040000,
+     "share": 2.4
+    },
+    {
+     "name": "アクセンチュア株式会社",
+     "amount": 1372054000,
+     "share": 0.3
+    },
+    {
+     "name": "エヌ・ティ・ティ・コミュニケーションズ株式会社",
+     "amount": 1127449000,
+     "share": 0.2
+    },
+    {
+     "name": "ベトナム事務所",
+     "amount": 1060475000,
+     "share": 0.2
+    },
+    {
+     "name": "ケニア事務所",
+     "amount": 1030686000,
+     "share": 0.2
+    },
+    {
+     "name": "日本電子計算株式会社",
+     "amount": 803839000,
+     "share": 0.2
+    },
+    {
+     "name": "インドネシア事務所",
+     "amount": 773218000,
+     "share": 0.2
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2026": {
+   "recipientCount": 48,
+   "total": 468155854000,
+   "hhi": 2922,
+   "top": [
+    {
+     "name": "独立行政法人国際協力機構",
+     "amount": 156051951000,
+     "share": 33.3
+    },
+    {
+     "name": "業務経費",
+     "amount": 145467072000,
+     "share": 31.1
+    },
+    {
+     "name": "その他",
+     "amount": 135598559000,
+     "share": 29.0
+    },
+    {
+     "name": "一般管理費",
+     "amount": 10584879000,
+     "share": 2.3
+    },
+    {
+     "name": "アクセンチュア株式会社",
+     "amount": 2042664000,
+     "share": 0.4
+    },
+    {
+     "name": "西澤株式会社",
+     "amount": 1784460000,
+     "share": 0.4
+    },
+    {
+     "name": "ボストン・コンサルティング・グループ合同会社",
+     "amount": 1629593000,
+     "share": 0.3
+    },
+    {
+     "name": "ベトナム事務所",
+     "amount": 1094743000,
+     "share": 0.2
+    },
+    {
+     "name": "ケニア事務所",
+     "amount": 1086017000,
+     "share": 0.2
+    },
+    {
+     "name": "ブラジル事務所",
+     "amount": 1073896000,
+     "share": 0.2
+    }
+   ],
+   "rowsWithoutName": 0
+  }
+ },
+ "recipientChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "enteredTop5": [
+    "その他"
+   ],
+   "leftTop5": [
+    "その他支出先"
+   ]
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "enteredTop5": [],
+   "leftTop5": []
+  }
+ ]
+}

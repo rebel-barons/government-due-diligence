@@ -1,0 +1,617 @@
+{
+ "id": "409",
+ "financialSeries": [
+  {
+   "initialBudget": 9550000000,
+   "supplementaryBudget": 1158000000,
+   "carryoverFromPrevious": 5039000000,
+   "reserveFunds": null,
+   "totalBudget": 15747000000,
+   "expenditure": 10422000000,
+   "nextYearRequest": 14602000000,
+   "fiscalYear": 2021,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 66.2,
+   "executionRateReported": 66.2,
+   "unexecuted": 5325000000,
+   "changeReason": "工事量増加に伴う増\n「新たな成長推進枠」11,413百万円",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1517
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": 12416000000,
+   "supplementaryBudget": 713000000,
+   "carryoverFromPrevious": 4180000000,
+   "reserveFunds": null,
+   "totalBudget": 17309000000,
+   "expenditure": 12399000000,
+   "nextYearRequest": 12503000000,
+   "fiscalYear": 2022,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 71.6,
+   "executionRateReported": 71.6,
+   "unexecuted": 4910000000,
+   "changeReason": "設計業務費増に伴う増\n「重要政策推進枠」383百万円",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1516
+    ]
+   },
+   "initialBudgetChangePct": 30.0
+  },
+  {
+   "initialBudget": 10475000000,
+   "supplementaryBudget": 738000000,
+   "carryoverFromPrevious": 4090000000,
+   "reserveFunds": null,
+   "totalBudget": 15303000000,
+   "expenditure": 10112720412,
+   "nextYearRequest": 10801000000,
+   "fiscalYear": 2023,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 66.1,
+   "executionRateReported": 66.1,
+   "unexecuted": 5190279588,
+   "changeReason": "警察学校及び機動隊に係る改修事業費の増\n「重要政策推進枠」7,803百万円",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1515
+    ]
+   },
+   "initialBudgetChangePct": -15.6
+  },
+  {
+   "initialBudget": 8927372000,
+   "supplementaryBudget": 4117572000,
+   "carryoverFromPrevious": 4626112931,
+   "reserveFunds": null,
+   "totalBudget": 17671056931,
+   "expenditure": 10557021635,
+   "nextYearRequest": 11530213000,
+   "fiscalYear": 2024,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 59.7,
+   "executionRateReported": 59.7,
+   "unexecuted": 7114035296,
+   "changeReason": "沖縄県警察施設及び機動隊に係る改修事業費の増",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1514
+    ]
+   },
+   "initialBudgetChangePct": -14.8
+  },
+  {
+   "initialBudget": 8486902000,
+   "supplementaryBudget": 2440298000,
+   "carryoverFromPrevious": 6396367042,
+   "reserveFunds": null,
+   "totalBudget": 17323567042,
+   "expenditure": 11019254377,
+   "nextYearRequest": 10269038000,
+   "fiscalYear": 2025,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 63.6,
+   "executionRateReported": 63.6,
+   "unexecuted": 6304312665,
+   "changeReason": "警察庁施設整備に必要な経費のうち、沖縄分の増",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1513
+    ]
+   },
+   "initialBudgetChangePct": -4.9
+  },
+  {
+   "initialBudget": 9562899000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": 5114363000,
+   "reserveFunds": null,
+   "totalBudget": 14677262000,
+   "expenditure": null,
+   "nextYearRequest": 21410531000,
+   "fiscalYear": 2026,
+   "reportedIn": 2026,
+   "completed": false,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": "警察学校施設整備改修事業の増",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1512
+    ]
+   },
+   "initialBudgetChangePct": 12.7
+  }
+ ],
+ "restatements": [],
+ "textChanges": [
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "警察法第37条及び警察法施行令第２条に基づく国費支弁経費による建物（機動隊､警察学校）及び警察庁等の施設を計画的に新築・建替・改修など行うことにより、警察活動に資する施設の持続可能な維持管理を進めていくことを目的とする。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     274
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     263
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "【現状】／国費施設は、機動隊施設及び警察学校施設が主なものであるが、機動隊施設については、昭和35年の日本国とアメリカ合衆国との間の相互協力及び安全保障条約の締結による警備事象を機に集中的に整備され、また、警察学校施設については、昭和40年代の地方警察官の大幅な増員に伴い集中的に整備されたため、経年による老朽化が著しい状況にある。"
+    },
+    {
+     "op": " ",
+     "text": "／【課題】／庁舎の建替や維持管理設備の大規模修繕等を予定している施設等を多く抱えており、当該課題に対する迅速な対応が求められている。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     274
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     263
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "本事業は、都道府県警察の現場活動を支援するため、機動隊施設及び警察学校施設等の新築工事等を主な事業として予定しており、その他警察庁等の国有施設の改修等工事を実施する。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     274
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     263
+    ]
+   }
+  },
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "警察法第37条及び警察法施行令第２条に基づく国費支弁経費による建物（機動隊､警察学校）及び警察庁等の施設を計画的に新築・建替・改修など行うことにより、警察活動に資する施設の持続可能な維持管理を進めていくことを目的とする。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     263
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     255
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.9871,
+   "added": 4,
+   "removed": 2,
+   "lines": [
+    {
+     "op": "-",
+     "text": "【現状】／国費施設は、機動隊施設及び警察学校施設が主なものであるが、機動隊施設については、昭和35年の日本国とアメリカ合衆国との間の相互協力及び安全保障条約の締結による警備事象を機に集中的に整備され、また、警察学校施設については、昭和40年代の地方警察官の大幅な増員に伴い集中的に整備されたため、経年による老朽化が著しい状況にある。"
+    },
+    {
+     "op": "-",
+     "text": "／【課題】／庁舎の建替や維持管理設備の大規模修繕等を予定している施設等を多く抱えており、当該課題に対する迅速な対応が求められている。"
+    },
+    {
+     "op": "+",
+     "text": "【現状】"
+    },
+    {
+     "op": "+",
+     "text": "国費施設は、機動隊施設及び警察学校施設が主なものであるが、機動隊施設については、昭和35年の日本国とアメリカ合衆国との間の相互協力及び安全保障条約の締結による警備事象を機に集中的に整備され、また、警察学校施設については、昭和40年代の地方警察官の大幅な増員に伴い集中的に整備されたため、経年による老朽化が著しい状況にある。"
+    },
+    {
+     "op": "+",
+     "text": "【課題】"
+    },
+    {
+     "op": "+",
+     "text": "庁舎の建替や維持管理設備の大規模修繕等を予定している施設等を多く抱えており、当該課題に対する迅速な対応が求められている。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     263
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     255
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "本事業は、都道府県警察の現場活動を支援するため、機動隊施設及び警察学校施設等の新築工事等を主な事業として予定しており、その他警察庁等の国有施設の改修等工事を実施する。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     263
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     255
+    ]
+   }
+  }
+ ],
+ "schedule": [
+  {
+   "reviewYear": 2024,
+   "startYear": null,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     274
+    ]
+   }
+  },
+  {
+   "reviewYear": 2025,
+   "startYear": null,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     263
+    ]
+   }
+  },
+  {
+   "reviewYear": 2026,
+   "startYear": null,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     255
+    ]
+   }
+  }
+ ],
+ "kpiChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "removed": [],
+   "added": [],
+   "targetChanges": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "removed": [],
+   "added": [],
+   "targetChanges": []
+  }
+ ],
+ "recipients": {
+  "2024": {
+   "recipientCount": 75,
+   "total": 17145044959,
+   "hhi": 1585,
+   "top": [
+    {
+     "name": "国土交通省",
+     "amount": 6072814619,
+     "share": 35.4
+    },
+    {
+     "name": "五洋建設株式会社",
+     "amount": 2017078031,
+     "share": 11.8
+    },
+    {
+     "name": "その他",
+     "amount": 1542012000,
+     "share": 9.0
+    },
+    {
+     "name": "大成設備株式会社",
+     "amount": 959239507,
+     "share": 5.6
+    },
+    {
+     "name": "大阪府警察学校整備ＰＦＩ株式会社",
+     "amount": 745274851,
+     "share": 4.3
+    },
+    {
+     "name": "沖縄県",
+     "amount": 735962955,
+     "share": 4.3
+    },
+    {
+     "name": "三共電気工業株式会社",
+     "amount": 524226029,
+     "share": 3.1
+    },
+    {
+     "name": "大阪府",
+     "amount": 453832756,
+     "share": 2.6
+    },
+    {
+     "name": "神奈川県",
+     "amount": 452219498,
+     "share": 2.6
+    },
+    {
+     "name": "株式会社丸政工務店",
+     "amount": 397607800,
+     "share": 2.3
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2025": {
+   "recipientCount": 74,
+   "total": 18935261318,
+   "hhi": 1729,
+   "top": [
+    {
+     "name": "国土交通省",
+     "amount": 7179157605,
+     "share": 37.9
+    },
+    {
+     "name": "その他",
+     "amount": 2218908929,
+     "share": 11.7
+    },
+    {
+     "name": "株式会社奥村組",
+     "amount": 949825000,
+     "share": 5.0
+    },
+    {
+     "name": "徳倉建設株式会社",
+     "amount": 904776000,
+     "share": 4.8
+    },
+    {
+     "name": "五洋建設株式会社",
+     "amount": 876490003,
+     "share": 4.6
+    },
+    {
+     "name": "沖縄県",
+     "amount": 872194468,
+     "share": 4.6
+    },
+    {
+     "name": "大成設備株式会社",
+     "amount": 851493413,
+     "share": 4.5
+    },
+    {
+     "name": "大阪府警察学校整備ＰＦＩ株式会社",
+     "amount": 757190236,
+     "share": 4.0
+    },
+    {
+     "name": "株式会社屋部土建",
+     "amount": 549543000,
+     "share": 2.9
+    },
+    {
+     "name": "株式会社錢高組",
+     "amount": 462176400,
+     "share": 2.4
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2026": {
+   "recipientCount": 75,
+   "total": 18141710508,
+   "hhi": 1100,
+   "top": [
+    {
+     "name": "国土交通省",
+     "amount": 3858924449,
+     "share": 21.3
+    },
+    {
+     "name": "沖縄県",
+     "amount": 2886188943,
+     "share": 15.9
+    },
+    {
+     "name": "株式会社屋部土建",
+     "amount": 2407522000,
+     "share": 13.3
+    },
+    {
+     "name": "その他",
+     "amount": 2289090989,
+     "share": 12.6
+    },
+    {
+     "name": "民間業者Ａ",
+     "amount": 755215780,
+     "share": 4.2
+    },
+    {
+     "name": "第一電機工業株式会社",
+     "amount": 519384800,
+     "share": 2.9
+    },
+    {
+     "name": "サン工業株式会社",
+     "amount": 452461680,
+     "share": 2.5
+    },
+    {
+     "name": "株式会社錢高組",
+     "amount": 420598600,
+     "share": 2.3
+    },
+    {
+     "name": "大成設備株式会社",
+     "amount": 358044000,
+     "share": 2.0
+    },
+    {
+     "name": "株式会社松田平田設計",
+     "amount": 320161988,
+     "share": 1.8
+    }
+   ],
+   "rowsWithoutName": 0
+  }
+ },
+ "recipientChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "enteredTop5": [
+    "徳倉建設株式会社",
+    "株式会社奥村組"
+   ],
+   "leftTop5": [
+    "大成設備株式会社",
+    "大阪府警察学校整備ＰＦＩ株式会社"
+   ]
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "enteredTop5": [
+    "株式会社屋部土建",
+    "民間業者Ａ",
+    "沖縄県"
+   ],
+   "leftTop5": [
+    "五洋建設株式会社",
+    "徳倉建設株式会社",
+    "株式会社奥村組"
+   ]
+  }
+ ]
+}

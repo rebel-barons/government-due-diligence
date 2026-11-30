@@ -1,0 +1,73 @@
+{
+  "id": "con-kpi-removed-948-2025-2026",
+  "programId": "948",
+  "programName": "法務省施設の整備充実",
+  "ministry": "法務省",
+  "rule": "CON-KPI-REMOVED",
+  "category": "consistency",
+  "subcategory": "成果指標の削除・入替 (KPI Removal)",
+  "title": "成果指標（アウトカム）2件が2026年度シートで見当たらない",
+  "summary": "2025年度シートにあった成果指標2件が、2026年度シートに同じ名称で存在しない。同年度に追加された成果指標は0件。",
+  "fiscalYears": [
+    2025,
+    2026
+  ],
+  "evidence": [
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/3-1_RS_2025_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2025-3-1",
+      "documentTitle": "行政事業レビュー 2025年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第13412〜13415行（ヘッダー除くデータ行） 項目「活動指標／成果指標」",
+      "records": [
+        13412,
+        13413,
+        13414,
+        13415
+      ],
+      "field": "活動指標／成果指標",
+      "excerpt": "2025年度シート: 収容施設の耐震化（耐震性能が確保されている収容施設の総延べ面積㎡／収容施設の総延べ面積㎡）（％）",
+      "comparison": "2026年度シートに同名の成果指標なし",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/3-1_RS_2025_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2025-3-1",
+      "documentTitle": "行政事業レビュー 2025年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第13420〜13423行（ヘッダー除くデータ行） 項目「活動指標／成果指標」",
+      "records": [
+        13420,
+        13421,
+        13422,
+        13423
+      ],
+      "field": "活動指標／成果指標",
+      "excerpt": "2025年度シート: 官署施設の耐震化（耐震性能が確保されている官署施設の総延べ面積㎡／官署施設の総延べ面積㎡）（％）",
+      "comparison": "2026年度シートに同名の成果指標なし",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    }
+  ],
+  "factStatus": "fact",
+  "question": "削除された成果指標の最終実績と、削除・変更の理由、新しい指標との対応関係を示してください。",
+  "possibleExplanations": [
+    "指標の名称変更・統合（実質的に同じ指標）",
+    "事業内容の見直しに伴う指標の再設定",
+    "目標達成による指標の終了"
+  ],
+  "note": "指標の同一性は「種別＋指標名」の完全一致で判定しています。名称が少しでも変わると削除・追加として表示されます。",
+  "detection": {
+    "method": "deterministic-rule",
+    "script": "scripts/analyze.py"
+  },
+  "status": "unreviewed",
+  "createdAt": "2026-11-30T08:17:02+00:00",
+  "updatedAt": "2026-11-30T08:38:36+00:00",
+  "contentHash": "9ac5d164c624d9262a388fb018b60f7fafb28a2c4fb287958c0f8c8fa8698168"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "con-text-5440-overview-2024-2025",
+  "programId": "5440",
+  "programName": "カジノ事業者等の監督体制の整備",
+  "ministry": "カジノ管理委員会",
+  "rule": "CON-TEXT",
+  "category": "consistency",
+  "subcategory": "事業の概要の変更 (Narrative Change)",
+  "title": "事業の概要の調査項目が変更",
+  "summary": "「監督関連事務にかかるシステム化検討」や「マネー・ローンダリング対策」「海外における監督手法の調査」が消え、「カジノ規制を巡る潜在的課題に関する調査」が加わった。",
+  "fiscalYears": [
+    2024,
+    2025
+  ],
+  "evidence": [
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2024/rs/1-2_RS_2024_%E5%9F%BA%E6%9C%AC%E6%83%85%E5%A0%B1_%E4%BA%8B%E6%A5%AD%E6%A6%82%E8%A6%81%E7%AD%89.zip",
+      "documentId": "rs-2024-1-2",
+      "documentTitle": "行政事業レビュー 2024年度 1-2 基本情報_事業概要等（CSV）",
+      "documentSha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+      "reviewYear": 2024,
+      "fiscalYear": 2024,
+      "location": "1-2_RS_2024_基本情報_事業概要等.csv 第3969行（ヘッダー除くデータ行） 項目「事業の概要」",
+      "records": [
+        3969
+      ],
+      "field": "事業の概要",
+      "excerpt": "①以下の調査業務を実施する。／・カジノゲームへの依存に関する文献調査委託業務／・カジノ広告勧誘に関する文献調査委託業務／・海外におけるカジノ事業の監督手法の調査・分析及び我が国のカジノ事業の監督事務の実施手法に係る提案／・カジノにおけるマネー・ローンダリング対策の監督・啓発に資する取組状況調査業務／②監督関連事務にかかるシステム化検討（業務詳細・機能分析）等業務",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/1-2_RS_2025_%E5%9F%BA%E6%9C%AC%E6%83%85%E5%A0%B1_%E4%BA%8B%E6%A5%AD%E6%A6%82%E8%A6%81%E7%AD%89.zip",
+      "documentId": "rs-2025-1-2",
+      "documentTitle": "行政事業レビュー 2025年度 1-2 基本情報_事業概要等（CSV）",
+      "documentSha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "1-2_RS_2025_基本情報_事業概要等.csv 第3757行（ヘッダー除くデータ行） 項目「事業の概要」",
+      "records": [
+        3757
+      ],
+      "field": "事業の概要",
+      "excerpt": "以下の調査業務を実施する。／・カジノ規制を巡る潜在的課題に関する調査 ／・カジノ行為への依存に関する調査委託業務／・カジノ広告勧誘に関する調査委託業務",
+      "comparison": "文字列類似度 0.3969（difflib.SequenceMatcher）",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    }
+  ],
+  "factStatus": "analysis",
+  "whyItMatters": "実施する調査業務の構成が変わっている。",
+  "question": "システム化検討等の調査を外した理由と、潜在的課題調査の位置づけは何か。",
+  "possibleExplanations": [
+    "年度ごとの調査テーマの入れ替え"
+  ],
+  "ai": {
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00",
+    "changeType": "scope_narrowed"
+  },
+  "detection": {
+    "method": "deterministic-diff + ai-semantic-review",
+    "script": "scripts/analyze.py"
+  },
+  "status": "unreviewed",
+  "createdAt": "2026-11-30T08:19:54+00:00",
+  "updatedAt": "2026-11-30T08:38:36+00:00",
+  "contentHash": "e9fde2866d7d15b5ded9af5f2cd34a758b3fb48ed3cc1165f9f06329d577e04f"
+}

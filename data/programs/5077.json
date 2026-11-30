@@ -1,0 +1,7046 @@
+{
+ "id": "5077",
+ "name": "原子力発電施設等緊急時対策通信設備等整備事業",
+ "ministry": "原子力規制委員会",
+ "policyMinistry": "原子力規制委員会",
+ "selection": {
+  "rankInMinistry": 2,
+  "metric": 7204892000
+ },
+ "reviewYears": [
+  2024,
+  2025,
+  2026
+ ],
+ "sheets": {
+  "2024": {
+   "name": "原子力発電施設等緊急時対策通信設備等整備事業",
+   "ministry": "原子力規制委員会",
+   "policyMinistry": "原子力規制委員会",
+   "bureau": "原子力規制庁 / 長官官房 / 総務課 / 情報システム室",
+   "purpose": "原子力災害の危機管理体制に必要不可欠な対応拠点、情報インフラを整備し、原子力災害時における体制の基盤整備を強化する。",
+   "issues": "緊急時の中央の対応拠点となる緊急時対応センター（ERC）及び現地の対応拠点となるオフサイトセンター（OFC)の情報通信設備及びプラントの情報収集・表示を行う緊急時対策支援システム（ERSS）の整備維持管理を24時間365日行う必要がある（各々代替拠点・設備含む）。",
+   "overview": "緊急時の中央の対応拠点となる緊急時対応センター（ERC）及び現地の対応拠点となるオフサイトセンター（OFC)の情報通信設備及びプラントの情報収集・表示を行う緊急時対策支援システム（ERSS）の整備維持管理を24時間365日行う（各々代替拠点・設備含む）。",
+   "overviewUrl": "https://www.nra.go.jp/data/000458598.pdf",
+   "category": "前年度事業",
+   "startYear": 2003,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "エネルギー対策費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     3777
+    ]
+   }
+  },
+  "2025": {
+   "name": "原子力発電施設等緊急時対策通信設備等整備事業",
+   "ministry": "原子力規制委員会",
+   "policyMinistry": "原子力規制委員会",
+   "bureau": "原子力規制庁 / 長官官房 / 総務課 / 情報システム室",
+   "purpose": "原子力災害の危機管理体制に必要不可欠な対応拠点、情報インフラを整備し、原子力災害時における体制の基盤整備を強化する。",
+   "issues": "緊急時の中央の対応拠点となる緊急時対応センター（ERC）及び現地の対応拠点となるオフサイトセンター（OFC)の情報通信設備及びプラントの情報収集・表示を行う緊急時対策支援システム（ERSS）の整備維持管理を24時間365日行う必要がある（各々代替拠点・設備含む）。",
+   "overview": "緊急時の中央の対応拠点となる緊急時対応センター（ERC）及び現地の対応拠点となるオフサイトセンター（OFC)の情報通信設備及びプラントの情報収集・表示を行う緊急時対策支援システム（ERSS）の整備維持管理を24時間365日行う（各々代替拠点・設備含む）。",
+   "overviewUrl": "https://www.nra.go.jp/data/000458598.pdf",
+   "category": "前年度事業",
+   "startYear": 2003,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "エネルギー対策費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     3573
+    ]
+   }
+  },
+  "2026": {
+   "name": "原子力発電施設等緊急時対策通信設備等整備事業",
+   "ministry": "原子力規制委員会",
+   "policyMinistry": "原子力規制委員会",
+   "bureau": "原子力規制庁 / 長官官房 / 総務課 / 情報システム室",
+   "purpose": "原子力災害の危機管理体制に必要不可欠な対応拠点、情報インフラを整備し、原子力災害時における体制の基盤整備を強化する。",
+   "issues": "緊急時の中央の対応拠点となる緊急時対応センター（ERC）及び現地の対応拠点となるオフサイトセンター（OFC)の情報通信設備及びプラントの情報収集・表示を行う緊急時対策支援システム（ERSS）の整備維持管理を24時間365日行う必要がある（各々代替拠点・設備含む）。",
+   "overview": "緊急時の中央の対応拠点となる緊急時対応センター（ERC）及び現地の対応拠点となるオフサイトセンター（OFC)の情報通信設備及びプラントの情報収集・表示を行う緊急時対策支援システム（ERSS）の整備維持管理を24時間365日行う（各々代替拠点・設備含む）。",
+   "overviewUrl": "https://www.nra.go.jp/data/000458598.pdf",
+   "category": "前年度事業",
+   "startYear": 2003,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "エネルギー対策費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     3375
+    ]
+   }
+  }
+ },
+ "financials": {
+  "2024": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 3592000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 121000000,
+    "reserveFunds": null,
+    "totalBudget": 3713000000,
+    "expenditure": 3697000000,
+    "nextYearRequest": 3914000000,
+    "executionRateReported": 99.6,
+    "changeReason": "第４次統合原子力防災ネットワークシステムへの更新に係る意見招請・調達支援業務の実施や第４次緊急事対策支援システムへの更改に係る計画・企画策定業務の実施、固定型衛星通信システムの拡張に伴う回線増強、官邸BCP対策の実施に伴い増額している。",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策特別会計電源開発促進勘定"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      15105
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 3638000000,
+    "supplementaryBudget": 1320000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 4958000000,
+    "expenditure": 3489000000,
+    "nextYearRequest": 6696000000,
+    "executionRateReported": 70.4,
+    "changeReason": "統合原子力防災ネットワークシステム更改に伴う現行システム(第３次統合原子力防災ネットワークシステム）における継続運用及び次期システム（第４次統合原子力防災ネットワークシステム）における開発や、統合原子力防災ネットワークシステムにおける地上回線及び固定型衛星通信システムの拡張に伴う回線増強、官邸BCP対策、第４次緊急時対策支援システムへの更改に係る調達支援業務の実施に伴い増額している。\n「重要政策推進枠」1,113",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策特別会計電源開発促進勘定"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      15104
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 4071999999,
+    "supplementaryBudget": 1340000000,
+    "carryoverFromPrevious": 624000000,
+    "reserveFunds": null,
+    "totalBudget": 6035999999,
+    "expenditure": 4569619447,
+    "nextYearRequest": 5907999999,
+    "executionRateReported": 75.7,
+    "changeReason": "主に統合原子力防災ネットワークにおける地上回線及び固定型衛星通信システムの拡張に伴う回線増強、第4次統合原子力防災ネットワークシステム及び第4次緊急時対策支援システムの更新に伴い増額している。\n\n「重要政策推進枠」\n1,835百万円",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策 電源開発促進勘定",
+     "エネルギー対策特別会計電源開発促進勘定"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      15101,
+      15102,
+      15103
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 4162000000,
+    "supplementaryBudget": 1752746000,
+    "carryoverFromPrevious": 1290146000,
+    "reserveFunds": null,
+    "totalBudget": 7204892000,
+    "expenditure": null,
+    "nextYearRequest": 6514886000,
+    "executionRateReported": null,
+    "changeReason": "主に統合原子力防災ネットワークにおける地上回線及び固定型衛星通信システムの拡張に伴う回線増強、防災DXに係る調達支援業務において増額している。",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策 電源開発促進勘定"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      15100
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 3592000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 121000000,
+    "reserveFunds": null,
+    "totalBudget": 3713000000,
+    "expenditure": 3697000000,
+    "nextYearRequest": 3914000000,
+    "executionRateReported": 99.6,
+    "changeReason": "第４次統合原子力防災ネットワークシステムへの更新に係る意見招請・調達支援業務の実施や第４次緊急事対策支援システムへの更改に係る計画・企画策定業務の実施、固定型衛星通信システムの拡張に伴う回線増強、官邸BCP対策の実施に伴い増額している。",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策特別会計電源開発促進勘定"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      17782
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 3638000000,
+    "supplementaryBudget": 1320000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 4958000000,
+    "expenditure": 3489000000,
+    "nextYearRequest": 6696000000,
+    "executionRateReported": 70.4,
+    "changeReason": "統合原子力防災ネットワークシステム更改に伴う現行システム(第３次統合原子力防災ネットワークシステム）における継続運用及び次期システム（第４次統合原子力防災ネットワークシステム）における開発や、統合原子力防災ネットワークシステムにおける地上回線及び固定型衛星通信システムの拡張に伴う回線増強、官邸BCP対策、第４次緊急時対策支援システムへの更改に係る調達支援業務の実施に伴い増額している。\n「重要政策推進枠」1,113",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策特別会計電源開発促進勘定"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      17781
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 4071999999,
+    "supplementaryBudget": 1340000000,
+    "carryoverFromPrevious": 624000000,
+    "reserveFunds": null,
+    "totalBudget": 6035999999,
+    "expenditure": 4569619447,
+    "nextYearRequest": 5907999999,
+    "executionRateReported": 75.7,
+    "changeReason": "主に統合原子力防災ネットワークにおける地上回線及び固定型衛星通信システムの拡張に伴う回線増強、第4次統合原子力防災ネットワークシステム及び第4次緊急時対策支援システムの更新に伴い増額している。\n\n「重要政策推進枠」\n1,835百万円",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策 電源開発促進勘定",
+     "エネルギー対策特別会計電源開発促進勘定"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      17778,
+      17779,
+      17780
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 4162000000,
+    "supplementaryBudget": 1752746000,
+    "carryoverFromPrevious": 1290146000,
+    "reserveFunds": null,
+    "totalBudget": 7204892000,
+    "expenditure": 5288907000,
+    "nextYearRequest": 6514886000,
+    "executionRateReported": 73.4,
+    "changeReason": "主に統合原子力防災ネットワークにおける地上回線及び固定型衛星通信システムの拡張に伴う回線増強、防災DXに係る調達支援業務において増額している。",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策 電源開発促進勘定"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      17777
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 3574531000,
+    "supplementaryBudget": 2770847000,
+    "carryoverFromPrevious": 1748960000,
+    "reserveFunds": null,
+    "totalBudget": 8094338000,
+    "expenditure": null,
+    "nextYearRequest": 5331734000,
+    "executionRateReported": null,
+    "changeReason": "主に次期原子力防災システムの設備、統合原子力防災ネットワークにおける運用保守費及び官邸BCP拠点の機器整備／固定衛星通信システムの整備、原子力防災対策車の更新において増額している。",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策 電源開発促進勘定"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      17776
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 3592000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 121000000,
+    "reserveFunds": null,
+    "totalBudget": 3713000000,
+    "expenditure": 3697000000,
+    "nextYearRequest": 3914000000,
+    "executionRateReported": 99.6,
+    "changeReason": "第４次統合原子力防災ネットワークシステムへの更新に係る意見招請・調達支援業務の実施や第４次緊急事対策支援システムへの更改に係る計画・企画策定業務の実施、固定型衛星通信システムの拡張に伴う回線増強、官邸BCP対策の実施に伴い増額している。",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策特別会計電源開発促進勘定"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      20027
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 3638000000,
+    "supplementaryBudget": 1320000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 4958000000,
+    "expenditure": 3489000000,
+    "nextYearRequest": 6696000000,
+    "executionRateReported": 70.4,
+    "changeReason": "統合原子力防災ネットワークシステム更改に伴う現行システム(第３次統合原子力防災ネットワークシステム）における継続運用及び次期システム（第４次統合原子力防災ネットワークシステム）における開発や、統合原子力防災ネットワークシステムにおける地上回線及び固定型衛星通信システムの拡張に伴う回線増強、官邸BCP対策、第４次緊急時対策支援システムへの更改に係る調達支援業務の実施に伴い増額している。\n「重要政策推進枠」1,113",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策特別会計電源開発促進勘定"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      20026
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 4071999999,
+    "supplementaryBudget": 1340000000,
+    "carryoverFromPrevious": 624000000,
+    "reserveFunds": null,
+    "totalBudget": 6035999999,
+    "expenditure": 4569619447,
+    "nextYearRequest": 5907999999,
+    "executionRateReported": 75.7,
+    "changeReason": "主に統合原子力防災ネットワークにおける地上回線及び固定型衛星通信システムの拡張に伴う回線増強、第4次統合原子力防災ネットワークシステム及び第4次緊急時対策支援システムの更新に伴い増額している。\n\n「重要政策推進枠」\n1,835百万円",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策 電源開発促進勘定",
+     "エネルギー対策特別会計電源開発促進勘定"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      20023,
+      20024,
+      20025
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 4162000000,
+    "supplementaryBudget": 1752746000,
+    "carryoverFromPrevious": 1290146000,
+    "reserveFunds": null,
+    "totalBudget": 7204892000,
+    "expenditure": 5288907000,
+    "nextYearRequest": 6514886000,
+    "executionRateReported": 73.4,
+    "changeReason": "主に統合原子力防災ネットワークにおける地上回線及び固定型衛星通信システムの拡張に伴う回線増強、防災DXに係る調達支援業務において増額している。",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策 電源開発促進勘定"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      20022
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 3574531000,
+    "supplementaryBudget": 2770847000,
+    "carryoverFromPrevious": 1748960000,
+    "reserveFunds": null,
+    "totalBudget": 8094338000,
+    "expenditure": 7342235000,
+    "nextYearRequest": 5331734000,
+    "executionRateReported": 90.7,
+    "changeReason": "主に次期原子力防災システムの設備、統合原子力防災ネットワークにおける運用保守費及び官邸BCP拠点の機器整備／固定衛星通信システムの整備、原子力防災対策車の更新において増額している。",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策 電源開発促進勘定"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      20021
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2026,
+    "initialBudget": 2281068000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 824686000,
+    "reserveFunds": null,
+    "totalBudget": 3105754000,
+    "expenditure": null,
+    "nextYearRequest": 5310049000,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策 電源開発促進勘定"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      20020
+     ]
+    }
+   }
+  ]
+ },
+ "kpis": {
+  "2024": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "原子力施設において、緊急事態が発生した場合には、住民の安全確保等の応急対策を迅速に講じる必要があることから、国、自治体、原子力事業者等が迅速かつ的確に情報を収集・共有を行うために、24時間365日緊急時対策拠点の通信設備等の整備維持管理を行う。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      75906,
+      75909,
+      75910,
+      75911,
+      75912
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "原子力施設において緊急事態が発生した場合に、原子力災害対策への支援として原子力施設の状態把握、原子炉事故の進展予測に資する情報を迅速に関係各所に提供するために、緊急時対策支援システムの整備維持管理を行う。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      75907,
+      75913,
+      75914,
+      75915,
+      75916
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "通信ネットワーク設備における危機管理体制を一層強化することを目的として、如何なるリスクが存在／潜在するかを分析し、脆弱性（リスク）ごとの解決策を検証する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      75908,
+      75917,
+      75918,
+      75919,
+      75920
+     ]
+    }
+   },
+   {
+    "number": "4",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "統合原子力防災ネットワークシステムを利用した緊急時対応及び訓練について、トラブル無く同システムが利用できること",
+    "indicator": "緊急時対応及び訓練の合計回数のうちトラブル無くシステムが利用された回数の割合",
+    "unit": "％",
+    "direction": null,
+    "dataSource": "「平成30～34年度統合原子力防災ネットワークシステムの設備更新」に係る報告書",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      75921,
+      75922,
+      75923,
+      75924
+     ]
+    }
+   },
+   {
+    "number": "5",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "緊急時対策支援システムを利用した緊急時対応及び訓練において、トラブル無く緊急時対策支援システムが利用できること",
+    "indicator": "緊急時対応及び訓練の合計回数のうちトラブル無くシステムが利用された回数の割合",
+    "unit": "％",
+    "direction": null,
+    "dataSource": "「平成31～35年度緊急時対策支援システムの更改及び運用・保守業務（機器及びメインシステム）」及び「令和元～5年度緊急時対策支援システムの更改及び運用・保守業務（訓練データ配信機能）」に係る報告書",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      75925,
+      75926,
+      75927,
+      75928
+     ]
+    }
+   },
+   {
+    "number": "6",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "成果指標の値＝１００％（平成29年度より実施）",
+    "indicator": "前年度までのリスク評価（ストレステスト）で抽出した改善課題があるとされた項目数(24)と令和2年度に除外した課題について令和5年度に同様な改善課題が確認され追加した項目数(1)に占める、改善又は解決された同項目数の割合",
+    "unit": "％",
+    "direction": null,
+    "dataSource": "平成２９年度統合原子力防災ネットワーク等のリスク評価提出図書",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      75929,
+      75930,
+      75931,
+      75932
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "原子力施設において、緊急事態が発生した場合には、住民の安全確保等の応急対策を迅速に講じる必要があることから、国、自治体、原子力事業者等が迅速かつ的確に情報を収集・共有を行うために、24時間365日緊急時対策拠点の通信設備等の整備維持管理を行う。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      75733,
+      75737,
+      75738,
+      75739,
+      75740
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "原子力施設において緊急事態が発生した場合に、原子力災害対策への支援として原子力施設の状態把握、原子炉事故の進展予測に資する情報を迅速に関係各所に提供するために、緊急時対策支援システムの整備維持管理を行う。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      75734,
+      75741,
+      75742,
+      75743,
+      75744
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "通信ネットワーク設備における危機管理体制を一層強化することを目的として、如何なるリスクが存在／潜在するかを分析し、脆弱性（リスク）ごとの解決策を検証する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      75735,
+      75745,
+      75746,
+      75747,
+      75748
+     ]
+    }
+   },
+   {
+    "number": "4",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "緊急時対応及び訓練の活用状況を確認する",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      75736,
+      75753,
+      75754,
+      75755,
+      75756
+     ]
+    }
+   },
+   {
+    "number": "7",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "緊急時対応及び訓練で統合原子力防災ネットワークシステムを利用した回数",
+    "indicator": "緊急時対応及び訓練等で統合原子力防災ネットワークシステムを利用した回数",
+    "unit": "回",
+    "direction": null,
+    "dataSource": "緊急時対応及び訓練で統合原子力防災ネットワークシステムを利用した回数",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      75749,
+      75750,
+      75751,
+      75752
+     ]
+    }
+   },
+   {
+    "number": "5",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "緊急時対策支援システムを利用した緊急時対応及び訓練において、トラブル無く緊急時対策支援システムが利用できること",
+    "indicator": "緊急時対応及び訓練の合計回数のうちトラブル無くシステムが利用された回数の割合",
+    "unit": "％",
+    "direction": null,
+    "dataSource": "「平成31～35年度緊急時対策支援システムの更改及び運用・保守業務（機器及びメインシステム）」及び「令和元～5年度緊急時対策支援システムの更改及び運用・保守業務（訓練データ配信機能）」に係る報告書",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      75757,
+      75758,
+      75759,
+      75760
+     ]
+    }
+   },
+   {
+    "number": "6",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "成果指標の値＝１００％（平成29年度より実施）",
+    "indicator": "前年度までのリスク評価（ストレステスト）で抽出した改善課題があるとされた項目数(24)と令和2年度に除外した課題について令和5年度に同様な改善課題が確認され追加した項目数(1)に占める、改善又は解決された同項目数の割合",
+    "unit": "％",
+    "direction": null,
+    "dataSource": "平成２９年度統合原子力防災ネットワーク等のリスク評価提出図書",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      75761,
+      75762,
+      75763,
+      75764
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "原子力施設において、緊急事態が発生した場合には、住民の安全確保等の応急対策を迅速に講じる必要があることから、国、自治体、原子力事業者等が迅速かつ的確に情報を収集・共有を行うために、24時間365日緊急時対策拠点の通信設備等の整備維持管理を行う。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2020": 8760.0,
+      "2021": 8760.0,
+      "2022": 8760.0,
+      "2023": 8784.0,
+      "2024": 8760.0,
+      "2025": 8760.0,
+      "2026": 8760.0
+     },
+     "actual": {
+      "2020": 8760.0,
+      "2021": 8760.0,
+      "2022": 8760.0,
+      "2023": 8784.0,
+      "2024": 8760.0,
+      "2025": 8760.0
+     },
+     "achievement": {
+      "2020": 100.0,
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      75096,
+      75100,
+      75101,
+      75102,
+      75103
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "原子力施設において緊急事態が発生した場合に、原子力災害対策への支援として原子力施設の状態把握、原子炉事故の進展予測に資する情報を迅速に関係各所に提供するために、緊急時対策支援システムの整備維持管理を行う。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2020": 8760.0,
+      "2021": 8760.0,
+      "2022": 8760.0,
+      "2023": 8784.0,
+      "2024": 8760.0,
+      "2025": 8760.0,
+      "2026": 8760.0
+     },
+     "actual": {
+      "2020": 8760.0,
+      "2021": 8760.0,
+      "2022": 8760.0,
+      "2023": 8784.0,
+      "2024": 8760.0,
+      "2025": 8760.0
+     },
+     "achievement": {
+      "2020": 100.0,
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      75097,
+      75104,
+      75105,
+      75106,
+      75107
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "通信ネットワーク設備における危機管理体制を一層強化することを目的として、如何なるリスクが存在／潜在するかを分析し、脆弱性（リスク）ごとの解決策を検証する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2020": 24.0,
+      "2021": 24.0,
+      "2022": 24.0,
+      "2023": 24.0,
+      "2024": 25.0,
+      "2025": 25.0,
+      "2026": 25.0
+     },
+     "actual": {
+      "2020": 23.0,
+      "2021": 23.0,
+      "2022": 23.0,
+      "2023": 23.0,
+      "2024": 23.0,
+      "2025": 23.0
+     },
+     "achievement": {
+      "2020": 95.8,
+      "2021": 95.8,
+      "2022": 95.8,
+      "2023": 95.8,
+      "2024": 92.0,
+      "2025": 92.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      75098,
+      75108,
+      75109,
+      75110,
+      75111
+     ]
+    }
+   },
+   {
+    "number": "4",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "緊急時対応及び訓練の活用状況を確認する",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2024": 1.0
+     },
+     "target": {
+      "2020": 100.0,
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0,
+      "2026": 100.0
+     },
+     "actual": {
+      "2020": 100.0,
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     },
+     "achievement": {
+      "2020": 100.0,
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      75099,
+      75112,
+      75113,
+      75114,
+      75115
+     ]
+    }
+   },
+   {
+    "number": "5",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "緊急時対策支援システムを利用した緊急時対応及び訓練において、トラブル無く緊急時対策支援システムが利用できること",
+    "indicator": "緊急時対応及び訓練の合計回数のうちトラブル無くシステムが利用された回数の割合",
+    "unit": "％",
+    "direction": null,
+    "dataSource": "「平成31～35年度緊急時対策支援システムの更改及び運用・保守業務（機器及びメインシステム）」及び「令和元～5年度緊急時対策支援システムの更改及び運用・保守業務（訓練データ配信機能）」に係る報告書",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2024": 1.0
+     },
+     "target": {
+      "2020": 100.0,
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0,
+      "2026": 100.0
+     },
+     "actual": {
+      "2020": 100.0,
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     },
+     "achievement": {
+      "2020": 100.0,
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      75116,
+      75117,
+      75118,
+      75119
+     ]
+    }
+   },
+   {
+    "number": "6",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "成果指標の値＝１００％\n（平成29年度より実施）",
+    "indicator": "前年度までのリスク評価（ストレステスト）で抽出した改善課題があるとされた項目数(24)と令和2年度に除外した課題について令和5年度に同様な改善課題が確認され追加した項目数(1)に占める、改善又は解決された同項目数の割合",
+    "unit": "％",
+    "direction": null,
+    "dataSource": "平成２９年度統合原子力防災ネットワーク等のリスク評価提出図書",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2024": 1.0
+     },
+     "target": {
+      "2020": 100.0,
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0,
+      "2026": 100.0
+     },
+     "actual": {
+      "2020": 96.0,
+      "2021": 96.0,
+      "2022": 96.0,
+      "2023": 96.0,
+      "2024": 92.0,
+      "2025": 92.0
+     },
+     "achievement": {
+      "2020": 96.0,
+      "2021": 96.0,
+      "2022": 96.0,
+      "2023": 96.0,
+      "2024": 92.0,
+      "2025": 92.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      75120,
+      75121,
+      75122,
+      75123
+     ]
+    }
+   },
+   {
+    "number": "7",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "緊急時対応及び訓練で統合原子力防災ネットワークシステムを利用した回数",
+    "indicator": "緊急時対応及び訓練等で統合原子力防災ネットワークシステムを利用した回数",
+    "unit": "回",
+    "direction": null,
+    "dataSource": "緊急時対応及び訓練で統合原子力防災ネットワークシステムを利用した回数",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2024": 95.0,
+      "2025": 105.0,
+      "2026": 105.0
+     },
+     "actual": {
+      "2024": 95.0,
+      "2025": 105.0
+     },
+     "achievement": {
+      "2024": 100.0,
+      "2025": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      75124,
+      75125,
+      75126,
+      75127
+     ]
+    }
+   }
+  ]
+ },
+ "recipients": {
+  "2024": [
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか10者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": 3085577000,
+    "name": "みずほ東芝リース株式会社",
+    "corporateNumber": "4010701026198",
+    "isOther": false,
+    "recipientTotal": 2249259000,
+    "contractSummary": "令和５～６年度統合原子力防災ネットワークシステム延長に係る運用・保守業務",
+    "amount": 1774849000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75385
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか10者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "みずほ東芝リース株式会社",
+    "corporateNumber": "4010701026198",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和５～９年度統合原子力防災ネットワークシステムの設備更新及び運用保守",
+    "amount": 474410000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 99.6,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75386
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか10者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "伊藤忠テクノソリューションズ株式会社",
+    "corporateNumber": "2010001010788",
+    "isOther": false,
+    "recipientTotal": 481250000,
+    "contractSummary": "令和４年度統合原子力防災ネットワークシステムに係る一部機器の調達",
+    "amount": 481250000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 47.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75387
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか10者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": 145799000,
+    "contractSummary": "令和５年度統合原子力防災ネットワークシステムの一部機器展開作業",
+    "amount": 82459000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75388
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか10者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和５年度柏崎刈羽原子力防災センターにおける緊急時対応に係る統原防システム及び什器等の再配置",
+    "amount": 22458000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75389
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか10者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和５年度統合原子力防災ネットワークシステム保守他作業",
+    "amount": 10797000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75390
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか10者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和５年度緊急事態応急対策等拠点施設等の回線増速に伴うネットワーク設定等変更作業",
+    "amount": 8320000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75391
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか10者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和５年度緊急時対応センターの一部エリアのレイアウト変更作業",
+    "amount": 7571000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75392
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか10者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和５年度鹿児島県原子力防災センターにおける増築棟への統合原子力防災ネットワークシステム関係のケーブル敷設及び什器棟の再配置",
+    "amount": 6892000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75393
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか10者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和５年度緊急時対応センターの一部エリアのレイアウト変更作業",
+    "amount": 2905000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75394
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか10者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和５年度女川オフサイトセンターにおける意見交換会に向けた一部レイアウト変更",
+    "amount": 968000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75395
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか10者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和５年度緊急時対応センターにおける一部端末の設定追加作業",
+    "amount": 832000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75396
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか10者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和５年度緊急時対応センターにおける統原防ネットワークの延伸作業",
+    "amount": 813000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75397
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか10者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和５年度大阪府熊取オフサイトセンタープレスルームの映像系設備等の機器の解体業務",
+    "amount": 561000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75398
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか10者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和５年度佐賀県オフサイトセンターにおける意見交換会に向けた一部レイアウト変更",
+    "amount": 503000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75399
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか10者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和５年度福井県内の原子力防災センターの現地調査に伴う統合原子力防災ネットワークシステムのレイアウト変更に係るアドバイザー業務",
+    "amount": 496000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75400
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか10者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和５年度緊急時対応センターにおける一部端末用の機器追加に伴う検証作業",
+    "amount": 224000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75401
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか10者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "エヌ・ティ・ティ・コミュニケーションズ株式会社",
+    "corporateNumber": "7010001064648",
+    "isOther": false,
+    "recipientTotal": 98298000,
+    "contractSummary": "令和４年度固定型衛星通信システムに係る機器等の更新作業",
+    "amount": 98298000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75402
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか10者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "デロイトトーマツコンサルティング合同会社",
+    "corporateNumber": "7010001088960",
+    "isOther": false,
+    "recipientTotal": 82500000,
+    "contractSummary": "令和５年度から令和６年度統合原子力防災ネットワークシステムの設備更新及び運用保守に係る工程管理支援業務",
+    "amount": 82500000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 49.9,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75403
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか10者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "東日本三菱自動車販売株式会社",
+    "corporateNumber": "2013201006713",
+    "isOther": false,
+    "recipientTotal": 14365000,
+    "contractSummary": "令和 5 年度特種用途自動車（防災対策車）の購入及び廃車手続（変更契約）",
+    "amount": 14365000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 97.9,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75404
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか10者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "トヨタモビリティ東京株式会社",
+    "corporateNumber": "5010401042032",
+    "isOther": false,
+    "recipientTotal": 8195000,
+    "contractSummary": "令和５年度普通自動車（ミニバンタイプ）の購入",
+    "amount": 8195000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 98.9,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75405
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか10者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "インフォコム株式会社",
+    "corporateNumber": "3011001057199",
+    "isOther": false,
+    "recipientTotal": 4263000,
+    "contractSummary": "令和５年度一斉招集システムの賃借",
+    "amount": 4263000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 85.9,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75406
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか10者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "株式会社ニシテック",
+    "corporateNumber": "2480001001658",
+    "isOther": false,
+    "recipientTotal": 998000,
+    "contractSummary": "令和５年度非常用ディーゼル発電機（２５０ＫＶＡ×２基）等保守業務",
+    "amount": 998000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75407
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか10者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "株式会社九電工",
+    "corporateNumber": "6290001001120",
+    "isOther": false,
+    "recipientTotal": 388000,
+    "contractSummary": "令和５年度電源車用受口盤等の電気設備法定検査業務",
+    "amount": 388000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75408
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか10者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "富士通ネットワークソリューションズ株式会社",
+    "corporateNumber": "7020001077145",
+    "isOther": false,
+    "recipientTotal": 262000,
+    "contractSummary": "令和５年度女川発電所内の機器新設に伴う衛星ＩＰ－ＦＡＸの設定変更作業",
+    "amount": 262000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75409
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "伊藤忠テクノソリューションズ株式会社ほか4者",
+    "role": "緊急時対策支援システム（ERSS)整備・維持管理",
+    "blockTotal": 478517000,
+    "name": "伊藤忠テクノソリューションズ株式会社",
+    "corporateNumber": "2010001010788",
+    "isOther": false,
+    "recipientTotal": 295081000,
+    "contractSummary": "平成31～35年度緊急時対策支援システムの更改及び運用・保守業務（機器及びメインシステム）",
+    "amount": 223108000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75410
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "伊藤忠テクノソリューションズ株式会社ほか4者",
+    "role": "緊急時対策支援システム（ERSS)整備・維持管理",
+    "blockTotal": null,
+    "name": "伊藤忠テクノソリューションズ株式会社",
+    "corporateNumber": "2010001010788",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和５年度緊急時対策支援システムの改修（メインシステム）",
+    "amount": 71973000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75411
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "伊藤忠テクノソリューションズ株式会社ほか4者",
+    "role": "緊急時対策支援システム（ERSS)整備・維持管理",
+    "blockTotal": null,
+    "name": "アバンテック株式会社",
+    "corporateNumber": "5120001073978",
+    "isOther": false,
+    "recipientTotal": 112307000,
+    "contractSummary": "令和元～５年度緊急時対策支援システムの更改及び運用・保守業務（訓練デ－タ配信機能）",
+    "amount": 71500000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75412
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "伊藤忠テクノソリューションズ株式会社ほか4者",
+    "role": "緊急時対策支援システム（ERSS)整備・維持管理",
+    "blockTotal": null,
+    "name": "アバンテック株式会社",
+    "corporateNumber": "5120001073978",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和５年度緊急時対策支援システムの運用に係る支援業務（ＰＷＲ）",
+    "amount": 24869000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 60.1,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75413
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "伊藤忠テクノソリューションズ株式会社ほか4者",
+    "role": "緊急時対策支援システム（ERSS)整備・維持管理",
+    "blockTotal": null,
+    "name": "アバンテック株式会社",
+    "corporateNumber": "5120001073978",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和５年度緊急時対策支援システムの運用に係る支援業務（ＢＷＲ）",
+    "amount": 15938000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 72.4,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75414
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "伊藤忠テクノソリューションズ株式会社ほか4者",
+    "role": "緊急時対策支援システム（ERSS)整備・維持管理",
+    "blockTotal": null,
+    "name": "株式会社三菱総合研究所",
+    "corporateNumber": "6010001030403",
+    "isOther": false,
+    "recipientTotal": 55000000,
+    "contractSummary": "令和４年度第４次緊急時対策支援システムの調達支援業務（機器及びメインシステム）",
+    "amount": 55000000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 90.5,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75415
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "伊藤忠テクノソリューションズ株式会社ほか4者",
+    "role": "緊急時対策支援システム（ERSS)整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": 9080000,
+    "contractSummary": "令和元～５年度緊急時対策支援システムに係る第二デ－タセンタ－のラックの賃借",
+    "amount": 8732000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75416
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "伊藤忠テクノソリューションズ株式会社ほか4者",
+    "role": "緊急時対策支援システム（ERSS)整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和５年度ＥＲＳＳ室大型画面表示システムの点検",
+    "amount": 348000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75417
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "伊藤忠テクノソリューションズ株式会社ほか4者",
+    "role": "緊急時対策支援システム（ERSS)整備・維持管理",
+    "blockTotal": null,
+    "name": "富士通Ｊａｐａｎ株式会社",
+    "corporateNumber": "5010001006767",
+    "isOther": false,
+    "recipientTotal": 7049000,
+    "contractSummary": "令和元～５年度緊急時対策支援システムに係る第一デ－タセンタ－のラックの賃借",
+    "amount": 7049000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75418
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか9者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": 711377200,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": 382608600,
+    "contractSummary": "令和５年度緊急事態応急対策等拠点施設等の広域通信回線網（冗長）の賃貸借（変更契約）",
+    "amount": 209888000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75419
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか9者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和５年度緊急事態応急対策等拠点施設等の広域通信回線網の賃貸借",
+    "amount": 137312000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75420
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか9者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "携帯電話端末（ａｕ）の使用料",
+    "amount": 14996000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75421
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか9者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "原子力規制委員会携帯電話端末の調達",
+    "amount": 7457000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75422
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか9者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "スターリンク衛星通信システム導入専用固定型アンテナ設置工事",
+    "amount": 4959000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75423
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか9者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "携帯電話端末（ａｕ）の賃貸借",
+    "amount": 4906000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75424
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか9者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "イリジウム衛星通信システムのアンテナ設置工事",
+    "amount": 2770000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75425
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか9者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "イリジウムサービス料",
+    "amount": 318000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75426
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか9者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "インターネット料金（ペーパーレスＦＡＸ）",
+    "amount": 2000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75427
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか9者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "熊取規制事務所東大阪分室電話料金",
+    "amount": 600,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75428
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか9者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "エヌ・ティ・ティ・コミュニケーションズ株式会社",
+    "corporateNumber": "7010001064648",
+    "isOther": false,
+    "recipientTotal": 205974600,
+    "contractSummary": "令和５年度固定型衛星通信回線の帯域保証サービス及び設備機器の保守",
+    "amount": 205856000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75429
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか9者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "エヌ・ティ・ティ・コミュニケーションズ株式会社",
+    "corporateNumber": "7010001064648",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＴＶ会議システムに係る回線接続",
+    "amount": 118000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75430
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか9者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "エヌ・ティ・ティ・コミュニケーションズ株式会社",
+    "corporateNumber": "7010001064648",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "東通事務所・通話料",
+    "amount": 600,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75431
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか9者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "富士通Ｊａｐａｎ株式会社",
+    "corporateNumber": "5010001006767",
+    "isOther": false,
+    "recipientTotal": 37672000,
+    "contractSummary": "令和５年度統合原子力防災ネットワークシステムの第１データセンターの賃貸借",
+    "amount": 37571000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75432
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか9者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "富士通Ｊａｐａｎ株式会社",
+    "corporateNumber": "5010001006767",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和５年度統合原子力防災ネットワークシステムの第１データセンター回線増速初期費用",
+    "amount": 101000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75433
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか9者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "東日本電信電話株式会社",
+    "corporateNumber": "8011101028104",
+    "isOther": false,
+    "recipientTotal": 36556000,
+    "contractSummary": "OFC及びERCに係る通話・通信料",
+    "amount": 36556000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75434
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか9者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": 19760000,
+    "contractSummary": "令和５年度統合原子力防災ネットワークシステムの第２データセンターの賃貸借",
+    "amount": 19760000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75435
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか9者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "株式会社ＮＴＴドコモ",
+    "corporateNumber": "1010001067912",
+    "isOther": false,
+    "recipientTotal": 17296000,
+    "contractSummary": "携帯電話端末（ドコモ）一式の賃貸借・使用料",
+    "amount": 14864000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75436
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか9者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "株式会社ＮＴＴドコモ",
+    "corporateNumber": "1010001067912",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "防災対策車搭載衛星電話",
+    "amount": 2432000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75437
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか9者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "西日本電信電話株式会社",
+    "corporateNumber": "7120001077523",
+    "isOther": false,
+    "recipientTotal": 5306000,
+    "contractSummary": "ＯＦＣ通話料",
+    "amount": 4092000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75438
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか9者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "西日本電信電話株式会社",
+    "corporateNumber": "7120001077523",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "福井データセンターの賃借",
+    "amount": 1214000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75439
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか9者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "株式会社日本デジコム",
+    "corporateNumber": "7010001063732",
+    "isOther": false,
+    "recipientTotal": 3828000,
+    "contractSummary": "衛星携帯電話の通信料",
+    "amount": 3828000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75440
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか9者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "株式会社アット東京",
+    "corporateNumber": "4010401041514",
+    "isOther": false,
+    "recipientTotal": 1980000,
+    "contractSummary": "令和５年度第１データセンターにおけるアンテナの設置場所の賃貸借",
+    "amount": 1980000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75441
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか9者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "一般財団法人移動無線センター",
+    "corporateNumber": "5011105005408",
+    "isOther": false,
+    "recipientTotal": 396000,
+    "contractSummary": "ＭＣＡ無線利用料",
+    "amount": 396000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75442
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "東芝ＩＴサービス株式会社ほか9者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": 231716000,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": 54965000,
+    "contractSummary": "令和４年度第２四半期～８年度緊急時対応センター等の通信設備等維持管理業務",
+    "amount": 16434000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 92.7,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75443
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "東芝ＩＴサービス株式会社ほか9者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４～８年度新潟県柏崎刈羽原子力防災センターの通信設備等維持管理業務",
+    "amount": 8963000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 96.9,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75444
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "東芝ＩＴサービス株式会社ほか9者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４～８年度福島県南相馬原子力災害対策センターの通信設備等維持管理業務",
+    "amount": 8292000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 90.2,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75445
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "東芝ＩＴサービス株式会社ほか9者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４～８年度北海道原子力防災センターの通信設備等維持管理業務",
+    "amount": 7781000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 84.6,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75446
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "東芝ＩＴサービス株式会社ほか9者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４～８年度佐賀県オフサイトセンターの通信設備等維持管理業務",
+    "amount": 7067000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 76.8,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75447
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "東芝ＩＴサービス株式会社ほか9者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４年度第２四半期～８年度上斎原オフサイトセンターの通信設備等維持管理業務",
+    "amount": 6428000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 83.6,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75448
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "東芝ＩＴサービス株式会社ほか9者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "エヌエスイー株式会社",
+    "corporateNumber": "7011001027636",
+    "isOther": false,
+    "recipientTotal": 51333000,
+    "contractSummary": "令和５年度緊急時ネットワーク監視センター運営業務",
+    "amount": 51333000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 45.5,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75449
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "東芝ＩＴサービス株式会社ほか9者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "関電プラント株式会社",
+    "corporateNumber": "5120001062485",
+    "isOther": false,
+    "recipientTotal": 37361000,
+    "contractSummary": "令和４～８年度福井県美浜原子力防災センターの通信設備等維持管理業務",
+    "amount": 10120000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 99.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75450
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "東芝ＩＴサービス株式会社ほか9者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "関電プラント株式会社",
+    "corporateNumber": "5120001062485",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４～８年度福井県大飯原子力防災センターの通信設備等維持管理業務",
+    "amount": 10120000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 99.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75451
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "東芝ＩＴサービス株式会社ほか9者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "関電プラント株式会社",
+    "corporateNumber": "5120001062485",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４～８年度福井県高浜原子力防災センターの通信設備等維持管理業務",
+    "amount": 10120000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 99.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75452
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "東芝ＩＴサービス株式会社ほか9者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "関電プラント株式会社",
+    "corporateNumber": "5120001062485",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４～８年度大阪府熊取オフサイトセンターの通信設備等維持管理業務",
+    "amount": 7001000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 98.1,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75453
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "東芝ＩＴサービス株式会社ほか9者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "東北発電工業株式会社",
+    "corporateNumber": "3370001011329",
+    "isOther": false,
+    "recipientTotal": 17820000,
+    "contractSummary": "令和 4〜8 年度東通村防災センターの通信設備等維持管理業務",
+    "amount": 9020000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75454
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "東芝ＩＴサービス株式会社ほか9者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "東北発電工業株式会社",
+    "corporateNumber": "3370001011329",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４～８年度六ヶ所オフサイトセンターの通信設備等維持管理業務",
+    "amount": 8800000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75455
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "東芝ＩＴサービス株式会社ほか9者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": 16566000,
+    "contractSummary": "令和４年度第２四半期～８年度鹿児島県原子力防災センターの通信設備等維持管理業務",
+    "amount": 8448000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 83.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75456
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "東芝ＩＴサービス株式会社ほか9者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４～８年度静岡県オフサイトセンターの通信設備等維持管理業務",
+    "amount": 8118000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 88.3,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75457
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "東芝ＩＴサービス株式会社ほか9者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "原電エンジニアリング株式会社",
+    "corporateNumber": "6010001026327",
+    "isOther": false,
+    "recipientTotal": 15751000,
+    "contractSummary": "令和４～８年度福井県敦賀原子力防災センターの通信設備等維持管理業務",
+    "amount": 9753000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 94.5,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75458
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "東芝ＩＴサービス株式会社ほか9者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "原電エンジニアリング株式会社",
+    "corporateNumber": "6010001026327",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４～８年度神奈川県川崎オフサイトセンターの通信設備等維持管理業務",
+    "amount": 5998000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 4,
+    "winRate": 89.2,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75459
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "東芝ＩＴサービス株式会社ほか9者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "株式会社日本アクシス",
+    "corporateNumber": "2050001006989",
+    "isOther": false,
+    "recipientTotal": 10978000,
+    "contractSummary": "令和４～８年度福島県楢葉原子力災害対策センターの通信設備等維持管理業務",
+    "amount": 6600000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 71.8,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75460
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "東芝ＩＴサービス株式会社ほか9者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "株式会社日本アクシス",
+    "corporateNumber": "2050001006989",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４～８年度茨城県原子力オフサイトセンターの通信設備等維持管理業務",
+    "amount": 4378000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 47.6,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75461
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "東芝ＩＴサービス株式会社ほか9者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "四国計測工業株式会社",
+    "corporateNumber": "3470001007886",
+    "isOther": false,
+    "recipientTotal": 9196000,
+    "contractSummary": "令和４～８年度愛媛県オフサイトセンターの通信設備等維持管理業務",
+    "amount": 9196000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75462
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "東芝ＩＴサービス株式会社ほか9者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "北陸電気工事株式会社",
+    "corporateNumber": "6230001003007",
+    "isOther": false,
+    "recipientTotal": 8946000,
+    "contractSummary": "令和４～８年度石川県志賀オフサイトセンターの通信設備等維持管理業務",
+    "amount": 8946000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 96.9,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75463
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "東芝ＩＴサービス株式会社ほか9者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "株式会社ＴＴＫ",
+    "corporateNumber": "5370001004355",
+    "isOther": false,
+    "recipientTotal": 8800000,
+    "contractSummary": "令和４～８年度宮城県女川オフサイトセンターの通信設備等維持管理業務",
+    "amount": 8800000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 95.7,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75464
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "ＥＹストラテジー・アンド・コンサルティング株式会社",
+    "role": "防災ＤＸ業務\n契約金額：79,200千円\n※令和5年度補正予算を令和6年度へ翌債繰越。",
+    "blockTotal": 0,
+    "name": "ＥＹストラテジー・アンド・コンサルティング株式会社",
+    "corporateNumber": "6010001107003",
+    "isOther": false,
+    "recipientTotal": 0,
+    "contractSummary": "令和5年度他省庁の防災基盤システムとの連帯に係る調査研究業務",
+    "amount": 0,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 98.9,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75465
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか15者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": 2935728000,
+    "name": "みずほ東芝リース株式会社",
+    "corporateNumber": "4010701026198",
+    "isOther": false,
+    "recipientTotal": 2366942000,
+    "contractSummary": "令和５～６年度統合原子力防災ネットワークシステム延長に係る運用・保守業務",
+    "amount": 1577140000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71650
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか15者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "みずほ東芝リース株式会社",
+    "corporateNumber": "4010701026198",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和５～９年度統合原子力防災ネットワークシステムの設備更新及び運用保守",
+    "amount": 789802000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 99.6,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71651
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか15者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": 187646000,
+    "contractSummary": "令和５年度第３次統合原子力防災ネットワークシステム設備の切り替え業務",
+    "amount": 130066000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71652
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか15者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和６年度鹿児島県原子力防災センターにおける緊急時対応に係る統合原子力防災ネットワークシステムおよび什器等の再配置",
+    "amount": 43806000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71653
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか15者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和６年度統合原子力防災ネットワークシステム保守他作業",
+    "amount": 13019000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71654
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか15者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和６年度大阪府熊取オフサイトセンタープレスルームの映像系設備等の設置作業",
+    "amount": 755000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71655
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか15者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "伊藤忠テクノソリューションズ株式会社",
+    "corporateNumber": "2010001010788",
+    "isOther": false,
+    "recipientTotal": 177155000,
+    "contractSummary": "令和５年度第４次統合原子力防災ネットワークシステムに係る一部機器調整業務",
+    "amount": 172266000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71656
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか15者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "伊藤忠テクノソリューションズ株式会社",
+    "corporateNumber": "2010001010788",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和６年度第４次統合原子力防災ネットワークシステム更新に係る印刷機器の移動等業務",
+    "amount": 4889000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71657
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか15者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "デロイトトーマツコンサルティング合同会社",
+    "corporateNumber": "7010001088960",
+    "isOther": false,
+    "recipientTotal": 171380000,
+    "contractSummary": "令和６年度統合原子力防災ネットワークシステムの設備更新等に係る一部工程管理支援業務",
+    "amount": 88880000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71658
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか15者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "デロイトトーマツコンサルティング合同会社",
+    "corporateNumber": "7010001088960",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和５年度から令和６年度原子力防災ネットワークシステムの設備更新及び運用保守に係る工程管理支援業務",
+    "amount": 82500000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 49.9,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71659
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか15者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": 12656000,
+    "contractSummary": "令和５年度災害時代替拠点（立川）通信設備の整備業務",
+    "amount": 12656000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71660
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか15者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "一般財団法人日本気象協会",
+    "corporateNumber": "4013305001526",
+    "isOther": false,
+    "recipientTotal": 4936000,
+    "contractSummary": "令和２～６年度気象情報の提供等業務",
+    "amount": 4936000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71661
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか15者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "インフォコム株式会社",
+    "corporateNumber": "3011001057199",
+    "isOther": false,
+    "recipientTotal": 4262000,
+    "contractSummary": "令和６年度一斉招集システムの賃借",
+    "amount": 4262000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 99.4,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71662
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか15者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "株式会社セールスフォース・ジャパン",
+    "corporateNumber": "4010401076766",
+    "isOther": false,
+    "recipientTotal": 3080000,
+    "contractSummary": "令和６年度防災用グループウェアライセンスSlackの調達",
+    "amount": 3080000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71663
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか15者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "森ビル株式会社",
+    "corporateNumber": "1010401029669",
+    "isOther": false,
+    "recipientTotal": 2395000,
+    "contractSummary": "令和６年度第４次統合原子力防災ネットワークシステム整備に係る壁面工事",
+    "amount": 2395000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71664
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか15者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "関電プラント株式会社",
+    "corporateNumber": "5120001062485",
+    "isOther": false,
+    "recipientTotal": 1815000,
+    "contractSummary": "令和６年度統合原子力防災ネットワークシステム設備更新に伴う高浜発電所内作業管理",
+    "amount": 605000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71665
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか15者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "関電プラント株式会社",
+    "corporateNumber": "5120001062485",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和６年度統合原子力防災ネットワークシステム設備更新に伴う美浜発電所内作業管理",
+    "amount": 605000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71666
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか15者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "関電プラント株式会社",
+    "corporateNumber": "5120001062485",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和６年度統合原子力防災ネットワークシステム設備更新に伴う大飯発電所内作業管理",
+    "amount": 605000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71667
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか15者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "株式会社ニシテック",
+    "corporateNumber": "2480001001658",
+    "isOther": false,
+    "recipientTotal": 1452000,
+    "contractSummary": "令和６年度非常用ディーゼル発電機（２５０ＫＶＡ×２基）等保守業務",
+    "amount": 988000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71668
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか15者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "株式会社ニシテック",
+    "corporateNumber": "2480001001658",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和６年度非常用ディーゼル発電機（２５０ＫＶＡ×２基）の燃料補給及びタンク内燃料の健全性調査",
+    "amount": 464000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71669
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか15者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "ニシム電子工業株式会社",
+    "corporateNumber": "4290001015568",
+    "isOther": false,
+    "recipientTotal": 983000,
+    "contractSummary": "令和６年度統合原子力防災ネットワークシステム設備更新に伴う玄海原子力発電所内作業管理",
+    "amount": 983000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71670
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか15者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "富士通ネットワークソリューションズ株式会社",
+    "corporateNumber": "7020001077145",
+    "isOther": false,
+    "recipientTotal": 416000,
+    "contractSummary": "令和６年度玄海原子力発電所緊急時対策棟への新設端末設置に伴う統原防ネットワークシステム機器（衛星系）の一部設定変更",
+    "amount": 261000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71671
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか15者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "富士通ネットワークソリューションズ株式会社",
+    "corporateNumber": "7020001077145",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和６年度東通村防災センターにおけるネットワーク機器（衛星FAX）の修理",
+    "amount": 155000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71672
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか15者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "株式会社九電工",
+    "corporateNumber": "6290001001120",
+    "isOther": false,
+    "recipientTotal": 388000,
+    "contractSummary": "令和６年度電源車用受口盤等の電気設備法定検査業務",
+    "amount": 388000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71673
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか15者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "三菱ＨＣキャピタル株式会社",
+    "corporateNumber": "4010001049866",
+    "isOther": false,
+    "recipientTotal": 157000,
+    "contractSummary": "令和６年度放射線測定器の賃貸借",
+    "amount": 157000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71674
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか15者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "株式会社日本デジコム",
+    "corporateNumber": "7010001063732",
+    "isOther": false,
+    "recipientTotal": 65000,
+    "contractSummary": "令和６年度鹿児島県原子力防災センターにおける衛星携帯電話の故障に係る調査業務",
+    "amount": 26000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71675
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか15者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "株式会社日本デジコム",
+    "corporateNumber": "7010001063732",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和６年度愛媛県オフサイトセンターにおける衛星携帯電話の故障に係る調査業務",
+    "amount": 26000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71676
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか15者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "株式会社日本デジコム",
+    "corporateNumber": "7010001063732",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和６年度福井県美浜原子力防災センターにおける衛星携帯電話の故障に係る調査業務",
+    "amount": 13000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71677
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "伊藤忠テクノソリューションズ株式会社ほか4者",
+    "role": "緊急時対策支援システム（ERSS)整備・維持管理",
+    "blockTotal": 1129320000,
+    "name": "伊藤忠テクノソリューションズ株式会社",
+    "corporateNumber": "2010001010788",
+    "isOther": false,
+    "recipientTotal": 1084792000,
+    "contractSummary": "令和５年度緊急時対策支援システムの設計・開発業務",
+    "amount": 825000000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71678
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "伊藤忠テクノソリューションズ株式会社ほか4者",
+    "role": "緊急時対策支援システム（ERSS)整備・維持管理",
+    "blockTotal": null,
+    "name": "伊藤忠テクノソリューションズ株式会社",
+    "corporateNumber": "2010001010788",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和６年度緊急時対策支援システム運用期間延長に係る機器賃借と運用・保守業務",
+    "amount": 251315000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71679
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "伊藤忠テクノソリューションズ株式会社ほか4者",
+    "role": "緊急時対策支援システム（ERSS)整備・維持管理",
+    "blockTotal": null,
+    "name": "伊藤忠テクノソリューションズ株式会社",
+    "corporateNumber": "2010001010788",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和６～１０年度緊急時対策支援システムの機器調達及び運用・保守業務",
+    "amount": 8477000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 99.3,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71680
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "伊藤忠テクノソリューションズ株式会社ほか4者",
+    "role": "緊急時対策支援システム（ERSS)整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": 28110000,
+    "contractSummary": "令和６年度緊急時対策支援システムの更改に係る統合原子力防災ネットワーク機器の設定変更等作業",
+    "amount": 12053000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71681
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "伊藤忠テクノソリューションズ株式会社ほか4者",
+    "role": "緊急時対策支援システム（ERSS)整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和６年度緊急時対策支援システム運用期間延長に係る第二データセンターのラックの賃借",
+    "amount": 8731000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71682
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "伊藤忠テクノソリューションズ株式会社ほか4者",
+    "role": "緊急時対策支援システム（ERSS)整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和６～１０年度第４次緊急時対策支援システムに係る第二データセンターのラックの賃借",
+    "amount": 6978000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71683
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "伊藤忠テクノソリューションズ株式会社ほか4者",
+    "role": "緊急時対策支援システム（ERSS)整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和６年度ＥＲＳＳ室大型画面表示システムの点検",
+    "amount": 348000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71684
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "伊藤忠テクノソリューションズ株式会社ほか4者",
+    "role": "緊急時対策支援システム（ERSS)整備・維持管理",
+    "blockTotal": null,
+    "name": "株式会社アット東京",
+    "corporateNumber": "4010401041514",
+    "isOther": false,
+    "recipientTotal": 9370000,
+    "contractSummary": "令和６～１０年度第４次緊急時対策支援システムに係る第一データセンターのラックの賃借",
+    "amount": 9370000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71685
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "伊藤忠テクノソリューションズ株式会社ほか4者",
+    "role": "緊急時対策支援システム（ERSS)整備・維持管理",
+    "blockTotal": null,
+    "name": "富士通Ｊａｐａｎ株式会社",
+    "corporateNumber": "5010001006767",
+    "isOther": false,
+    "recipientTotal": 7048000,
+    "contractSummary": "令和６年度緊急時対策支援システム運用期間延長に係る第一データセンターのラックの賃借",
+    "amount": 7048000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71686
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": 761502000,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": 377166000,
+    "contractSummary": "令和６年度緊急事態応急対策等拠点施設等の広域通信回線網（冗長）の賃貸借",
+    "amount": 234283000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71687
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和６年度緊急事態応急対策等拠点施設等の広域通信回線網の賃貸借",
+    "amount": 137311000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71688
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "携帯電話端末（ａｕ）一式の使用料",
+    "amount": 3770000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71689
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "スターリンク衛星通信料金",
+    "amount": 1239000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71690
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "イリジウムサービス料",
+    "amount": 503000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71691
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "携帯電話端末（ａｕ）通信料",
+    "amount": 59000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71692
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "熊取規制事務所東大阪分室電話料金",
+    "amount": 1000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71693
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "エヌ・ティ・ティ・コミュニケーションズ株式会社",
+    "corporateNumber": "7010001064648",
+    "isOther": false,
+    "recipientTotal": 205985000,
+    "contractSummary": "令和６年度固定型衛星通信回線の帯域保証サービス及び設備機器の保守",
+    "amount": 205856000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71694
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "エヌ・ティ・ティ・コミュニケーションズ株式会社",
+    "corporateNumber": "7010001064648",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＴＶ会議システムに係る回線接続",
+    "amount": 129000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71695
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "東日本電信電話株式会社",
+    "corporateNumber": "8011101028104",
+    "isOther": false,
+    "recipientTotal": 42689000,
+    "contractSummary": "OFC及びERCに係る通話・通信料",
+    "amount": 42689000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71696
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "富士通Ｊａｐａｎ株式会社",
+    "corporateNumber": "5010001006767",
+    "isOther": false,
+    "recipientTotal": 37571000,
+    "contractSummary": "令和６年度統合原子力防災ネットワークシステムの第１データセンターの賃貸借",
+    "amount": 37571000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71697
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": 33542000,
+    "contractSummary": "令和６年度統合原子力防災ネットワークシステムの第２データセンターの賃貸借",
+    "amount": 33542000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71698
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "株式会社アット東京",
+    "corporateNumber": "4010401041514",
+    "isOther": false,
+    "recipientTotal": 28650000,
+    "contractSummary": "令和６年度統合原子力防災ネットワークシステムの第１データセンターのラック賃貸借",
+    "amount": 26670000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71699
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "株式会社アット東京",
+    "corporateNumber": "4010401041514",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和６年度第１データセンターにおけるアンテナの設置場所の賃貸借",
+    "amount": 1980000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71700
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "株式会社ＮＴＴドコモ",
+    "corporateNumber": "1010001067912",
+    "isOther": false,
+    "recipientTotal": 24749000,
+    "contractSummary": "携帯電話端末（ドコモ）一式の賃貸借・使用料",
+    "amount": 22276000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71701
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "株式会社ＮＴＴドコモ",
+    "corporateNumber": "1010001067912",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "防災対策車搭載衛星電話",
+    "amount": 2473000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71702
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "西日本電信電話株式会社",
+    "corporateNumber": "7120001077523",
+    "isOther": false,
+    "recipientTotal": 5579000,
+    "contractSummary": "ＯＦＣ通話料",
+    "amount": 4281000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71703
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "西日本電信電話株式会社",
+    "corporateNumber": "7120001077523",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和６年度福井データセンターの賃貸借",
+    "amount": 1298000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71704
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "株式会社日本デジコム",
+    "corporateNumber": "7010001063732",
+    "isOther": false,
+    "recipientTotal": 4356000,
+    "contractSummary": "衛星携帯電話の通信料",
+    "amount": 4356000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71705
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "インフォコム株式会社",
+    "corporateNumber": "3011001057199",
+    "isOther": false,
+    "recipientTotal": 819000,
+    "contractSummary": "緊急連絡・安否確認システムの利用（基本料金）",
+    "amount": 629000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71706
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "インフォコム株式会社",
+    "corporateNumber": "3011001057199",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "緊急連絡・安否システムＡＳＰ音声連絡利用料",
+    "amount": 139000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71707
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "インフォコム株式会社",
+    "corporateNumber": "3011001057199",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "一斉招集システムのＥＭＣ音声連絡利用料",
+    "amount": 51000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71708
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "一般財団法人移動無線センター",
+    "corporateNumber": "5011105005408",
+    "isOther": false,
+    "recipientTotal": 396000,
+    "contractSummary": "ＭＣＡ無線利用料",
+    "amount": 396000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71709
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": 278588000,
+    "name": "エヌエスイー株式会社",
+    "corporateNumber": "7011001027636",
+    "isOther": false,
+    "recipientTotal": 77000000,
+    "contractSummary": "令和６年度緊急時ネットワーク監視センター運営業務",
+    "amount": 77000000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 94.5,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71710
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": 54912000,
+    "contractSummary": "令和４年度第２四半期～８年度緊急時対応センター等の通信設備等維持管理業務",
+    "amount": 16434000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 92.7,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71711
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４～８年度新潟県柏崎刈羽原子力防災センターの通信設備等維持管理業務",
+    "amount": 8910000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 96.9,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71712
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４～８年度福島県南相馬原子力災害対策センターの通信設備等維持管理業務",
+    "amount": 8292000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 90.2,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71713
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４～８年度北海道原子力防災センターの通信設備等維持管理業務",
+    "amount": 7781000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 84.6,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71714
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４～８年度佐賀県オフサイトセンターの通信設備等維持管理業務",
+    "amount": 7067000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 76.8,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71715
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４年度第２四半期～８年度上斎原オフサイトセンターの通信設備等維持管理業務",
+    "amount": 6428000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 83.6,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71716
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "関電プラント株式会社",
+    "corporateNumber": "5120001062485",
+    "isOther": false,
+    "recipientTotal": 36960000,
+    "contractSummary": "令和４～８年度福井県美浜原子力防災センターの通信設備等維持管理業務",
+    "amount": 10120000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 99.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71717
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "関電プラント株式会社",
+    "corporateNumber": "5120001062485",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４～８年度福井県大飯原子力防災センターの通信設備等維持管理業務",
+    "amount": 10120000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 99.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71718
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "関電プラント株式会社",
+    "corporateNumber": "5120001062485",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４～８年度福井県高浜原子力防災センターの通信設備等維持管理業務",
+    "amount": 10120000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 99.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71719
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "関電プラント株式会社",
+    "corporateNumber": "5120001062485",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４～８年度大阪府熊取オフサイトセンターの通信設備等維持管理業務",
+    "amount": 6600000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 98.1,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71720
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "東北発電工業株式会社",
+    "corporateNumber": "3370001011329",
+    "isOther": false,
+    "recipientTotal": 17978000,
+    "contractSummary": "令和 4〜8 年度東通村防災センターの通信設備等維持管理業務",
+    "amount": 9126000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71721
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "東北発電工業株式会社",
+    "corporateNumber": "3370001011329",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４～８年度六ヶ所オフサイトセンターの通信設備等維持管理業務",
+    "amount": 8852000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71722
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": 16669000,
+    "contractSummary": "令和４年度第２四半期～８年度鹿児島県原子力防災センターの通信設備等維持管理業務",
+    "amount": 8551000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 83.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71723
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４～８年度静岡県オフサイトセンターの通信設備等維持管理業務",
+    "amount": 8118000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 88.3,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71724
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "原電エンジニアリング株式会社",
+    "corporateNumber": "6010001026327",
+    "isOther": false,
+    "recipientTotal": 15907000,
+    "contractSummary": "令和４～８年度福井県敦賀原子力防災センターの通信設備等維持管理業務",
+    "amount": 9828000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 94.5,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71725
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "原電エンジニアリング株式会社",
+    "corporateNumber": "6010001026327",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４～８年度神奈川県川崎オフサイトセンターの通信設備等維持管理業務",
+    "amount": 6079000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 4,
+    "winRate": 89.2,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71726
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "株式会社日本アクシス",
+    "corporateNumber": "2050001006989",
+    "isOther": false,
+    "recipientTotal": 10978000,
+    "contractSummary": "令和４～８年度福島県楢葉原子力災害対策センターの通信設備等維持管理業務",
+    "amount": 6600000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 71.8,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71727
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "株式会社日本アクシス",
+    "corporateNumber": "2050001006989",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４～８年度茨城県原子力オフサイトセンターの通信設備等維持管理業務",
+    "amount": 4378000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 47.6,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71728
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "四国計測工業株式会社",
+    "corporateNumber": "3470001007886",
+    "isOther": false,
+    "recipientTotal": 9196000,
+    "contractSummary": "令和４～８年度愛媛県オフサイトセンターの通信設備等維持管理業務",
+    "amount": 9196000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71729
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "北陸電気工事株式会社",
+    "corporateNumber": "6230001003007",
+    "isOther": false,
+    "recipientTotal": 8910000,
+    "contractSummary": "令和４～８年度石川県志賀オフサイトセンターの通信設備等維持管理業務",
+    "amount": 8910000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 96.9,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71730
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "株式会社ＴＴＫ",
+    "corporateNumber": "5370001004355",
+    "isOther": false,
+    "recipientTotal": 8800000,
+    "contractSummary": "令和４～８年度宮城県女川オフサイトセンターの通信設備等維持管理業務",
+    "amount": 8800000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 95.7,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71731
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "中電プラント株式会社",
+    "corporateNumber": "4240001006976",
+    "isOther": false,
+    "recipientTotal": 8712000,
+    "contractSummary": "令和４～８年度島根県原子力防災センターの通信設備等維持管理業務",
+    "amount": 8712000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 96.5,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71732
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "株式会社関電工",
+    "corporateNumber": "9010401006818",
+    "isOther": false,
+    "recipientTotal": 6534000,
+    "contractSummary": "令和４～８年度神奈川県横須賀オフサイトセンターの通信設備等維持管理業務",
+    "amount": 6534000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 97.1,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71733
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "公益財団法人原子力安全技術センター",
+    "corporateNumber": "6010005018634",
+    "isOther": false,
+    "recipientTotal": 6032000,
+    "contractSummary": "令和４～８年度大阪府東大阪オフサイトセンターの通信設備等維持管理業務",
+    "amount": 6032000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 4,
+    "winRate": 90.3,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71734
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "ＥＹストラテジー・アンド・コンサルティング株式会社",
+    "role": "防災ＤＸ業務",
+    "blockTotal": 117700000,
+    "name": "ＥＹストラテジー・アンド・コンサルティング株式会社",
+    "corporateNumber": "6010001107003",
+    "isOther": false,
+    "recipientTotal": 117700000,
+    "contractSummary": "令和５年度他省庁の防災基盤システムとの連帯に係る調査研究業務",
+    "amount": 79200000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 98.9,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71735
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "ＥＹストラテジー・アンド・コンサルティング株式会社",
+    "role": "防災ＤＸ業務",
+    "blockTotal": null,
+    "name": "ＥＹストラテジー・アンド・コンサルティング株式会社",
+    "corporateNumber": "6010001107003",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和6 年度地方公共団体の防災基盤システムとの連帯に係る調査研究業務",
+    "amount": 38500000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 96.4,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71736
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": 5406236000,
+    "name": "みずほ東芝リース株式会社",
+    "corporateNumber": "4010701026198",
+    "isOther": false,
+    "recipientTotal": 5114514000,
+    "contractSummary": "令和５～９年度統合原子力防災ネットワークシステムの設備更新及び運用保守",
+    "amount": 4350783000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 99.6,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70246
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "みずほ東芝リース株式会社",
+    "corporateNumber": "4010701026198",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和７年度統合原子力防災ネットワークシステム延長に係る運用・保守業務（令和６年度補正）",
+    "amount": 762421000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70247
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "みずほ東芝リース株式会社",
+    "corporateNumber": "4010701026198",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "統合原子力防災ネットワークシステム　什器類　一式",
+    "amount": 657000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70248
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "みずほ東芝リース株式会社",
+    "corporateNumber": "4010701026198",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和７年度東海・大洗原子力規制事務所統合原子力防災ネットワークシステムの賃貸借契約（再リース）",
+    "amount": 569000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70249
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "みずほ東芝リース株式会社",
+    "corporateNumber": "4010701026198",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和７年度第３次統合原子力防災ネットワークシステムの一部リース物品の購入",
+    "amount": 84000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70250
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": 97317000,
+    "contractSummary": "令和７年度第３次統合原子力防災ネットワークシステム撤去に伴う原状回復作業",
+    "amount": 49435000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70251
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和７年度統合原子力防災ネットワークシステムにおける関係機関向けライセンスの調達",
+    "amount": 19551000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70252
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和7年度第４次統合原子力防災ネットワークシステムにおける複合機ＦＡＸ機能設定変更等作業",
+    "amount": 11240000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70253
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和７年度東海・大洗原子力規制事務所移転に伴う統合原子力防災ネットワークシステムの移設等作業",
+    "amount": 6959000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70254
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和７年度統合原子力防災ネットワークシステム保守他作業",
+    "amount": 4656000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70255
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和７年度茨城県原子力オフサイトセンターにおける緊急時対応に係る統原防システムおよび什器等の再配置",
+    "amount": 3485000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70256
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和７年度統合原子力防災ネットワークシステム設備更新に伴う敦賀発電所内ネットワークラック移設業務",
+    "amount": 1991000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70257
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "伊藤忠テクノソリューションズ株式会社",
+    "corporateNumber": "2010001010788",
+    "isOther": false,
+    "recipientTotal": 87104000,
+    "contractSummary": "令和７～９年度第４次統合原子力防災ネットワークシステムに係る一部機器の設定及び保守業務（令和７年度分）",
+    "amount": 80497000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70258
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "伊藤忠テクノソリューションズ株式会社",
+    "corporateNumber": "2010001010788",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和７年度第４次統合原子力防災ネットワークシステム更新に係る印刷機器の移動等業務",
+    "amount": 6607000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70259
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "ＥＹストラテジー・アンド・コンサルティング株式会社",
+    "corporateNumber": "6010001107003",
+    "isOther": false,
+    "recipientTotal": 79200000,
+    "contractSummary": "令和７年度第４次統合原子力防災ネットワークシステムの工程管理支援業務（令和６年度第１次補正）",
+    "amount": 79200000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 94.3,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70260
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "一般財団法人日本気象協会",
+    "corporateNumber": "4013305001526",
+    "isOther": false,
+    "recipientTotal": 10450000,
+    "contractSummary": "令和７～１１年度気象情報の構築及び提供業務（令和７年度分）",
+    "amount": 8800000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 99.8,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70261
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "一般財団法人日本気象協会",
+    "corporateNumber": "4013305001526",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和7年度気象情報の提供業務（延長）",
+    "amount": 1650000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70262
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "インフォコム株式会社",
+    "corporateNumber": "3011001057199",
+    "isOther": false,
+    "recipientTotal": 4262000,
+    "contractSummary": "令和７年度一斉招集システムの賃借",
+    "amount": 4262000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 85.9,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70263
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "原電エンジニアリング株式会社",
+    "corporateNumber": "6010001026327",
+    "isOther": false,
+    "recipientTotal": 3516000,
+    "contractSummary": "統原防ＮＷＳ設備更新に伴う東海大洗地区作業管理",
+    "amount": 1804000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70264
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "原電エンジニアリング株式会社",
+    "corporateNumber": "6010001026327",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和７年度統合原子力防災ネットワークシステム設備更新に伴う敦賀原子力発電所、もんじゅ、ふげん内作業管理",
+    "amount": 1712000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70265
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "東北発電工業株式会社",
+    "corporateNumber": "3370001011329",
+    "isOther": false,
+    "recipientTotal": 2145000,
+    "contractSummary": "統原防ＮＷＳ設備更新に伴う日本原燃再処理施設内作業管理",
+    "amount": 880000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70266
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "東北発電工業株式会社",
+    "corporateNumber": "3370001011329",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "統原防ＮＷＳ設備更新に伴う女川原子力発電所内作業管理",
+    "amount": 770000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70267
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "東北発電工業株式会社",
+    "corporateNumber": "3370001011329",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "統原防ＮＷＳ設備更新に伴う東通原子力発電所内作業管理",
+    "amount": 495000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70268
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "株式会社ニシテック",
+    "corporateNumber": "2480001001658",
+    "isOther": false,
+    "recipientTotal": 1452000,
+    "contractSummary": "非常用ディーゼル発電機（２５０ＫＶＡ×２基）等保守業務",
+    "amount": 988000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70269
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "株式会社ニシテック",
+    "corporateNumber": "2480001001658",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "非常用ディーゼル発電機（２５０ＫＶＡ×２基）の燃料補給及びタンク内燃料の健全性調査",
+    "amount": 464000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70270
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "ニシム電子工業株式会社",
+    "corporateNumber": "4290001015568",
+    "isOther": false,
+    "recipientTotal": 983000,
+    "contractSummary": "統原防ＮＷＳ設備更新に伴う川内原子力発電所内作業管理",
+    "amount": 983000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70271
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "富士通ネットワークソリューションズ株式会社",
+    "corporateNumber": "7020001077145",
+    "isOther": false,
+    "recipientTotal": 904000,
+    "contractSummary": "固定型衛星電話の修理・交換対応業務",
+    "amount": 904000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70272
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "株式会社シーテック",
+    "corporateNumber": "4180001010571",
+    "isOther": false,
+    "recipientTotal": 773000,
+    "contractSummary": "統原防ＮＷＳ設備更新に伴う浜岡原子力発電所内作業管理",
+    "amount": 773000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70273
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "北海道パワーエンジニアリング株式会社",
+    "corporateNumber": "4430001022500",
+    "isOther": false,
+    "recipientTotal": 669000,
+    "contractSummary": "統原防ＮＷＳ設備更新に伴う泊発電所内作業管理",
+    "amount": 669000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70274
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "四国計測工業株式会社",
+    "corporateNumber": "3470001007886",
+    "isOther": false,
+    "recipientTotal": 660000,
+    "contractSummary": "統原防ＮＷＳ設備更新に伴う伊方発電所内作業管理",
+    "amount": 660000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70275
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "北陸電気工事株式会社",
+    "corporateNumber": "6230001003007",
+    "isOther": false,
+    "recipientTotal": 660000,
+    "contractSummary": "統原防ＮＷＳ設備更新に伴う志賀原子力発電所内作業管理",
+    "amount": 660000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70276
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "中電プラント株式会社",
+    "corporateNumber": "4240001006976",
+    "isOther": false,
+    "recipientTotal": 495000,
+    "contractSummary": "統原防ＮＷＳ設備更新に伴う島根原子力発電所内作業管理",
+    "amount": 495000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70277
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "株式会社クラフティア",
+    "corporateNumber": "6290001001120",
+    "isOther": false,
+    "recipientTotal": 388000,
+    "contractSummary": "令和７年度電源車用受口盤等の電気設備法定検査業務",
+    "amount": 388000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70278
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "株式会社千代田テクノル",
+    "corporateNumber": "7010001004851",
+    "isOther": false,
+    "recipientTotal": 370000,
+    "contractSummary": "統原防ＮＷＳ設備更新に伴う福島第二原子力発電所内作業管理",
+    "amount": 370000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70279
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "三菱ＨＣキャピタル株式会社",
+    "corporateNumber": "4010001049866",
+    "isOther": false,
+    "recipientTotal": 157000,
+    "contractSummary": "令和７年度放射線測定器の賃貸借",
+    "amount": 157000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70280
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "デル・テクノロジーズ株式会社",
+    "corporateNumber": "9020001071212",
+    "isOther": false,
+    "recipientTotal": 150000,
+    "contractSummary": "統原防ＮＷＳ専用ＰＣ修理",
+    "amount": 150000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70281
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "みずほ東芝リース株式会社ほか20者",
+    "role": "統合原子力防災ネットワークの整備・維持管理",
+    "blockTotal": null,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": 67000,
+    "contractSummary": "敦賀発電所統原防ＮＷＳ通信機器設置場所変更工事",
+    "amount": 67000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70282
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "伊藤忠テクノソリューションズ株式会社ほか3者",
+    "role": "緊急時対策支援システム（ERSS）整備・維持管理",
+    "blockTotal": 731809000,
+    "name": "伊藤忠テクノソリューションズ株式会社",
+    "corporateNumber": "2010001010788",
+    "isOther": false,
+    "recipientTotal": 354637000,
+    "contractSummary": "令和６～１０年度緊急時対策支援システムの機器調達及び運用・保守業務",
+    "amount": 277637000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70283
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "伊藤忠テクノソリューションズ株式会社ほか3者",
+    "role": "緊急時対策支援システム（ERSS）整備・維持管理",
+    "blockTotal": null,
+    "name": "伊藤忠テクノソリューションズ株式会社",
+    "corporateNumber": "2010001010788",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和７年度緊急時対策支援システムの改修",
+    "amount": 77000000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70284
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "伊藤忠テクノソリューションズ株式会社ほか3者",
+    "role": "緊急時対策支援システム（ERSS）整備・維持管理",
+    "blockTotal": null,
+    "name": "ＮＴＴ・ＴＣリース株式会社",
+    "corporateNumber": "3010401151289",
+    "isOther": false,
+    "recipientTotal": 344101000,
+    "contractSummary": "令和６～１０年度緊急時対策支援システムの機器調達及び運用・保守業務",
+    "amount": 344101000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70285
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "伊藤忠テクノソリューションズ株式会社ほか3者",
+    "role": "緊急時対策支援システム（ERSS）整備・維持管理",
+    "blockTotal": null,
+    "name": "株式会社アット東京",
+    "corporateNumber": "4010401041514",
+    "isOther": false,
+    "recipientTotal": 20816000,
+    "contractSummary": "令和６～１０年度緊急時対策支援システムに係る第一データセンターのラックの賃借",
+    "amount": 20816000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70286
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "伊藤忠テクノソリューションズ株式会社ほか3者",
+    "role": "緊急時対策支援システム（ERSS）整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": 12255000,
+    "contractSummary": "令和６～１０年度緊急時対策支援システムに係る第二データセンターのラックの賃借",
+    "amount": 11907000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70287
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "伊藤忠テクノソリューションズ株式会社ほか3者",
+    "role": "緊急時対策支援システム（ERSS）整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和７年度ＥＲＳＳ室大型画面表示システムの点検",
+    "amount": 348000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70288
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": 784603000,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": 372825000,
+    "contractSummary": "令和７年度緊急事態応急対策等拠点施設等の広域通信回線網（冗長）の賃貸借",
+    "amount": 219087000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70289
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和７年度緊急事態応急対策等拠点施設等の広域通信回線網の賃貸借",
+    "amount": 136477000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70290
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "携帯電話端末（ａｕ）一式の使用料",
+    "amount": 14492000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70291
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "スターリンク衛星通信料金",
+    "amount": 2170000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70292
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "イリジウムサービス料",
+    "amount": 537000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70293
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "携帯電話端末（ａｕ）通信料",
+    "amount": 56000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70294
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "熊取規制事務所東大阪分室電話料金",
+    "amount": 6000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70295
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "ＮＴＴドコモビジネス株式会社",
+    "corporateNumber": "7010001064648",
+    "isOther": false,
+    "recipientTotal": 205985000,
+    "contractSummary": "令和７年度固定型衛星通信回線の帯域保証サービス及び設備機器の保守",
+    "amount": 205856000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70296
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "ＮＴＴドコモビジネス株式会社",
+    "corporateNumber": "7010001064648",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＴＶ会議システムに係る回線接続",
+    "amount": 129000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70297
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "富士通Ｊａｐａｎ株式会社",
+    "corporateNumber": "5010001006767",
+    "isOther": false,
+    "recipientTotal": 64535000,
+    "contractSummary": "令和７年度統合原子力防災ネットワークシステムの第１データセンターの賃貸借",
+    "amount": 64535000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70298
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "ＮＴＴ東日本株式会社",
+    "corporateNumber": "8011101028104",
+    "isOther": false,
+    "recipientTotal": 44999000,
+    "contractSummary": "OFC及びERCに係る通話・通信料",
+    "amount": 44999000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70299
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "株式会社アット東京",
+    "corporateNumber": "4010401041514",
+    "isOther": false,
+    "recipientTotal": 30343000,
+    "contractSummary": "令和７年度統合原子力防災ネットワークシステムの第１データセンターのラック賃貸借",
+    "amount": 28363000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70300
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "株式会社アット東京",
+    "corporateNumber": "4010401041514",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和７年度第１データセンターにおけるアンテナの設置場所の賃貸借",
+    "amount": 1980000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70301
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": 29885000,
+    "contractSummary": "令和７年度統合原子力防災ネットワークシステムの第２データセンターの賃貸借",
+    "amount": 29885000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70302
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "株式会社ＮＴＴドコモ",
+    "corporateNumber": "1010001067912",
+    "isOther": false,
+    "recipientTotal": 20127000,
+    "contractSummary": "携帯電話端末（ドコモ）一式の賃貸借・使用料",
+    "amount": 19107000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70303
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "株式会社ＮＴＴドコモ",
+    "corporateNumber": "1010001067912",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "防災対策車搭載衛星電話",
+    "amount": 992000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70304
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "株式会社ＮＴＴドコモ",
+    "corporateNumber": "1010001067912",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "Ｅｍ－Ｎｅｔ用ＰＣ通信料",
+    "amount": 28000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70305
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "株式会社日本デジコム",
+    "corporateNumber": "7010001063732",
+    "isOther": false,
+    "recipientTotal": 8691000,
+    "contractSummary": "衛星携帯電話の通信料",
+    "amount": 8691000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70306
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "ＮＴＴ西日本株式会社",
+    "corporateNumber": "7120001077523",
+    "isOther": false,
+    "recipientTotal": 6040000,
+    "contractSummary": "ＯＦＣ通話料",
+    "amount": 4519000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70307
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "ＮＴＴ西日本株式会社",
+    "corporateNumber": "7120001077523",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和７年度福井データセンターの賃貸借",
+    "amount": 1521000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70308
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "インフォコム株式会社",
+    "corporateNumber": "3011001057199",
+    "isOther": false,
+    "recipientTotal": 777000,
+    "contractSummary": "緊急連絡・安否確認システムの利用（基本料金）",
+    "amount": 686000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70309
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "インフォコム株式会社",
+    "corporateNumber": "3011001057199",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "一斉招集システムのＥＭＣ音声連絡利用料",
+    "amount": 56000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70310
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "インフォコム株式会社",
+    "corporateNumber": "3011001057199",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "緊急連絡・安否システムＡＳＰ音声連絡利用料",
+    "amount": 35000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70311
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＤＤＩ株式会社ほか10者",
+    "role": "通信回線・固定衛星通信・データセンター整備・維持管理",
+    "blockTotal": null,
+    "name": "一般財団法人移動無線センター",
+    "corporateNumber": "5011105005408",
+    "isOther": false,
+    "recipientTotal": 396000,
+    "contractSummary": "ＭＣＡ無線利用料",
+    "amount": 396000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70312
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": 279001000,
+    "name": "エヌエスイー株式会社",
+    "corporateNumber": "7011001027636",
+    "isOther": false,
+    "recipientTotal": 77000000,
+    "contractSummary": "令和７年度緊急時ネットワーク監視センター運営業務",
+    "amount": 77000000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 92.4,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70313
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": 55326000,
+    "contractSummary": "令和４年度第２四半期～８年度緊急時対応センター等の通信設備等維持管理業務",
+    "amount": 16434000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 92.7,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70314
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４～８年度新潟県柏崎刈羽原子力防災センターの通信設備等維持管理業務",
+    "amount": 8910000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 96.9,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70315
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４～８年度福島県南相馬原子力災害対策センターの通信設備等維持管理業務",
+    "amount": 8292000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 90.2,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70316
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４～８年度北海道原子力防災センターの通信設備等維持管理業務",
+    "amount": 7781000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 84.6,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70317
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４～８年度佐賀県オフサイトセンターの通信設備等維持管理業務",
+    "amount": 7067000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 76.8,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70318
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "東芝ＩＴサービス株式会社",
+    "corporateNumber": "6010401078439",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４年度第２四半期～８年度上斎原オフサイトセンターの通信設備等維持管理業務",
+    "amount": 6842000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 83.6,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70319
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "関電プラント株式会社",
+    "corporateNumber": "5120001062485",
+    "isOther": false,
+    "recipientTotal": 37159000,
+    "contractSummary": "令和４～８年度福井県大飯原子力防災センターの通信設備等維持管理業務",
+    "amount": 10249000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 99.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70320
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "関電プラント株式会社",
+    "corporateNumber": "5120001062485",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４～８年度福井県高浜原子力防災センターの通信設備等維持管理業務",
+    "amount": 10190000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 99.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70321
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "関電プラント株式会社",
+    "corporateNumber": "5120001062485",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４～８年度福井県美浜原子力防災センターの通信設備等維持管理業務",
+    "amount": 10120000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 99.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70322
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "関電プラント株式会社",
+    "corporateNumber": "5120001062485",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４～８年度大阪府熊取オフサイトセンターの通信設備等維持管理業務",
+    "amount": 6600000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 98.1,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70323
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "東北発電工業株式会社",
+    "corporateNumber": "3370001011329",
+    "isOther": false,
+    "recipientTotal": 17939000,
+    "contractSummary": "令和 4〜8 年度東通村防災センターの通信設備等維持管理業務",
+    "amount": 9051000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70324
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "東北発電工業株式会社",
+    "corporateNumber": "3370001011329",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４～８年度六ヶ所オフサイトセンターの通信設備等維持管理業務",
+    "amount": 8888000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70325
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": 16566000,
+    "contractSummary": "令和４年度第２四半期～８年度鹿児島県原子力防災センターの通信設備等維持管理業務",
+    "amount": 8448000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 83.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70326
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４～８年度静岡県オフサイトセンターの通信設備等維持管理業務",
+    "amount": 8118000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 88.3,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70327
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "原電エンジニアリング株式会社",
+    "corporateNumber": "6010001026327",
+    "isOther": false,
+    "recipientTotal": 15859000,
+    "contractSummary": "令和４～８年度福井県敦賀原子力防災センターの通信設備等維持管理業務",
+    "amount": 9832000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 94.5,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70328
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "原電エンジニアリング株式会社",
+    "corporateNumber": "6010001026327",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４～８年度神奈川県川崎オフサイトセンターの通信設備等維持管理業務",
+    "amount": 6027000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 4,
+    "winRate": 89.2,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70329
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "株式会社日本アクシス",
+    "corporateNumber": "2050001006989",
+    "isOther": false,
+    "recipientTotal": 10978000,
+    "contractSummary": "令和４～８年度福島県楢葉原子力災害対策センターの通信設備等維持管理業務",
+    "amount": 6600000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 71.8,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70330
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "株式会社日本アクシス",
+    "corporateNumber": "2050001006989",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４～８年度茨城県原子力オフサイトセンターの通信設備等維持管理業務",
+    "amount": 4378000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 47.6,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70331
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "四国計測工業株式会社",
+    "corporateNumber": "3470001007886",
+    "isOther": false,
+    "recipientTotal": 9196000,
+    "contractSummary": "令和４～８年度愛媛県オフサイトセンターの通信設備等維持管理業務",
+    "amount": 9196000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70332
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "北陸電気工事株式会社",
+    "corporateNumber": "6230001003007",
+    "isOther": false,
+    "recipientTotal": 8910000,
+    "contractSummary": "令和４～８年度石川県志賀オフサイトセンターの通信設備等維持管理業務",
+    "amount": 8910000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 96.9,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70333
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "株式会社ＴＴＫ",
+    "corporateNumber": "5370001004355",
+    "isOther": false,
+    "recipientTotal": 8800000,
+    "contractSummary": "令和４～８年度宮城県女川オフサイトセンターの通信設備等維持管理業務",
+    "amount": 8800000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 95.7,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70334
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "中電プラント株式会社",
+    "corporateNumber": "4240001006976",
+    "isOther": false,
+    "recipientTotal": 8712000,
+    "contractSummary": "令和４～８年度島根県原子力防災センターの通信設備等維持管理業務",
+    "amount": 8712000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 96.5,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70335
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "株式会社関電工",
+    "corporateNumber": "9010401006818",
+    "isOther": false,
+    "recipientTotal": 6534000,
+    "contractSummary": "令和４～８年度神奈川県横須賀オフサイトセンターの通信設備等維持管理業務",
+    "amount": 6534000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 97.1,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70336
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌエスイー株式会社ほか12者",
+    "role": "監視業務・運営支援業務",
+    "blockTotal": null,
+    "name": "公益財団法人原子力安全技術センター",
+    "corporateNumber": "6010005018634",
+    "isOther": false,
+    "recipientTotal": 6022000,
+    "contractSummary": "令和４～８年度大阪府東大阪オフサイトセンターの通信設備等維持管理業務",
+    "amount": 6022000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 4,
+    "winRate": 90.3,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70337
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "ＥＹストラテジー・アンド・コンサルティング株式会社ほか4者",
+    "role": "防災DX業務",
+    "blockTotal": 116105000,
+    "name": "ＥＹストラテジーアンドコンサルティング株式会社",
+    "corporateNumber": "6010001107003",
+    "isOther": false,
+    "recipientTotal": 113333000,
+    "contractSummary": "令和6年度原子力緊急事態連携強化プラットフォームに係る調達支援業務(令和６年度補正)",
+    "amount": 80300000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 96.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70338
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "ＥＹストラテジー・アンド・コンサルティング株式会社ほか4者",
+    "role": "防災DX業務",
+    "blockTotal": null,
+    "name": "ＥＹストラテジーアンドコンサルティング株式会社",
+    "corporateNumber": "6010001107003",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和7年度原子力緊急事態連携\n強化プラットフォームの導入支援業務(令和7年度補正)",
+    "amount": 33033000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70339
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "ＥＹストラテジー・アンド・コンサルティング株式会社ほか4者",
+    "role": "防災DX業務",
+    "blockTotal": null,
+    "name": "ＮＴＴドコモビジネス株式会社",
+    "corporateNumber": "7010001064648",
+    "isOther": false,
+    "recipientTotal": 1395000,
+    "contractSummary": "令和７年度原子力緊急事態連携強化プラットフォームのうち通信端末の調達",
+    "amount": 1395000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70340
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "ＥＹストラテジー・アンド・コンサルティング株式会社ほか4者",
+    "role": "防災DX業務",
+    "blockTotal": null,
+    "name": "伊藤忠テクノソリューションズ株式会社",
+    "corporateNumber": "2010001010788",
+    "isOther": false,
+    "recipientTotal": 1320000,
+    "contractSummary": "令和７年度原子力緊急事態連携強化プラットフォームのうちグループウェアライセンスの調達",
+    "amount": 1320000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70341
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "ＥＹストラテジー・アンド・コンサルティング株式会社ほか4者",
+    "role": "防災DX業務",
+    "blockTotal": null,
+    "name": "株式会社サーバーワークス",
+    "corporateNumber": "1011101054073",
+    "isOther": false,
+    "recipientTotal": 57000,
+    "contractSummary": "令和７年度次期原子力防災システム開発用基盤提供業務",
+    "amount": 57000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70342
+     ]
+    }
+   }
+  ]
+ },
+ "inspection": {
+  "2024": {
+   "selfCheck": "本事業は、法に基づき設置されたオフサイトセンターや緊急時対応センターにおいて緊急時に国が使用する通信機器等資機材の整備、充実を図るものであり、原子力防災体制の不断の改善・強化を行うために国費を投じて実施することが必要不可欠である。整備した機器は計画的に行われる訓練において有効に活用されている。また、アクティビティ①から③により、統合原子力防災ネットワークシステムのサーバ（機能提供）及び緊急時対策支援システムは安定的に稼働している。これにより、日々の緊急時対応の体制の維持・強化が達成されている。",
+   "improvementDirection": "引き続き災害等に耐え緊急時に機能を十分に発揮する通信機器等資機材の整備、充実を図っていく。",
+   "externalReviewTarget": "公開プロセス",
+   "externalReviewFinding": "公開プロセス対象事業",
+   "teamFinding": "事業内容の一部改善",
+   "teamFindingDetail": "公開プロセスの外部有識者所見を踏まえ、適切に対応すること。",
+   "reflection": "執行等改善",
+   "reflectionDetail": "・運用面の頑健性を高めるため、あらゆる事態を想定したリスク分析を実施し対応策を調査します。そのリスクと対応を踏まえた設備の一部機能が喪失した場合を想定して、訓練を所管する部署と連携して訓練シナリオへ反映するように検討します。・アクティビティへ緊急時対応及び訓練の活用状況を確認することを追加します。また、アウトプット及びアウトカムの指標として緊急時対応及び訓練での回数、参加機関数及び参加者数等を加えることを検討します。・他省庁でのシステムに係るコスト削減の実績を参考にするとともに、システムの共有化においては、他省庁とのシステム間の情報共有などといった連携や規制庁が運用する他システムとの共有化の可能性を検討します。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2024-4-1",
+    "sha256": "73aa5512b664cb78499c381e6fa3bc786e95500c166bc94f1f3def07f9f388db",
+    "records": [
+     3590
+    ]
+   }
+  },
+  "2025": {
+   "selfCheck": "本事業は、法に基づき設置されたオフサイトセンターや緊急時対応センターにおいて緊急時に国が使用する通信機器等資機材の整備、充実を図るものであり、原子力防災体制の不断の改善・強化を行うために国費を投じて実施することが必要不可欠である。整備した機器は計画的に行われる訓練において有効に活用されている。また、アクティビティ①から③により、統合原子力防災ネットワークシステムのサーバ（機能提供）及び緊急時対策支援システムは安定的に稼働している。これにより、日々の緊急時対応の体制の維持・強化が達成されている。",
+   "improvementDirection": "引き続き災害等に耐え緊急時に機能を十分に発揮する通信機器等資機材の整備、充実を図っていく。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "事業内容の一部改善",
+   "teamFindingDetail": "引き続き、一者応札案件について、幅広く関連業者の応札参加を積極的に働き掛ける等の入札方法の改善を通じ、競争性の確保の工夫をすること。随意契約について、金額の妥当性を検証し、価格交渉するなど予算の適切な執行に努めること。",
+   "reflection": "執行等改善",
+   "reflectionDetail": "・運用面の頑健性を高めるため、「防災の日」の訓練に併せて首都直下地震発生時に本庁舎（ERC）の全部又は一部が使用不能となる場合を想定して、代替庁舎を確保しERCの機能を確認します。・アクティビティへ緊急時対応及び訓練の活用状況を確認することを追加し、アウトプット及びアウトカムの指標として緊急時対応及び訓練での回数を加えました。アウトプット及びアウトカムの指標に参加機関数及び参加者数等を加えることを検討します。・他省庁でのシステムに係るコスト削減の実績を参考にするとともに、システムの共有化においては、他省庁とのシステム間の情報共有などといった連携や規制庁が運用する他システムとの共有化の可能性を検討中です。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2025-4-1",
+    "sha256": "93248128997ba9cef4ada8f49c4d012dcb5f6fbb72a9a3148e9c07d1ae98184d",
+    "records": [
+     3402
+    ]
+   }
+  },
+  "2026": {
+   "selfCheck": "本事業は、法に基づき設置されたオフサイトセンターや緊急時対応センターにおいて緊急時に国が使用する通信機器等資機材の整備、充実を図るものであり、原子力防災体制の不断の改善・強化を行うために国費を投じて実施することが必要不可欠である。整備した機器は計画的に行われる訓練において有効に活用されている。また、アクティビティ①から③により、統合原子力防災ネットワークシステムのサーバ（機能提供）及び緊急時対策支援システムは安定的に稼働している。これにより、日々の緊急時対応の体制の維持・強化が達成されている。",
+   "improvementDirection": "令和7年度までに更改した通信機器等資機材の運用状況及び利用者のニーズを踏まえた利便性の向上に努める。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "事業内容の一部改善",
+   "teamFindingDetail": "随意契約について、金額の妥当性を検証し適切な予算執行に努めること。また、令和６年度公開プロセスの外部有識者からの指摘に対して継続して対応を実施していくこと。",
+   "reflection": "執行等改善",
+   "reflectionDetail": "・BCP訓練に併せて、首都直下地震の発生により本庁ERCの機能喪失を想定した代替手段の訓練を実施する。\n・緊急時対応及び訓練の実施において、システムを利用した回数をアウトプットに加え、またその際にトラブルなく活用された割合をアウトカムに加えた。\n・庁内の他システムとの共有化を含めたシステムの効率化に係る検討を開始した。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2026-4-1",
+    "sha256": "6abc32bdc32f8e658d1c040d4bbb4ac0aaaf7c6589000292090a63b58877e242",
+    "records": [
+     3207
+    ]
+   }
+  }
+ }
+}

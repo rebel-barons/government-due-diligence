@@ -1,0 +1,464 @@
+{
+ "id": "3730",
+ "financialSeries": [
+  {
+   "initialBudget": null,
+   "supplementaryBudget": 4192677775000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": 1573363200000,
+   "totalBudget": 5766040975000,
+   "expenditure": 2743818138000,
+   "nextYearRequest": null,
+   "fiscalYear": 2022,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 47.6,
+   "executionRateReported": 47.6,
+   "unexecuted": 3022222837000,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     15643
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": null,
+   "supplementaryBudget": 153214983000,
+   "carryoverFromPrevious": 3022222837000,
+   "reserveFunds": -100000000000,
+   "totalBudget": 3075437820000,
+   "expenditure": 2922222837000,
+   "nextYearRequest": null,
+   "fiscalYear": 2023,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 95.0,
+   "executionRateReported": 95.0,
+   "unexecuted": 153214983000,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     15642
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": null,
+   "supplementaryBudget": 1032424075000,
+   "carryoverFromPrevious": 153214983000,
+   "reserveFunds": 765038487000,
+   "totalBudget": 1950677545000,
+   "expenditure": 1950677545000,
+   "nextYearRequest": null,
+   "fiscalYear": 2024,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 100.0,
+   "executionRateReported": 100.0,
+   "unexecuted": 0,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     15641
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": null,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": 794847460000,
+   "totalBudget": 794847460000,
+   "expenditure": 794847460000,
+   "nextYearRequest": null,
+   "fiscalYear": 2025,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 100.0,
+   "executionRateReported": 100.0,
+   "unexecuted": 0,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     15640
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": null,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": 613639094000,
+   "totalBudget": 613639094000,
+   "expenditure": null,
+   "nextYearRequest": null,
+   "fiscalYear": 2026,
+   "reportedIn": 2026,
+   "completed": false,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     15639
+    ]
+   },
+   "initialBudgetChangePct": null
+  }
+ ],
+ "restatements": [],
+ "textChanges": [
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2024,
+   "to": 2025,
+   "changed": true,
+   "similarity": 0.1083,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "原油価格高騰が、コロナ下からの経済回復の重荷になる事態を防ぐため及び国際情勢の緊迫化による国民生活や経済活動への影響を最小化するための激変緩和措置として、真に影響が生じている範囲に限り燃料油の卸売価格の抑制のための手当てを行うことで、小売価格の急騰を抑制することにより、消費者の負担を低減することを目的とする。"
+    },
+    {
+     "op": "+",
+     "text": "当面、当分の間税率の扱いについて結論を得て実施するまでの間、足元の物価高にも対応する観点から、現行の燃料油価格激変緩和対策事業を組み直し、定額の価格引下げ措置を実施する。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     2900
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2777
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2024,
+   "to": 2025,
+   "changed": true,
+   "similarity": 0.072,
+   "added": 1,
+   "removed": 4,
+   "lines": [
+    {
+     "op": "-",
+     "text": "ガソリンなど燃料油の新たな価格抑制策を2023年１０月から発動している。"
+    },
+    {
+     "op": "-",
+     "text": "具体的には、ガソリン価格について、買い控えなど流通の混乱を避けるため、全国平均で175円程度となるよう、補助金を支給。"
+    },
+    {
+     "op": "-",
+     "text": "また、2024年12月からは、出口に向けて段階的に対応している。"
+    },
+    {
+     "op": "-",
+     "text": "具体的には、12 月から基準価格（168 円）と高補助率発動価格（185 円）の間の補助率を月 10 分の３ずつ見直し、その後、状況を丁寧に見定めながら、185 円を上回る価格に対する補助率を段階的に（月の価格変動が５円程度となるよう、原則月３分の１ずつ）見直す。"
+    },
+    {
+     "op": "+",
+     "text": "定額の引下げ幅については、すぐに使える基金を活用し速やかに実施することや、足元の物価高にも対応する観点を踏まえ、／・旧暫定税率が課されているガソリン・軽油については１０円／・旧暫定税率が課されていない重油・灯油については５円、航空機燃料については４円／とする。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     2900
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2777
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2024,
+   "to": 2025,
+   "changed": true,
+   "similarity": 0.7692,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "ガソリンの全国平均価格が基準を超えた際に、元売事業者等に対して燃料油の卸価格を抑制するための原資を支給することにより、小売価格の急激な上昇を抑制する。"
+    },
+    {
+     "op": "+",
+     "text": "燃料油価格定額引下げ措置を実施し、元売事業者等に対して燃料油の卸価格を抑制するための原資を支給することにより、小売価格の上昇を抑制する。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     2900
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2777
+    ]
+   }
+  },
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.5674,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "当面、当分の間税率の扱いについて結論を得て実施するまでの間、足元の物価高にも対応する観点から、現行の燃料油価格激変緩和対策事業を組み直し、定額の価格引下げ措置を実施する。"
+    },
+    {
+     "op": "+",
+     "text": "当面、原油価格の高騰に対応するため、現行の燃料油価格激変緩和対策事業を組み直し、緊急的な激変緩和措置を実施する。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2777
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     2640
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.1969,
+   "added": 3,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "定額の引下げ幅については、すぐに使える基金を活用し速やかに実施することや、足元の物価高にも対応する観点を踏まえ、／・旧暫定税率が課されているガソリン・軽油については１０円／・旧暫定税率が課されていない重油・灯油については５円、航空機燃料については４円／とする。"
+    },
+    {
+     "op": "+",
+     "text": "原油価格高騰が、コロナ下からの経済回復の重荷になる事態を防ぐため及び国際情勢の緊迫化による国民生活や経済活動への影響を最小化するための激変緩和措置として、燃料油の卸売価格の抑制のための手当てを行うことで、小売価格の急騰を抑制するため燃料油価格激変緩和対策事業を実施してきたところ、当分の間税率の扱いについて結論を得て実施するまでの間、引き続き、消費者の負担を低減し、足元の物価高にも対応する観点から、燃料油価格定額引下げ措置を実施した。"
+    },
+    {
+     "op": "+",
+     "text": "中東情勢を踏まえ、原油価格の高騰から国民の生活と経済活動を守る必要がある。"
+    },
+    {
+     "op": "+",
+     "text": "そのため、ガソリンの小売価格を全国平均で170円程度に抑制するとともに、軽油、重油、灯油などについても同様の措置を講ずる。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2777
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     2640
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.8657,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "燃料油価格定額引下げ措置を実施し、元売事業者等に対して燃料油の卸価格を抑制するための原資を支給することにより、小売価格の上昇を抑制する。"
+    },
+    {
+     "op": "+",
+     "text": "緊急的な激変緩和措置を実施し、元売事業者等に対して燃料油の卸価格を抑制するための原資を支給することにより、小売価格の上昇を抑制する。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2777
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     2640
+    ]
+   }
+  }
+ ],
+ "schedule": [
+  {
+   "reviewYear": 2024,
+   "startYear": 2021,
+   "endYear": 2025,
+   "noEndPlanned": false,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     2900
+    ]
+   }
+  },
+  {
+   "reviewYear": 2025,
+   "startYear": 2021,
+   "endYear": 2025,
+   "noEndPlanned": false,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2777
+    ]
+   }
+  },
+  {
+   "reviewYear": 2026,
+   "startYear": 2021,
+   "endYear": 2026,
+   "noEndPlanned": false,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     2640
+    ]
+   }
+  }
+ ],
+ "kpiChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "removed": [],
+   "added": [],
+   "targetChanges": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "removed": [],
+   "added": [],
+   "targetChanges": []
+  }
+ ],
+ "recipients": {
+  "2024": {
+   "recipientCount": 1,
+   "total": 2922222837000,
+   "hhi": 10000,
+   "top": [
+    {
+     "name": "一般社団法人全国石油協会",
+     "amount": 2922222837000,
+     "share": 100.0
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2025": {
+   "recipientCount": 1,
+   "total": 1950677545000,
+   "hhi": 10000,
+   "top": [
+    {
+     "name": "一般社団法人全国石油協会",
+     "amount": 1950677545000,
+     "share": 100.0
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2026": {
+   "recipientCount": 1,
+   "total": 794847460000,
+   "hhi": 10000,
+   "top": [
+    {
+     "name": "一般社団法人全国石油協会",
+     "amount": 794847460000,
+     "share": 100.0
+    }
+   ],
+   "rowsWithoutName": 0
+  }
+ },
+ "recipientChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "enteredTop5": [],
+   "leftTop5": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "enteredTop5": [],
+   "leftTop5": []
+  }
+ ]
+}

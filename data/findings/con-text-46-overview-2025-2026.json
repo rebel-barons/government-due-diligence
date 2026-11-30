@@ -1,0 +1,74 @@
+{
+  "id": "con-text-46-overview-2025-2026",
+  "programId": "46",
+  "programName": "情報収集衛星の研究・開発",
+  "ministry": "内閣官房",
+  "rule": "CON-TEXT",
+  "category": "consistency",
+  "subcategory": "事業の概要の変更 (Narrative Change)",
+  "title": "事業の概要に災害対応・先行研究開発が追加",
+  "summary": "「頻発化・激甚化する自然災害等への適切な対応」や「加工処理画像の公開を含む」といった記述が加わり、地上システムも「即時性の向上やデータ量の増加に対応した」開発、「重要技術の先行研究開発」が追加された。",
+  "fiscalYears": [
+    2025,
+    2026
+  ],
+  "evidence": [
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/1-2_RS_2025_%E5%9F%BA%E6%9C%AC%E6%83%85%E5%A0%B1_%E4%BA%8B%E6%A5%AD%E6%A6%82%E8%A6%81%E7%AD%89.zip",
+      "documentId": "rs-2025-1-2",
+      "documentTitle": "行政事業レビュー 2025年度 1-2 基本情報_事業概要等（CSV）",
+      "documentSha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "1-2_RS_2025_基本情報_事業概要等.csv 第22〜23行（ヘッダー除くデータ行） 項目「事業の概要」",
+      "records": [
+        22,
+        23
+      ],
+      "field": "事業の概要",
+      "excerpt": "宇宙基本計画及び宇宙基本計画工程表に基づき、光学・レーダ衛星各４機及びデータ中継衛星を加えた機数増を着実に実施し、10機体制が目指す情報収集能力の向上を早期に達成する。具体的には、今後打上げを行う予定の衛星の開発及び地上システムの整備等を行う。",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2026/rs/1-2_RS_2026_%E5%9F%BA%E6%9C%AC%E6%83%85%E5%A0%B1_%E4%BA%8B%E6%A5%AD%E6%A6%82%E8%A6%81%E7%AD%89.zip",
+      "documentId": "rs-2026-1-2",
+      "documentTitle": "行政事業レビュー 2026年度 1-2 基本情報_事業概要等（CSV）",
+      "documentSha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+      "reviewYear": 2026,
+      "fiscalYear": 2026,
+      "location": "1-2_RS_2026_基本情報_事業概要等.csv 第21〜22行（ヘッダー除くデータ行） 項目「事業の概要」",
+      "records": [
+        21,
+        22
+      ],
+      "field": "事業の概要",
+      "excerpt": "我が国が直面する戦後最も厳しく複雑な外交・安全保障環境や、頻発化・激甚化する自然災害等への適切な対応（大規模災害等が発生した場合において必要な場合には、情報収集衛星により得られた画像情報に基づく加工処理画像の公開を含む。）を進めること等により国民の安全・安心を確保するため、宇宙基本計画（令和5年6月13日閣議決定）及び宇宙基本計画工程表（令和7年12月23日宇宙開発戦略本部決定）に基づき、光学・レーダ衛星各４機及びデータ中継衛星を加えた機数増を着実に実施し、10機体制が目指す情報収集能力の向上を早期に達成する。具体的には、今後打上げを行う予定の衛星の着実な開発、即時性の向上やデータ量の増加に対応した地上システムの開発及び情報収集衛星システムの機能・性能の向上を図るための重要技術の先行研究開発を進める。",
+      "comparison": "文字列類似度 0.4864（difflib.SequenceMatcher）",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    }
+  ],
+  "factStatus": "analysis",
+  "whyItMatters": "事業の具体的な取組内容と目的の記述が広がっている。",
+  "question": "「加工処理画像の公開」や「重要技術の先行研究開発」を事業内容に加えた経緯と、その実施範囲はどこまでか。",
+  "possibleExplanations": [
+    "宇宙基本計画工程表の改定を反映",
+    "安全保障・災害対応の位置づけの明確化"
+  ],
+  "ai": {
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00",
+    "changeType": "scope_expanded"
+  },
+  "detection": {
+    "method": "deterministic-diff + ai-semantic-review",
+    "script": "scripts/analyze.py"
+  },
+  "status": "unreviewed",
+  "createdAt": "2026-11-30T08:19:54+00:00",
+  "updatedAt": "2026-11-30T08:38:36+00:00",
+  "contentHash": "d38814220e4919c5f85f2f39049550d210b39403464c5a47ed71bf0e71e8d923"
+}

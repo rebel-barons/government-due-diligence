@@ -1,0 +1,947 @@
+{
+ "id": "948",
+ "financialSeries": [
+  {
+   "initialBudget": 20293000000,
+   "supplementaryBudget": 12400000000,
+   "carryoverFromPrevious": 40458000000,
+   "reserveFunds": null,
+   "totalBudget": 73151000000,
+   "expenditure": 39088000000,
+   "nextYearRequest": 32930000000,
+   "fiscalYear": 2021,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 53.4,
+   "executionRateReported": 53.4,
+   "unexecuted": 34063000000,
+   "changeReason": "新たな成長推進枠：10,458",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     3665
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": 24273000000,
+   "supplementaryBudget": 15391000000,
+   "carryoverFromPrevious": 32434000000,
+   "reserveFunds": null,
+   "totalBudget": 72098000000,
+   "expenditure": 43207000000,
+   "nextYearRequest": 29190000000,
+   "fiscalYear": 2022,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 59.9,
+   "executionRateReported": 59.9,
+   "unexecuted": 28891000000,
+   "changeReason": "「重要政策推進枠：10,464」",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     3664
+    ]
+   },
+   "initialBudgetChangePct": 19.6
+  },
+  {
+   "initialBudget": 18899714000,
+   "supplementaryBudget": 8598935000,
+   "carryoverFromPrevious": 27203408000,
+   "reserveFunds": null,
+   "totalBudget": 54702057000,
+   "expenditure": 35080484000,
+   "nextYearRequest": 28321813000,
+   "fiscalYear": 2023,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 64.1,
+   "executionRateReported": 64.1,
+   "unexecuted": 19621573000,
+   "changeReason": "「重要政策推進枠：８，１４３」",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     3663
+    ]
+   },
+   "initialBudgetChangePct": -22.1
+  },
+  {
+   "initialBudget": 22309861000,
+   "supplementaryBudget": 19256292000,
+   "carryoverFromPrevious": 17244316000,
+   "reserveFunds": 172700000,
+   "totalBudget": 58983169000,
+   "expenditure": 39949644000,
+   "nextYearRequest": 27408434000,
+   "fiscalYear": 2024,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 67.7,
+   "executionRateReported": 67.7,
+   "unexecuted": 19033525000,
+   "changeReason": "国庫債務負担行為（既議決分）の歳出化額の差額による増",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     3662
+    ]
+   },
+   "initialBudgetChangePct": 18.0
+  },
+  {
+   "initialBudget": 15011341000,
+   "supplementaryBudget": 28726707000,
+   "carryoverFromPrevious": 17562758000,
+   "reserveFunds": null,
+   "totalBudget": 61300806000,
+   "expenditure": 27405278238,
+   "nextYearRequest": 23308897000,
+   "fiscalYear": 2025,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 44.7,
+   "executionRateReported": 44.7,
+   "unexecuted": 33895527762,
+   "changeReason": "国庫債務負担行為の歳出化額の差額による増",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     3661
+    ]
+   },
+   "initialBudgetChangePct": -32.7
+  },
+  {
+   "initialBudget": 19828272000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": 31302535761,
+   "reserveFunds": null,
+   "totalBudget": 51130807761,
+   "expenditure": null,
+   "nextYearRequest": 61242200000,
+   "fiscalYear": 2026,
+   "reportedIn": 2026,
+   "completed": false,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": "国庫債務負担行為の歳出化額の差額による増\n建設資材等物価高騰対策経費につき、事項要求",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     3660
+    ]
+   },
+   "initialBudgetChangePct": 32.1
+  }
+ ],
+ "restatements": [],
+ "textChanges": [
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "法務省施設の整備を図ることにより、国家の基本的機能である治安維持や国民の権利保護に資することを目的としている。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     656
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     626
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2024,
+   "to": 2025,
+   "changed": true,
+   "similarity": 0.9767,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "法務省施設には、現行の耐震基準制定（昭和５６年）以前に建築された施設が多数存在している（収容施設：約４０.４％、官署施設：約４２.５％）上、これら施設の経年による老朽化が著しい状態にあり、必要な機能の発揮に支障を来しているとともに、近年多発する自然災害への対応が困難な状況にある。"
+    },
+    {
+     "op": "+",
+     "text": "法務省施設には、現行の耐震基準制定（昭和５６年）以前に建築された施設が多数存在している（収容施設：約３９．２％、官署施設：約４２．０％）上、これら施設の経年による老朽化が著しい状態にあり、必要な機能の発揮に支障を来しているとともに、近年多発する自然災害への対応が困難な状況にある。"
+    },
+    {
+     "op": " ",
+     "text": "／震災等の大規模災害の発生により、法務省施設が倒壊・損壊した場合は、我が国の治安、国民の生命・身体、財産等に対し、直接影響又は被害を招く結果となりかねないことから、老朽化した施設等の建替え、改修等の所要の対策を講じていく必要がある。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     656
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     626
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2024,
+   "to": 2025,
+   "changed": true,
+   "similarity": 0.8877,
+   "added": 1,
+   "removed": 2,
+   "lines": [
+    {
+     "op": "-",
+     "text": "経年などにより整備を図る必要がある収容施設（刑務所、拘置所、少年院、少年鑑別所及び入国者収容所）及び官署施設（法務総合庁舎、法務局、検察庁、矯正管区、保護観察所、出入国在留管理局、公安調査庁及び研修所）のうち、特に老朽化が著しく、整備を必要とする施設においては、耐震改修、長寿命化改修、更新、適時改修のいずれかの手法により整備を実施する。"
+    },
+    {
+     "op": "-",
+     "text": "／／　事業の一部については、国庫債務負担行為による事業が含まれている。"
+    },
+    {
+     "op": "+",
+     "text": "経年などにより整備を図る必要がある収容施設（刑務所、拘置所、少年院、少年鑑別所及び入国者収容所）及び官署施設（法務総合庁舎、法務局、検察庁、矯正管区、保護観察所、出入国在留管理局、公安調査庁及び研修所）のうち、特に老朽化が著しく、整備を必要とする施設においては、建替え、耐震改修、長寿命化改修、適時改修のいずれかの手法により整備を実施する。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     656
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     626
+    ]
+   }
+  },
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "法務省施設の整備を図ることにより、国家の基本的機能である治安維持や国民の権利保護に資することを目的としている。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     626
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     603
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.9805,
+   "added": 2,
+   "removed": 2,
+   "lines": [
+    {
+     "op": "-",
+     "text": "法務省施設には、現行の耐震基準制定（昭和５６年）以前に建築された施設が多数存在している（収容施設：約３９．２％、官署施設：約４２．０％）上、これら施設の経年による老朽化が著しい状態にあり、必要な機能の発揮に支障を来しているとともに、近年多発する自然災害への対応が困難な状況にある。"
+    },
+    {
+     "op": "-",
+     "text": "／震災等の大規模災害の発生により、法務省施設が倒壊・損壊した場合は、我が国の治安、国民の生命・身体、財産等に対し、直接影響又は被害を招く結果となりかねないことから、老朽化した施設等の建替え、改修等の所要の対策を講じていく必要がある。"
+    },
+    {
+     "op": "+",
+     "text": "法務省施設には、現行の耐震基準制定（昭和５６年）以前に建築された施設が多数存在している（収容施設：約３８．７％、官署施設：約４１．６％）上、これら施設の経年による老朽化が著しい状態にあり、必要な機能の発揮に支障を来しているとともに、近年多発する自然災害への対応が困難な状況にある。"
+    },
+    {
+     "op": "+",
+     "text": "震災等の大規模災害の発生により、法務省施設が倒壊・損壊した場合は、我が国の治安、国民の生命・身体、財産等に対し、直接影響又は被害を招く結果となりかねないことから、老朽化した施設等の建替え、改修等の所要の対策を講じていく必要がある。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     626
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     603
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "経年などにより整備を図る必要がある収容施設（刑務所、拘置所、少年院、少年鑑別所及び入国者収容所）及び官署施設（法務総合庁舎、法務局、検察庁、矯正管区、保護観察所、出入国在留管理局、公安調査庁及び研修所）のうち、特に老朽化が著しく、整備を必要とする施設においては、建替え、耐震改修、長寿命化改修、適時改修のいずれかの手法により整備を実施する。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     626
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     603
+    ]
+   }
+  }
+ ],
+ "schedule": [
+  {
+   "reviewYear": 2024,
+   "startYear": null,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     656
+    ]
+   }
+  },
+  {
+   "reviewYear": 2025,
+   "startYear": null,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     626
+    ]
+   }
+  },
+  {
+   "reviewYear": 2026,
+   "startYear": null,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     603
+    ]
+   }
+  }
+ ],
+ "kpiChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "removed": [
+    {
+     "type": "アウトカム",
+     "indicator": "収容施設の耐震化（耐震性能が確保されている収容施設の総延べ面積㎡/収容施設の総延べ面積㎡）",
+     "goal": "収容施設の耐震化率の向上",
+     "unit": "%",
+     "source": {
+      "documentId": "rs-2024-3-1",
+      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+      "records": [
+       13367,
+       13368,
+       13369,
+       13370
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "官署施設の耐震化（耐震性能が確保されている官署施設の総延べ面積㎡/官署施設の総延べ面積㎡）",
+     "goal": "官署施設の耐震化率の向上",
+     "unit": "%",
+     "source": {
+      "documentId": "rs-2024-3-1",
+      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+      "records": [
+       13371,
+       13372,
+       13373,
+       13374
+      ]
+     }
+    }
+   ],
+   "added": [
+    {
+     "type": "アウトプット",
+     "indicator": "収容施設の整備（建替え、耐震改修、長寿命化改修等）件数",
+     "goal": "【旧アウトプット】収容施設の老朽化した施設の整備の実施",
+     "unit": "件",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       13388,
+       13389,
+       13390,
+       13391
+      ]
+     }
+    },
+    {
+     "type": "アウトプット",
+     "indicator": "収容施設の耐震化（耐震性能が確保されている延べ面積㎡／総延べ面積㎡）",
+     "goal": "【新アウトプット】収容施設の耐震化率の向上",
+     "unit": "％",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       13392,
+       13393,
+       13394,
+       13395
+      ]
+     }
+    },
+    {
+     "type": "アウトプット",
+     "indicator": "官署施設の整備（建替え、耐震改修、長寿命化改修等）件数",
+     "goal": "【旧アウトプット】官署施設の老朽化した施設の整備の実施",
+     "unit": "件",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       13396,
+       13397,
+       13398,
+       13399
+      ]
+     }
+    },
+    {
+     "type": "アウトプット",
+     "indicator": "官署施設の耐震化（耐震性能が確保されている延べ面積㎡／総延べ面積㎡）",
+     "goal": "【新アウトプット】官署施設の耐震化率の向上",
+     "unit": "％",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       13400,
+       13401,
+       13402,
+       13403
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "耐震化対策を実施した収容施設のうち、震度５強以上の地震災害により、駆体等に影響を及ぼす甚大な被害を受けた施設の被害件数",
+     "goal": "【新アウトカム】建物の健全性の向上",
+     "unit": "件",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       13404,
+       13405,
+       13406,
+       13407
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "耐震化対策を実施した官署施設のうち、震度５強以上の地震災害により、駆体等に影響を及ぼす甚大な被害を受けた施設の被害件数",
+     "goal": "【新アウトカム】建物の健全性の向上",
+     "unit": "件",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       13408,
+       13409,
+       13410,
+       13411
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "収容施設の耐震化（耐震性能が確保されている収容施設の総延べ面積㎡／収容施設の総延べ面積㎡）",
+     "goal": "【旧アウトカム】収容施設の耐震化率の向上",
+     "unit": "％",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       13412,
+       13413,
+       13414,
+       13415
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "耐震化対策を実施した収容施設のうち、震度５強以上の地震災害により、駆体等に影響を及ぼす甚大な被害を受け、施設運営が不可能となった施設の件数",
+     "goal": "【新アウトカム】職員及び被収容者の生命・身体の安全確保被収容者の逃走などの未然の防止",
+     "unit": "件",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       13416,
+       13417,
+       13418,
+       13419
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "官署施設の耐震化（耐震性能が確保されている官署施設の総延べ面積㎡／官署施設の総延べ面積㎡）",
+     "goal": "【旧アウトカム】官署施設の耐震化率の向上",
+     "unit": "％",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       13420,
+       13421,
+       13422,
+       13423
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "耐震化対策を実施した官署施設のうち、震度５強以上の地震災害により、駆体等に影響を及ぼす甚大な被害を受け、施設運営が不可能となった施設の件数",
+     "goal": "【新アウトカム】来庁者及び職員の安心・安全の確保",
+     "unit": "件",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       13424,
+       13425,
+       13426,
+       13427
+      ]
+     }
+    }
+   ],
+   "targetChanges": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "removed": [
+    {
+     "type": "アウトプット",
+     "indicator": "収容施設の整備（建替え、耐震改修、長寿命化改修等）件数",
+     "goal": "【旧アウトプット】収容施設の老朽化した施設の整備の実施",
+     "unit": "件",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       13388,
+       13389,
+       13390,
+       13391
+      ]
+     }
+    },
+    {
+     "type": "アウトプット",
+     "indicator": "収容施設の耐震化（耐震性能が確保されている延べ面積㎡／総延べ面積㎡）",
+     "goal": "【新アウトプット】収容施設の耐震化率の向上",
+     "unit": "％",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       13392,
+       13393,
+       13394,
+       13395
+      ]
+     }
+    },
+    {
+     "type": "アウトプット",
+     "indicator": "官署施設の整備（建替え、耐震改修、長寿命化改修等）件数",
+     "goal": "【旧アウトプット】官署施設の老朽化した施設の整備の実施",
+     "unit": "件",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       13396,
+       13397,
+       13398,
+       13399
+      ]
+     }
+    },
+    {
+     "type": "アウトプット",
+     "indicator": "官署施設の耐震化（耐震性能が確保されている延べ面積㎡／総延べ面積㎡）",
+     "goal": "【新アウトプット】官署施設の耐震化率の向上",
+     "unit": "％",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       13400,
+       13401,
+       13402,
+       13403
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "収容施設の耐震化（耐震性能が確保されている収容施設の総延べ面積㎡／収容施設の総延べ面積㎡）",
+     "goal": "【旧アウトカム】収容施設の耐震化率の向上",
+     "unit": "％",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       13412,
+       13413,
+       13414,
+       13415
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "官署施設の耐震化（耐震性能が確保されている官署施設の総延べ面積㎡／官署施設の総延べ面積㎡）",
+     "goal": "【旧アウトカム】官署施設の耐震化率の向上",
+     "unit": "％",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       13420,
+       13421,
+       13422,
+       13423
+      ]
+     }
+    }
+   ],
+   "added": [
+    {
+     "type": "アウトプット",
+     "indicator": "収容施設の耐震化\n（耐震性能が確保されている延べ面積㎡／総延べ面積㎡）",
+     "goal": "収容施設の耐震化率の向上",
+     "unit": "％",
+     "source": {
+      "documentId": "rs-2026-3-1",
+      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "records": [
+       13620,
+       13621,
+       13622,
+       13623
+      ]
+     }
+    },
+    {
+     "type": "アウトプット",
+     "indicator": "官署施設の耐震化\n（耐震性能が確保されている延べ面積㎡／総延べ面積㎡）",
+     "goal": "官署施設の耐震化率の向上",
+     "unit": "％",
+     "source": {
+      "documentId": "rs-2026-3-1",
+      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "records": [
+       13624,
+       13625,
+       13626,
+       13627
+      ]
+     }
+    }
+   ],
+   "targetChanges": []
+  }
+ ],
+ "recipients": {
+  "2024": {
+   "recipientCount": 69,
+   "total": 50996561000,
+   "hhi": 1710,
+   "top": [
+    {
+     "name": "その他",
+     "amount": 19855894000,
+     "share": 38.9
+    },
+    {
+     "name": "株式会社竹中工務店",
+     "amount": 3972404000,
+     "share": 7.8
+    },
+    {
+     "name": "中国地方整備局",
+     "amount": 3425924000,
+     "share": 6.7
+    },
+    {
+     "name": "大豊建設株式会社",
+     "amount": 2021144000,
+     "share": 4.0
+    },
+    {
+     "name": "株式会社錢高組",
+     "amount": 1929969000,
+     "share": 3.8
+    },
+    {
+     "name": "大成ユーレック株式会社",
+     "amount": 1479776000,
+     "share": 2.9
+    },
+    {
+     "name": "島根あさひソーシャルサポート株式会社",
+     "amount": 1323976000,
+     "share": 2.6
+    },
+    {
+     "name": "四国地方整備局",
+     "amount": 1281438000,
+     "share": 2.5
+    },
+    {
+     "name": "西松建設株式会社",
+     "amount": 994536000,
+     "share": 2.0
+    },
+    {
+     "name": "株式会社クリハラント",
+     "amount": 886710000,
+     "share": 1.7
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2025": {
+   "recipientCount": 69,
+   "total": 53450169000,
+   "hhi": 1009,
+   "top": [
+    {
+     "name": "株式会社竹中工務店",
+     "amount": 11618647000,
+     "share": 21.7
+    },
+    {
+     "name": "その他",
+     "amount": 9090883000,
+     "share": 17.0
+    },
+    {
+     "name": "四国地方整備局",
+     "amount": 5620299000,
+     "share": 10.5
+    },
+    {
+     "name": "西松建設株式会社",
+     "amount": 3368191000,
+     "share": 6.3
+    },
+    {
+     "name": "五洋建設株式会社",
+     "amount": 2867735000,
+     "share": 5.4
+    },
+    {
+     "name": "株式会社きんでん",
+     "amount": 1972147000,
+     "share": 3.7
+    },
+    {
+     "name": "清水建設株式会社",
+     "amount": 1849579000,
+     "share": 3.5
+    },
+    {
+     "name": "新日本空調株式会社",
+     "amount": 1324033000,
+     "share": 2.5
+    },
+    {
+     "name": "島根あさひソーシャルサポート株式会社",
+     "amount": 1323976000,
+     "share": 2.5
+    },
+    {
+     "name": "中国地方整備局",
+     "amount": 1284485000,
+     "share": 2.4
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2026": {
+   "recipientCount": 71,
+   "total": 37528748000,
+   "hhi": 1418,
+   "top": [
+    {
+     "name": "その他",
+     "amount": 10274591000,
+     "share": 27.4
+    },
+    {
+     "name": "株式会社竹中工務店",
+     "amount": 8813844000,
+     "share": 23.5
+    },
+    {
+     "name": "株式会社きんでん",
+     "amount": 2376179000,
+     "share": 6.3
+    },
+    {
+     "name": "中国地方整備局",
+     "amount": 1722217000,
+     "share": 4.6
+    },
+    {
+     "name": "新日本空調株式会社",
+     "amount": 1381725000,
+     "share": 3.7
+    },
+    {
+     "name": "島根あさひソーシャルサポート株式会社",
+     "amount": 1323976000,
+     "share": 3.5
+    },
+    {
+     "name": "株式会社鴻池組",
+     "amount": 998999000,
+     "share": 2.7
+    },
+    {
+     "name": "北陸地方整備局",
+     "amount": 598558000,
+     "share": 1.6
+    },
+    {
+     "name": "株式会社植木組",
+     "amount": 509870000,
+     "share": 1.4
+    },
+    {
+     "name": "新菱冷熱工業株式会社",
+     "amount": 423984000,
+     "share": 1.1
+    }
+   ],
+   "rowsWithoutName": 0
+  }
+ },
+ "recipientChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "enteredTop5": [
+    "五洋建設株式会社",
+    "四国地方整備局",
+    "西松建設株式会社"
+   ],
+   "leftTop5": [
+    "中国地方整備局",
+    "大豊建設株式会社",
+    "株式会社錢高組"
+   ]
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "enteredTop5": [
+    "中国地方整備局",
+    "新日本空調株式会社",
+    "株式会社きんでん"
+   ],
+   "leftTop5": [
+    "五洋建設株式会社",
+    "四国地方整備局",
+    "西松建設株式会社"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,5611 @@
+{
+ "id": "48",
+ "name": "サイバーセキュリティ関係情報システム等経費",
+ "ministry": "内閣官房",
+ "policyMinistry": "内閣官房",
+ "selection": {
+  "rankInMinistry": 2,
+  "metric": 13424570000
+ },
+ "reviewYears": [
+  2024,
+  2025,
+  2026
+ ],
+ "sheets": {
+  "2024": {
+   "name": "内閣サイバーセキュリティセンター情報システム等経費",
+   "ministry": "内閣官房",
+   "policyMinistry": "内閣官房",
+   "bureau": "内閣サイバーセキュリティセンター",
+   "purpose": "本事業は、サイバーセキュリティ戦略（令和３年９月２８日閣議決定。以下、「戦略」という。）において定められている基本的な理念を元に、サイバー空間を「自由、公正、かつ安全なサイバー空間」とすることにより、サイバーセキュリティ基本法（平成二十六年法律第百四号）に掲げた目標に資するべく、従来のサイバーセキュリティ戦略で掲げた５つの原則、⑴情報の自由な流通の確保、⑵法の支配、⑶開放性、⑷自立性、⑸多様な主体の連携、を堅持し、国民の自由な経済社会活動を保障し国民の権利や利便性の確保を図り、適時、適切な法執行・制度により悪意ある者の行動を抑制することによって国民を保護することを目的としたものである。",
+   "issues": "不確実性が日々増大する現下の情勢変化や昨今の状況は、⑴サイバー空間における脅威の高まりに対応するためのインシデントの未然防止、⑵「公共空間化」によるリスクの広がりに対応するための地域・中小企業等のセキュリティ強化・支援、サイバー犯罪への対応強化による安全・安心の確保、⑶厳しさを増す安全保障環境の中での国際協力・連携の強化、を必要とするようなサイバー空間における様々な課題やリスクを顕在化させており、戦略に掲げる「自由、公正、かつ安全なサイバー空間」の実現のためには、これらに適切に対応していくことが重要な政策課題となっている。",
+   "overview": "上記課題を解決するとともに、目的を達成するため、政府機関、重要インフラ分野、企業・個人等サイバーセキュリティを確保すべき主体ごとに、それぞれを対象として、問題となり得るサイバーセキュリティに関する情勢についての情報の収集や分析を行うとともに、緊急事態における対処に資する訓練、海外のサイバーセキュリティ関係機関との情報交換等のための国際会合の開催、サイバーセキュリティ対処調整センター及び情報共有システムの運用等を行う。／『情報セキュリティ対策業務支援システム及び情報共有システムの経費については、令和４年度概算要求からデジタル庁にて予算計上』",
+   "overviewUrl": "https://www.nisc.go.jp/policy/materials/index.html",
+   "category": "前年度事業",
+   "startYear": 2006,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     27
+    ]
+   }
+  },
+  "2025": {
+   "name": "サイバーセキュリティ関係情報システム等経費",
+   "ministry": "内閣官房",
+   "policyMinistry": "内閣官房",
+   "bureau": "国家サイバー統括室",
+   "purpose": "本事業は、サイバーセキュリティ戦略（令和３年９月２８日閣議決定。以下、「戦略」という。）において定められている基本的な理念を元に、サイバー空間を「自由、公正、かつ安全なサイバー空間」とすることにより、サイバーセキュリティ基本法（平成二十六年法律第百四号）に掲げた目標に資するべく、従来のサイバーセキュリティ戦略で掲げた５つの原則、⑴情報の自由な流通の確保、⑵法の支配、⑶開放性、⑷自立性、⑸多様な主体の連携、を堅持し、国民の自由な経済社会活動を保障し国民の権利や利便性の確保を図り、適時、適切な法執行・制度により悪意ある者の行動を抑制することによって国民を保護することを目的としたものである。",
+   "issues": "不確実性が日々増大する現下の情勢変化や昨今の状況は、⑴サイバー空間における脅威の高まりに対応するためのインシデントの未然防止、⑵「公共空間化」によるリスクの広がりに対応するための地域・中小企業等のセキュリティ強化・支援、サイバー犯罪への対応強化による安全・安心の確保、⑶厳しさを増す安全保障環境の中での国際協力・連携の強化、を必要とするようなサイバー空間における様々な課題やリスクを顕在化させており、戦略に掲げる「自由、公正、かつ安全なサイバー空間」の実現のためには、これらに適切に対応していくことが重要な政策課題となっている。",
+   "overview": "上記課題を解決するとともに、目的を達成するため、政府機関、重要インフラ分野、企業・個人等サイバーセキュリティを確保すべき主体ごとに、それぞれを対象として、問題となり得るサイバーセキュリティに関する情勢についての情報の収集や分析を行うとともに、緊急事態における対処に資する訓練、海外のサイバーセキュリティ関係機関との情報交換等のための国際会合の開催、サイバーセキュリティ対処調整センター及び情報共有システムの運用等を行う。／『情報セキュリティ対策業務支援システム及び情報共有システムの経費については、令和４年度概算要求からデジタル庁にて予算計上』",
+   "overviewUrl": "https://www.nisc.go.jp/policy/materials/index.html",
+   "category": "前年度事業",
+   "startYear": 2006,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": "更新概要：予算額執行額表の2025補正予算の追記／更新理由：令和７年度補正予算（第１号）の成立／更  新  日：令和７年12月24日",
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     25
+    ]
+   }
+  },
+  "2026": {
+   "name": "サイバーセキュリティ関係情報システム等経費",
+   "ministry": "内閣官房",
+   "policyMinistry": "内閣官房",
+   "bureau": "国家サイバー統括室",
+   "purpose": "本事業は、サイバーセキュリティ戦略（令和７年12月23日閣議決定。以下、「戦略」という。）において定められている基本的な理念を元に、サイバー空間を「自由、公正、かつ安全なサイバー空間」とすることにより、サイバーセキュリティ基本法（平成二十六年法律第百四号）に掲げた目標に資するべく、従来のサイバーセキュリティ戦略で掲げた５つの原則、⑴情報の自由な流通の確保、⑵法の支配、⑶開放性、⑷自立性、⑸多様な主体の連携、を堅持し、国民の自由な経済社会活動を保障し国民の権利や利便性の確保を図り、適時、適切な法執行・制度により悪意ある者の行動を抑制することによって国民を保護することを目的としたものである。",
+   "issues": "不確実性が日々増大する現下の情勢変化や昨今の状況は、⑴サイバー空間における脅威の高まりに対応するためのインシデントの未然防止、⑵「公共空間化」によるリスクの広がりに対応するための地域・中小企業等のセキュリティ強化・支援、サイバー犯罪への対応強化による安全・安心の確保、⑶厳しさを増す安全保障環境の中での国際協力・連携の強化、を必要とするようなサイバー空間における様々な課題やリスクを顕在化させており、戦略に掲げる「自由、公正、かつ安全なサイバー空間」の実現のためには、これらに適切に対応していくことが重要な政策課題となっている。",
+   "overview": "上記課題を解決するとともに、目的を達成するため、政府機関、重要インフラ分野、企業・個人等サイバーセキュリティを確保すべき主体ごとに、それぞれを対象として、問題となり得るサイバーセキュリティに関する情勢についての情報の収集や分析を行うとともに、緊急事態における対処に資する訓練、海外のサイバーセキュリティ関係機関との情報交換等のための国際会合の開催等を行う。\n『情報セキュリティ対策業務支援システム及び情報共有システムの経費については、令和４年度概算要求からデジタル庁にて予算計上』",
+   "overviewUrl": "https://www.nisc.go.jp/policy/materials/index.html",
+   "category": "前年度事業",
+   "startYear": 2006,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     24
+    ]
+   }
+  }
+ },
+ "financials": {
+  "2024": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 692000000,
+    "supplementaryBudget": 1700000000,
+    "carryoverFromPrevious": 2190000000,
+    "reserveFunds": null,
+    "totalBudget": 4582000000,
+    "expenditure": 2509000000,
+    "nextYearRequest": 1321000000,
+    "executionRateReported": 54.8,
+    "changeReason": "【新たな成長推進枠】928.2\n\n【主な増減理由】\n　各府省庁等の情報システムに対するマネジメント監査及びペネトレーションテスト、独立行政法人及び指定法人におけるサイバーセキュリティ施策の評価委託、サプライチェーンリスク対応のための技術検証体制構築に関する調査のための経費を計上したこと等によるもの。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      105
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 408000000,
+    "supplementaryBudget": 1521000000,
+    "carryoverFromPrevious": 1700000000,
+    "reserveFunds": null,
+    "totalBudget": 3629000000,
+    "expenditure": 1730000000,
+    "nextYearRequest": 1711000000,
+    "executionRateReported": 47.7,
+    "changeReason": "【重要政策推進枠】1,313.5\n\n【主な増減理由】\n　各府省庁等の情報システムに対するマネジメント監査及びペネトレーションテスト、独立行政法人及び指定法人におけるサイバーセキュリティ施策の評価委託、サプライチェーンリスク対応のための技術検証体制構築に関する調査のための経費を計上したこと等によるもの。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      104
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 416000000,
+    "supplementaryBudget": 8545000000,
+    "carryoverFromPrevious": 1521000000,
+    "reserveFunds": null,
+    "totalBudget": 10482000000,
+    "expenditure": 1654001000,
+    "nextYearRequest": 1355000000,
+    "executionRateReported": 15.8,
+    "changeReason": "【重要施策推進枠】\n1,012.851\n【主な増減理由】\nサプライチェーンリスク対応のための技術検証体制構築に関する調査費、各府省庁等の情報システムに対するマネジメント監査及びペネトレーションテスト及び独立行政法人及び指定法人におけるサイバーセキュリティ施策の評価委託の経費を計上したことに伴う増",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      103
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 2380267000,
+    "supplementaryBudget": 2499004000,
+    "carryoverFromPrevious": 8545299000,
+    "reserveFunds": null,
+    "totalBudget": 13424570000,
+    "expenditure": null,
+    "nextYearRequest": 6155902000,
+    "executionRateReported": null,
+    "changeReason": "政府機関等におけるサプライチェーン・リスク対策の実効性強化に係る経費、重要インフラのサイバーセキュリティの基準整備に必要な経費等の要求額増及びサイバーセキュリティ関係法令の動向調査等の実施、民間事業者等の自立的な対応能力強化に向けた調査研究、政府機関等に対するサイバーセキュリティの実践的検証の実施に必要な経費等の新規要求に伴う増",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      102
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 692000000,
+    "supplementaryBudget": 1700000000,
+    "carryoverFromPrevious": 2190000000,
+    "reserveFunds": null,
+    "totalBudget": 4582000000,
+    "expenditure": 2509000000,
+    "nextYearRequest": 1321000000,
+    "executionRateReported": 54.8,
+    "changeReason": "【新たな成長推進枠】928.2\n\n【主な増減理由】\n　各府省庁等の情報システムに対するマネジメント監査及びペネトレーションテスト、独立行政法人及び指定法人におけるサイバーセキュリティ施策の評価委託、サプライチェーンリスク対応のための技術検証体制構築に関する調査のための経費を計上したこと等によるもの。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      122
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 408000000,
+    "supplementaryBudget": 1521000000,
+    "carryoverFromPrevious": 1700000000,
+    "reserveFunds": null,
+    "totalBudget": 3629000000,
+    "expenditure": 1730000000,
+    "nextYearRequest": 1711000000,
+    "executionRateReported": 47.7,
+    "changeReason": "【重要政策推進枠】1,313.5\n\n【主な増減理由】\n　各府省庁等の情報システムに対するマネジメント監査及びペネトレーションテスト、独立行政法人及び指定法人におけるサイバーセキュリティ施策の評価委託、サプライチェーンリスク対応のための技術検証体制構築に関する調査のための経費を計上したこと等によるもの。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      121
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 416000000,
+    "supplementaryBudget": 8545000000,
+    "carryoverFromPrevious": 1521000000,
+    "reserveFunds": null,
+    "totalBudget": 10482000000,
+    "expenditure": 1654001000,
+    "nextYearRequest": 1355000000,
+    "executionRateReported": 15.8,
+    "changeReason": "【重要施策推進枠】\n1,012.851\n【主な増減理由】\nサプライチェーンリスク対応のための技術検証体制構築に関する調査費、各府省庁等の情報システムに対するマネジメント監査及びペネトレーションテスト及び独立行政法人及び指定法人におけるサイバーセキュリティ施策の評価委託の経費を計上したことに伴う増",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      120
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 2380267000,
+    "supplementaryBudget": 2499004000,
+    "carryoverFromPrevious": 8545299000,
+    "reserveFunds": null,
+    "totalBudget": 13424570000,
+    "expenditure": 2249466000,
+    "nextYearRequest": 6155902000,
+    "executionRateReported": 16.8,
+    "changeReason": "政府機関等におけるサプライチェーン・リスク対策の実効性強化に係る経費、重要インフラのサイバーセキュリティの基準整備に必要な経費等の要求額増及びサイバーセキュリティ関係法令の動向調査等の実施、民間事業者等の自立的な対応能力強化に向けた調査研究、政府機関等に対するサイバーセキュリティの実践的検証の実施に必要な経費等の新規要求に伴う増",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      119
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 2904659000,
+    "supplementaryBudget": 1540300000,
+    "carryoverFromPrevious": 530004000,
+    "reserveFunds": null,
+    "totalBudget": 4974963000,
+    "expenditure": null,
+    "nextYearRequest": 3415263000,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      118
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 692000000,
+    "supplementaryBudget": 1700000000,
+    "carryoverFromPrevious": 2190000000,
+    "reserveFunds": null,
+    "totalBudget": 4582000000,
+    "expenditure": 2509000000,
+    "nextYearRequest": 1321000000,
+    "executionRateReported": 54.8,
+    "changeReason": "【新たな成長推進枠】928.2\n\n【主な増減理由】\n　各府省庁等の情報システムに対するマネジメント監査及びペネトレーションテスト、独立行政法人及び指定法人におけるサイバーセキュリティ施策の評価委託、サプライチェーンリスク対応のための技術検証体制構築に関する調査のための経費を計上したこと等によるもの。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      141
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 408000000,
+    "supplementaryBudget": 1521000000,
+    "carryoverFromPrevious": 1700000000,
+    "reserveFunds": null,
+    "totalBudget": 3629000000,
+    "expenditure": 1730000000,
+    "nextYearRequest": 1711000000,
+    "executionRateReported": 47.7,
+    "changeReason": "【重要政策推進枠】1,313.5\n\n【主な増減理由】\n　各府省庁等の情報システムに対するマネジメント監査及びペネトレーションテスト、独立行政法人及び指定法人におけるサイバーセキュリティ施策の評価委託、サプライチェーンリスク対応のための技術検証体制構築に関する調査のための経費を計上したこと等によるもの。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      140
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 416000000,
+    "supplementaryBudget": 8545000000,
+    "carryoverFromPrevious": 1521000000,
+    "reserveFunds": null,
+    "totalBudget": 10482000000,
+    "expenditure": 1654001000,
+    "nextYearRequest": 1355000000,
+    "executionRateReported": 15.8,
+    "changeReason": "【重要施策推進枠】\n1,012.851\n【主な増減理由】\nサプライチェーンリスク対応のための技術検証体制構築に関する調査費、各府省庁等の情報システムに対するマネジメント監査及びペネトレーションテスト及び独立行政法人及び指定法人におけるサイバーセキュリティ施策の評価委託の経費を計上したことに伴う増",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      139
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 2380267000,
+    "supplementaryBudget": 2499004000,
+    "carryoverFromPrevious": 8545299000,
+    "reserveFunds": null,
+    "totalBudget": 13424570000,
+    "expenditure": 2249466000,
+    "nextYearRequest": 6155902000,
+    "executionRateReported": 16.8,
+    "changeReason": "政府機関等におけるサプライチェーン・リスク対策の実効性強化に係る経費、重要インフラのサイバーセキュリティの基準整備に必要な経費等の要求額増及びサイバーセキュリティ関係法令の動向調査等の実施、民間事業者等の自立的な対応能力強化に向けた調査研究、政府機関等に対するサイバーセキュリティの実践的検証の実施に必要な経費等の新規要求に伴う増",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      138
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 2904659000,
+    "supplementaryBudget": 1540300000,
+    "carryoverFromPrevious": 530004000,
+    "reserveFunds": null,
+    "totalBudget": 4974963000,
+    "expenditure": 1959756000,
+    "nextYearRequest": 3415263000,
+    "executionRateReported": 39.4,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      137
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2026,
+    "initialBudget": 3580887000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 1540300000,
+    "reserveFunds": null,
+    "totalBudget": 5121187000,
+    "expenditure": null,
+    "nextYearRequest": 5727055000,
+    "executionRateReported": null,
+    "changeReason": "独立行政法人及び指定法人に対するマネジメント監査及びペネトレーションテストを新たに実施するとともに、サイバーセキュリティ人材の確保・育成並びに脅威ハンティングに係るリスク評価、侵入試験、脅威探索及び研修等の取組を拡充する。\n\n一方、独立行政法人等におけるサイバーセキュリティ施策の評価委託については、事業内容及び所要額を精査して減額した。これらの増減を反映した結果、前年度に比べ増額となった。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      136
+     ]
+    }
+   }
+  ]
+ },
+ "kpis": {
+  "2024": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "政府機関等のサイバーセキュリティ対策を強化するためのマネジメント監査の実施支援及び助言業務、独立行政法人等に対する監査業務の委託等",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      515,
+      518,
+      519,
+      520,
+      521,
+      530,
+      531,
+      532,
+      533
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "日ASEANサイバーセキュリティ官民連携に関する調査等業務、日・ASEANサイバーセキュリティ政策会議等の開催・運営等支援業務等",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      516,
+      522,
+      523,
+      524,
+      525,
+      534,
+      535,
+      536,
+      537
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "プラス・セキュリティ知識を補充できる環境整備等",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      517,
+      526,
+      527,
+      528,
+      529,
+      538,
+      539,
+      540,
+      541
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "政府機関等のサイバーセキュリティ対策を強化するためのマネジメント監査の実施支援及び助言業務、独立行政法人等に対する監査業務の委託等",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      580
+     ]
+    }
+   },
+   {
+    "number": "102",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "日・ASEANサイバーセキュリティ政策会議等の開催・運営等支援業務、日ＡＳＥＡＮ間におけるサイバーセキュリティ脅威情報等の収集・共有に係る調査等業務等",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      581
+     ]
+    }
+   },
+   {
+    "number": "103",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "プラス・セキュリティ知識を補充できる環境整備等",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      582
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "マネジメント監査及びペネトレーションテストの実施",
+    "indicator": "実施府省庁、法人数",
+    "unit": "実施府省庁等数",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      583,
+      584,
+      585,
+      586
+     ]
+    }
+   },
+   {
+    "number": "202",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "能力構築支援のために実施する会合・イベント等の開催",
+    "indicator": "会合・イベント等の開催回数",
+    "unit": "回数",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      587,
+      588,
+      589,
+      590
+     ]
+    }
+   },
+   {
+    "number": "203",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "当該知識拡充に係る普及啓発活動や、NISCウェブサイトにおける当該知識に係るコンテンツの拡充等",
+    "indicator": "事業実施数",
+    "unit": "回数",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      591,
+      592,
+      593,
+      594
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "マネジメント監査及びペネトレーションテストの実施を通じて、政府機関等におけるサイバーセキュリティ対策の効果的な強化等を図る。",
+    "indicator": "－",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "当アクティビティで行っている事業は、政府機関等におけるサイバーセキュリティ対策に関する現状を把握し、対策強化のための自律的かつ継続的な改善機構であるPDCAサイクルの構築及び必要なサイバーセキュリティ対策の実施を支援するとともに、PDCAサイクルが継続的かつ有効に機能するよう助言等するものであることから、定量的なアウトカムを設定することが困難であるため。",
+    "qualitativeResult": "本事業は、マネジメント監査及びペネトレーションテストを実施することで、改善に向けた助言等やそれに対するフォローアップが行われることにより、政府機関等のサイバーセキュリティ対策の強化等を図ることに寄与した。",
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      595,
+      596,
+      597,
+      598
+     ]
+    }
+   },
+   {
+    "number": "502",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "日ASEANサイバーセキュリティ政策会議等を通じた能力構築支援等の取組により、国際協力・連携を強化し、我が国の安全保障の確保に寄与する。",
+    "indicator": "－",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "当アクティビティで行っている事業について、他国との調整事項等に係るものであり、定量的なアウトカムを設定することが困難であるため。",
+    "qualitativeResult": "本事業は、諸外国との脅威認識の共有や多岐に渡る政策課題についての意見交換を活発に行うことで、相手国との信頼関係の醸成や我が国における政策の検討に資するとともに、日ASEANサイバーセキュリティ政策会議等を通じた各種協力活動や国際ワークショップの実施により、ASEAN諸国等に対する能力構築支援を推進することにより、国際協力・連携の取り組みが強化され、我が国の安全保障の確保に寄与した。",
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      599,
+      600,
+      601,
+      602
+     ]
+    }
+   },
+   {
+    "number": "503",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "プラス・セキュリティ知識の拡充を確実に継続して実施する等により、サイバーセキュリティの確保に資する。",
+    "indicator": "－",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "当アクティビティで行われている事業について、単年度ごとに予算が措置される政策立案のための費用であり、本政策を取り巻く環境により事業内容が変わる等あることから定量的なアウトカムを設定することが困難であるため。",
+    "qualitativeResult": "本事業は、企業等経営者層のサイバーセキュリティに係る「プラス・セキュリティ」知識の補充及び内外のセキュリティ専門人材との共同等が円滑に行われることが必要な事業であり、上記を実施することで「戦略マネジメント層」の充実等に寄与した。",
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      603,
+      604,
+      605,
+      606
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "政府機関等のサイバーセキュリティ対策を強化するためのマネジメント監査の実施支援及び助言業務、独立行政法人等に対する監査業務の委託等",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      534
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "マネジメント監査及びペネトレーションテストの実施",
+    "indicator": "実施府省庁、法人数",
+    "unit": "実施府省庁等数",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2020": 70.0,
+      "2021": 55.0,
+      "2022": 57.0,
+      "2023": 58.0,
+      "2024": 57.0,
+      "2025": 59.0,
+      "2026": 43.0
+     },
+     "actual": {
+      "2020": 70.0,
+      "2021": 55.0,
+      "2022": 57.0,
+      "2023": 58.0,
+      "2024": 57.0,
+      "2025": 41.0
+     },
+     "achievement": {
+      "2020": 100.0,
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 69.5
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      535,
+      536,
+      537,
+      538
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "マネジメント監査及びペネトレーションテストの実施を通じて、政府機関等におけるサイバーセキュリティ対策の効果的な強化等を図る。",
+    "indicator": "－",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "当アクティビティで行っている事業は、政府機関等におけるサイバーセキュリティ対策に関する現状を把握し、対策強化のための自律的かつ継続的な改善機構であるPDCAサイクルの構築及び必要なサイバーセキュリティ対策の実施を支援するとともに、PDCAサイクルが継続的かつ有効に機能するよう助言等するものであることから、定量的なアウトカムを設定することが困難であるため。",
+    "qualitativeResult": "本事業は、マネジメント監査及びペネトレーションテストを実施することで、改善に向けた助言等やそれに対するフォローアップが行われることにより、政府機関等のサイバーセキュリティ対策の強化等を図ることに寄与した。",
+    "values": {
+     "targetYear": {
+      "2024": 1.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      539,
+      540,
+      541,
+      542
+     ]
+    }
+   }
+  ]
+ },
+ "recipients": {
+  "2024": [
+   {
+    "block": "A",
+    "blockName": "ボストン・コンサルティング・グループ合同会社",
+    "role": "的確なサイバーセキュリティ政策の立案等のための検討",
+    "blockTotal": 19800000,
+    "name": "ボストン・コンサルティング・グループ合同会社",
+    "corporateNumber": "2010001029085",
+    "isOther": false,
+    "recipientTotal": 19800000,
+    "contractSummary": "プラス・セキュリティ知識補充に係る人材育成に関する調査業務",
+    "amount": 19800000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 4,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      436
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社三菱総合研究所　ほか",
+    "role": "サプライチェーンリスク対応のための技術検証体制構築に関する調査費",
+    "blockTotal": 257883120,
+    "name": "株式会社三菱総合研究所",
+    "corporateNumber": "6010001030403",
+    "isOther": false,
+    "recipientTotal": 257400000,
+    "contractSummary": "サプライチェーンリスク対応のための技術検証体制構築等に関する調査",
+    "amount": 257400000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      437
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社三菱総合研究所　ほか",
+    "role": "サプライチェーンリスク対応のための技術検証体制構築に関する調査費",
+    "blockTotal": null,
+    "name": "一般財団法人　安全保障貿易情報センター",
+    "corporateNumber": "4010405009482",
+    "isOther": false,
+    "recipientTotal": 237600,
+    "contractSummary": "統合データベース「ＣＨＡＳＥＲコーナー」の利用",
+    "amount": 237600,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      438
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社三菱総合研究所　ほか",
+    "role": "サプライチェーンリスク対応のための技術検証体制構築に関する調査費",
+    "blockTotal": null,
+    "name": "株式会社テカナリエ",
+    "corporateNumber": "4010001166942",
+    "isOther": false,
+    "recipientTotal": 198000,
+    "contractSummary": "テカナリエレポート９８件配信サービス",
+    "amount": 198000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      439
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社三菱総合研究所　ほか",
+    "role": "サプライチェーンリスク対応のための技術検証体制構築に関する調査費",
+    "blockTotal": null,
+    "name": "ニフティ株式会社",
+    "corporateNumber": "7011101079619",
+    "isOther": false,
+    "recipientTotal": 47520,
+    "contractSummary": "モバイル端末に係る通信サービス契約",
+    "amount": 47520,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      440
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "一般社団法人ＪＰＣＥＲＴコーディネーションセンター",
+    "role": "サイバーセキュリティ協議会の運用",
+    "blockTotal": 50332405,
+    "name": "一般社団法人ＪＰＣＥＲＴコーディネーションセンター",
+    "corporateNumber": "9010005006504",
+    "isOther": false,
+    "recipientTotal": 50332405,
+    "contractSummary": "令和５年度　サイバーセキュリティに関する事象が発生した場合における国内外の関係者との連絡調整に係る事務",
+    "amount": 50332405,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      441
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "一般財団法人　海外通信・放送コンサルティング協力　ほか",
+    "role": "グローバルな脅威情報共有及び事故対応等に係る連携の強化",
+    "blockTotal": 11746194,
+    "name": "一般財団法人　海外通信・放送コンサルティング協力",
+    "corporateNumber": "8010705001805",
+    "isOther": false,
+    "recipientTotal": 6589000,
+    "contractSummary": "日ＡＳＥＡＮサイバーセキュリティ官民連携に関する調査等業務",
+    "amount": 6589000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      442
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "一般財団法人　海外通信・放送コンサルティング協力　ほか",
+    "role": "グローバルな脅威情報共有及び事故対応等に係る連携の強化",
+    "blockTotal": null,
+    "name": "ＦｕｎＴｒｅ株式会社",
+    "corporateNumber": "1011101059824",
+    "isOther": false,
+    "recipientTotal": 960520,
+    "contractSummary": "ＦＩＲＳＴ福岡開催におけるブース展示来訪者向けNISC広報ノベルティ物品の製造等業務",
+    "amount": 960520,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      443
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "一般財団法人　海外通信・放送コンサルティング協力　ほか",
+    "role": "グローバルな脅威情報共有及び事故対応等に係る連携の強化",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 907221,
+    "contractSummary": "その他",
+    "amount": 907221,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      444
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "一般財団法人　海外通信・放送コンサルティング協力　ほか",
+    "role": "グローバルな脅威情報共有及び事故対応等に係る連携の強化",
+    "blockTotal": null,
+    "name": "株式会社ムラヤマ",
+    "corporateNumber": "5010001007765",
+    "isOther": false,
+    "recipientTotal": 875072,
+    "contractSummary": "ＦＩＲＳＴ福岡開催におけるブース展示にかかるデザイン等業務",
+    "amount": 875072,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      445
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "一般財団法人　海外通信・放送コンサルティング協力　ほか",
+    "role": "グローバルな脅威情報共有及び事故対応等に係る連携の強化",
+    "blockTotal": null,
+    "name": "富士電機ＩＴソリューション株式会社",
+    "corporateNumber": "9010001087242",
+    "isOther": false,
+    "recipientTotal": 582120,
+    "contractSummary": "令和５年度Ｗｅｂ会議システムの利用",
+    "amount": 582120,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      446
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "一般財団法人　海外通信・放送コンサルティング協力　ほか",
+    "role": "グローバルな脅威情報共有及び事故対応等に係る連携の強化",
+    "blockTotal": null,
+    "name": "ＦＩＲＳＴ事務局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 383600,
+    "contractSummary": "ＦＩＲＳＴ加盟に伴う年会費（２０２４年）",
+    "amount": 383600,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      447
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "一般財団法人　海外通信・放送コンサルティング協力　ほか",
+    "role": "グローバルな脅威情報共有及び事故対応等に係る連携の強化",
+    "blockTotal": null,
+    "name": "Ｍａｓａｋｏ　Ｍｉｌｌｅｒ　Ｐｔｅ．Ｌｔｄ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 372400,
+    "contractSummary": "シンガポール・インターナショナル・サイバーウィーク及び同イベント期間中の各国サイバーセキュリティ当局等との会合における通訳業務",
+    "amount": 372400,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      448
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "一般財団法人　海外通信・放送コンサルティング協力　ほか",
+    "role": "グローバルな脅威情報共有及び事故対応等に係る連携の強化",
+    "blockTotal": null,
+    "name": "株式会社ジェイ・アンド・ワイ",
+    "corporateNumber": "1010001141543",
+    "isOther": false,
+    "recipientTotal": 282916,
+    "contractSummary": "外国出張に係る携帯電話及びWi-Fiルーターレンタル",
+    "amount": 282916,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      449
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "一般財団法人　海外通信・放送コンサルティング協力　ほか",
+    "role": "グローバルな脅威情報共有及び事故対応等に係る連携の強化",
+    "blockTotal": null,
+    "name": "個人Ａ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 279857,
+    "contractSummary": "National CSIRT会議及びFIRST年次会議出席に係る参加費",
+    "amount": 279857,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      450
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "一般財団法人　海外通信・放送コンサルティング協力　ほか",
+    "role": "グローバルな脅威情報共有及び事故対応等に係る連携の強化",
+    "blockTotal": null,
+    "name": "個人Ｂ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 278363,
+    "contractSummary": "National CSIRT会議及びFIRST年次会議出席に係る参加費",
+    "amount": 278363,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      451
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "一般財団法人　海外通信・放送コンサルティング協力　ほか",
+    "role": "グローバルな脅威情報共有及び事故対応等に係る連携の強化",
+    "blockTotal": null,
+    "name": "株式会社　アナハイム・テクノロジー",
+    "corporateNumber": "4010001074443",
+    "isOther": false,
+    "recipientTotal": 235125,
+    "contractSummary": "ＮＩＳＣ英語版ウェブサイトにおけるＡＳＥＡＮ関連ページ等作成業務",
+    "amount": 235125,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      452
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "一般財団法人　海外通信・放送コンサルティング協力　ほか",
+    "role": "国際連携によるサイバー攻撃即応体制の確立",
+    "blockTotal": 109238719,
+    "name": "一般財団法人　海外通信・放送コンサルティング協力",
+    "corporateNumber": "8010705001805",
+    "isOther": false,
+    "recipientTotal": 30800000,
+    "contractSummary": "日ＡＳＥＡＮ友好協力５０周年会議に係る調査等業務",
+    "amount": 30800000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      453
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "一般財団法人　海外通信・放送コンサルティング協力　ほか",
+    "role": "国際連携によるサイバー攻撃即応体制の確立",
+    "blockTotal": null,
+    "name": "株式会社ステージ",
+    "corporateNumber": "3013301015869",
+    "isOther": false,
+    "recipientTotal": 28981713,
+    "contractSummary": "日ＡＳＥＡＮ友好協力５０周年会議等の開催・運営等支援業務",
+    "amount": 28981713,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 4,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      454
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "一般財団法人　海外通信・放送コンサルティング協力　ほか",
+    "role": "国際連携によるサイバー攻撃即応体制の確立",
+    "blockTotal": null,
+    "name": "株式会社メディアアトリエ",
+    "corporateNumber": "1011001037079",
+    "isOther": false,
+    "recipientTotal": 27191906,
+    "contractSummary": "令和５年度　日・ＡＳＥＡＮサイバーセキュリティ政策会議等の開催・運営等支援業務",
+    "amount": 27191906,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      455
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "一般財団法人　海外通信・放送コンサルティング協力　ほか",
+    "role": "国際連携によるサイバー攻撃即応体制の確立",
+    "blockTotal": null,
+    "name": "株式会社三菱総合研究所",
+    "corporateNumber": "6010001030403",
+    "isOther": false,
+    "recipientTotal": 12738000,
+    "contractSummary": "インド太平洋地域における能力構築に関する調査",
+    "amount": 7238000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      456
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "一般財団法人　海外通信・放送コンサルティング協力　ほか",
+    "role": "国際連携によるサイバー攻撃即応体制の確立",
+    "blockTotal": null,
+    "name": "株式会社三菱総合研究所",
+    "corporateNumber": "6010001030403",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和５年度ＡＳＥＡＮ諸国との国際連携による机上演習実施に関する調査",
+    "amount": 5500000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      457
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "一般財団法人　海外通信・放送コンサルティング協力　ほか",
+    "role": "国際連携によるサイバー攻撃即応体制の確立",
+    "blockTotal": null,
+    "name": "株式会社野村総合研究所",
+    "corporateNumber": "4010001054032",
+    "isOther": false,
+    "recipientTotal": 8999100,
+    "contractSummary": "令和５年度情報共有ツールの運用・保守等業務",
+    "amount": 8999100,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      458
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "一般財団法人　海外通信・放送コンサルティング協力　ほか",
+    "role": "国際連携によるサイバー攻撃即応体制の確立",
+    "blockTotal": null,
+    "name": "株式会社十印",
+    "corporateNumber": "3010401048213",
+    "isOther": false,
+    "recipientTotal": 528000,
+    "contractSummary": "多言語翻訳ソフトのライセンス購入に関して",
+    "amount": 528000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      459
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "アライドテレシス株式会社",
+    "role": "「政府機関等のサイバーセキュリティ対策のための統一基準群」に基づく施策の評価",
+    "blockTotal": 22878900,
+    "name": "アライドテレシス株式会社",
+    "corporateNumber": "5010701015555",
+    "isOther": false,
+    "recipientTotal": 15400000,
+    "contractSummary": "令和５年度各府省庁等CSIRT要員における情報セキュリティインシデント対処能力評価に関する業務",
+    "amount": 15400000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      460
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "アライドテレシス株式会社",
+    "role": "「政府機関等のサイバーセキュリティ対策のための統一基準群」に基づく施策の評価",
+    "blockTotal": null,
+    "name": "エヌ・ティ・ティ・アドバンステクノロジ株式会社",
+    "corporateNumber": "9011101028202",
+    "isOther": false,
+    "recipientTotal": 7478900,
+    "contractSummary": "令和５年度　政府機関等のＣＳＩＲＴが備えるべき対処能力に関する整理・検討業務",
+    "amount": 7478900,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      461
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "ＫＰＭＧコンサルティング株式会社　ほか",
+    "role": "各府省庁等の情報システムに対するマネジメント監査及びペネトレーションテスト",
+    "blockTotal": 408870000,
+    "name": "ＫＰＭＧコンサルティング株式会社",
+    "corporateNumber": "8010001144647",
+    "isOther": false,
+    "recipientTotal": 141350000,
+    "contractSummary": "政府機関等のサイバーセキュリティ対策を強化するためのマネジメント監査の実施支援及び助言業務（その１）",
+    "amount": 112750000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      462
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "ＫＰＭＧコンサルティング株式会社　ほか",
+    "role": "各府省庁等の情報システムに対するマネジメント監査及びペネトレーションテスト",
+    "blockTotal": null,
+    "name": "ＫＰＭＧコンサルティング株式会社",
+    "corporateNumber": "8010001144647",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "政府機関等のサイバーセキュリティ対策を強化するためのマネジメント監査の実施支援及び助言業務",
+    "amount": 28600000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      463
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "ＫＰＭＧコンサルティング株式会社　ほか",
+    "role": "各府省庁等の情報システムに対するマネジメント監査及びペネトレーションテスト",
+    "blockTotal": null,
+    "name": "ＰｗＣあらた有限責任監査法人",
+    "corporateNumber": "8010005011876",
+    "isOther": false,
+    "recipientTotal": 96360000,
+    "contractSummary": "政府機関等のサイバーセキュリティ対策を強化するためのマネジメント監査の実施支援及び助言業務（その２）",
+    "amount": 96360000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      464
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "ＫＰＭＧコンサルティング株式会社　ほか",
+    "role": "各府省庁等の情報システムに対するマネジメント監査及びペネトレーションテスト",
+    "blockTotal": null,
+    "name": "株式会社サイバーディフェンス研究所",
+    "corporateNumber": "6010001120410",
+    "isOther": false,
+    "recipientTotal": 90200000,
+    "contractSummary": "令和４年度　ペネトレーションテストによる政府機関等情報システムのセキュリティ対策状況調査（追加分（その１））",
+    "amount": 90200000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      465
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "ＫＰＭＧコンサルティング株式会社　ほか",
+    "role": "各府省庁等の情報システムに対するマネジメント監査及びペネトレーションテスト",
+    "blockTotal": null,
+    "name": "株式会社ファイブドライブ",
+    "corporateNumber": "4010001095076",
+    "isOther": false,
+    "recipientTotal": 80960000,
+    "contractSummary": "令和4年度ペネトレーションテストによる政府機関等情報システムのセキュリティ対策状況調査（追加分（その２））",
+    "amount": 70400000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      466
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "ＫＰＭＧコンサルティング株式会社　ほか",
+    "role": "各府省庁等の情報システムに対するマネジメント監査及びペネトレーションテスト",
+    "blockTotal": null,
+    "name": "株式会社ファイブドライブ",
+    "corporateNumber": "4010001095076",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和5年度　ペネトレーションテストによる政府機関等情報システムのセキュリティ対策状況調査",
+    "amount": 10560000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      467
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "個人Ａ　ほか",
+    "role": "「政府情報システムのためのセキュリティ評価制度（ISMAP）」の制度運営に係る経費",
+    "blockTotal": 303600,
+    "name": "個人Ａ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 99132,
+    "contractSummary": "ＩＳＭＡＰ運営委員会",
+    "amount": 99132,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      468
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "個人Ａ　ほか",
+    "role": "「政府情報システムのためのセキュリティ評価制度（ISMAP）」の制度運営に係る経費",
+    "blockTotal": null,
+    "name": "個人Ｂ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 72285,
+    "contractSummary": "ＩＳＭＡＰ運営委員会",
+    "amount": 72285,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      469
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "個人Ａ　ほか",
+    "role": "「政府情報システムのためのセキュリティ評価制度（ISMAP）」の制度運営に係る経費",
+    "blockTotal": null,
+    "name": "個人Ｃ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 57828,
+    "contractSummary": "ＩＳＭＡＰ運営委員会",
+    "amount": 57828,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      470
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "個人Ａ　ほか",
+    "role": "「政府情報システムのためのセキュリティ評価制度（ISMAP）」の制度運営に係る経費",
+    "blockTotal": null,
+    "name": "個人Ｄ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 43371,
+    "contractSummary": "ＩＳＭＡＰ運営委員会",
+    "amount": 43371,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      471
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "個人Ａ　ほか",
+    "role": "「政府情報システムのためのセキュリティ評価制度（ISMAP）」の制度運営に係る経費",
+    "blockTotal": null,
+    "name": "麹町税務署",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 30984,
+    "contractSummary": "ＩＳＭＡＰ運営委員会",
+    "amount": 30984,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      472
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "独立行政法人　情報処理推進機構",
+    "role": "独立行政法人及び指定法人におけるサイバーセキュリティ施策の評価委託",
+    "blockTotal": 400452901,
+    "name": "独立行政法人　情報処理推進機構",
+    "corporateNumber": "5010005007126",
+    "isOther": false,
+    "recipientTotal": 400452901,
+    "contractSummary": "令和４年度　独立行政法人等に対する監査業務の委託（追加分）",
+    "amount": 368601961,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      473
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "独立行政法人　情報処理推進機構",
+    "role": "独立行政法人及び指定法人におけるサイバーセキュリティ施策の評価委託",
+    "blockTotal": null,
+    "name": "独立行政法人　情報処理推進機構",
+    "corporateNumber": "5010005007126",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和５年度　独立行政法人等に対する監査業務の委託",
+    "amount": 31850940,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      474
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "パシフィックコンサルタンツ株式会社",
+    "role": "重要インフラのサイバーセキュリティに係る基準整備等の推進",
+    "blockTotal": 16500000,
+    "name": "パシフィックコンサルタンツ株式会社",
+    "corporateNumber": "8013401001509",
+    "isOther": false,
+    "recipientTotal": 16500000,
+    "contractSummary": "重要インフラのサイバーセキュリティに係る相互依存性分析等の調査",
+    "amount": 16500000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      475
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "東日本電信電話株式会社　ほか",
+    "role": "サイバーセキュリティインシデントに係る調査",
+    "blockTotal": 116360,
+    "name": "東日本電信電話株式会社",
+    "corporateNumber": "8011101028104",
+    "isOther": false,
+    "recipientTotal": 75240,
+    "contractSummary": "情報収集及び解析機能強化のためのインターネット環境整備に係る通信回線提供業務",
+    "amount": 75240,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      476
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "東日本電信電話株式会社　ほか",
+    "role": "サイバーセキュリティインシデントに係る調査",
+    "blockTotal": null,
+    "name": "株式会社日経ＢＰマーケティング",
+    "corporateNumber": "4010401087739",
+    "isOther": false,
+    "recipientTotal": 28800,
+    "contractSummary": "日経クロステックの購読",
+    "amount": 28800,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      477
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "東日本電信電話株式会社　ほか",
+    "role": "サイバーセキュリティインシデントに係る調査",
+    "blockTotal": null,
+    "name": "株式会社ＮＴＴドコモ",
+    "corporateNumber": "1010001067912",
+    "isOther": false,
+    "recipientTotal": 12320,
+    "contractSummary": "情報収集及び解析機能強化のためのインターネット環境整備に係る通信回線提供業務",
+    "amount": 12320,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      478
+     ]
+    }
+   },
+   {
+    "block": "L",
+    "blockName": "一般社団法人ＪＰＣＥＲＴコーディネーションセンター",
+    "role": "国際的なインシデント対応のためのCSIRT機能の構築・運用",
+    "blockTotal": 22636401,
+    "name": "一般社団法人ＪＰＣＥＲＴコーディネーションセンター",
+    "corporateNumber": "9010005006504",
+    "isOther": false,
+    "recipientTotal": 22636401,
+    "contractSummary": "令和５年度ＮＩＳＣ－ＪＰＣＥＲＴ／ＣＣのパートナーシップ実施委託事業",
+    "amount": 22636401,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      479
+     ]
+    }
+   },
+   {
+    "block": "M",
+    "blockName": "三井不動産株式会社　ほか",
+    "role": "サイバーセキュリティ対処調整センターの運用",
+    "blockTotal": 26390935,
+    "name": "三井不動産株式会社",
+    "corporateNumber": "6010001034957",
+    "isOther": false,
+    "recipientTotal": 25327785,
+    "contractSummary": "令和５年度霞が関ビルの入居申込（霞が関ビルディング２９階）",
+    "amount": 24563652,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      480
+     ]
+    }
+   },
+   {
+    "block": "M",
+    "blockName": "三井不動産株式会社　ほか",
+    "role": "サイバーセキュリティ対処調整センターの運用",
+    "blockTotal": null,
+    "name": "三井不動産株式会社",
+    "corporateNumber": "6010001034957",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和５年度霞ヶ関ビルの入居申込付随する冷却水の使用（ＮＩＳＣ）",
+    "amount": 384024,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      481
+     ]
+    }
+   },
+   {
+    "block": "M",
+    "blockName": "三井不動産株式会社　ほか",
+    "role": "サイバーセキュリティ対処調整センターの運用",
+    "blockTotal": null,
+    "name": "三井不動産株式会社",
+    "corporateNumber": "6010001034957",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "霞が関ビルディング光熱水料",
+    "amount": 380109,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      482
+     ]
+    }
+   },
+   {
+    "block": "M",
+    "blockName": "三井不動産株式会社　ほか",
+    "role": "サイバーセキュリティ対処調整センターの運用",
+    "blockTotal": null,
+    "name": "ＯＫＩクロステック株式会社",
+    "corporateNumber": "6010701001991",
+    "isOther": false,
+    "recipientTotal": 549780,
+    "contractSummary": "霞が関ビルディング執務室電話設備保守業務（令和５年度）",
+    "amount": 549780,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      483
+     ]
+    }
+   },
+   {
+    "block": "M",
+    "blockName": "三井不動産株式会社　ほか",
+    "role": "サイバーセキュリティ対処調整センターの運用",
+    "blockTotal": null,
+    "name": "三井不動産ファシリティーズ株式会社",
+    "corporateNumber": "8010501007717",
+    "isOther": false,
+    "recipientTotal": 513370,
+    "contractSummary": "サイバーセキュリティ対処調整センターに係る事務室の清掃業務",
+    "amount": 448800,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      484
+     ]
+    }
+   },
+   {
+    "block": "M",
+    "blockName": "三井不動産株式会社　ほか",
+    "role": "サイバーセキュリティ対処調整センターの運用",
+    "blockTotal": null,
+    "name": "三井不動産ファシリティーズ株式会社",
+    "corporateNumber": "8010501007717",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "霞が関ビルディング２９階防火対象物点検及び防災管理点検",
+    "amount": 64570,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      485
+     ]
+    }
+   },
+   {
+    "block": "N",
+    "blockName": "ＴＩＳ株式会社　ほか",
+    "role": "社会経済を支える事業者等におけるリスク評価の実施支援等",
+    "blockTotal": 36770007,
+    "name": "ＴＩＳ株式会社",
+    "corporateNumber": "2010001134133",
+    "isOther": false,
+    "recipientTotal": 36520000,
+    "contractSummary": "令和５年度　社会経済を支える事業者等におけるリスクマネジメントの促進に係る調査事業",
+    "amount": 36520000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      486
+     ]
+    }
+   },
+   {
+    "block": "N",
+    "blockName": "ＴＩＳ株式会社　ほか",
+    "role": "社会経済を支える事業者等におけるリスク評価の実施支援等",
+    "blockTotal": null,
+    "name": "個人Ａ",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 152394,
+    "contractSummary": "社会経済を支える事業者等におけるリスク評価の実施支援等",
+    "amount": 152394,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      487
+     ]
+    }
+   },
+   {
+    "block": "N",
+    "blockName": "ＴＩＳ株式会社　ほか",
+    "role": "社会経済を支える事業者等におけるリスク評価の実施支援等",
+    "blockTotal": null,
+    "name": "個人Ｂ",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 97613,
+    "contractSummary": "社会経済を支える事業者等におけるリスク評価の実施支援等",
+    "amount": 97613,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      488
+     ]
+    }
+   },
+   {
+    "block": "O",
+    "blockName": "ニュートン・コンサルティング株式会社",
+    "role": "情報共有システムを活用した演習・訓練の実施",
+    "blockTotal": 49500000,
+    "name": "ニュートン・コンサルティング株式会社",
+    "corporateNumber": "9010001104724",
+    "isOther": false,
+    "recipientTotal": 49500000,
+    "contractSummary": "情報共有システム(JISPシステム)を活用した演習訓練等企画・実施支援業務",
+    "amount": 49500000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      489
+     ]
+    }
+   },
+   {
+    "block": "P",
+    "blockName": "株式会社日立製作所　ほか",
+    "role": "大阪万博におけるサイバーセキュリティの確保に向けた取組の推進",
+    "blockTotal": 154761200,
+    "name": "株式会社日立製作所",
+    "corporateNumber": "7010001008844",
+    "isOther": false,
+    "recipientTotal": 111446720,
+    "contractSummary": "令和５年度　社会経済を支える事業者等におけるサイバーセキュリティに係るリスク評価事業",
+    "amount": 111446720,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      490
+     ]
+    }
+   },
+   {
+    "block": "P",
+    "blockName": "株式会社日立製作所　ほか",
+    "role": "大阪万博におけるサイバーセキュリティの確保に向けた取組の推進",
+    "blockTotal": null,
+    "name": "ニュートン・コンサルティング株式会社",
+    "corporateNumber": "9010001104724",
+    "isOther": false,
+    "recipientTotal": 43314480,
+    "contractSummary": "2025年日本国際博覧会に向けた情報共有システム(JISPシステム)を活用した演習訓練等の企画・実施支援業務",
+    "amount": 43314480,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      491
+     ]
+    }
+   },
+   {
+    "block": "Q",
+    "blockName": "みずほリサーチ＆テクノロジーズ株式会社　ほか",
+    "role": "ナショナルサート機能強化に向けた調査・研究費",
+    "blockTotal": 43819875,
+    "name": "みずほリサーチ＆テクノロジーズ株式会社",
+    "corporateNumber": "9010001027685",
+    "isOther": false,
+    "recipientTotal": 33919875,
+    "contractSummary": "ナショナルサート機能強化におけるサイバーインフラ事業者のサイバーセキュリティに係るレジリエンス向上等に向けた調査・研究",
+    "amount": 33919875,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      492
+     ]
+    }
+   },
+   {
+    "block": "Q",
+    "blockName": "みずほリサーチ＆テクノロジーズ株式会社　ほか",
+    "role": "ナショナルサート機能強化に向けた調査・研究費",
+    "blockTotal": null,
+    "name": "弁護士法人西村あさひ法律事務所",
+    "corporateNumber": "7010405010909",
+    "isOther": false,
+    "recipientTotal": 9900000,
+    "contractSummary": "ナショナルサート機能強化に向けた諸外国の法制度等に関する調査・研究",
+    "amount": 9900000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      493
+     ]
+    }
+   },
+   {
+    "block": "R",
+    "blockName": "有限責任監査法人トーマツ",
+    "role": "政府統一基準群改定支援事業",
+    "blockTotal": 22000000,
+    "name": "有限責任監査法人トーマツ",
+    "corporateNumber": "5010405001703",
+    "isOther": false,
+    "recipientTotal": 22000000,
+    "contractSummary": "令和５年度　政府統一基準群の改定支援作業",
+    "amount": 22000000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      494
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "block": "A",
+    "blockName": "吉本興業株式会社",
+    "role": "的確なサイバーセキュリティ政策の立案等のための検討",
+    "blockTotal": 8640000,
+    "name": "吉本興業株式会社",
+    "corporateNumber": "2120001126730",
+    "isOther": false,
+    "recipientTotal": 8640000,
+    "contractSummary": "2025年「サイバーセキュリティ月間」に係る企画・運営等を中心とした普及啓発に関する業務",
+    "amount": 8640000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 70.1,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      405
+     ]
+    }
+   },
+   {
+    "block": "AA",
+    "blockName": "株式会社クロス・マーケティング",
+    "role": "スクリーニング調査等",
+    "blockTotal": 3850000,
+    "name": "株式会社クロス・マーケティング",
+    "corporateNumber": "9010001086351",
+    "isOther": false,
+    "recipientTotal": 3850000,
+    "contractSummary": "サイバーセキュリティ人材に関する動向調査",
+    "amount": 3850000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      406
+     ]
+    }
+   },
+   {
+    "block": "AB",
+    "blockName": "株式会社コトブキ企画",
+    "role": "デジタルブックの作成",
+    "blockTotal": 250000,
+    "name": "株式会社コトブキ企画",
+    "corporateNumber": "6120001063920",
+    "isOther": false,
+    "recipientTotal": 250000,
+    "contractSummary": "サイバーセキュリティの現況調査及び『インターネットの安全・安心ハンドブックVer.5.10』改訂業務",
+    "amount": 250000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      407
+     ]
+    }
+   },
+   {
+    "block": "AC",
+    "blockName": "アルバイオ株式会社",
+    "role": "有識者会議の運用業務等",
+    "blockTotal": 990000,
+    "name": "アルバイオ株式会社",
+    "corporateNumber": "2010401100131",
+    "isOther": false,
+    "recipientTotal": 990000,
+    "contractSummary": "安全保障環境の変化等を踏まえたサイバーセキュリティの強化に向けた取組に関する周知促進コンテンツ策定検討に関する調査研究",
+    "amount": 990000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      408
+     ]
+    }
+   },
+   {
+    "block": "AD",
+    "blockName": "株式会社ＩＤＲ",
+    "role": "コンテンツ制作のデザイン業務",
+    "blockTotal": 880000,
+    "name": "株式会社ＩＤＲ",
+    "corporateNumber": "1010401076380",
+    "isOther": false,
+    "recipientTotal": 880000,
+    "contractSummary": "安全保障環境の変化等を踏まえたサイバーセキュリティの強化に向けた取組に関する周知促進コンテンツ策定検討に関する調査研究",
+    "amount": 880000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      409
+     ]
+    }
+   },
+   {
+    "block": "AE",
+    "blockName": "ストーンビートセキュリティ株式会社",
+    "role": "第１部、第２部訓練準備等",
+    "blockTotal": 6380000,
+    "name": "ストーンビートセキュリティ株式会社",
+    "corporateNumber": "9010601047835",
+    "isOther": false,
+    "recipientTotal": 6380000,
+    "contractSummary": "令和６年度府省庁及び独立行政法人等に対するインシデントハンドリング研修業務",
+    "amount": 6380000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      410
+     ]
+    }
+   },
+   {
+    "block": "AF",
+    "blockName": "株式会社マクロミル",
+    "role": "Webアンケート配信・回収システムの提供等",
+    "blockTotal": 1100000,
+    "name": "株式会社マクロミル",
+    "corporateNumber": "8010001157236",
+    "isOther": false,
+    "recipientTotal": 1100000,
+    "contractSummary": "日本国内のランサムウェア対策状況に関する調査",
+    "amount": 1100000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      411
+     ]
+    }
+   },
+   {
+    "block": "AG",
+    "blockName": "株式会社Ｓｅｎｒｉｃｈ",
+    "role": "調査分析結果の整理・考察・報告書（案）の作成を実施",
+    "blockTotal": 3960000,
+    "name": "株式会社Ｓｅｎｒｉｃｈ",
+    "corporateNumber": "7010001210417",
+    "isOther": false,
+    "recipientTotal": 3960000,
+    "contractSummary": "日本国内のランサムウェア対策状況に関する調査",
+    "amount": 3960000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      412
+     ]
+    }
+   },
+   {
+    "block": "AH",
+    "blockName": "株式会社日立ソリューションズ",
+    "role": "予備調査の実施、個別監査計画書の作成、往査、監査調書・個別監査報告書の作成等",
+    "blockTotal": 16885000,
+    "name": "株式会社日立ソリューションズ",
+    "corporateNumber": "8010701019462",
+    "isOther": false,
+    "recipientTotal": 16885000,
+    "contractSummary": "令和6 年度 独立行政法人等に対する監査業務の委託",
+    "amount": 10131000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      413
+     ]
+    }
+   },
+   {
+    "block": "AH",
+    "blockName": "株式会社日立ソリューションズ",
+    "role": "予備調査の実施、個別監査計画書の作成、往査、監査調書・個別監査報告書の作成等",
+    "blockTotal": null,
+    "name": "株式会社日立ソリューションズ",
+    "corporateNumber": "8010701019462",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和5 年度 独立行政法人等に対する監査業務の委託（追加分）",
+    "amount": 6754000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      414
+     ]
+    }
+   },
+   {
+    "block": "AI",
+    "blockName": "株式会社ファイブドライブ",
+    "role": "計画作成、実施及び実施結果のとりまとめに関する支援及び助言業務",
+    "blockTotal": 6930000,
+    "name": "株式会社ファイブドライブ",
+    "corporateNumber": "4010001095076",
+    "isOther": false,
+    "recipientTotal": 6930000,
+    "contractSummary": "令和6 年度 独立行政法人等に対する監査業務の委託",
+    "amount": 6930000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      415
+     ]
+    }
+   },
+   {
+    "block": "AJ",
+    "blockName": "ジーブレイン株式会社",
+    "role": "予備調査の実施、個別調書（計画）の作成、ヒアリング、個別調書（結果）・個別フォローアップ報告書の作成に係る支援及び助言業務",
+    "blockTotal": 7304000,
+    "name": "ジーブレイン株式会社",
+    "corporateNumber": "7130001058910",
+    "isOther": false,
+    "recipientTotal": 7304000,
+    "contractSummary": "令和5 年度 独立行政法人等に対する監査業務の委託（追加分）",
+    "amount": 7304000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      416
+     ]
+    }
+   },
+   {
+    "block": "AK",
+    "blockName": "ＩＮＴＬＯＯＰ株式会社",
+    "role": "大阪・関西万博の準備・運営等を支える事業者等に対するリスクシナリオの調査・検証等",
+    "blockTotal": 26510000,
+    "name": "ＩＮＴＬＯＯＰ株式会社",
+    "corporateNumber": "6010401064612",
+    "isOther": false,
+    "recipientTotal": 26510000,
+    "contractSummary": "大規模国際イベント等に向けた情報共有システム（JISPシステム）を活用した演習訓練等の企画・実施支援業務(令和６年度）",
+    "amount": 26510000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      417
+     ]
+    }
+   },
+   {
+    "block": "AL",
+    "blockName": "株式会社シャノン",
+    "role": "ウェブサイトの構築と運営・保守業務",
+    "blockTotal": 5500000,
+    "name": "株式会社シャノン",
+    "corporateNumber": "1010401052638",
+    "isOther": false,
+    "recipientTotal": 5500000,
+    "contractSummary": "大規模国際イベント等に向けた情報共有システム（JISPシステム）を活用した演習訓練等の企画・実施支援業務(令和６年度）",
+    "amount": 2750000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      418
+     ]
+    }
+   },
+   {
+    "block": "AL",
+    "blockName": "株式会社シャノン",
+    "role": "ウェブサイトの構築と運営・保守業務",
+    "blockTotal": null,
+    "name": "株式会社シャノン",
+    "corporateNumber": "1010401052638",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "情報共有システム(JISP システム)を活用した演習訓練等の企画・実施支援業務（令和6年度）",
+    "amount": 2750000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      419
+     ]
+    }
+   },
+   {
+    "block": "AM",
+    "blockName": "株式会社セキュリティ工学研究所",
+    "role": "ヒアリング及びサンプリング作業の一部及び追加提案している有識者検討会の構築業務",
+    "blockTotal": 5089000,
+    "name": "株式会社セキュリティ工学研究所",
+    "corporateNumber": "2011401015740",
+    "isOther": false,
+    "recipientTotal": 5089000,
+    "contractSummary": "令和６年度　サイバー攻撃被害のリスク対策の高度化に関する調査研究",
+    "amount": 5089000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      420
+     ]
+    }
+   },
+   {
+    "block": "AN",
+    "blockName": "株式会社サーベイリサーチセンター",
+    "role": "提出されたアンケート回答及びNISC から提出された調査結果の集計・整理",
+    "blockTotal": 1485000,
+    "name": "株式会社サーベイリサーチセンター",
+    "corporateNumber": "6011501006529",
+    "isOther": false,
+    "recipientTotal": 1485000,
+    "contractSummary": "令和６年度　サイバー攻撃被害のリスク対策の高度化に関する調査研究",
+    "amount": 1485000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      421
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ＦＩＲＳＴ事務局　ほか",
+    "role": "グローバルな脅威情報共有及び事故対応等に係る連携の強化",
+    "blockTotal": 16019000,
+    "name": "ＦＩＲＳＴ事務局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 9424000,
+    "contractSummary": "ＦＩＲＳＴ福岡開催における広告掲載等業務",
+    "amount": 9035000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      422
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ＦＩＲＳＴ事務局　ほか",
+    "role": "グローバルな脅威情報共有及び事故対応等に係る連携の強化",
+    "blockTotal": null,
+    "name": "ＦＩＲＳＴ事務局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＦＩＲＳＴ加盟に伴う年会費の支払い",
+    "amount": 389000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      423
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ＦＩＲＳＴ事務局　ほか",
+    "role": "グローバルな脅威情報共有及び事故対応等に係る連携の強化",
+    "blockTotal": null,
+    "name": "株式会社メディアアトリエ",
+    "corporateNumber": "1011001037079",
+    "isOther": false,
+    "recipientTotal": 3344000,
+    "contractSummary": "令和６年度ＦＩＲＳＴ年次総会におけるブースの設置等の支援業務",
+    "amount": 3344000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      424
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ＦＩＲＳＴ事務局　ほか",
+    "role": "グローバルな脅威情報共有及び事故対応等に係る連携の強化",
+    "blockTotal": null,
+    "name": "株式会社Ｄ＆Ｙ",
+    "corporateNumber": "3011101042002",
+    "isOther": false,
+    "recipientTotal": 1335000,
+    "contractSummary": "技術・報道等資料、講演資料、スピーチ原稿等の翻訳、校正、校閲業務",
+    "amount": 562000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      425
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ＦＩＲＳＴ事務局　ほか",
+    "role": "グローバルな脅威情報共有及び事故対応等に係る連携の強化",
+    "blockTotal": null,
+    "name": "株式会社Ｄ＆Ｙ",
+    "corporateNumber": "3011101042002",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "講演資料、スピーチ原稿等の翻訳、校正、校閲",
+    "amount": 242000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      426
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ＦＩＲＳＴ事務局　ほか",
+    "role": "グローバルな脅威情報共有及び事故対応等に係る連携の強化",
+    "blockTotal": null,
+    "name": "株式会社Ｄ＆Ｙ",
+    "corporateNumber": "3011101042002",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "サイバーセキュリティ２０２４概要の和文英訳業務",
+    "amount": 188000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      427
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ＦＩＲＳＴ事務局　ほか",
+    "role": "グローバルな脅威情報共有及び事故対応等に係る連携の強化",
+    "blockTotal": null,
+    "name": "株式会社Ｄ＆Ｙ",
+    "corporateNumber": "3011101042002",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "豪州サイバーセキュリティアドバイザリーの英文和訳業務について",
+    "amount": 110000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      428
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ＦＩＲＳＴ事務局　ほか",
+    "role": "グローバルな脅威情報共有及び事故対応等に係る連携の強化",
+    "blockTotal": null,
+    "name": "株式会社Ｄ＆Ｙ",
+    "corporateNumber": "3011101042002",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "豪州サイバーセキュリティアドバイザリーの英文和訳業務",
+    "amount": 60000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      429
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ＦＩＲＳＴ事務局　ほか",
+    "role": "グローバルな脅威情報共有及び事故対応等に係る連携の強化",
+    "blockTotal": null,
+    "name": "株式会社Ｄ＆Ｙ",
+    "corporateNumber": "3011101042002",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "Ｇ７でのサイバーセキュリティ関連文書の英文和訳業務",
+    "amount": 60000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      430
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ＦＩＲＳＴ事務局　ほか",
+    "role": "グローバルな脅威情報共有及び事故対応等に係る連携の強化",
+    "blockTotal": null,
+    "name": "株式会社Ｄ＆Ｙ",
+    "corporateNumber": "3011101042002",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "豪州サイバーセキュリティアドバイザリーの英文和訳業務",
+    "amount": 58000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      431
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ＦＩＲＳＴ事務局　ほか",
+    "role": "グローバルな脅威情報共有及び事故対応等に係る連携の強化",
+    "blockTotal": null,
+    "name": "株式会社Ｄ＆Ｙ",
+    "corporateNumber": "3011101042002",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "豪州サイバーセキュリティアドバイザリーの英文和訳業務について",
+    "amount": 55000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      432
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ＦＩＲＳＴ事務局　ほか",
+    "role": "グローバルな脅威情報共有及び事故対応等に係る連携の強化",
+    "blockTotal": null,
+    "name": "株式会社サイマル・インターナショナル",
+    "corporateNumber": "6010001109206",
+    "isOther": false,
+    "recipientTotal": 880000,
+    "contractSummary": "ＣＲＩサイバー机上演習における通訳業務",
+    "amount": 273000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      433
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ＦＩＲＳＴ事務局　ほか",
+    "role": "グローバルな脅威情報共有及び事故対応等に係る連携の強化",
+    "blockTotal": null,
+    "name": "株式会社サイマル・インターナショナル",
+    "corporateNumber": "6010001109206",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "カウンターランサムウェアイニシアチブ机上演習における通訳業務",
+    "amount": 242000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      434
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ＦＩＲＳＴ事務局　ほか",
+    "role": "グローバルな脅威情報共有及び事故対応等に係る連携の強化",
+    "blockTotal": null,
+    "name": "株式会社サイマル・インターナショナル",
+    "corporateNumber": "6010001109206",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "レべソン英国調査権限コミュショナー（ＩＰＣ）の国内容認表敬及び面会における通訳業務",
+    "amount": 203000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      435
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ＦＩＲＳＴ事務局　ほか",
+    "role": "グローバルな脅威情報共有及び事故対応等に係る連携の強化",
+    "blockTotal": null,
+    "name": "株式会社サイマル・インターナショナル",
+    "corporateNumber": "6010001109206",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "日英サイバー当局間協議における通訳業務",
+    "amount": 81000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      436
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ＦＩＲＳＴ事務局　ほか",
+    "role": "グローバルな脅威情報共有及び事故対応等に係る連携の強化",
+    "blockTotal": null,
+    "name": "株式会社サイマル・インターナショナル",
+    "corporateNumber": "6010001109206",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "Ｃｌｏｕｄｆｌａｒｅとのオンラインミーティングにおける通訳業務",
+    "amount": 81000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      437
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ＦＩＲＳＴ事務局　ほか",
+    "role": "グローバルな脅威情報共有及び事故対応等に係る連携の強化",
+    "blockTotal": null,
+    "name": "株式会社十印",
+    "corporateNumber": "3010401048213",
+    "isOther": false,
+    "recipientTotal": 528000,
+    "contractSummary": "多言語翻訳ソフトＡＮＺＩＮライセンスの更新の件",
+    "amount": 528000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      438
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ＦＩＲＳＴ事務局　ほか",
+    "role": "グローバルな脅威情報共有及び事故対応等に係る連携の強化",
+    "blockTotal": null,
+    "name": "株式会社ＪＡＬエービーシー",
+    "corporateNumber": "4010001110223",
+    "isOther": false,
+    "recipientTotal": 284000,
+    "contractSummary": "職員の外国出張に係る携帯電話及びＷｉ－Ｆｉルーターの利用",
+    "amount": 284000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      439
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ＦＩＲＳＴ事務局　ほか",
+    "role": "グローバルな脅威情報共有及び事故対応等に係る連携の強化",
+    "blockTotal": null,
+    "name": "株式会社ジェイ・アンド・ワイ",
+    "corporateNumber": "1010001141543",
+    "isOther": false,
+    "recipientTotal": 95000,
+    "contractSummary": "職員の外国出張に係る携帯電話及びWi-Fi ルーターレンタル利用",
+    "amount": 95000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      440
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ＦＩＲＳＴ事務局　ほか",
+    "role": "グローバルな脅威情報共有及び事故対応等に係る連携の強化",
+    "blockTotal": null,
+    "name": "個人Ａ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 84000,
+    "contractSummary": "豪州（シドニー）のサイバーセキュリティ関係企業等訪問時における通訳業務",
+    "amount": 84000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      441
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ＦＩＲＳＴ事務局　ほか",
+    "role": "グローバルな脅威情報共有及び事故対応等に係る連携の強化",
+    "blockTotal": null,
+    "name": "ＫＤＤＩ株式会社",
+    "corporateNumber": "9011101031552",
+    "isOther": false,
+    "recipientTotal": 45000,
+    "contractSummary": "海外政府系ウェブサイトの改ざん調査実施のためのＷｉ－Ｆｉルーターの調達",
+    "amount": 45000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      442
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社メディアアトリエ　ほか",
+    "role": "国際連携によるサイバー攻撃即応体制の確立",
+    "blockTotal": 49778000,
+    "name": "株式会社メディアアトリエ",
+    "corporateNumber": "1011001037079",
+    "isOther": false,
+    "recipientTotal": 32311000,
+    "contractSummary": "令和６年度　日・ＡＳＥＡＮサイバーセキュリティ政策会議等の開催、運営等支援業務",
+    "amount": 31888000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      443
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社メディアアトリエ　ほか",
+    "role": "国際連携によるサイバー攻撃即応体制の確立",
+    "blockTotal": null,
+    "name": "株式会社メディアアトリエ",
+    "corporateNumber": "1011001037079",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和６年度ＣＩＩＰワークショップの開催・運営等支援業務",
+    "amount": 423000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      444
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社メディアアトリエ　ほか",
+    "role": "国際連携によるサイバー攻撃即応体制の確立",
+    "blockTotal": null,
+    "name": "一般財団法人海外通信・放送コンサルティング協力",
+    "corporateNumber": "8010705001805",
+    "isOther": false,
+    "recipientTotal": 16390000,
+    "contractSummary": "日ＡＳＥＡＮ間におけるサイバーセキュリティ脅威情報等の収集・共有に係る調査等業務",
+    "amount": 16390000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 99.3,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      445
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社メディアアトリエ　ほか",
+    "role": "国際連携によるサイバー攻撃即応体制の確立",
+    "blockTotal": null,
+    "name": "富士電機ＩＴソリューション株式会社",
+    "corporateNumber": "9010001087242",
+    "isOther": false,
+    "recipientTotal": 582000,
+    "contractSummary": "令和６年度Ｗｅｂ会議システムの利用",
+    "amount": 582000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      446
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社メディアアトリエ　ほか",
+    "role": "国際連携によるサイバー攻撃即応体制の確立",
+    "blockTotal": null,
+    "name": "株式会社ＮＴＴ　ＥｘＣパートナー",
+    "corporateNumber": "5010001091149",
+    "isOther": false,
+    "recipientTotal": 495000,
+    "contractSummary": "サイバーセキュリティのキャリアに関する普及啓発動画の編集業務",
+    "amount": 495000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      447
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "ＫＰＭＧコンサルティング株式会社　ほか",
+    "role": "各府省庁等の情報システムに対するマネジメント監査及びペネトレーションテスト",
+    "blockTotal": 420200000,
+    "name": "ＫＰＭＧコンサルティング株式会社",
+    "corporateNumber": "8010001144647",
+    "isOther": false,
+    "recipientTotal": 143000000,
+    "contractSummary": "政府機関等のサイバーセキュリティ対策を強化するためのマネジメント監査の実施支援及び助言業務（その１）",
+    "amount": 143000000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 97.9,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      448
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "ＫＰＭＧコンサルティング株式会社　ほか",
+    "role": "各府省庁等の情報システムに対するマネジメント監査及びペネトレーションテスト",
+    "blockTotal": null,
+    "name": "有限責任監査法人トーマツ",
+    "corporateNumber": "5010405001703",
+    "isOther": false,
+    "recipientTotal": 118800000,
+    "contractSummary": "政府機関等のサイバーセキュリティ対策を強化するためのマネジメント監査の実施支援及び助言業務（その２）",
+    "amount": 96800000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 75.6,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      449
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "ＫＰＭＧコンサルティング株式会社　ほか",
+    "role": "各府省庁等の情報システムに対するマネジメント監査及びペネトレーションテスト",
+    "blockTotal": null,
+    "name": "有限責任監査法人トーマツ",
+    "corporateNumber": "5010405001703",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "政府機関等のサイバーセキュリティ対策を強化するためのマネジメント監査の実施支援及び助言業務",
+    "amount": 22000000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      450
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "ＫＰＭＧコンサルティング株式会社　ほか",
+    "role": "各府省庁等の情報システムに対するマネジメント監査及びペネトレーションテスト",
+    "blockTotal": null,
+    "name": "株式会社サイバーディフェンス研究所",
+    "corporateNumber": "6010001120410",
+    "isOther": false,
+    "recipientTotal": 86900000,
+    "contractSummary": "ペネトレーションテストによる政府機関等情報システムのセキュリティ対策状況調査（追加分（その２））",
+    "amount": 86900000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 90.3,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      451
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "ＫＰＭＧコンサルティング株式会社　ほか",
+    "role": "各府省庁等の情報システムに対するマネジメント監査及びペネトレーションテスト",
+    "blockTotal": null,
+    "name": "株式会社ファイブドライブ",
+    "corporateNumber": "4010001095076",
+    "isOther": false,
+    "recipientTotal": 71500000,
+    "contractSummary": "ペネトレーションテストによる政府機関等情報システムのセキュリティ対策状況調査（追加分（その１））",
+    "amount": 71500000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 74.3,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      452
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "東日本電信電話株式会社　ほか",
+    "role": "サイバーセキュリティインシデントに係る調査",
+    "blockTotal": 115000,
+    "name": "東日本電信電話株式会社",
+    "corporateNumber": "8011101028104",
+    "isOther": false,
+    "recipientTotal": 75000,
+    "contractSummary": "情報収集及び解析機能強化のためのインターネット環境整備に係る通信回線提供業務",
+    "amount": 75000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      453
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "東日本電信電話株式会社　ほか",
+    "role": "サイバーセキュリティインシデントに係る調査",
+    "blockTotal": null,
+    "name": "株式会社日経ＢＰマーケティング",
+    "corporateNumber": "4010401087739",
+    "isOther": false,
+    "recipientTotal": 29000,
+    "contractSummary": "日経クロステックの購読",
+    "amount": 29000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      454
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "東日本電信電話株式会社　ほか",
+    "role": "サイバーセキュリティインシデントに係る調査",
+    "blockTotal": null,
+    "name": "株式会社ＮＴＴドコモ",
+    "corporateNumber": "1010001067912",
+    "isOther": false,
+    "recipientTotal": 11000,
+    "contractSummary": "情報収集及び解析機能強化のためのインターネット環境整備に係る通信回線提供業務",
+    "amount": 11000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      455
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "一般社団法人　ＪＰＣＥＲＴコーディネーションセンター",
+    "role": "国際的なインシデント対応のためのCSIRT機能の構築・運用",
+    "blockTotal": 21020000,
+    "name": "一般社団法人ＪＰＣＥＲＴコーディネーションセンター",
+    "corporateNumber": "9010005006504",
+    "isOther": false,
+    "recipientTotal": 21020000,
+    "contractSummary": "令和６年度NISC-JPCERT/CCのパートナーシップ実施委託事業",
+    "amount": 21020000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      456
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "一般社団法人　ＪＰＣＥＲＴコーディネーションセンター",
+    "role": "サイバーセキュリティ協議会の運用",
+    "blockTotal": 42081000,
+    "name": "一般社団法人ＪＰＣＥＲＴコーディネーションセンター",
+    "corporateNumber": "9010005006504",
+    "isOther": false,
+    "recipientTotal": 42081000,
+    "contractSummary": "令和６年度サイバーセキュリティに関する事象が発生した場合における国内外の関係者との連絡調整事務の委託",
+    "amount": 42081000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      457
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "個人A　ほか",
+    "role": "「政府情報システムのためのセキュリティ評価制度（ISMAP）」の制度運営に係る経費",
+    "blockTotal": 500000,
+    "name": "個人Ａ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 116000,
+    "contractSummary": "ＩＳＭＡＰ運営委員会",
+    "amount": 116000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      458
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "個人A　ほか",
+    "role": "「政府情報システムのためのセキュリティ評価制度（ISMAP）」の制度運営に係る経費",
+    "blockTotal": null,
+    "name": "個人Ｂ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 87000,
+    "contractSummary": "ＩＳＭＡＰ運営委員会",
+    "amount": 87000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      459
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "個人A　ほか",
+    "role": "「政府情報システムのためのセキュリティ評価制度（ISMAP）」の制度運営に係る経費",
+    "blockTotal": null,
+    "name": "個人Ｃ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 87000,
+    "contractSummary": "ＩＳＭＡＰ運営委員会",
+    "amount": 87000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      460
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "個人A　ほか",
+    "role": "「政府情報システムのためのセキュリティ評価制度（ISMAP）」の制度運営に係る経費",
+    "blockTotal": null,
+    "name": "個人Ｄ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 87000,
+    "contractSummary": "ＩＳＭＡＰ運営委員会",
+    "amount": 87000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      461
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "個人A　ほか",
+    "role": "「政府情報システムのためのセキュリティ評価制度（ISMAP）」の制度運営に係る経費",
+    "blockTotal": null,
+    "name": "個人Ｅ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 72000,
+    "contractSummary": "ＩＳＭＡＰ運営委員会",
+    "amount": 72000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      462
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "個人A　ほか",
+    "role": "「政府情報システムのためのセキュリティ評価制度（ISMAP）」の制度運営に係る経費",
+    "blockTotal": null,
+    "name": "麹町税務署",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 51000,
+    "contractSummary": "ＩＳＭＡＰ運営委員会",
+    "amount": 51000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      463
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社ＦＦＲＩセキュリティ　ほか",
+    "role": "サプライチェーンリスク対応のための技術検証体制構築に関する調査費",
+    "blockTotal": 54315000,
+    "name": "株式会社ＦＦＲＩセキュリティ",
+    "corporateNumber": "3011101046226",
+    "isOther": false,
+    "recipientTotal": 53832000,
+    "contractSummary": "IoT製品のサプライチェーンリスク調査",
+    "amount": 53832000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 91.5,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      464
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社ＦＦＲＩセキュリティ　ほか",
+    "role": "サプライチェーンリスク対応のための技術検証体制構築に関する調査費",
+    "blockTotal": null,
+    "name": "一般財団法人安全保障貿易情報センター",
+    "corporateNumber": "4010405009482",
+    "isOther": false,
+    "recipientTotal": 238000,
+    "contractSummary": "統合データベース「ＣＨＡＳＥＲコーナー」の利用",
+    "amount": 238000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      465
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社ＦＦＲＩセキュリティ　ほか",
+    "role": "サプライチェーンリスク対応のための技術検証体制構築に関する調査費",
+    "blockTotal": null,
+    "name": "株式会社テカナリエ",
+    "corporateNumber": "4010001166942",
+    "isOther": false,
+    "recipientTotal": 198000,
+    "contractSummary": "テカナリエレポート９８件配信サービス",
+    "amount": 198000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      466
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社ＦＦＲＩセキュリティ　ほか",
+    "role": "サプライチェーンリスク対応のための技術検証体制構築に関する調査費",
+    "blockTotal": null,
+    "name": "ニフティ株式会社",
+    "corporateNumber": "7011101079619",
+    "isOther": false,
+    "recipientTotal": 47000,
+    "contractSummary": "モバイル端末に係る通信サービス",
+    "amount": 47000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      467
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "デロイトトーマツサイバー合同会社　ほか",
+    "role": "政府統一基準群改定支援事業",
+    "blockTotal": 34848000,
+    "name": "デロイトトーマツサイバー合同会社",
+    "corporateNumber": "4010003029619",
+    "isOther": false,
+    "recipientTotal": 22000000,
+    "contractSummary": "令和６年度　政府統一基準群の改訂支援等作業",
+    "amount": 22000000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 72.8,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      468
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "デロイトトーマツサイバー合同会社　ほか",
+    "role": "政府統一基準群改定支援事業",
+    "blockTotal": null,
+    "name": "みずほリサーチ＆テクノロジーズ株式会社",
+    "corporateNumber": "9010001027685",
+    "isOther": false,
+    "recipientTotal": 12848000,
+    "contractSummary": "令和６年度ＩＳＭＡＰ管理基準の改定事業",
+    "amount": 12848000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 69.5,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      469
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "株式会社三菱総合研究所　ほか",
+    "role": "政府機関等サイバーセキュリティ推進事業",
+    "blockTotal": 302125000,
+    "name": "株式会社三菱総合研究所",
+    "corporateNumber": "6010001030403",
+    "isOther": false,
+    "recipientTotal": 152700000,
+    "contractSummary": "サイバー防御能力向上に向けた官民連携演習等に関する調査",
+    "amount": 139500000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 90.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      470
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "株式会社三菱総合研究所　ほか",
+    "role": "政府機関等サイバーセキュリティ推進事業",
+    "blockTotal": null,
+    "name": "株式会社三菱総合研究所",
+    "corporateNumber": "6010001030403",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "日本国内のランサムウェア対策状況に関する調査",
+    "amount": 13200000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 72.8,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      471
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "株式会社三菱総合研究所　ほか",
+    "role": "政府機関等サイバーセキュリティ推進事業",
+    "blockTotal": null,
+    "name": "デロイトトーマツサイバー合同会社",
+    "corporateNumber": "4010003029619",
+    "isOther": false,
+    "recipientTotal": 38500000,
+    "contractSummary": "サイバーセキュリティ人材に関する動向調査",
+    "amount": 38500000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      472
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "株式会社三菱総合研究所　ほか",
+    "role": "政府機関等サイバーセキュリティ推進事業",
+    "blockTotal": null,
+    "name": "株式会社エヌ・ティ・ティ・データ経営研究所",
+    "corporateNumber": "1010001143390",
+    "isOther": false,
+    "recipientTotal": 24300000,
+    "contractSummary": "サイバーセキュリティの現況調査及び『インターネットの安全・安心ハンドブックＶｅｒ．５．１０』改定業務",
+    "amount": 24300000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 3,
+    "winRate": 90.2,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      473
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "株式会社三菱総合研究所　ほか",
+    "role": "政府機関等サイバーセキュリティ推進事業",
+    "blockTotal": null,
+    "name": "エヌ・ティ・ティ・アドバンステクノロジ株式会社",
+    "corporateNumber": "9011101028202",
+    "isOther": false,
+    "recipientTotal": 17336000,
+    "contractSummary": "令和６年度府省庁及び独立行政法人等に対するインシデントハンドリング研修業務",
+    "amount": 17336000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 48.6,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      474
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "株式会社三菱総合研究所　ほか",
+    "role": "政府機関等サイバーセキュリティ推進事業",
+    "blockTotal": null,
+    "name": "株式会社サイバージムジャパン",
+    "corporateNumber": "9010401154690",
+    "isOther": false,
+    "recipientTotal": 14179000,
+    "contractSummary": "令和６年度サイバーセキュリティインシデント対処研修",
+    "amount": 14179000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 51.2,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      475
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "株式会社三菱総合研究所　ほか",
+    "role": "政府機関等サイバーセキュリティ推進事業",
+    "blockTotal": null,
+    "name": "株式会社電通",
+    "corporateNumber": "5010401143788",
+    "isOther": false,
+    "recipientTotal": 13200000,
+    "contractSummary": "安全保障環境の変化等を踏まえたサイバーセキュリティの強化に向けた取組に関する周知促進コンテンツ策定検討に関する調査研究",
+    "amount": 13200000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 66.1,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      476
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "株式会社三菱総合研究所　ほか",
+    "role": "政府機関等サイバーセキュリティ推進事業",
+    "blockTotal": null,
+    "name": "株式会社インターネットイニシアティブ",
+    "corporateNumber": "6010001011147",
+    "isOther": false,
+    "recipientTotal": 12980000,
+    "contractSummary": "サイバー攻撃の痕跡調査のためのセキュリティ研修",
+    "amount": 12980000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 81.9,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      477
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "株式会社三菱総合研究所　ほか",
+    "role": "政府機関等サイバーセキュリティ推進事業",
+    "blockTotal": null,
+    "name": "株式会社マクニカ",
+    "corporateNumber": "2020001032286",
+    "isOther": false,
+    "recipientTotal": 12100000,
+    "contractSummary": "令和６年度サイバーセキュリティコンテスト（ＮＩＳＣーＣＴＦ）開催に係る支援事業",
+    "amount": 12100000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      478
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "株式会社三菱総合研究所　ほか",
+    "role": "政府機関等サイバーセキュリティ推進事業",
+    "blockTotal": null,
+    "name": "株式会社アイテック",
+    "corporateNumber": "2011001057596",
+    "isOther": false,
+    "recipientTotal": 7378000,
+    "contractSummary": "令和６年度政府機関職員を対象とした「情報セキュリティマネジメント試験」及び「情報処理技術者試験・情報処理安全確保支援士試験」対策講座の実施",
+    "amount": 7378000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 71.1,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      479
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "株式会社三菱総合研究所　ほか",
+    "role": "政府機関等サイバーセキュリティ推進事業",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 6224000,
+    "contractSummary": "その他",
+    "amount": 6224000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      480
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "株式会社三菱総合研究所　ほか",
+    "role": "政府機関等サイバーセキュリティ推進事業",
+    "blockTotal": null,
+    "name": "学校法人東京電機大学",
+    "corporateNumber": "3011805002185",
+    "isOther": false,
+    "recipientTotal": 3228000,
+    "contractSummary": "令和６年度　政府機関職員を対象とした「ＣＩＳＳＰ」対策講座の実施",
+    "amount": 3228000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      481
+     ]
+    }
+   },
+   {
+    "block": "L",
+    "blockName": "独立行政法人　情報処理推進機構",
+    "role": "独立行政法人及び指定法人におけるサイバーセキュリティ施策の評価委託",
+    "blockTotal": 437721000,
+    "name": "独立行政法人情報処理推進機構",
+    "corporateNumber": "5010005007126",
+    "isOther": false,
+    "recipientTotal": 437721000,
+    "contractSummary": "令和５年度　独立行政法人等に対する監査業務の委託（追加分）",
+    "amount": 413251000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      482
+     ]
+    }
+   },
+   {
+    "block": "L",
+    "blockName": "独立行政法人　情報処理推進機構",
+    "role": "独立行政法人及び指定法人におけるサイバーセキュリティ施策の評価委託",
+    "blockTotal": null,
+    "name": "独立行政法人情報処理推進機構",
+    "corporateNumber": "5010005007126",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和６年度　独立行政法人等に対する監査業務の委託",
+    "amount": 24470000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      483
+     ]
+    }
+   },
+   {
+    "block": "M",
+    "blockName": "株式会社マーズフラッグ",
+    "role": "NISC-HP",
+    "blockTotal": 825000,
+    "name": "株式会社マーズフラッグ",
+    "corporateNumber": "1011101037870",
+    "isOther": false,
+    "recipientTotal": 825000,
+    "contractSummary": "令和６年度ＮＩＳＣホームページの検索サービス契約更新",
+    "amount": 825000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      484
+     ]
+    }
+   },
+   {
+    "block": "N",
+    "blockName": "ＴＩＳ株式会社",
+    "role": "社会経済を支える事業者等におけるリスク評価の実施支援等",
+    "blockTotal": 45650000,
+    "name": "ＴＩＳ株式会社",
+    "corporateNumber": "2010001134133",
+    "isOther": false,
+    "recipientTotal": 45650000,
+    "contractSummary": "社会経済を支える事業者等におけるリスクマネジメントの促進に係る調査事業",
+    "amount": 45650000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      485
+     ]
+    }
+   },
+   {
+    "block": "O",
+    "blockName": "ニュートン・コンサルティング株式会社",
+    "role": "情報共有システム(JISP システム)を活用した演習訓練等の企画・実施支援業務",
+    "blockTotal": 49500000,
+    "name": "ニュートン・コンサルティング株式会社",
+    "corporateNumber": "9010001104724",
+    "isOther": false,
+    "recipientTotal": 49500000,
+    "contractSummary": "情報共有システム(JISP システム)を活用した演習訓練等の企画・実施支援業務（令和6年度）",
+    "amount": 49500000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      486
+     ]
+    }
+   },
+   {
+    "block": "P",
+    "blockName": "エヌ・ティ・ティコミュニケーションズ株式会社",
+    "role": "官民連携の取組強化",
+    "blockTotal": 60728000,
+    "name": "エヌ・ティ・ティ・コミュニケーションズ株式会社",
+    "corporateNumber": "7010001064648",
+    "isOther": false,
+    "recipientTotal": 60728000,
+    "contractSummary": "検証環境装置の購入",
+    "amount": 60728000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 76.7,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      487
+     ]
+    }
+   },
+   {
+    "block": "Q",
+    "blockName": "ＴＩＳ株式会社　ほか",
+    "role": "大規模国際イベントを支える重要サービス事業者等におけるリスク評価の実施、対処態勢の整備支援及びサイバー脅威情報の提供等",
+    "blockTotal": 137276000,
+    "name": "ＴＩＳ株式会社",
+    "corporateNumber": "2010001134133",
+    "isOther": false,
+    "recipientTotal": 88000000,
+    "contractSummary": "大規模国際イベント等の準備・運営等を支える事業者等におけるリスク評価事業（令和６年度）",
+    "amount": 88000000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      488
+     ]
+    }
+   },
+   {
+    "block": "Q",
+    "blockName": "ＴＩＳ株式会社　ほか",
+    "role": "大規模国際イベントを支える重要サービス事業者等におけるリスク評価の実施、対処態勢の整備支援及びサイバー脅威情報の提供等",
+    "blockTotal": null,
+    "name": "ニュートン・コンサルティング株式会社",
+    "corporateNumber": "9010001104724",
+    "isOther": false,
+    "recipientTotal": 49276000,
+    "contractSummary": "国際イベント等に向けた情報共有システム（JISPシステム）を活用した演習訓練等の企画･実施支援業務（令和６年度）",
+    "amount": 49276000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      489
+     ]
+    }
+   },
+   {
+    "block": "R",
+    "blockName": "有限責任あずさ監査法人　ほか",
+    "role": "サイバー攻撃対処高度化に向けた調査研究",
+    "blockTotal": 192294000,
+    "name": "有限責任あずさ監査法人",
+    "corporateNumber": "3011105000996",
+    "isOther": false,
+    "recipientTotal": 89988000,
+    "contractSummary": "サイバーセキュリティに関する横断的な調査等",
+    "amount": 89988000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 65.2,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      490
+     ]
+    }
+   },
+   {
+    "block": "R",
+    "blockName": "有限責任あずさ監査法人　ほか",
+    "role": "サイバー攻撃対処高度化に向けた調査研究",
+    "blockTotal": null,
+    "name": "アンカーテクノロジーズ株式会社",
+    "corporateNumber": "2011001149856",
+    "isOther": false,
+    "recipientTotal": 53181000,
+    "contractSummary": "脅威インテリジェンス能力向上に関する調査研究",
+    "amount": 53181000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 95.9,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      491
+     ]
+    }
+   },
+   {
+    "block": "R",
+    "blockName": "有限責任あずさ監査法人　ほか",
+    "role": "サイバー攻撃対処高度化に向けた調査研究",
+    "blockTotal": null,
+    "name": "有限責任監査法人トーマツ",
+    "corporateNumber": "5010405001703",
+    "isOther": false,
+    "recipientTotal": 27125000,
+    "contractSummary": "研究開発推進に係る委託規程等調査・分析業務",
+    "amount": 27125000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      492
+     ]
+    }
+   },
+   {
+    "block": "R",
+    "blockName": "有限責任あずさ監査法人　ほか",
+    "role": "サイバー攻撃対処高度化に向けた調査研究",
+    "blockTotal": null,
+    "name": "パシフィックコンサルタンツ株式会社",
+    "corporateNumber": "8013401001509",
+    "isOther": false,
+    "recipientTotal": 22000000,
+    "contractSummary": "令和６年度　サイバー攻撃被害のリスク対策の高度化に関する調査研究",
+    "amount": 22000000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 18.3,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      493
+     ]
+    }
+   },
+   {
+    "block": "S",
+    "blockName": "株式会社ラック",
+    "role": "システムのセキュリティ確保のための診断作業",
+    "blockTotal": 493000,
+    "name": "株式会社ラック",
+    "corporateNumber": "7010001134137",
+    "isOther": false,
+    "recipientTotal": 493000,
+    "contractSummary": "令和６年度 サイバーセキュリティに関する事象が発生した場合における国内外の関係者との連絡調整事務",
+    "amount": 281000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      494
+     ]
+    }
+   },
+   {
+    "block": "S",
+    "blockName": "株式会社ラック",
+    "role": "システムのセキュリティ確保のための診断作業",
+    "blockTotal": null,
+    "name": "株式会社ラック",
+    "corporateNumber": "7010001134137",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和６年度NISC-JPCERT/CCのパートナーシップ実施委託事業",
+    "amount": 212000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      495
+     ]
+    }
+   },
+   {
+    "block": "T",
+    "blockName": "株式会社神戸デジタル・ラボ　ほか",
+    "role": "本契約において利用するシステム環境の機能維持及び改修等",
+    "blockTotal": 7040000,
+    "name": "株式会社神戸デジタル・ラボ",
+    "corporateNumber": "9140001002865",
+    "isOther": false,
+    "recipientTotal": 7040000,
+    "contractSummary": "令和６年度NISC-JPCERT/CCのパートナーシップ実施委託事業",
+    "amount": 7040000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      496
+     ]
+    }
+   },
+   {
+    "block": "U",
+    "blockName": "デロイトトーマツリスクアドバイザリー合同会社",
+    "role": "改訂を要する規定の整理と改定案の作業支援",
+    "blockTotal": 6780000,
+    "name": "デロイトトーマツリスクアドバイザリー合同会社",
+    "corporateNumber": "2010001081417",
+    "isOther": false,
+    "recipientTotal": 6780000,
+    "contractSummary": "令和６年度 政府統一基準群の改定支援等作業",
+    "amount": 6780000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      497
+     ]
+    }
+   },
+   {
+    "block": "V",
+    "blockName": "株式会社ナノオプト・メディア",
+    "role": "仕様書4.（1）エ「（エ）演習の予行」及び「（オ）演習の試行」及び仕様書 4.（2）ウ「（エ）演習リハーサルの実施」及び「（オ）演習の実施」において示される演習会場の用意等",
+    "blockTotal": 25364000,
+    "name": "株式会社ナノオプト・メディア",
+    "corporateNumber": "8010701025989",
+    "isOther": false,
+    "recipientTotal": 25364000,
+    "contractSummary": "サイバー防御能力向上に向けた官民連携演習等に関する調査",
+    "amount": 25364000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      498
+     ]
+    }
+   },
+   {
+    "block": "W",
+    "blockName": "株式会社電通総研セキュアソリューション",
+    "role": "仕様書 4.（1）エ「（オ）e 演習ツール」及び 4.（2）イ「（イ）演習実施方法等の検討」において示される、演習ツールの構築等",
+    "blockTotal": 16909000,
+    "name": "株式会社電通総研セキュアソリューション",
+    "corporateNumber": "9010401080763",
+    "isOther": false,
+    "recipientTotal": 16909000,
+    "contractSummary": "サイバー防御能力向上に向けた官民連携演習等に関する調査",
+    "amount": 16909000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      499
+     ]
+    }
+   },
+   {
+    "block": "X",
+    "blockName": "情報計画コンサルティング株式会社",
+    "role": "仕様書 4.（1）ア「（ア）過去のサイバー事案に関する調査」において示される、サイバー次案の調査支援",
+    "blockTotal": 1691000,
+    "name": "情報計画コンサルティング株式会社",
+    "corporateNumber": "5010901023820",
+    "isOther": false,
+    "recipientTotal": 1691000,
+    "contractSummary": "サイバー防御能力向上に向けた官民連携演習等に関する調査",
+    "amount": 1691000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      500
+     ]
+    }
+   },
+   {
+    "block": "Y",
+    "blockName": "エム・アール・アイビジネス株式会社",
+    "role": "仕様書 4.（2）ウ「（イ）事前説明資料の公開」及び仕様書 4.（3）「イ 研修教材の作成」において示される、事前説明資料の説明動画制作等",
+    "blockTotal": 769000,
+    "name": "エム・アール・アイビジネス株式会社",
+    "corporateNumber": "6010001012533",
+    "isOther": false,
+    "recipientTotal": 769000,
+    "contractSummary": "サイバー防御能力向上に向けた官民連携演習等に関する調査",
+    "amount": 769000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      501
+     ]
+    }
+   },
+   {
+    "block": "Z",
+    "blockName": "株式会社サーベイリサーチセンター",
+    "role": "仕様書4.（2）「ア 2023年度「分野横断的演習」のフォローアップアンケートの実施・集計・分析」において示される",
+    "blockTotal": 592000,
+    "name": "株式会社サーベイリサーチセンター",
+    "corporateNumber": "6011501006529",
+    "isOther": false,
+    "recipientTotal": 592000,
+    "contractSummary": "サイバー防御能力向上に向けた官民連携演習等に関する調査",
+    "amount": 592000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      502
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "block": "A",
+    "blockName": "一般社団法人　ＪＰＣＥＲＴコーディネーションセンター",
+    "role": "サイバーセキュリティ協議会の運用に係る経費",
+    "blockTotal": 43388000,
+    "name": "一般社団法人ＪＰＣＥＲＴコーディネーションセンター",
+    "corporateNumber": "9010005006504",
+    "isOther": false,
+    "recipientTotal": 43388000,
+    "contractSummary": "令和７年度サイバーセキュリティに関する事象が発生した場合における国内外の関係者との連絡調整事務の委託",
+    "amount": 43388000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      401
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "一般財団法人　海外通信・放送コンサルティング協力　ほか",
+    "role": "グローバルな脅威情報の共有及び事故対応等に係る連携強化",
+    "blockTotal": 153601000,
+    "name": "一般財団法人海外通信・放送コンサルティング協力",
+    "corporateNumber": "8010705001805",
+    "isOther": false,
+    "recipientTotal": 93446000,
+    "contractSummary": "令和７年度日ＡＳＥＡＮサイバーセキュリティ政策会議等の実施に関する調査",
+    "amount": 50017000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 96.6,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      402
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "一般財団法人　海外通信・放送コンサルティング協力　ほか",
+    "role": "グローバルな脅威情報の共有及び事故対応等に係る連携強化",
+    "blockTotal": null,
+    "name": "一般財団法人海外通信・放送コンサルティング協力",
+    "corporateNumber": "8010705001805",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ハイレベルダイアログの開催及び国際イベントの開催状況を踏まえた我が国のサイバーセキュリティ国際イベントのあるべき姿の調査等",
+    "amount": 41667000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      403
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "一般財団法人　海外通信・放送コンサルティング協力　ほか",
+    "role": "グローバルな脅威情報の共有及び事故対応等に係る連携強化",
+    "blockTotal": null,
+    "name": "一般財団法人海外通信・放送コンサルティング協力",
+    "corporateNumber": "8010705001805",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和７年度ＣＩＩＰワークショップの開催、運営支援業務",
+    "amount": 998000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      404
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "一般財団法人　海外通信・放送コンサルティング協力　ほか",
+    "role": "グローバルな脅威情報の共有及び事故対応等に係る連携強化",
+    "blockTotal": null,
+    "name": "一般財団法人海外通信・放送コンサルティング協力",
+    "corporateNumber": "8010705001805",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和８年２月　日ASEANサイバーセキュリティ政策会議WGにおける招へい者支援業務",
+    "amount": 764000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      405
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "一般財団法人　海外通信・放送コンサルティング協力　ほか",
+    "role": "グローバルな脅威情報の共有及び事故対応等に係る連携強化",
+    "blockTotal": null,
+    "name": "株式会社日経ビーピー",
+    "corporateNumber": "4010401060159",
+    "isOther": false,
+    "recipientTotal": 20900000,
+    "contractSummary": "ハイレベルダイアログ開催に係る集客及び広報等支援業務",
+    "amount": 20900000,
+    "contractMethod": "その他",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      406
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "一般財団法人　海外通信・放送コンサルティング協力　ほか",
+    "role": "グローバルな脅威情報の共有及び事故対応等に係る連携強化",
+    "blockTotal": null,
+    "name": "株式会社三菱総合研究所",
+    "corporateNumber": "6010001030403",
+    "isOther": false,
+    "recipientTotal": 18150000,
+    "contractSummary": "令和７年度日ＡＳＥＡＮサイバー演習の実施に関する調査",
+    "amount": 18150000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      407
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "一般財団法人　海外通信・放送コンサルティング協力　ほか",
+    "role": "グローバルな脅威情報の共有及び事故対応等に係る連携強化",
+    "blockTotal": null,
+    "name": "一般財団法人マルチメディア振興センター",
+    "corporateNumber": "3010405010524",
+    "isOther": false,
+    "recipientTotal": 14932000,
+    "contractSummary": "諸外国におけるサイバーセキュリティに関する最新の政策動向等に関する調査研究",
+    "amount": 14932000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 71.9,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      408
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "一般財団法人　海外通信・放送コンサルティング協力　ほか",
+    "role": "グローバルな脅威情報の共有及び事故対応等に係る連携強化",
+    "blockTotal": null,
+    "name": "株式会社Ｄ＆Ｙ",
+    "corporateNumber": "3011101042002",
+    "isOther": false,
+    "recipientTotal": 2200000,
+    "contractSummary": "技術・報道等資料、講演資料、スピーチ原稿等の翻訳、校正、校閲業務",
+    "amount": 2200000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      409
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "一般財団法人　海外通信・放送コンサルティング協力　ほか",
+    "role": "グローバルな脅威情報の共有及び事故対応等に係る連携強化",
+    "blockTotal": null,
+    "name": "株式会社ジェイ・アンド・ワイ",
+    "corporateNumber": "1010001141543",
+    "isOther": false,
+    "recipientTotal": 1074000,
+    "contractSummary": "職員の外国出張に係る国際携帯電話、\nＷｉ－Ｆｉルーターレンタル",
+    "amount": 1074000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      410
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "一般財団法人　海外通信・放送コンサルティング協力　ほか",
+    "role": "グローバルな脅威情報の共有及び事故対応等に係る連携強化",
+    "blockTotal": null,
+    "name": "コスモ商事株式会社",
+    "corporateNumber": "8010401010176",
+    "isOther": false,
+    "recipientTotal": 723000,
+    "contractSummary": "国際会議等において使用するタブレット端末等の購入",
+    "amount": 614000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      411
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "一般財団法人　海外通信・放送コンサルティング協力　ほか",
+    "role": "グローバルな脅威情報の共有及び事故対応等に係る連携強化",
+    "blockTotal": null,
+    "name": "コスモ商事株式会社",
+    "corporateNumber": "8010401010176",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "海外出張時に使用するポータブルプリンタ等の購入",
+    "amount": 109000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      412
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "一般財団法人　海外通信・放送コンサルティング協力　ほか",
+    "role": "グローバルな脅威情報の共有及び事故対応等に係る連携強化",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 646000,
+    "contractSummary": "その他",
+    "amount": 646000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      413
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "一般財団法人　海外通信・放送コンサルティング協力　ほか",
+    "role": "グローバルな脅威情報の共有及び事故対応等に係る連携強化",
+    "blockTotal": null,
+    "name": "富士電機ＩＴソリューション株式会社",
+    "corporateNumber": "9010001087242",
+    "isOther": false,
+    "recipientTotal": 582000,
+    "contractSummary": "令和７年度Ｗｅｂ会議システム利用",
+    "amount": 582000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      414
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "一般財団法人　海外通信・放送コンサルティング協力　ほか",
+    "role": "グローバルな脅威情報の共有及び事故対応等に係る連携強化",
+    "blockTotal": null,
+    "name": "株式会社十印",
+    "corporateNumber": "3010401048213",
+    "isOther": false,
+    "recipientTotal": 528000,
+    "contractSummary": "多言語翻訳ソフトＡＮＺＩＮライセンス更新",
+    "amount": 528000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      415
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "一般財団法人　海外通信・放送コンサルティング協力　ほか",
+    "role": "グローバルな脅威情報の共有及び事故対応等に係る連携強化",
+    "blockTotal": null,
+    "name": "Ｆｏｒｕｍ　ｏｆ　Ｉｎｃｉｄｅｎｔ　Ｔｅａｍ，Ｉｎｃ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 420000,
+    "contractSummary": "ＦＩＲＳＴ加盟に伴う年会費の支払いについて",
+    "amount": 420000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      416
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＰＭＧコンサルティング株式会社　ほか",
+    "role": "各府省庁等の情報システムに対するマネジメント監査及びペネトレーションテスト",
+    "blockTotal": 401256000,
+    "name": "ＫＰＭＧコンサルティング株式会社",
+    "corporateNumber": "8010001144647",
+    "isOther": false,
+    "recipientTotal": 226600000,
+    "contractSummary": "令和７年度政府機関等のサイバーセキュリティ対策を強化するためのマネジメント監査の実施支援及び助言業務（第１回）",
+    "amount": 81400000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      417
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＰＭＧコンサルティング株式会社　ほか",
+    "role": "各府省庁等の情報システムに対するマネジメント監査及びペネトレーションテスト",
+    "blockTotal": null,
+    "name": "ＫＰＭＧコンサルティング株式会社",
+    "corporateNumber": "8010001144647",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和７年度政府機関等のサイバーセキュリティ対策を強化するためのマネジメント監査の実施支援及び助言業務（第２回）",
+    "amount": 79200000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      418
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＰＭＧコンサルティング株式会社　ほか",
+    "role": "各府省庁等の情報システムに対するマネジメント監査及びペネトレーションテスト",
+    "blockTotal": null,
+    "name": "ＫＰＭＧコンサルティング株式会社",
+    "corporateNumber": "8010001144647",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和７年度政府機関等のサイバーセキュリティ対策を強化するためのマネジメント監査の実施支援及び助言業務（第４回）",
+    "amount": 66000000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 76.6,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      419
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＰＭＧコンサルティング株式会社　ほか",
+    "role": "各府省庁等の情報システムに対するマネジメント監査及びペネトレーションテスト",
+    "blockTotal": null,
+    "name": "株式会社ファイブドライブ",
+    "corporateNumber": "4010001095076",
+    "isOther": false,
+    "recipientTotal": 78100000,
+    "contractSummary": "令和７年度　ペネトレーションテストによる政府機関等情報システムのセキュリティ対策状況調査（その１）",
+    "amount": 78100000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      420
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＰＭＧコンサルティング株式会社　ほか",
+    "role": "各府省庁等の情報システムに対するマネジメント監査及びペネトレーションテスト",
+    "blockTotal": null,
+    "name": "有限責任監査法人トーマツ",
+    "corporateNumber": "5010405001703",
+    "isOther": false,
+    "recipientTotal": 70400000,
+    "contractSummary": "令和７年度政府機関等のサイバーセキュリティ対策を強化するためのマネジメント監査の実施支援及び助言業務（第３回）",
+    "amount": 70400000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      421
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＰＭＧコンサルティング株式会社　ほか",
+    "role": "各府省庁等の情報システムに対するマネジメント監査及びペネトレーションテスト",
+    "blockTotal": null,
+    "name": "ストーンビートセキュリティ株式会社",
+    "corporateNumber": "9010601047835",
+    "isOther": false,
+    "recipientTotal": 22171000,
+    "contractSummary": "令和７年度　ペネトレーションテストによる政府機関等情報システムのセキュリティ対策状況調査(その２)",
+    "amount": 22171000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 3,
+    "winRate": 59.5,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      422
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "ＫＰＭＧコンサルティング株式会社　ほか",
+    "role": "各府省庁等の情報システムに対するマネジメント監査及びペネトレーションテスト",
+    "blockTotal": null,
+    "name": "内閣府",
+    "corporateNumber": "2000012010019",
+    "isOther": false,
+    "recipientTotal": 3985000,
+    "contractSummary": "ペネトレーションテストによる政府機関等情報システムのセキュリティ対策状況調査(その２)",
+    "amount": 3985000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      423
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "独立行政法人情報処理推進機構",
+    "role": "独立行政法人及び指定法人におけるサイバーセキュリティ施策の評価委託等",
+    "blockTotal": 432079000,
+    "name": "独立行政法人情報処理推進機構",
+    "corporateNumber": "5010005007126",
+    "isOther": false,
+    "recipientTotal": 432079000,
+    "contractSummary": "令和７年度　独立行政法人等に対する監査業務の委託",
+    "amount": 432079000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      424
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "一般社団法人　ＪＰＣＥＲＴコーディネーションセンター",
+    "role": "国際的なインシデント対応における我が国の窓口となるCSIRT機能の整備及び実施に係る経費",
+    "blockTotal": 19110000,
+    "name": "一般社団法人ＪＰＣＥＲＴコーディネーションセンター",
+    "corporateNumber": "9010005006504",
+    "isOther": false,
+    "recipientTotal": 19110000,
+    "contractSummary": "令和７年度ＮＩＳＣ－ＪＰＣＥＲＴ／ＣＣのパートナーシップ実施委託事業",
+    "amount": 19110000,
+    "contractMethod": "その他",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      425
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "ＴＩＳ株式会社",
+    "role": "社会経済を支える事業者等におけるリスク評価の実施支援等",
+    "blockTotal": 41800000,
+    "name": "ＴＩＳ株式会社",
+    "corporateNumber": "2011101061853",
+    "isOther": false,
+    "recipientTotal": 41800000,
+    "contractSummary": "社会経済を支える事業者等におけるリスクマネジメントの促進に係る調査事業（令和７年度）",
+    "amount": 41800000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 89.5,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      426
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "野村総合研究所　ほか",
+    "role": "政府機関等サイバーセキュリティ推進事業",
+    "blockTotal": 229680000,
+    "name": "株式会社野村総合研究所",
+    "corporateNumber": "4010001054032",
+    "isOther": false,
+    "recipientTotal": 227700000,
+    "contractSummary": "令和７年度　国際的なＣＴＦを通じた若手サイバーセキュリティ人材の育成に向けた調査研究",
+    "amount": 227700000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 90.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      427
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "野村総合研究所　ほか",
+    "role": "政府機関等サイバーセキュリティ推進事業",
+    "blockTotal": null,
+    "name": "ＢＳ国際特許事務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1419000,
+    "contractSummary": "令和７年度ＩＣＣ東京２０２５大会ロゴに係る商標調査等の実施",
+    "amount": 1419000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      428
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "野村総合研究所　ほか",
+    "role": "政府機関等サイバーセキュリティ推進事業",
+    "blockTotal": null,
+    "name": "株式会社ＴＣフォーラム",
+    "corporateNumber": "2120001077610",
+    "isOther": false,
+    "recipientTotal": 280000,
+    "contractSummary": "令和７年度春期ＮＩＳＣ初任者研修に係る貸会議室の利用",
+    "amount": 280000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      429
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "野村総合研究所　ほか",
+    "role": "政府機関等サイバーセキュリティ推進事業",
+    "blockTotal": null,
+    "name": "麹町税務署",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 198000,
+    "contractSummary": "令和７年度ＩＣＣ東京２０２５大会ロゴに係る商標調査等の実施",
+    "amount": 198000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      430
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "野村総合研究所　ほか",
+    "role": "政府機関等サイバーセキュリティ推進事業",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 73000,
+    "contractSummary": "旅費（交通費）",
+    "amount": 73000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      431
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "野村総合研究所　ほか",
+    "role": "政府機関等サイバーセキュリティ推進事業",
+    "blockTotal": null,
+    "name": "個人Ａ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 2000,
+    "contractSummary": "旅費（交通費）",
+    "amount": 2000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      432
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "野村総合研究所　ほか",
+    "role": "政府機関等サイバーセキュリティ推進事業",
+    "blockTotal": null,
+    "name": "個人Ｂ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 2000,
+    "contractSummary": "旅費（交通費）",
+    "amount": 2000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      433
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "野村総合研究所　ほか",
+    "role": "政府機関等サイバーセキュリティ推進事業",
+    "blockTotal": null,
+    "name": "個人Ｃ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 2000,
+    "contractSummary": "旅費（交通費）",
+    "amount": 2000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      434
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "野村総合研究所　ほか",
+    "role": "政府機関等サイバーセキュリティ推進事業",
+    "blockTotal": null,
+    "name": "個人Ｄ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 2000,
+    "contractSummary": "旅費（交通費）",
+    "amount": 2000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      435
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "野村総合研究所　ほか",
+    "role": "政府機関等サイバーセキュリティ推進事業",
+    "blockTotal": null,
+    "name": "個人Ｅ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 2000,
+    "contractSummary": "旅費（交通費）",
+    "amount": 2000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      436
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "株式会社日立製作所",
+    "role": "重要インフラのサイバーセキュリティに係る基準整備等の推進",
+    "blockTotal": 82500000,
+    "name": "株式会社日立製作所",
+    "corporateNumber": "7010001008844",
+    "isOther": false,
+    "recipientTotal": 82500000,
+    "contractSummary": "Ｒ７年度　重要インフラのサイバーセキュリティ強化に向けた基準等に関する調査研究",
+    "amount": 82500000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 72.5,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      437
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "ティエムアイ総合法律事務所　ほか",
+    "role": "サイバーセキュリティ関係法令の動向分析等の実施",
+    "blockTotal": 32890000,
+    "name": "ティエムアイ総合法律事務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 31900000,
+    "contractSummary": "サイバーセキュリティ関係法令の国内外動向等に関する調査研究",
+    "amount": 31900000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 3,
+    "winRate": 48.5,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      438
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "ティエムアイ総合法律事務所　ほか",
+    "role": "サイバーセキュリティ関係法令の動向分析等の実施",
+    "blockTotal": null,
+    "name": "フォーシーズンズ株式会社",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 990000,
+    "contractSummary": "サイバーセキュリティ関係法令Ｑ＆ＡハンドブックＶｅｒ２．０のＨＴＭＬ化作業",
+    "amount": 990000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      439
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "デロイトトーマツサイバー合同会社",
+    "role": "民間事業者等の自立的な対応能力強化に向けた調査研究",
+    "blockTotal": 45265000,
+    "name": "デロイトトーマツサイバー合同会社",
+    "corporateNumber": "4010003029619",
+    "isOther": false,
+    "recipientTotal": 45265000,
+    "contractSummary": "民間事業者等の自律的な対応能力強化に向けた調査研究",
+    "amount": 45265000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 70.1,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      440
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "みずほリサーチ＆テクノロジーズ株式会社",
+    "role": "｢政府情報システムのためのセキュリティ評価制度（ISMAP）｣の制度改善支援事業費",
+    "blockTotal": 29559000,
+    "name": "みずほリサーチ＆テクノロジーズ株式会社",
+    "corporateNumber": "9010001027685",
+    "isOther": false,
+    "recipientTotal": 29559000,
+    "contractSummary": "令和７年度　国際基準等のＩＳＭＡＰ管理基準への反映支援事業",
+    "amount": 21642000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 59.3,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      441
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "みずほリサーチ＆テクノロジーズ株式会社",
+    "role": "｢政府情報システムのためのセキュリティ評価制度（ISMAP）｣の制度改善支援事業費",
+    "blockTotal": null,
+    "name": "みずほリサーチ＆テクノロジーズ株式会社",
+    "corporateNumber": "9010001027685",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和７年度ＩＳＭＡＰ関係規程の改正等に関する支援事業",
+    "amount": 7917000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 98.4,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      442
+     ]
+    }
+   },
+   {
+    "block": "L",
+    "blockName": "一般社団法人　ＪＰＣＥＲＴコーディネーションセンター",
+    "role": "サイバー攻撃等への対処に必要な情報共有に関する経費",
+    "blockTotal": 448628000,
+    "name": "一般社団法人ＪＰＣＥＲＴコーディネーションセンター",
+    "corporateNumber": "9010005006504",
+    "isOther": false,
+    "recipientTotal": 448628000,
+    "contractSummary": "被害組織から円滑に攻撃技術情報を収集する手法に関する検証業務",
+    "amount": 448628000,
+    "contractMethod": "その他",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      443
+     ]
+    }
+   },
+   {
+    "block": "M",
+    "blockName": "株式会社ラック",
+    "role": "業務仕様 5.(3)「協議会情報共有システムの運用、保守」において、協議会情報共有システムのセキュリティ確保に資する脆弱性診断作業",
+    "blockTotal": 281000,
+    "name": "株式会社ラック",
+    "corporateNumber": "7010001134137",
+    "isOther": false,
+    "recipientTotal": 281000,
+    "contractSummary": "令和７年度 サイバーセキュリティに関する事象が発生した場合における国内外の関係者との連絡調整事務",
+    "amount": 281000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      444
+     ]
+    }
+   },
+   {
+    "block": "N",
+    "blockName": "株式会社メディアアトリエ",
+    "role": "①各団体からの参加意向及び、参加者確認（仕様書４．４の（３））\n②インフォメーションノート作成及び発送（仕様書４．４の（７））\n③各参加者の旅程調整確認（仕様書４．４の（４）及び（６））\n④現地空港からホテルまでの送迎（仕様書４．４の（５））\n⑤現地における参加メンバーの案内サポート（仕様書４．４の（７））",
+    "blockTotal": 2239000,
+    "name": "株式会社メディアアトリエ",
+    "corporateNumber": "1011001037079",
+    "isOther": false,
+    "recipientTotal": 2239000,
+    "contractSummary": "令和7年度日ASEANサイバーセキュリティ政策会議等の実施に関する調査",
+    "amount": 2239000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      445
+     ]
+    }
+   },
+   {
+    "block": "O",
+    "blockName": "KPMG コンサルティング株式会社　ほか",
+    "role": "予備調査の実施、個別監査計画書の作成、往査、監査調書・個別監査報告書の作成に係る支援及び助言業務。",
+    "blockTotal": 198902000,
+    "name": "ＫＰＭＧコンサルティング株式会社",
+    "corporateNumber": "8010001144647",
+    "isOther": false,
+    "recipientTotal": 69300000,
+    "contractSummary": "令和７年度 独立行政法人等に対する監査業務の委託",
+    "amount": 69300000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      446
+     ]
+    }
+   },
+   {
+    "block": "O",
+    "blockName": "KPMG コンサルティング株式会社　ほか",
+    "role": "予備調査の実施、個別監査計画書の作成、往査、監査調書・個別監査報告書の作成に係る支援及び助言業務。",
+    "blockTotal": null,
+    "name": "有限責任監査法人トーマツ",
+    "corporateNumber": "5010405001703",
+    "isOther": false,
+    "recipientTotal": 69300000,
+    "contractSummary": "令和７年度 独立行政法人等に対する監査業務の委託",
+    "amount": 69300000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      447
+     ]
+    }
+   },
+   {
+    "block": "O",
+    "blockName": "KPMG コンサルティング株式会社　ほか",
+    "role": "予備調査の実施、個別監査計画書の作成、往査、監査調書・個別監査報告書の作成に係る支援及び助言業務。",
+    "blockTotal": null,
+    "name": "株式会社統合リスク研究所",
+    "corporateNumber": "6010001166313",
+    "isOther": false,
+    "recipientTotal": 20570000,
+    "contractSummary": "令和７年度 独立行政法人等に対する監査業務の委託",
+    "amount": 20570000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      448
+     ]
+    }
+   },
+   {
+    "block": "O",
+    "blockName": "KPMG コンサルティング株式会社　ほか",
+    "role": "予備調査の実施、個別監査計画書の作成、往査、監査調書・個別監査報告書の作成に係る支援及び助言業務。",
+    "blockTotal": null,
+    "name": "ＥＹ新日本有限責任監査法人",
+    "corporateNumber": "1010005005059",
+    "isOther": false,
+    "recipientTotal": 13420000,
+    "contractSummary": "EY 新日本有限責任監査法人",
+    "amount": 13420000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      449
+     ]
+    }
+   },
+   {
+    "block": "O",
+    "blockName": "KPMG コンサルティング株式会社　ほか",
+    "role": "予備調査の実施、個別監査計画書の作成、往査、監査調書・個別監査報告書の作成に係る支援及び助言業務。",
+    "blockTotal": null,
+    "name": "株式会社筑波総合研究所",
+    "corporateNumber": "3010001146879",
+    "isOther": false,
+    "recipientTotal": 10208000,
+    "contractSummary": "株式会社筑波総合研究所",
+    "amount": 10208000,
+    "contractMethod": "その他",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      450
+     ]
+    }
+   },
+   {
+    "block": "O",
+    "blockName": "KPMG コンサルティング株式会社　ほか",
+    "role": "予備調査の実施、個別監査計画書の作成、往査、監査調書・個別監査報告書の作成に係る支援及び助言業務。",
+    "blockTotal": null,
+    "name": "ジーブレイン株式会社",
+    "corporateNumber": "8011001107800",
+    "isOther": false,
+    "recipientTotal": 9724000,
+    "contractSummary": "令和７年度 独立行政法人等に対する監査業務の委託",
+    "amount": 9724000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      451
+     ]
+    }
+   },
+   {
+    "block": "O",
+    "blockName": "KPMG コンサルティング株式会社　ほか",
+    "role": "予備調査の実施、個別監査計画書の作成、往査、監査調書・個別監査報告書の作成に係る支援及び助言業務。",
+    "blockTotal": null,
+    "name": "一般社団法人日本セキュリティ格付機構",
+    "corporateNumber": "4010005033098",
+    "isOther": false,
+    "recipientTotal": 6380000,
+    "contractSummary": "令和７年度 独立行政法人等に対する監査業務の委託",
+    "amount": 6380000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      452
+     ]
+    }
+   },
+   {
+    "block": "P",
+    "blockName": "株式会社ファイブドライブ　ほか",
+    "role": "ペネトレーションテストについて、ペネトレーションテストの計画作成、実施及び実施結果のとりまとめに関する支援及び助言業務",
+    "blockTotal": 44402000,
+    "name": "株式会社ファイブドライブ",
+    "corporateNumber": "4010001095076",
+    "isOther": false,
+    "recipientTotal": 44402000,
+    "contractSummary": "令和７年度 独立行政法人等に対する監査業務の委託",
+    "amount": 44402000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      453
+     ]
+    }
+   },
+   {
+    "block": "Q",
+    "blockName": "中電技術コンサルタント株式会社",
+    "role": "予備調査の実施、個別調書（計画）の作成、ヒアリング、個別調書（結果）・個別フォローアップ報告書の作成に係る支援及び助言業務",
+    "blockTotal": 5775000,
+    "name": "中電技術コンサルタント株式会社",
+    "corporateNumber": "6240001006974",
+    "isOther": false,
+    "recipientTotal": 5775000,
+    "contractSummary": "令和７年度 独立行政法人等に対する監査業務の委託",
+    "amount": 5775000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      454
+     ]
+    }
+   },
+   {
+    "block": "R",
+    "blockName": "株式会社エスピー・リング東京",
+    "role": "仕様書の「4.3 ICC 日本大会の企画及び運営」の「4.3.3 作業内容」における、(1)事務局の設置及び業務要件、(2)事務局の運営、(3)会場手配及び会場費(一切の諸経費及び機材等含む)支払い、(4)カンファレンスに当たっての講演者の招へい、(5)展示会の実施に当たっての企画及び運営、(6)航空券の手配、(7)宿泊先ホテルの手配、(8)宿泊先及び交通手段の案内、(9)レセプションでの演目の手配、(10)ICC 日本大会の広報、(11)記念品の手配、(12)当日会場準備・運営補助スタッフの派遣等、(13)マスコミ対応等、および上記の 4.3 に関連した「4.5 NISCへの定期的な業務進捗報告、報告書の作成等」に関する業務",
+    "blockTotal": 104500000,
+    "name": "株式会社エスピー・リング東京",
+    "corporateNumber": "7010001092789",
+    "isOther": false,
+    "recipientTotal": 104500000,
+    "contractSummary": "令和７年度 国際的なＣＴＦを通じた若手サイバーセキュリティ人材の育成に向けた調査研究",
+    "amount": 104500000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      455
+     ]
+    }
+   },
+   {
+    "block": "S",
+    "blockName": "株式会社ラック",
+    "role": "業務仕様 3.(4)エ「これらの活動を行うに当たり、必要となるシステム等の環境の構築・運用を行う。」において、セプターカウンシル用情報共有システムのセキュリティ確保に資する脆弱性診断作業",
+    "blockTotal": 212000,
+    "name": "株式会社ラック",
+    "corporateNumber": "7010001134137",
+    "isOther": false,
+    "recipientTotal": 212000,
+    "contractSummary": "令和７年度ＮＩＳＣ－ＪＰＣＥＲＴ／ＣＣのパートナーシップ実施委託事業",
+    "amount": 212000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      456
+     ]
+    }
+   }
+  ]
+ },
+ "inspection": {
+  "2024": {
+   "selfCheck": "いずれのアクティビティも、必要な施策を確実に実施しており、定性的な目標を達成していた。これらアクティビティによって、戦略に定められている「国民が安全で安心して暮らせるデジタル社会の実現」（政府機関等のサイバーセキュリティ対策を強化するためのマネジメント監査の実施支援及び助言業務、独立行政法人等による監査業務の委託等）、「国際社会の平和・安定及び我が国の安全保障への寄与」（日ASEANサイバーセキュリティ官民連携に関する調査等業務等）、「横断的施策」（プラス・セキュリティ知識を補充できる環境整備等）項目に沿い、施策を推進できた。",
+   "improvementDirection": "上記事業を確実に実施することで、戦略に記載されている従来のサイバーセキュリティ戦略で掲げた５つの原則、(1)情報の自由な流通の確保、(2)法の支配、(3)開放性、(4)自立性、(5)多様な主体の連携、を堅持し、国民の自由な経済社会活動を保障し国民の権利や利便性の確保を図り、適時、適切な法執行・制度により悪意ある者の行動を抑制することによって国民を保護することを目的に沿った施策を実施することとなることから、事業の早期執行に努める（契約準備、市場価格調査、入札公告期間の確保を図るなど）ことで、適切な事業実施に努める。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "引き続き、効果的・効率的な事業の実施に努めることとし、効率的に執行した実績を概算要求に反映させること。",
+   "reflection": "現状通り",
+   "reflectionDetail": "引き続き、効果的･効率的な事業の実施やこれら実績の概算要求への反映に努める。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2024-4-1",
+    "sha256": "73aa5512b664cb78499c381e6fa3bc786e95500c166bc94f1f3def07f9f388db",
+    "records": [
+     26
+    ]
+   }
+  },
+  "2025": {
+   "selfCheck": "いずれのアクティビティも、必要な施策を確実に実施しており、定性的な目標を達成していた。これらアクティビティによって、戦略に定められている「国民が安全で安心して暮らせるデジタル社会の実現」（政府機関等のサイバーセキュリティ対策を強化するためのマネジメント監査の実施支援及び助言業務、独立行政法人等による監査業務の委託等）、「国際社会の平和・安定及び我が国の安全保障への寄与」（日・ASEANサイバーセキュリティ政策会議等の開催・運営等支援業務等）、「横断的施策」（プラス・セキュリティ知識を補充できる環境整備等）項目に沿い、施策を推進できた。",
+   "improvementDirection": "上記事業を確実に実施することで、戦略に記載されている従来のサイバーセキュリティ戦略で掲げた５つの原則、(1)情報の自由な流通の確保、(2)法の支配、(3)開放性、(4)自立性、(5)多様な主体の連携、を堅持し、国民の自由な経済社会活動を保障し国民の権利や利便性の確保を図り、適時、適切な法執行・制度により悪意ある者の行動を抑制することによって国民を保護することを目的に沿った施策を実施することとなることから、事業の早期執行に努める（契約準備、市場価格調査、入札公告期間の確保を図るなど）ことで、適切な事業実施に努める。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "引き続き、効果的・効率的な事業の実施に努めることとし、効率的に執行した実績を概算要求に反映させること。",
+   "reflection": "現状通り",
+   "reflectionDetail": "引き続き、効果的･効率的な事業の実施やこれら実績の概算要求への反映に努める。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2025-4-1",
+    "sha256": "93248128997ba9cef4ada8f49c4d012dcb5f6fbb72a9a3148e9c07d1ae98184d",
+    "records": [
+     24
+    ]
+   }
+  },
+  "2026": {
+   "selfCheck": "対象のアクティビティについて、必要な施策を実施しており、定性的な目的を達成していた。これらのアクティビティによって、戦略に定められている「幅広い主体による社会全体のサイバーセキュリティ及びレジリエンスの向上 」（政府機関等のサイバーセキュリティ対策を強化するためのマネジメント監査の実施支援及び助言業務、独立行政法人等に対する監査業務の委託等）に沿って、施策を推進できた。",
+   "improvementDirection": "上記事業を実施することで、戦略に記載されている従来のサイバーセキュリティ戦略で掲げた５つの原則、(1)情報の自由な流通の確保、(2)法の支配、(3)開放性、(4)自立性、(5)多様な主体の連携、を堅持し、国民の自由な経済社会活動を保障し国民の権利や利便性の確保を図り、適時、適切な法執行・制度により悪意ある者の行動を抑制することによって国民を保護することを目的に沿った施策を実施することとなることから、事業の早期執行に努める（契約準備、市場価格調査、入札公告期間の確保を図るなど）ことで、適切な事業実施に努める。",
+   "externalReviewTarget": "書面点検",
+   "externalReviewFinding": "補正予算が措置されている影響が大きいが執行率がかなり低い水準で推移しており、適切な機会に予算規模について検討する必要があるのではないか。引き続き一者応札の解消に取り組むことが望ましい。",
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "引き続き、効果的･効率的な事業の実施に努めることとし、効率的に執行した実績及び有識者の所見を概算要求に反映させること。",
+   "reflection": "現状通り",
+   "reflectionDetail": "外部有識者及び行政事業レビュー推進チームの所見を踏まえ、過年度の執行実績、令和8年度の執行見込み及び補正予算からの繰越分を含む事業の実施状況を確認し、令和9年度概算要求における事業規模及び所要額を精査する。\n\n執行に当たっては、契約準備の早期着手、仕様内容及び参加要件の点検、市場価格調査、十分な公告期間の確保並びに事業者への情報提供の充実を行い、競争性の確保と一者応札の改善に取り組む。\n\nまた、執行状況を定期的に確認し、執行上の課題を把握した場合は、事業内容及び予算規模を適時見直す。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2026-4-1",
+    "sha256": "6abc32bdc32f8e658d1c040d4bbb4ac0aaaf7c6589000292090a63b58877e242",
+    "records": [
+     23
+    ]
+   }
+  }
+ }
+}

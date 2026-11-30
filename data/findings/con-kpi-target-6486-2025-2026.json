@@ -1,0 +1,72 @@
+{
+  "id": "con-kpi-target-6486-2025-2026",
+  "programId": "6486",
+  "programName": "子どものための教育・保育給付に必要な経費",
+  "ministry": "こども家庭庁",
+  "rule": "CON-KPI-TARGET",
+  "category": "consistency",
+  "subcategory": "目標値の変更 (Target Revision)",
+  "title": "2026年度シートで同一年度の目標値・目標の種類が1件変更",
+  "summary": "「地域でひとりひとりのこどもの育ちと子育てが応援・支援されていると思う人の割合」成果目標の種類 定性的→定量的。",
+  "fiscalYears": [
+    2025,
+    2026
+  ],
+  "evidence": [
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/3-1_RS_2025_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2025-3-1",
+      "documentTitle": "行政事業レビュー 2025年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "reviewYear": 2025,
+      "fiscalYear": null,
+      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第87462〜87465行（ヘッダー除くデータ行） 項目「成果目標の種類」",
+      "records": [
+        87462,
+        87463,
+        87464,
+        87465
+      ],
+      "field": "成果目標の種類",
+      "excerpt": "2025年度シート: 定性的",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2026/rs/3-1_RS_2026_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2026-3-1",
+      "documentTitle": "行政事業レビュー 2026年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "reviewYear": 2026,
+      "fiscalYear": null,
+      "location": "3-1_RS_2026_効果発現経路_目標・実績.csv 第86732〜86735行（ヘッダー除くデータ行） 項目「成果目標の種類」",
+      "records": [
+        86732,
+        86733,
+        86734,
+        86735
+      ],
+      "field": "成果目標の種類",
+      "excerpt": "2026年度シート: 定量的",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    }
+  ],
+  "factStatus": "fact",
+  "question": "同じ年度の目標値（または目標の種類）を変更した理由と、変更前の目標に対する実績評価を示してください。",
+  "possibleExplanations": [
+    "実績や環境変化を踏まえた目標の見直し",
+    "上位計画（閣議決定等）の目標改定への追随",
+    "単位・集計方法の変更"
+  ],
+  "detection": {
+    "method": "deterministic-rule",
+    "script": "scripts/analyze.py"
+  },
+  "status": "unreviewed",
+  "createdAt": "2026-11-30T08:17:02+00:00",
+  "updatedAt": "2026-11-30T08:38:36+00:00",
+  "contentHash": "6fee589baa22a3532c408f938bcb61a9298ab1a6f709b55dffa13e67f5c29a32"
+}

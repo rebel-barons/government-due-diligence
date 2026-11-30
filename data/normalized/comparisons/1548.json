@@ -1,0 +1,814 @@
+{
+ "id": "1548",
+ "financialSeries": [
+  {
+   "initialBudget": 1516381000000,
+   "supplementaryBudget": 10744700000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 1527125700000,
+   "expenditure": 1525359000000,
+   "nextYearRequest": 1514735000000,
+   "fiscalYear": 2021,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 99.9,
+   "executionRateReported": 99.9,
+   "unexecuted": 1766700000,
+   "changeReason": "※金額は単位未満四捨五入して記載していることから、合計が一致しない場合がある。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     6469
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": 1501467000000,
+   "supplementaryBudget": 14182600000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 1515649600000,
+   "expenditure": 1515647000000,
+   "nextYearRequest": 1510803000000,
+   "fiscalYear": 2022,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 100.0,
+   "executionRateReported": 100.0,
+   "unexecuted": 2600000,
+   "changeReason": "※金額は単位未満四捨五入して記載していることから、合計が一致しない場合がある。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     6468
+    ]
+   },
+   "initialBudgetChangePct": -1.0
+  },
+  {
+   "initialBudget": 1521553000000,
+   "supplementaryBudget": 38534900000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 1560087900000,
+   "expenditure": 1559580220000,
+   "nextYearRequest": 1530159000000,
+   "fiscalYear": 2023,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 100.0,
+   "executionRateReported": 100.0,
+   "unexecuted": 507680000,
+   "changeReason": "定年引上げに伴う特例定員の計上等のため。\n重要政策推進枠　5,824百万円",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     6467
+    ]
+   },
+   "initialBudgetChangePct": 1.3
+  },
+  {
+   "initialBudget": 1562712000000,
+   "supplementaryBudget": 63325771000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 1626037771000,
+   "expenditure": 1617253582000,
+   "nextYearRequest": 1580722000000,
+   "fiscalYear": 2024,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 99.5,
+   "executionRateReported": 99.5,
+   "unexecuted": 8784189000,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     6466
+    ]
+   },
+   "initialBudgetChangePct": 2.7
+  },
+  {
+   "initialBudget": 1620953000000,
+   "supplementaryBudget": 71548000000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 1692501000000,
+   "expenditure": 1692056488059,
+   "nextYearRequest": 1650356000000,
+   "fiscalYear": 2025,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 100.0,
+   "executionRateReported": 100.0,
+   "unexecuted": 444511941,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     6465
+    ]
+   },
+   "initialBudgetChangePct": 3.7
+  },
+  {
+   "initialBudget": 1711817000000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 1711817000000,
+   "expenditure": null,
+   "nextYearRequest": 1725133000000,
+   "fiscalYear": 2026,
+   "reportedIn": 2026,
+   "completed": false,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     6464
+    ]
+   },
+   "initialBudgetChangePct": 5.6
+  }
+ ],
+ "restatements": [],
+ "textChanges": [
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "義務教育の根幹（機会均等・水準確保・無償制）を国が責任を持って支えるため、義務教育費国庫負担制度に基づき、義務教育に必要な経費のうち最も重要な教職員給与費について国が３分の１を負担して、全国すべての学校に必要な教職員を確保する。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     1164
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     1114
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2024,
+   "to": 2025,
+   "changed": true,
+   "similarity": 0.9942,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "現状、義務教育費国庫負担法に基づき、毎年度、各都道府県・指定都市ごとに、公立の義務教育諸学校の教職員給与費等について、その実支出額の３分の１（ただし、特別の事情があるときは、各都道府県・指定都市ごとの国庫負担額の最高限度を政令で定めることができる）を負担している。"
+    },
+    {
+     "op": "+",
+     "text": "義務教育費国庫負担法に基づき、毎年度、各都道府県・指定都市ごとに、公立の義務教育諸学校の教職員給与費等について、その実支出額の３分の１（ただし、特別の事情があるときは、各都道府県・指定都市ごとの国庫負担額の最高限度を政令で定めることができる）を負担している。"
+    },
+    {
+     "op": " ",
+     "text": "引き続き、本制度により教育の機会均等とその水準の維持向上を図る必要がある。"
+    },
+    {
+     "op": " ",
+     "text": "／このほか、義務教育９年間を見通した指導体制による新しい時代にふさわしい質の高い教育の実現を図るとともに、学校における働き方改革、複雑化・困難化する教育課題へ対応していく必要がある。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     1164
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     1114
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "国は、毎年度、各都道府県・指定都市ごとに、公立の義務教育諸学校の教職員給与費等について、その実支出額の３分の１を負担する。"
+    },
+    {
+     "op": " ",
+     "text": "ただし、特別の事情があるときは、各都道府県・指定都市ごとの国庫負担額の最高限度を政令で定めることができる。"
+    },
+    {
+     "op": " ",
+     "text": "（義務教育費国庫負担法第二条及び第三条、義務教育費国庫負担法第二条ただし書及び第三条ただし書の規定に基づき教職員の給与及び報酬等に要する経費の国庫負担額の最高限度を定める政令）"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     1164
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     1114
+    ]
+   }
+  },
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "義務教育の根幹（機会均等・水準確保・無償制）を国が責任を持って支えるため、義務教育費国庫負担制度に基づき、義務教育に必要な経費のうち最も重要な教職員給与費について国が３分の１を負担して、全国すべての学校に必要な教職員を確保する。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     1114
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     1077
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.9961,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": " ",
+     "text": "義務教育費国庫負担法に基づき、毎年度、各都道府県・指定都市ごとに、公立の義務教育諸学校の教職員給与費等について、その実支出額の３分の１（ただし、特別の事情があるときは、各都道府県・指定都市ごとの国庫負担額の最高限度を政令で定めることができる）を負担している。"
+    },
+    {
+     "op": " ",
+     "text": "引き続き、本制度により教育の機会均等とその水準の維持向上を図る必要がある。"
+    },
+    {
+     "op": "-",
+     "text": "／このほか、義務教育９年間を見通した指導体制による新しい時代にふさわしい質の高い教育の実現を図るとともに、学校における働き方改革、複雑化・困難化する教育課題へ対応していく必要がある。"
+    },
+    {
+     "op": "+",
+     "text": "このほか、義務教育９年間を見通した指導体制による新しい時代にふさわしい質の高い教育の実現を図るとともに、学校における働き方改革、複雑化・困難化する教育課題へ対応していく必要がある。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     1114
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     1077
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "国は、毎年度、各都道府県・指定都市ごとに、公立の義務教育諸学校の教職員給与費等について、その実支出額の３分の１を負担する。"
+    },
+    {
+     "op": " ",
+     "text": "ただし、特別の事情があるときは、各都道府県・指定都市ごとの国庫負担額の最高限度を政令で定めることができる。"
+    },
+    {
+     "op": " ",
+     "text": "（義務教育費国庫負担法第二条及び第三条、義務教育費国庫負担法第二条ただし書及び第三条ただし書の規定に基づき教職員の給与及び報酬等に要する経費の国庫負担額の最高限度を定める政令）"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     1114
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     1077
+    ]
+   }
+  }
+ ],
+ "schedule": [
+  {
+   "reviewYear": 2024,
+   "startYear": 1953,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     1164
+    ]
+   }
+  },
+  {
+   "reviewYear": 2025,
+   "startYear": 1953,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     1114
+    ]
+   }
+  },
+  {
+   "reviewYear": 2026,
+   "startYear": 1953,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     1077
+    ]
+   }
+  }
+ ],
+ "kpiChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "removed": [],
+   "added": [
+    {
+     "type": "アウトプット",
+     "indicator": "各都道府県・指定都市への執行実績",
+     "goal": "すべての都道府県・指定都市に対し、上記根拠法令に基づき、確実に国庫負担する。",
+     "unit": "県・市",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       23888,
+       23889,
+       23890,
+       23891
+      ]
+     }
+    },
+    {
+     "type": "アウトプット",
+     "indicator": "定数措置数",
+     "goal": "全ての都道府県・指定都市に対して、小学校高学年・４年生における教科担任制推進のための定数措置を行う。",
+     "unit": "人",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       23892,
+       23893,
+       23894,
+       23895
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "各都道府県・指定都市における公立小・中学校の校長・教諭等定数充足率の平均",
+     "goal": "すべての都道府県及び指定都市において、標準的な数以上の教職員が確保されている。",
+     "unit": "%",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       23896,
+       23897,
+       23898,
+       23899
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "小学校４～６学年における教科担任制の実施割合",
+     "goal": "小学校における教科担任制の実施状況の向上※成果実績・目標値は別途記載。",
+     "unit": "％",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       23900,
+       23901,
+       23902,
+       23903
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "国語、算数・数学、理科、英語に興味・関心がある児童生徒の割合",
+     "goal": "児童生徒の学習意欲の向上を図る。※成果実績・目標値は別途記載。",
+     "unit": "%",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       23904,
+       23905,
+       23906,
+       23907
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "算数・数学、英語、理科に興味・関心がある児童の割合",
+     "goal": "児童生徒の学習意欲の向上を図る。※成果実績・目標値は別途記載。",
+     "unit": "％",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       23908,
+       23909,
+       23910,
+       23911
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "②国際数学・理科教育動向調査（TIMSS）の結果（算数・数学、理科における教育到達度の国際比較順位）※４年ごとに実施。",
+     "goal": "知識・技能、思考力・判断力・表現力、主体性・協働性・人間性等の資質・能力の調和がとれた個人を育成し、OECD・PISA調査等の各種国際調査を通じて世界トップレベルの維持・向上を目標とするなど義務教育水準の維持向上を図る。※成果実績・目標値は別途記載。",
+     "unit": "位",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       23912,
+       23913,
+       23914,
+       23915
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "生徒の学習到達度調査（PISA）の結果（読解力、数学的リテラシー、科学的リテラシ―の学習到達度の国際比較順位）※３年ごとに実施。",
+     "goal": "知識・技能、思考力・判断力・表現力、主体性・協働性・人間性等の資質・能力の調和がとれた個人を育成し、OECD・PISA調査等の各種国際調査を通じて世界トップレベルの維持・向上を目標とするなど義務教育水準の維持向上を図る。※成果実績・目標値は別途記載。",
+     "unit": "位",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       23916,
+       23917,
+       23918,
+       23919
+      ]
+     }
+    }
+   ],
+   "targetChanges": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "removed": [
+    {
+     "type": "アウトカム",
+     "indicator": "②国際数学・理科教育動向調査（TIMSS）の結果（算数・数学、理科における教育到達度の国際比較順位）※４年ごとに実施。",
+     "goal": "知識・技能、思考力・判断力・表現力、主体性・協働性・人間性等の資質・能力の調和がとれた個人を育成し、OECD・PISA調査等の各種国際調査を通じて世界トップレベルの維持・向上を目標とするなど義務教育水準の維持向上を図る。※成果実績・目標値は別途記載。",
+     "unit": "位",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       23912,
+       23913,
+       23914,
+       23915
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "生徒の学習到達度調査（PISA）の結果（読解力、数学的リテラシー、科学的リテラシ―の学習到達度の国際比較順位）※３年ごとに実施。",
+     "goal": "知識・技能、思考力・判断力・表現力、主体性・協働性・人間性等の資質・能力の調和がとれた個人を育成し、OECD・PISA調査等の各種国際調査を通じて世界トップレベルの維持・向上を目標とするなど義務教育水準の維持向上を図る。※成果実績・目標値は別途記載。",
+     "unit": "位",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       23916,
+       23917,
+       23918,
+       23919
+      ]
+     }
+    }
+   ],
+   "added": [
+    {
+     "type": "アウトカム",
+     "indicator": "②国際数学・理科教育動向調査（TIMSS）の結果（算数・数学、理科における教育到達度の国際比較順位）\n※４年ごとに実施。",
+     "goal": "知識・技能、思考力・判断力・表現力、主体性・協働性・人間性等の資質・能力の調和がとれた個人を育成し、OECD・PISA調査等の各種国際調査を通じて世界トップレベルの維持・向上を目標とするなど義務教育水準の維持向上を図る。\n※成果実績・目標値は別途記載。",
+     "unit": "位",
+     "source": {
+      "documentId": "rs-2026-3-1",
+      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "records": [
+       24425,
+       24426,
+       24427,
+       24428
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "生徒の学習到達度調査（PISA）の結果（読解力、数学的リテラシー、科学的リテラシ―の学習到達度の国際比較順位）\n※３年ごとに実施。",
+     "goal": "知識・技能、思考力・判断力・表現力、主体性・協働性・人間性等の資質・能力の調和がとれた個人を育成し、OECD・PISA調査等の各種国際調査を通じて世界トップレベルの維持・向上を目標とするなど義務教育水準の維持向上を図る。\n※成果実績・目標値は別途記載。",
+     "unit": "位",
+     "source": {
+      "documentId": "rs-2026-3-1",
+      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "records": [
+       24429,
+       24430,
+       24431,
+       24432
+      ]
+     }
+    }
+   ],
+   "targetChanges": []
+  }
+ ],
+ "recipients": {
+  "2024": {
+   "recipientCount": 11,
+   "total": 1559580220000,
+   "hhi": 3909,
+   "top": [
+    {
+     "name": "その他",
+     "amount": 952363541000,
+     "share": 61.1
+    },
+    {
+     "name": "東京都",
+     "amount": 132663055000,
+     "share": 8.5
+    },
+    {
+     "name": "大阪府",
+     "amount": 68284619000,
+     "share": 4.4
+    },
+    {
+     "name": "愛知県",
+     "amount": 65136759000,
+     "share": 4.2
+    },
+    {
+     "name": "埼玉県",
+     "amount": 63715181000,
+     "share": 4.1
+    },
+    {
+     "name": "千葉県",
+     "amount": 58525118000,
+     "share": 3.8
+    },
+    {
+     "name": "北海道",
+     "amount": 56542009000,
+     "share": 3.6
+    },
+    {
+     "name": "兵庫県",
+     "amount": 49592729000,
+     "share": 3.2
+    },
+    {
+     "name": "茨城県",
+     "amount": 38758324000,
+     "share": 2.5
+    },
+    {
+     "name": "横浜市",
+     "amount": 37601294000,
+     "share": 2.4
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2025": {
+   "recipientCount": 11,
+   "total": 1617253582000,
+   "hhi": 3897,
+   "top": [
+    {
+     "name": "その他",
+     "amount": 985953408000,
+     "share": 61.0
+    },
+    {
+     "name": "東京都",
+     "amount": 135913337000,
+     "share": 8.4
+    },
+    {
+     "name": "大阪府",
+     "amount": 70901749000,
+     "share": 4.4
+    },
+    {
+     "name": "愛知県",
+     "amount": 68835447000,
+     "share": 4.3
+    },
+    {
+     "name": "埼玉県",
+     "amount": 67296566000,
+     "share": 4.2
+    },
+    {
+     "name": "千葉県",
+     "amount": 60406425000,
+     "share": 3.7
+    },
+    {
+     "name": "北海道",
+     "amount": 57634773000,
+     "share": 3.6
+    },
+    {
+     "name": "兵庫県",
+     "amount": 51924473000,
+     "share": 3.2
+    },
+    {
+     "name": "横浜市",
+     "amount": 40506633000,
+     "share": 2.5
+    },
+    {
+     "name": "茨城県",
+     "amount": 39626339000,
+     "share": 2.5
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2026": {
+   "recipientCount": 11,
+   "total": 1692056488059,
+   "hhi": 3849,
+   "top": [
+    {
+     "name": "その他",
+     "amount": 1023996700925,
+     "share": 60.5
+    },
+    {
+     "name": "東京都",
+     "amount": 147769000369,
+     "share": 8.7
+    },
+    {
+     "name": "大阪府",
+     "amount": 75823328509,
+     "share": 4.5
+    },
+    {
+     "name": "愛知県",
+     "amount": 73316699842,
+     "share": 4.3
+    },
+    {
+     "name": "埼玉県",
+     "amount": 70269240602,
+     "share": 4.2
+    },
+    {
+     "name": "千葉県",
+     "amount": 63634596848,
+     "share": 3.8
+    },
+    {
+     "name": "北海道",
+     "amount": 58883135012,
+     "share": 3.5
+    },
+    {
+     "name": "兵庫県",
+     "amount": 54187019681,
+     "share": 3.2
+    },
+    {
+     "name": "横浜市",
+     "amount": 41840992595,
+     "share": 2.5
+    },
+    {
+     "name": "茨城県",
+     "amount": 41307783441,
+     "share": 2.4
+    }
+   ],
+   "rowsWithoutName": 0
+  }
+ },
+ "recipientChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "enteredTop5": [],
+   "leftTop5": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "enteredTop5": [],
+   "leftTop5": []
+  }
+ ]
+}

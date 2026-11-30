@@ -1,0 +1,471 @@
+{
+ "id": "2828",
+ "financialSeries": [
+  {
+   "initialBudget": 24050893435000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 24050893435000,
+   "expenditure": 23456768463000,
+   "nextYearRequest": 24114470611000,
+   "fiscalYear": 2021,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 97.5,
+   "executionRateReported": 97.5,
+   "unexecuted": 594124972000,
+   "changeReason": "受給者の増等による。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     12626
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": 24073864272000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 24073864272000,
+   "expenditure": 23439524433000,
+   "nextYearRequest": 24084119830000,
+   "fiscalYear": 2022,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 97.4,
+   "executionRateReported": 97.4,
+   "unexecuted": 634339839000,
+   "changeReason": "受給者の増等による",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     12624,
+     12625
+    ]
+   },
+   "initialBudgetChangePct": 0.1
+  },
+  {
+   "initialBudget": 24537576387000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 24537576387000,
+   "expenditure": 23636529590017,
+   "nextYearRequest": 24567351225000,
+   "fiscalYear": 2023,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 96.3,
+   "executionRateReported": 96.3,
+   "unexecuted": 901046796983,
+   "changeReason": "受給者の増等による",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     12622,
+     12623
+    ]
+   },
+   "initialBudgetChangePct": 1.9
+  },
+  {
+   "initialBudget": 24953650424000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 24953650424000,
+   "expenditure": 24224814535162,
+   "nextYearRequest": 24949266754000,
+   "fiscalYear": 2024,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 97.1,
+   "executionRateReported": 97.1,
+   "unexecuted": 728835888838,
+   "changeReason": "1人当たり給付費の減等による",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     12621
+    ]
+   },
+   "initialBudgetChangePct": 1.7
+  },
+  {
+   "initialBudget": 25308850122000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 25308850122000,
+   "expenditure": 24608850908541,
+   "nextYearRequest": 25444769402000,
+   "fiscalYear": 2025,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 97.2,
+   "executionRateReported": 97.2,
+   "unexecuted": 699999213459,
+   "changeReason": "１人当たり給付費の増等による",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     12620
+    ]
+   },
+   "initialBudgetChangePct": 1.4
+  },
+  {
+   "initialBudget": 25996739537000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 25996739537000,
+   "expenditure": null,
+   "nextYearRequest": 26016959368000,
+   "fiscalYear": 2026,
+   "reportedIn": 2026,
+   "completed": false,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": "１人当たり給付費の増等による",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     12619
+    ]
+   },
+   "initialBudgetChangePct": 2.7
+  }
+ ],
+ "restatements": [],
+ "textChanges": [
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "労働者の老齢、障害又は死亡について、労働者及びその遺族の生活の安定と福祉の向上に寄与するための厚生年金の給付を行う。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     2272
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2192
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "年金受給者等に対し、厚生年金の給付を着実に行っている。"
+    },
+    {
+     "op": " ",
+     "text": "今後とも、給付費の支払いに支障をきたさぬように、支払実績等を踏まえ必要な予算額を確保するとともに、適正な執行を行うなどの取組を進める必要がある。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     2272
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2192
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "被保険者・事業主が納付した保険料、国庫負担金及び基礎年金勘定からの基礎年金相当給付費の繰入金等を財源として、厚生年金の給付を行う。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     2272
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2192
+    ]
+   }
+  },
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "労働者の老齢、障害又は死亡について、労働者及びその遺族の生活の安定と福祉の向上に寄与するための厚生年金の給付を行う。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2192
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     2132
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "年金受給者等に対し、厚生年金の給付を着実に行っている。"
+    },
+    {
+     "op": " ",
+     "text": "今後とも、給付費の支払いに支障をきたさぬように、支払実績等を踏まえ必要な予算額を確保するとともに、適正な執行を行うなどの取組を進める必要がある。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2192
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     2132
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "被保険者・事業主が納付した保険料、国庫負担金及び基礎年金勘定からの基礎年金相当給付費の繰入金等を財源として、厚生年金の給付を行う。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2192
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     2132
+    ]
+   }
+  }
+ ],
+ "schedule": [
+  {
+   "reviewYear": 2024,
+   "startYear": 1942,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     2272
+    ]
+   }
+  },
+  {
+   "reviewYear": 2025,
+   "startYear": 1942,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2192
+    ]
+   }
+  },
+  {
+   "reviewYear": 2026,
+   "startYear": 1942,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     2132
+    ]
+   }
+  }
+ ],
+ "kpiChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "removed": [],
+   "added": [
+    {
+     "type": "アウトプット",
+     "indicator": "年金受給者数",
+     "goal": "労働者の老齢、障害又は死亡について、労働者及びその遺族の生活の安定と福祉の向上に寄与する。",
+     "unit": "千人",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       43886,
+       43887,
+       43888,
+       43889
+      ]
+     }
+    }
+   ],
+   "targetChanges": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "removed": [],
+   "added": [],
+   "targetChanges": []
+  }
+ ],
+ "recipients": {
+  "2024": {
+   "recipientCount": 1,
+   "total": 23636529590000,
+   "hhi": 10000,
+   "top": [
+    {
+     "name": "年金受給者等",
+     "amount": 23636529590000,
+     "share": 100.0
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2025": {
+   "recipientCount": 1,
+   "total": 24224814535000,
+   "hhi": 10000,
+   "top": [
+    {
+     "name": "年金受給者等",
+     "amount": 24224814535000,
+     "share": 100.0
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2026": {
+   "recipientCount": 1,
+   "total": 24608850908000,
+   "hhi": 10000,
+   "top": [
+    {
+     "name": "年金受給者等",
+     "amount": 24608850908000,
+     "share": 100.0
+    }
+   ],
+   "rowsWithoutName": 0
+  }
+ },
+ "recipientChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "enteredTop5": [],
+   "leftTop5": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "enteredTop5": [],
+   "leftTop5": []
+  }
+ ]
+}

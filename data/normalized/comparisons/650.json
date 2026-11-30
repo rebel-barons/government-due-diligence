@@ -1,0 +1,662 @@
+{
+ "id": "650",
+ "financialSeries": [
+  {
+   "initialBudget": 187240793000,
+   "supplementaryBudget": -10065247000,
+   "carryoverFromPrevious": 3185550000,
+   "reserveFunds": null,
+   "totalBudget": 180361096000,
+   "expenditure": 145654774000,
+   "nextYearRequest": 198105611000,
+   "fiscalYear": 2021,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 80.8,
+   "executionRateReported": 80.8,
+   "unexecuted": 34706322000,
+   "changeReason": "仮置場から中間貯蔵施設への輸送や主要な施設整備、土壌の受入分別・貯蔵などの処理について、順調に進んでいることを踏まえ、引き続き事業を着実に進めるための必要額を計上したもの。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     2569
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": 198105611000,
+   "supplementaryBudget": -4165812000,
+   "carryoverFromPrevious": 22925927000,
+   "reserveFunds": null,
+   "totalBudget": 216865726000,
+   "expenditure": 198818231000,
+   "nextYearRequest": 178645598000,
+   "fiscalYear": 2022,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 91.7,
+   "executionRateReported": 91.7,
+   "unexecuted": 18047495000,
+   "changeReason": "仮置場から中間貯蔵施設への輸送や主要な施設整備、土壌の受入分別・貯蔵などの処理について、順調に進んでいることを踏まえ、引き続き事業を着実に進めるための必要額を計上したもの。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     2568
+    ]
+   },
+   "initialBudgetChangePct": 5.8
+  },
+  {
+   "initialBudget": 178645598000,
+   "supplementaryBudget": -15030215000,
+   "carryoverFromPrevious": 2470540000,
+   "reserveFunds": null,
+   "totalBudget": 166085923000,
+   "expenditure": 150018580000,
+   "nextYearRequest": 100806199000,
+   "fiscalYear": 2023,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 90.3,
+   "executionRateReported": 90.3,
+   "unexecuted": 16067343000,
+   "changeReason": "将来にわたる中間貯蔵事業にかかる費用を削減するため、施設が老朽化し、また処理量が落ち着いた現状では過大となる土壌等の受入・分別施設を停止、解体し、施設規模が小さく、経済的な処理施設とすることとしており、令和6年度に土壌等の受入分別処理及び土壌貯蔵にかかる費用が一時的にかからなくなる等のため。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     2566,
+     2567
+    ]
+   },
+   "initialBudgetChangePct": -9.8
+  },
+  {
+   "initialBudget": 100806199000,
+   "supplementaryBudget": -13029993000,
+   "carryoverFromPrevious": 5483718000,
+   "reserveFunds": null,
+   "totalBudget": 93259924000,
+   "expenditure": 69814029000,
+   "nextYearRequest": 104493996000,
+   "fiscalYear": 2024,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 74.9,
+   "executionRateReported": 74.9,
+   "unexecuted": 23445895000,
+   "changeReason": "特定帰還居住区域等からの除去土壌等の処理に必要な受入分別施設の新設や、減容炉の安全な運用に必要となる点検整備に伴う費用の増加等",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     2565
+    ]
+   },
+   "initialBudgetChangePct": -43.6
+  },
+  {
+   "initialBudget": 104493996000,
+   "supplementaryBudget": -11997933000,
+   "carryoverFromPrevious": 5878025000,
+   "reserveFunds": null,
+   "totalBudget": 98374088000,
+   "expenditure": 77560985483,
+   "nextYearRequest": 99145276000,
+   "fiscalYear": 2025,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 78.8,
+   "executionRateReported": 78.8,
+   "unexecuted": 20813102517,
+   "changeReason": "特定帰還居住区域等からの除去土壌等の処理に必要な受入分別施設の新設に伴う費用の増加等の一方、事業進捗に伴う減容炉の点検整備の終了や中間貯蔵区域内の家屋等解体等の費用の減少により、全体額は減少。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     2564
+    ]
+   },
+   "initialBudgetChangePct": 3.7
+  },
+  {
+   "initialBudget": 99145276000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": 5887852834,
+   "reserveFunds": null,
+   "totalBudget": 105033128834,
+   "expenditure": null,
+   "nextYearRequest": 105169918000,
+   "fiscalYear": 2026,
+   "reportedIn": 2026,
+   "completed": false,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": "事業進捗に伴う減容炉の処理費用が減少する一方で、 特定帰還居住区域等からの除去土壌等の輸送量の増や、処理に必要な受入分別施設の新設に伴う費用の増加等により、全体額は増加。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     2563
+    ]
+   },
+   "initialBudgetChangePct": -5.1
+  }
+ ],
+ "restatements": [],
+ "textChanges": [
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "福島県内の除染に伴って大量に発生した除去土壌等を、県外最終処分するまでの間、安全かつ集中的に管理・保管するため、中間貯蔵施設を国の責任で福島県内に整備するとともに、中間貯蔵後30年以内の県外最終処分に向けた技術開発や国民の理解醸成等の必要な措置を通じて、事故由来放射性物質による環境の汚染が人の健康又は生活環境に及ぼす影響を速やかに低減させる。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     449
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     430
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2024,
+   "to": 2025,
+   "changed": true,
+   "similarity": 0.9965,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": " ",
+     "text": "令和3年度末をもって、福島県内に仮置きされている除去土壌等（帰還困難区域内分を除く）について、中間貯蔵施設区域に概ね搬入が完了するなど、事業が着実に進捗している。"
+    },
+    {
+     "op": " ",
+     "text": "特定復興再生拠点区域の除去土壌等についても速やかな中間貯蔵施設区域への搬入、処分、保管を行っており、新たに追加された特定帰還居住区域についても同様に対応を進める。"
+    },
+    {
+     "op": "-",
+     "text": "／なお、中間貯蔵施設における除去土壌等の保管は最長で30年間（2044年度まで）継続して実施することから、適切に施設の維持・管理を行うほか、除去土壌等の県外最終処分に向けて、処分量の低減を図るため、再生利用に向けた取組を継続して実施する必要がある。"
+    },
+    {
+     "op": "+",
+     "text": "／なお、中間貯蔵施設における除去土壌等の保管は最長で30年間（2044年度まで）継続して実施することから、適切に施設の維持・管理を行うほか、除去土壌等の県外最終処分に向けて、処分量の低減を図るため、復興再生利用に向けた取組を継続して実施する必要がある。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     449
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     430
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2024,
+   "to": 2025,
+   "changed": true,
+   "similarity": 0.922,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": " ",
+     "text": "中間貯蔵施設の整備及び管理運営等を進めるため、下記事業を行う。"
+    },
+    {
+     "op": "-",
+     "text": "／・中間貯蔵施設の整備等に必要な調査、用地の取得等／・中間貯蔵施設の整備、管理運営、除去土壌等の輸送等／・県外最終処分に向けた除去土壌等の減容・再生利用に関する技術開発等／・関係住民等の不安の払拭と理解の醸成を目的とした丁寧な情報提供"
+    },
+    {
+     "op": "+",
+     "text": "／・中間貯蔵施設の整備等に必要な調査、用地の取得等／・中間貯蔵施設の整備、管理運営、除去土壌等の輸送等／・県外最終処分に向けた除去土壌の再生利用（復興再生利用）の推進等／・関係住民等の不安の払拭と理解の醸成を目的とした丁寧な情報提供"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     449
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     430
+    ]
+   }
+  },
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.3128,
+   "added": 2,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "福島県内の除染に伴って大量に発生した除去土壌等を、県外最終処分するまでの間、安全かつ集中的に管理・保管するため、中間貯蔵施設を国の責任で福島県内に整備するとともに、中間貯蔵後30年以内の県外最終処分に向けた技術開発や国民の理解醸成等の必要な措置を通じて、事故由来放射性物質による環境の汚染が人の健康又は生活環境に及ぼす影響を速やかに低減させる。"
+    },
+    {
+     "op": "+",
+     "text": "福島県内で発生した除去土壌や廃棄物を中間貯蔵施設において適切に管理するとともに、帰還困難区域のうち、2020年代の帰還に向けて避難指示解除を目指す特定帰還居住区域の除染等により生じた除去土壌等の受入・分別処理や貯蔵を進めるなど、事故由来放射性物質による影響を速やかに低減し、福島の復興・再生の加速化に寄与することを目的とする。"
+    },
+    {
+     "op": "+",
+     "text": "また、中間貯蔵開始後30年以内（2045年３月まで）に福島県内で発生した除去土壌等の県外最終処分を完了する。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     430
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     417
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.9141,
+   "added": 3,
+   "removed": 3,
+   "lines": [
+    {
+     "op": "-",
+     "text": "令和3年度末をもって、福島県内に仮置きされている除去土壌等（帰還困難区域内分を除く）について、中間貯蔵施設区域に概ね搬入が完了するなど、事業が着実に進捗している。"
+    },
+    {
+     "op": "-",
+     "text": "特定復興再生拠点区域の除去土壌等についても速やかな中間貯蔵施設区域への搬入、処分、保管を行っており、新たに追加された特定帰還居住区域についても同様に対応を進める。"
+    },
+    {
+     "op": "-",
+     "text": "／なお、中間貯蔵施設における除去土壌等の保管は最長で30年間（2044年度まで）継続して実施することから、適切に施設の維持・管理を行うほか、除去土壌等の県外最終処分に向けて、処分量の低減を図るため、復興再生利用に向けた取組を継続して実施する必要がある。"
+    },
+    {
+     "op": "+",
+     "text": "令和3年度末をもって、福島県内に仮置きされている除去土壌等（帰還困難区域を除く）について、中間貯蔵施設区域に概ね搬入が完了するなど、事業が着実に進捗している。"
+    },
+    {
+     "op": "+",
+     "text": "帰還困難区域においても、特定復興再生拠点区域の除去土壌等について速やかな中間貯蔵施設区域への搬入、処分、保管を行っており、特定帰還居住区域についても同様に対応を進めている。"
+    },
+    {
+     "op": "+",
+     "text": "なお、中間貯蔵施設における除去土壌等の保管は最長で30年間（2044年度まで）継続して実施することから、適切に施設の維持・管理を行うほか、除去土壌等の県外最終処分に向けて、処分量の低減を図るため、復興再生土の利用（復興再生利用）等の取組を推進する必要がある。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     430
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     417
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.9257,
+   "added": 4,
+   "removed": 1,
+   "lines": [
+    {
+     "op": " ",
+     "text": "中間貯蔵施設の整備及び管理運営等を進めるため、下記事業を行う。"
+    },
+    {
+     "op": "-",
+     "text": "／・中間貯蔵施設の整備等に必要な調査、用地の取得等／・中間貯蔵施設の整備、管理運営、除去土壌等の輸送等／・県外最終処分に向けた除去土壌の再生利用（復興再生利用）の推進等／・関係住民等の不安の払拭と理解の醸成を目的とした丁寧な情報提供"
+    },
+    {
+     "op": "+",
+     "text": "・中間貯蔵施設の整備等に必要な調査、用地の取得等"
+    },
+    {
+     "op": "+",
+     "text": "・中間貯蔵施設の整備、管理運営、除去土壌等の輸送等"
+    },
+    {
+     "op": "+",
+     "text": "・県外最終処分に向けた除去土壌等の減容技術開発・復興再生利用の推進等"
+    },
+    {
+     "op": "+",
+     "text": "・関係住民等の不安の払拭と理解の醸成を目的とした丁寧な情報提供"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     430
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     417
+    ]
+   }
+  }
+ ],
+ "schedule": [
+  {
+   "reviewYear": 2024,
+   "startYear": 2012,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     449
+    ]
+   }
+  },
+  {
+   "reviewYear": 2025,
+   "startYear": 2012,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     430
+    ]
+   }
+  },
+  {
+   "reviewYear": 2026,
+   "startYear": 2012,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     417
+    ]
+   }
+  }
+ ],
+ "kpiChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "removed": [],
+   "added": [],
+   "targetChanges": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "removed": [],
+   "added": [],
+   "targetChanges": []
+  }
+ ],
+ "recipients": {
+  "2024": {
+   "recipientCount": 31,
+   "total": 445503458000,
+   "hhi": 2141,
+   "top": [
+    {
+     "name": "示達",
+     "amount": 140253311000,
+     "share": 31.5
+    },
+    {
+     "name": "民間事業者等",
+     "amount": 140138468000,
+     "share": 31.5
+    },
+    {
+     "name": "ＪＦＥ・前田特定業務共同企業体",
+     "amount": 26173696000,
+     "share": 5.9
+    },
+    {
+     "name": "清水・竹中土木・東洋特定建設工事共同企業体",
+     "amount": 25367300000,
+     "share": 5.7
+    },
+    {
+     "name": "大林・東亜・鉄建特定建設工事共同企業体",
+     "amount": 24472800000,
+     "share": 5.5
+    },
+    {
+     "name": "新日鉄・クボタ・大林・ＴＰＴ特定共同企業体",
+     "amount": 23211555000,
+     "share": 5.2
+    },
+    {
+     "name": "中間貯蔵・環境安全事業株式会社",
+     "amount": 18676490000,
+     "share": 4.2
+    },
+    {
+     "name": "その他",
+     "amount": 11883200000,
+     "share": 2.7
+    },
+    {
+     "name": "前田・奥村・鴻池特定建設工事共同企業体",
+     "amount": 10417000000,
+     "share": 2.3
+    },
+    {
+     "name": "大林・熊谷・大本特定建設工事共同企業体",
+     "amount": 8235000000,
+     "share": 1.8
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2025": {
+   "recipientCount": 33,
+   "total": 143963391000,
+   "hhi": 2237,
+   "top": [
+    {
+     "name": "福島",
+     "amount": 60271272000,
+     "share": 41.9
+    },
+    {
+     "name": "新日鉄・クボタ・大林・ＴＰＴ特定共同企業体",
+     "amount": 20652461000,
+     "share": 14.3
+    },
+    {
+     "name": "ＪＦＥ・前田特定業務共同企業体",
+     "amount": 17775188000,
+     "share": 12.3
+    },
+    {
+     "name": "環境省",
+     "amount": 9542757000,
+     "share": 6.6
+    },
+    {
+     "name": "中間貯蔵・環境安全事業株式会社",
+     "amount": 9003276000,
+     "share": 6.3
+    },
+    {
+     "name": "その他",
+     "amount": 6798416000,
+     "share": 4.7
+    },
+    {
+     "name": "三菱・鹿島共同企業体",
+     "amount": 4903428000,
+     "share": 3.4
+    },
+    {
+     "name": "西松建設株式会社",
+     "amount": 2287240000,
+     "share": 1.6
+    },
+    {
+     "name": "前田建設工業株式会社",
+     "amount": 2070499000,
+     "share": 1.4
+    },
+    {
+     "name": "安藤ハザマ・岩田地崎・不動テトラ特定建設工事共同企業体",
+     "amount": 1715655000,
+     "share": 1.2
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2026": {
+   "recipientCount": 40,
+   "total": 158175617944,
+   "hhi": 2453,
+   "top": [
+    {
+     "name": "福島地方環境事務所",
+     "amount": 69000031245,
+     "share": 43.6
+    },
+    {
+     "name": "ＪＦＥ・前田特定業務共同企業体",
+     "amount": 26207840552,
+     "share": 16.6
+    },
+    {
+     "name": "新日鉄・クボタ・大林・ＴＰＴ特定共同企業体",
+     "amount": 21595742099,
+     "share": 13.7
+    },
+    {
+     "name": "環境省",
+     "amount": 8560954000,
+     "share": 5.4
+    },
+    {
+     "name": "中間貯蔵・環境安全事業株式会社",
+     "amount": 7965068833,
+     "share": 5.0
+    },
+    {
+     "name": "その他",
+     "amount": 7354278999,
+     "share": 4.6
+    },
+    {
+     "name": "三菱・鹿島共同企業体",
+     "amount": 3884958752,
+     "share": 2.5
+    },
+    {
+     "name": "鹿島・東急特定建設工事共同企業体",
+     "amount": 2223300000,
+     "share": 1.4
+    },
+    {
+     "name": "株式会社フジタ",
+     "amount": 1873250000,
+     "share": 1.2
+    },
+    {
+     "name": "安藤ハザマ・不動テトラ・淺沼特定建設工事共同企業体",
+     "amount": 1544400000,
+     "share": 1.0
+    }
+   ],
+   "rowsWithoutName": 0
+  }
+ },
+ "recipientChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "enteredTop5": [
+    "中間貯蔵・環境安全事業株式会社",
+    "新日鉄・クボタ・大林・ＴＰＴ特定共同企業体",
+    "環境省",
+    "福島"
+   ],
+   "leftTop5": [
+    "大林・東亜・鉄建特定建設工事共同企業体",
+    "民間事業者等",
+    "清水・竹中土木・東洋特定建設工事共同企業体",
+    "示達"
+   ]
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "enteredTop5": [
+    "福島地方環境事務所"
+   ],
+   "leftTop5": [
+    "福島"
+   ]
+  }
+ ]
+}

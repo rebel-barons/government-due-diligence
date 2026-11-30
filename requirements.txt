@@ -1,0 +1,3 @@
+pytest==8.3.4
+# optional, only for `python scripts/ai_review.py api`
+# anthropic

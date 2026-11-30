@@ -1,0 +1,1301 @@
+{
+ "id": "4",
+ "name": "情報システムの整備（情報通信技術調達等適正・効率化推進費）",
+ "ministry": "デジタル庁",
+ "policyMinistry": "デジタル庁",
+ "selection": {
+  "rankInMinistry": 1,
+  "metric": 269432043050
+ },
+ "reviewYears": [
+  2024,
+  2025,
+  2026
+ ],
+ "sheets": {
+  "2024": {
+   "name": "情報システムの整備（情報通信技術調達等適正・効率化推進費）",
+   "ministry": "デジタル庁",
+   "policyMinistry": "デジタル庁",
+   "bureau": "戦略・組織 / 政府ＤＸ担当",
+   "purpose": "各府省庁が行う情報システムの整備・運用に関する各プロジェクトが、共通機能の活用等の政府方針に沿っているかという観点から、各府省庁と連携し一元的なプロジェクト監理を実施するとともに、この結果を予算要求や執行に反映させるため、デジタル庁が情報システム関係予算を段階的に一括計上する。／これらの取組を通じて「デジタルの活用により、一人ひとりのニーズに合ったサービスを選ぶことができ、多様な幸せが実現できる社会」を目指す。",
+   "issues": "デジタル庁の設置に伴い、各府省庁が整備・運用していた情報システムのうち、各府省庁が共通で利用するシステム、各府省庁がシステムを整備する上で基盤となるシステム、緊急性が高く、かつ、政策的に重要なシステム等がデジタル庁に移管されるとともに、新たな情報システムの検討・整備も始まった。しかし、政府情報システムは、これまでそれぞれ独自の方針等に基づき整備等が行われてきたもので、各情報システム間の関係、統合や機能の共通化の可能性等が十分に整理されておらず、重複や非効率が発生しているという課題がある。このため、各情報システムにおける業務改革（BPR）の推進、共通機能の活用の徹底等を図るため、政府情報システムの整備及び管理に関する共通ルールである「デジタル・ガバメント推進標準ガイドライン」の整備や、国の情報システムの一元的なプロジェクト監理を実施する。",
+   "overview": "国の行政機関が行う情報システムの整備及び管理に関する行政各部の事業の統括・監理／　デジタル庁が各府省と連携して、以下の取組を実施／　・年間を通じて、予算要求段階、執行段階の予算プロセスにおいて、プロジェクトの各フェーズに応じたレビューの実施／　・政府の共通ルールの整備／国の行政機関が行う情報システムの整備及び管理に関する事業／　・デジタル庁における情報システム関係予算の一括計上、配分",
+   "overviewUrl": "https://www.digital.go.jp/policies/development_management/",
+   "category": "前年度事業",
+   "startYear": 2021,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     2
+    ]
+   }
+  },
+  "2025": {
+   "name": "情報システムの整備（情報通信技術調達等適正・効率化推進費）",
+   "ministry": "デジタル庁",
+   "policyMinistry": "デジタル庁",
+   "bureau": "戦略・組織 / 統括監理担当",
+   "purpose": "各府省庁が行う情報システムの整備・運用に関する各プロジェクトが、共通機能の活用等の政府方針に沿っているかという観点から、各府省庁と連携し一元的なプロジェクト監理を実施するとともに、この結果を予算要求や執行に反映させるため、デジタル庁が情報システム関係予算を段階的に一括計上する。／これらの取組を通じて「デジタルの活用により、一人ひとりのニーズに合ったサービスを選ぶことができ、多様な幸せが実現できる社会」を目指す。",
+   "issues": "デジタル庁の設置に伴い、各府省庁が整備・運用していた情報システムのうち、各府省庁が共通で利用するシステム、各府省庁がシステムを整備する上で基盤となるシステム、緊急性が高く、かつ、政策的に重要なシステム等がデジタル庁に移管されるとともに、新たな情報システムの検討・整備も始まった。しかし、政府情報システムは、これまでそれぞれ独自の方針等に基づき整備等が行われてきたもので、各情報システム間の関係、統合や機能の共通化の可能性等が十分に整理されておらず、重複や非効率が発生しているという課題がある。このため、各情報システムにおける業務改革（BPR）の推進、共通機能の活用の徹底等を図るため、政府情報システムの整備及び管理に関する共通ルールである「デジタル・ガバメント推進標準ガイドライン」の整備や、国の情報システムの一元的なプロジェクト監理を実施する。",
+   "overview": "国の行政機関が行う情報システムの整備及び管理に関する行政各部の事業の統括・監理／　デジタル庁が各府省と連携して、以下の取組を実施／　・年間を通じて、予算要求段階、執行段階の予算プロセスにおいて、プロジェクトの各フェーズに応じたレビューの実施／　・政府の共通ルールの整備／国の行政機関が行う情報システムの整備及び管理に関する事業／　・デジタル庁における情報システム関係予算の一括計上、配分",
+   "overviewUrl": "https://www.digital.go.jp/policies/development_management/",
+   "category": "前年度事業",
+   "startYear": 2021,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2
+    ]
+   }
+  },
+  "2026": {
+   "name": "情報システムの整備（情報通信技術調達等適正・効率化推進費）",
+   "ministry": "デジタル庁",
+   "policyMinistry": "デジタル庁",
+   "bureau": "戦略・組織 / 統括監理担当",
+   "purpose": "各府省庁が行う情報システムの整備・運用に関する各プロジェクトの内容や実施に必要な経費について、積算根拠や費用対効果の妥当性といった観点や、共通機能の活用等の政府方針に沿っているかという観点から、各府省庁と連携し一元的なプロジェクト監理を実施するとともに、この結果を予算要求や執行に反映させるため、デジタル庁が情報システム関係予算を一括計上し配分している。\nこれらの仕組みを通じてユーザー視点での行政サービスの改革と業務システムの改革を一体的に進め、効率的なシステム整備や付加価値の高い行政サービスの実現を目指す。",
+   "issues": "人口減少社会に伴うデジタル化の需要の高まりやデジタル技術の進展により、国の情報システム関係予算は増加の一途をたどる中、現状においては、システムの稼働に必要な運用等経費が高止まる傾向にあり、付加価値の高い行政サービスを提供するための投資（整備経費）へ十分に回すことが困難な状況にあることから、運用等経費の抑制に向けた取組を推進しつつ、整備経費の十分な確保と効果的な活用に向けた支援やプロジェクト監理レビューを実施していく必要がある。\nまた、これまで国の情報システム関係予算全体に対する評価軸が運用等経費の削減割合のみにフォーカスされていたことから、今後は、国民の利便性向上や行政運営の効率化等を目的とした投資により得られる効果もあわせた評価が可能となるよう、費用対効果の精緻化と最大化の取組を進める必要がある。",
+   "overview": "国の行政機関が行う情報システムの整備及び管理に関する行政各部の事業の統括・監理\n　デジタル庁が各府省と連携して、以下の取組を実施\n　・年間を通じて、予算要求段階、執行段階の予算プロセスにおいて、プロジェクトの各フェーズに応じたレビューの実施\n　・政府の共通ルールの整備\n国の行政機関が行う情報システムの整備及び管理に関する事業\n　・デジタル庁における情報システム関係予算の一括計上、配分",
+   "overviewUrl": "https://www.digital.go.jp/policies/development_management/",
+   "category": "前年度事業",
+   "startYear": 2021,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     2
+    ]
+   }
+  }
+ },
+ "financials": {
+  "2024": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 269944000000,
+    "supplementaryBudget": 90102000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": -24070000000,
+    "totalBudget": 335976000000,
+    "expenditure": 58221000000,
+    "nextYearRequest": 0,
+    "executionRateReported": 17.3,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      9
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 460052000000,
+    "supplementaryBudget": 111933000000,
+    "carryoverFromPrevious": 35254000000,
+    "reserveFunds": -424818000000,
+    "totalBudget": 182421000000,
+    "expenditure": 112919000000,
+    "nextYearRequest": 555606000000,
+    "executionRateReported": 61.9,
+    "changeReason": "重要政策推進枠：121,689",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      8
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 481188000000,
+    "supplementaryBudget": 163183000000,
+    "carryoverFromPrevious": 65183000000,
+    "reserveFunds": -473807177580,
+    "totalBudget": 235746822420,
+    "expenditure": 140392444788,
+    "nextYearRequest": 567040000000,
+    "executionRateReported": 59.6,
+    "changeReason": "重要政策推進枠：118,773",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      7
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 480327293000,
+    "supplementaryBudget": 205412304000,
+    "carryoverFromPrevious": 93383296000,
+    "reserveFunds": null,
+    "totalBudget": 779122893000,
+    "expenditure": null,
+    "nextYearRequest": 579012107000,
+    "executionRateReported": null,
+    "changeReason": "重要政策推進枠：128,761,683",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      5,
+      6
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 269944000000,
+    "supplementaryBudget": 90102000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": -24070000000,
+    "totalBudget": 335976000000,
+    "expenditure": 58221000000,
+    "nextYearRequest": 0,
+    "executionRateReported": 17.3,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      11
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 460052000000,
+    "supplementaryBudget": 111933000000,
+    "carryoverFromPrevious": 35254000000,
+    "reserveFunds": -424818000000,
+    "totalBudget": 182421000000,
+    "expenditure": 112919000000,
+    "nextYearRequest": 555606000000,
+    "executionRateReported": 61.9,
+    "changeReason": "重要政策推進枠：121,689",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      10
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 481188000000,
+    "supplementaryBudget": 163183000000,
+    "carryoverFromPrevious": 65183000000,
+    "reserveFunds": -473807177580,
+    "totalBudget": 235746822420,
+    "expenditure": 140392444788,
+    "nextYearRequest": 567040000000,
+    "executionRateReported": 59.6,
+    "changeReason": "重要政策推進枠：118,773",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      9
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 480327293000,
+    "supplementaryBudget": 205412304000,
+    "carryoverFromPrevious": 93383296000,
+    "reserveFunds": -509690849950,
+    "totalBudget": 269432043050,
+    "expenditure": 176020514575,
+    "nextYearRequest": 579012107000,
+    "executionRateReported": 65.3,
+    "changeReason": "重要政策推進枠：128,761,683",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      7,
+      8
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 457280641000,
+    "supplementaryBudget": 229913076000,
+    "carryoverFromPrevious": 88518533410,
+    "reserveFunds": null,
+    "totalBudget": 775712250410,
+    "expenditure": null,
+    "nextYearRequest": 592959433000,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      6
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 269944000000,
+    "supplementaryBudget": 90102000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": -24070000000,
+    "totalBudget": 335976000000,
+    "expenditure": 58221000000,
+    "nextYearRequest": 0,
+    "executionRateReported": 17.3,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      13
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 460052000000,
+    "supplementaryBudget": 111933000000,
+    "carryoverFromPrevious": 35254000000,
+    "reserveFunds": -424818000000,
+    "totalBudget": 182421000000,
+    "expenditure": 112919000000,
+    "nextYearRequest": 555606000000,
+    "executionRateReported": 61.9,
+    "changeReason": "重要政策推進枠：121,689",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      12
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 481188000000,
+    "supplementaryBudget": 163183000000,
+    "carryoverFromPrevious": 65183000000,
+    "reserveFunds": -473807177580,
+    "totalBudget": 235746822420,
+    "expenditure": 140392444788,
+    "nextYearRequest": 567040000000,
+    "executionRateReported": 59.6,
+    "changeReason": "重要政策推進枠：118,773",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      11
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 480327293000,
+    "supplementaryBudget": 205412304000,
+    "carryoverFromPrevious": 93383296000,
+    "reserveFunds": -509690849950,
+    "totalBudget": 269432043050,
+    "expenditure": 176020514575,
+    "nextYearRequest": 579012107000,
+    "executionRateReported": 65.3,
+    "changeReason": "重要政策推進枠：128,761,683",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      9,
+      10
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 457280641000,
+    "supplementaryBudget": 229913076000,
+    "carryoverFromPrevious": 88518533410,
+    "reserveFunds": -498292730020,
+    "totalBudget": 277419520390,
+    "expenditure": 178182900217,
+    "nextYearRequest": 592959433000,
+    "executionRateReported": 64.2,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      8
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2026,
+    "initialBudget": 499039689000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 97995897934,
+    "reserveFunds": null,
+    "totalBudget": 597035586934,
+    "expenditure": null,
+    "nextYearRequest": 952348642000,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      7
+     ]
+    }
+   }
+  ]
+ },
+ "kpis": {
+  "2024": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "デジタル庁が各府省と連携して、年間を通じて、予算要求段階、執行段階の予算プロセスにおいて、プロジェクトの各フェーズに応じたレビューを実施し、共通機能（うち、特に重要な共通基盤であるGSS・ガバメントクラウド）の活用等を徹底する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      10,
+      13,
+      14,
+      15,
+      16
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "デジタル庁が実施するレビュー（予算要求レビュー及び執行段階レビュー）を通じて、国民向けシステム（オンライン手続・申請、Webサイト等）について、利用者の視点を踏まえたUI・UXの向上が実現されるよう、チェックリストに基づく確認を実施するとともに、その改善に向けた調整を行う。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      11,
+      17,
+      18,
+      19,
+      20
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "一元的なプロジェクト監理、情報システム関係予算の一括計上の取組を通じて、BPRの徹底により必要最小限のコストでデジタル化の効果を最大化するシステム改革を推進し、コスト構造の最適化を図り運用等経費をデジタル化に係る投資に振り向ける。また、プロジェクト計画書等のドキュメントの適切な整備を推進することで、事業者の新規参入が可能となる環境を整備し、適切な予算執行の実現を図る。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      12,
+      21,
+      22,
+      23,
+      24
+     ]
+    }
+   },
+   {
+    "number": "4",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "デジタル庁におけるレビューの実施による指摘",
+    "indicator": "指摘件数",
+    "unit": "件",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      25,
+      26,
+      27,
+      28
+     ]
+    }
+   },
+   {
+    "number": "5",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "チェックリストに基づく確認が確実に行われること",
+    "indicator": "確認実施率",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      29,
+      30,
+      31,
+      32
+     ]
+    }
+   },
+   {
+    "number": "6",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "整備経費（維持的改修を除く）の増加",
+    "indicator": "整備経費（維持的改修を除く）の金額",
+    "unit": "億円",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      33,
+      34,
+      35,
+      36
+     ]
+    }
+   },
+   {
+    "number": "7",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "デジタル庁が整備する共通機能の活用の徹底",
+    "indicator": "共通基盤（GSS・ガバメントクラウド）を利用している府省庁・システムの数",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      37,
+      38,
+      39,
+      40
+     ]
+    }
+   },
+   {
+    "number": "8",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "チェックリストへの適合",
+    "indicator": "チェックリストへの適合率",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      41,
+      42,
+      43,
+      44
+     ]
+    }
+   },
+   {
+    "number": "9",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "整備経費（維持的改修を除く）の割合の増加",
+    "indicator": "整備経費（維持的改修を除く）の割合",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      45,
+      46,
+      47,
+      48
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "一元的なプロジェクト監理、情報システム関係予算の一括計上の取組を通じて、BPRの徹底により必要最小限のコストでデジタル化の効果を最大化するシステム改革を推進し、コスト構造の最適化を図り運用等経費をデジタル化に係る投資に振り向ける。また、プロジェクト計画書等のドキュメントの適切な整備を推進することで、事業者の新規参入が可能となる環境を整備し、適切な予算執行の実現を図る。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      86
+     ]
+    }
+   },
+   {
+    "number": "102",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "デジタル庁が実施するレビュー（予算要求レビュー及び執行段階レビュー）を通じて、国民向けシステム（オンライン手続・申請、Webサイト等）について、利用者の視点を踏まえたUI・UXの向上が実現されるよう、チェックリストに基づく確認を実施するとともに、その改善に向けた調整を行う。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      87
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "重点監理対象に対するレビューの実施",
+    "indicator": "実施率",
+    "unit": "％",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      88,
+      89,
+      90,
+      91
+     ]
+    }
+   },
+   {
+    "number": "202",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "年間10万件以上の国民等、民間事業者等向けWebアプリケーションについて確認を実施。",
+    "indicator": "確認実施件数",
+    "unit": "件",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      92,
+      93,
+      94,
+      95
+     ]
+    }
+   },
+   {
+    "number": "301",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "整備経費の増加",
+    "indicator": "整備経費の金額",
+    "unit": "億円",
+    "direction": "上がると良い指標",
+    "dataSource": "統括監理担当がその業務において把握した金額",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      96,
+      97,
+      98,
+      99
+     ]
+    }
+   },
+   {
+    "number": "302",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "チェックリストに基づく確認が確実に行われること",
+    "indicator": "確認実施率",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": "統括監理担当がその業務において確認を実施した件数",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      100,
+      101,
+      102,
+      103
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "整備経費の割合の増加",
+    "indicator": "整備経費の割合",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": "統括監理担当がその業務において把握した割合",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      104,
+      105,
+      106,
+      107
+     ]
+    }
+   },
+   {
+    "number": "502",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "チェックリストへの適合",
+    "indicator": "チェックリストへの適合率",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": "統括監理担当がその業務においてチェックリストへの適合を確認した件数",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      108,
+      109,
+      110,
+      111
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "一元的なプロジェクト監理、情報システム関係予算の一括計上の取組を通じて、BPRの徹底により必要最小限のコストでデジタル化の効果を最大化するシステム改革を推進し、コスト構造の最適化を図り運用等経費をデジタル化に係る投資に振り向ける。\nまた、プロジェクト計画書等のドキュメントの適切な整備を推進することで、事業者の新規参入が可能となる環境を整備し、適切な予算執行の実現を図る。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      86
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "重点監理対象に対するレビューの実施",
+    "indicator": "実施率",
+    "unit": "％",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0,
+      "2026": 100.0
+     },
+     "actual": {
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     },
+     "achievement": {
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      87,
+      88,
+      89,
+      90
+     ]
+    }
+   },
+   {
+    "number": "202",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "予算要求レビューにおける費用対効果シートの活用",
+    "indicator": "費用対効果シートの提出率",
+    "unit": "％",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2026": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      91,
+      92,
+      93,
+      94
+     ]
+    }
+   },
+   {
+    "number": "301",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "整備経費の増加",
+    "indicator": "整備経費の金額",
+    "unit": "億円",
+    "direction": "上がると良い指標",
+    "dataSource": "統括監理担当がその業務において把握した金額",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2025": 1.0
+     },
+     "target": {
+      "2024": 2680.0,
+      "2025": 3813.0
+     },
+     "actual": {
+      "2022": 2680.0,
+      "2023": 3813.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      95,
+      96,
+      97,
+      98
+     ]
+    }
+   },
+   {
+    "number": "302",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "費用対効果が認められる情報システムへの適切な投資",
+    "indicator": "費用対効果が100％以上となるシステムの割合",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": "統括監理担当がその業務において把握した割合",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2027": 1.0
+     },
+     "target": {
+      "2027": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      99,
+      100,
+      101,
+      102
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "整備経費の割合の増加",
+    "indicator": "整備経費の割合",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": "統括監理担当がその業務において把握した割合",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2025": 1.0
+     },
+     "target": {
+      "2024": 33.0,
+      "2025": 41.0
+     },
+     "actual": {
+      "2022": 33.0,
+      "2023": 41.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      103,
+      104,
+      105,
+      106
+     ]
+    }
+   },
+   {
+    "number": "502",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "費用対効果を軸とした適切な予算配分及び付加価値の高い行政サービスの提供",
+    "indicator": "計画段階で見込んだ利用者の利便性向上や行政運営の効率化等の効果が十分に発現した付加価値の高い行政サービスの提供",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "情報システム関係予算として一括計上されているシステム・プロジェクト毎に費用対効果を測るための指標や目標値が異なることから、一律に定量的なアウトカム目標を設定することは困難である。",
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      107,
+      108,
+      109,
+      110
+     ]
+    }
+   }
+  ]
+ },
+ "recipients": {
+  "2024": [
+   {
+    "block": "A",
+    "blockName": "デジタル庁",
+    "role": null,
+    "blockTotal": null,
+    "name": "民間企業等",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": null,
+    "amount": null,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      20
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "各府省庁",
+    "role": null,
+    "blockTotal": null,
+    "name": "民間企業等",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": null,
+    "amount": null,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      21
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "block": "A",
+    "blockName": "デジタル庁",
+    "role": "デジタル庁システムの整備・運用",
+    "blockTotal": null,
+    "name": null,
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": null,
+    "amount": null,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "各府省庁",
+    "role": "各府省システムの整備・運用",
+    "blockTotal": null,
+    "name": null,
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": null,
+    "amount": null,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      12
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "block": "A",
+    "blockName": "デジタル庁",
+    "role": "デジタル庁システムの整備・運用",
+    "blockTotal": null,
+    "name": null,
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": null,
+    "amount": null,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "各府省庁",
+    "role": "各府省システムの整備・運用",
+    "blockTotal": null,
+    "name": null,
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": null,
+    "amount": null,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      15
+     ]
+    }
+   }
+  ]
+ },
+ "inspection": {
+  "2024": {
+   "selfCheck": "政府の情報システムの統合・共通化を促進し、民間システムとの連携を容易にしつつ、利用者目線での行政サービスの改革を一体的に促進するためには、予算の要求から執行まで一元的に取り組むことが必要であり、府省庁縦割りで行うのではなく、デジタル庁のもと統一的に実施することが必要であると考えている。",
+   "improvementDirection": "利用者の利便性の向上や行政の効率化等のデジタル化の効果の最大化を推進するため、各府省庁の情報システムの整備・運用に関する各プロジェクトの費用対効果の精査など、適切にシステムの整備・運用が実施されるよう統括・監理を行っていく。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "予算プロセスの各フェーズにおけるレビュー等を通じ、各プロジェクトにおいて適切にシステムの整備・運用が実施されるよう統括・監理を行っていくべき。",
+   "reflection": "現状通り",
+   "reflectionDetail": "引き続き、予算プロセスの各フェーズにおけるレビュー等を通じ、各プロジェクトにおいて適切にシステムの整備・運用が実施されるよう統括・監理を行っていく。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2024-4-1",
+    "sha256": "73aa5512b664cb78499c381e6fa3bc786e95500c166bc94f1f3def07f9f388db",
+    "records": [
+     2
+    ]
+   }
+  },
+  "2025": {
+   "selfCheck": "政府の情報システムの統合・共通化を促進し、民間システムとの連携を容易にしつつ、利用者目線での行政サービスの改革を一体的に促進するためには、予算の要求から執行まで一元的に取り組むことが必要であり、府省庁縦割りで行うのではなく、デジタル庁のもと統一的に実施することが必要であると考えている。",
+   "improvementDirection": "利用者の利便性の向上や行政の効率化等のデジタル化の効果の最大化を推進するため、各府省庁の情報システムの整備・運用に関する各プロジェクトの費用対効果の精査など、適切にシステムの整備・運用が実施されるよう統括・監理を行っていく。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": null,
+   "teamFindingDetail": null,
+   "reflection": null,
+   "reflectionDetail": null,
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2025-4-1",
+    "sha256": "93248128997ba9cef4ada8f49c4d012dcb5f6fbb72a9a3148e9c07d1ae98184d",
+    "records": [
+     2
+    ]
+   }
+  },
+  "2026": {
+   "selfCheck": "政府の情報システムの統合・共通化を促進し、民間システムとの連携を容易にしつつ、利用者目線での行政サービスの改革を一体的に促進するためには、予算の要求から執行まで一元的に取り組むことが必要であり、府省庁縦割りで行うのではなく、デジタル庁のもと統一的に実施することが必要であると考えている。",
+   "improvementDirection": "利用者の利便性の向上や行政の効率化等のデジタル化の効果の最大化を推進するため、引き続き運用等経費の抑制に向けた取組を推進しつつ、国民の利便性向上や行政運営の効率化等の目的とした投資により得られる効果も合わせた評価が可能になるよう、費用対効果の精緻化及び最大化に向けた取組を実施していく。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "予算要求・執行段階におけるレビュー等を通じ、各プロジェクトにおいて適切にシステムの整備・運用が実施されるよう引き続き統括・監理を行っていくべき。",
+   "reflection": null,
+   "reflectionDetail": null,
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2026-4-1",
+    "sha256": "6abc32bdc32f8e658d1c040d4bbb4ac0aaaf7c6589000292090a63b58877e242",
+    "records": [
+     2
+    ]
+   }
+  }
+ }
+}

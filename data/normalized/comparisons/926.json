@@ -1,0 +1,716 @@
+{
+ "id": "926",
+ "financialSeries": [
+  {
+   "initialBudget": 8368000000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": 571000000,
+   "reserveFunds": null,
+   "totalBudget": 8939000000,
+   "expenditure": 7435000000,
+   "nextYearRequest": 16089000000,
+   "fiscalYear": 2021,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 83.2,
+   "executionRateReported": 83.2,
+   "unexecuted": 1504000000,
+   "changeReason": "一部経費について，令和４年度よりデジタル庁へ一括計上\n社会保障・税番号制度システム整備費補助金：当該補助金の増\n※「その他」は，諸謝金（152千円）及び委員等旅費（123千円）\n新たな成長推進枠：6",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     3563
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": 16074300000,
+   "supplementaryBudget": 52000000,
+   "carryoverFromPrevious": 938000000,
+   "reserveFunds": null,
+   "totalBudget": 17064300000,
+   "expenditure": 12643000000,
+   "nextYearRequest": 9552300000,
+   "fiscalYear": 2022,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 74.1,
+   "executionRateReported": 74.1,
+   "unexecuted": 4421300000,
+   "changeReason": "社会保障・税番号制度システム整備費補助金：当該補助金の減\n民事業務庁費：戸籍情報連携センター運用費の増\n※「その他」は、諸謝金（152千円）及び委員等旅費（123千円）\n重要政策推進枠：52",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     3562
+    ]
+   },
+   "initialBudgetChangePct": 92.1
+  },
+  {
+   "initialBudget": 9437725000,
+   "supplementaryBudget": 2997225000,
+   "carryoverFromPrevious": 2714934000,
+   "reserveFunds": null,
+   "totalBudget": 15149884000,
+   "expenditure": 3221647000,
+   "nextYearRequest": 569000000,
+   "fiscalYear": 2023,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 21.3,
+   "executionRateReported": 21.3,
+   "unexecuted": 11928237000,
+   "changeReason": "令和6年度要求においては、(目)社会保障・税番号制度システム整備費補助金については事項要求している。\n民事業務庁費：戸籍情報連携センター等運用費の減\n重要政策推進枠：102\n※「その他」は、諸謝金（152千円）及び委員等旅費（123千円）",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     3561
+    ]
+   },
+   "initialBudgetChangePct": -41.3
+  },
+  {
+   "initialBudget": 509327000,
+   "supplementaryBudget": 21293549000,
+   "carryoverFromPrevious": 11304240000,
+   "reserveFunds": null,
+   "totalBudget": 33107116000,
+   "expenditure": 10976537000,
+   "nextYearRequest": 11957869000,
+   "fiscalYear": 2024,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 33.2,
+   "executionRateReported": 33.2,
+   "unexecuted": 22130579000,
+   "changeReason": "振り仮名の法制化への対応を図るため、市区町村において振り仮名通知を行うための経費及び振り仮名制度や振り仮名の申出等に係る手続を国民に広く周知するほか、問合せに対応するためのコールセンターを設置するための経費を新規に要求しているため。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     3560
+    ]
+   },
+   "initialBudgetChangePct": -94.6
+  },
+  {
+   "initialBudget": 1184655000,
+   "supplementaryBudget": 995411000,
+   "carryoverFromPrevious": 21238870000,
+   "reserveFunds": null,
+   "totalBudget": 23418936000,
+   "expenditure": 20534007000,
+   "nextYearRequest": 2806702000,
+   "fiscalYear": 2025,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 87.7,
+   "executionRateReported": 87.7,
+   "unexecuted": 2884929000,
+   "changeReason": "社会保障・税番号制度システム整備費補助金：当該補助金の増",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     3559
+    ]
+   },
+   "initialBudgetChangePct": 132.6
+  },
+  {
+   "initialBudget": 541819000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": 995411000,
+   "reserveFunds": null,
+   "totalBudget": 1537230000,
+   "expenditure": null,
+   "nextYearRequest": 537617000,
+   "fiscalYear": 2026,
+   "reportedIn": 2026,
+   "completed": false,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": "民事業務庁費：改正戸籍法等コールセンター運営事業終了に伴う減",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     3558
+    ]
+   },
+   "initialBudgetChangePct": -54.3
+  }
+ ],
+ "restatements": [],
+ "textChanges": [
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "国籍法及び戸籍法に基づく事務を適正・円滑に運営することにより、我が国における身分関係の安定及び国民の権利の保全を図ることを目的とする。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     639
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     609
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "国籍・戸籍事務においては、帰化許可申請者は毎年9千人前後、戸籍の届出は毎年400万件前後ある中で適正・円滑に運営が行われている。"
+    },
+    {
+     "op": " ",
+     "text": "今後も引き続き我が国における身分関係の安定及び国民の権利の保全を図るために、国籍事務における適正な事務処理並びに法定受託事務である戸籍事務の法令適合性及び全国統一性を確保することによる同事務の適正・円滑な運営を行っていく必要がある。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     639
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     609
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2024,
+   "to": 2025,
+   "changed": true,
+   "similarity": 0.9151,
+   "added": 0,
+   "removed": 1,
+   "lines": [
+    {
+     "op": " ",
+     "text": "国籍事務は、外国人が日本国籍を取得しようとする場合の帰化に関する事務、届出による日本国籍取得に関する事務、日本国籍と外国国籍とを有する者の日本国籍離脱に関する事務、重国籍者の国籍選択に関する事務、国籍認定に関する事務、国籍に関する相談等を行うものである。"
+    },
+    {
+     "op": " ",
+     "text": "／戸籍事務については、法定受託事務である戸籍事務の法令適合性や全国的統一性を確保し、戸籍事務が適正・円滑に運営されるよう、戸籍事務を処理する市区町村長に対して指示・助言等を行うものである。"
+    },
+    {
+     "op": "-",
+     "text": "／なお、本事業の一部経費については、令和４年度からデジタル庁へ一括計上されている。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     639
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     609
+    ]
+   }
+  },
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "国籍法及び戸籍法に基づく事務を適正・円滑に運営することにより、我が国における身分関係の安定及び国民の権利の保全を図ることを目的とする。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     609
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     586
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "国籍・戸籍事務においては、帰化許可申請者は毎年9千人前後、戸籍の届出は毎年400万件前後ある中で適正・円滑に運営が行われている。"
+    },
+    {
+     "op": " ",
+     "text": "今後も引き続き我が国における身分関係の安定及び国民の権利の保全を図るために、国籍事務における適正な事務処理並びに法定受託事務である戸籍事務の法令適合性及び全国統一性を確保することによる同事務の適正・円滑な運営を行っていく必要がある。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     609
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     586
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.9955,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": " ",
+     "text": "国籍事務は、外国人が日本国籍を取得しようとする場合の帰化に関する事務、届出による日本国籍取得に関する事務、日本国籍と外国国籍とを有する者の日本国籍離脱に関する事務、重国籍者の国籍選択に関する事務、国籍認定に関する事務、国籍に関する相談等を行うものである。"
+    },
+    {
+     "op": "-",
+     "text": "／戸籍事務については、法定受託事務である戸籍事務の法令適合性や全国的統一性を確保し、戸籍事務が適正・円滑に運営されるよう、戸籍事務を処理する市区町村長に対して指示・助言等を行うものである。"
+    },
+    {
+     "op": "+",
+     "text": "戸籍事務については、法定受託事務である戸籍事務の法令適合性や全国的統一性を確保し、戸籍事務が適正・円滑に運営されるよう、戸籍事務を処理する市区町村長に対して指示・助言等を行うものである。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     609
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     586
+    ]
+   }
+  }
+ ],
+ "schedule": [
+  {
+   "reviewYear": 2024,
+   "startYear": null,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     639
+    ]
+   }
+  },
+  {
+   "reviewYear": 2025,
+   "startYear": null,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     609
+    ]
+   }
+  },
+  {
+   "reviewYear": 2026,
+   "startYear": null,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     586
+    ]
+   }
+  }
+ ],
+ "kpiChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "removed": [],
+   "added": [
+    {
+     "type": "アウトプット",
+     "indicator": "帰化許可者数＋不許可者数",
+     "goal": "帰化等に関する事務の実施",
+     "unit": "人（暦年）",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       12928,
+       12929,
+       12930,
+       12931
+      ]
+     }
+    },
+    {
+     "type": "アウトプット",
+     "indicator": "法務局・地方法務局の戸籍事務担当者により現地指導を実施した市区町村数",
+     "goal": "市区町村への指導",
+     "unit": "件",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       12932,
+       12933,
+       12934,
+       12935
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "処理件数（帰化許可者数＋不許可者数）／申請件数",
+     "goal": "国籍事務の適正・円滑な運営の目安として、申請件数に対する帰化許可又は不許可となった人数に対して事務処理の件数（帰化許可者数及び不許可者数の合計）が占める割合を比較することにより、国籍事務の運営状況を数値化して把握する。",
+     "unit": "%",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       12936,
+       12937,
+       12938,
+       12939
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "法務局・地方法務局において市区町村から受理又は不受理の照会を受けた数",
+     "goal": "市区町村の戸籍事務に従事する職員の知識習得",
+     "unit": "件",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       12940,
+       12941,
+       12942,
+       12943
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "国籍事務の適正・円滑な運営",
+     "goal": "国籍事務の適正・円滑な運営",
+     "unit": null,
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       12944,
+       12945,
+       12946,
+       12947
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "戸籍事務の適正・円滑な運営",
+     "goal": "戸籍事務の適正・円滑な運営",
+     "unit": null,
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       12948,
+       12949,
+       12950,
+       12951
+      ]
+     }
+    }
+   ],
+   "targetChanges": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "removed": [],
+   "added": [],
+   "targetChanges": []
+  }
+ ],
+ "recipients": {
+  "2024": {
+   "recipientCount": 44,
+   "total": 6310519000,
+   "hhi": 3485,
+   "top": [
+    {
+     "name": "その他",
+     "amount": 3060828000,
+     "share": 48.5
+    },
+    {
+     "name": "富士フイルムシステムサービス株式会社",
+     "amount": 2071499000,
+     "share": 32.8
+    },
+    {
+     "name": "株式会社日立システムズ",
+     "amount": 442400000,
+     "share": 7.0
+    },
+    {
+     "name": "東京法務局",
+     "amount": 61228000,
+     "share": 1.0
+    },
+    {
+     "name": "吉野広域行政組合",
+     "amount": 51821000,
+     "share": 0.8
+    },
+    {
+     "name": "大阪法務局",
+     "amount": 47720000,
+     "share": 0.8
+    },
+    {
+     "name": "岡山市",
+     "amount": 42097000,
+     "share": 0.7
+    },
+    {
+     "name": "全国地方新聞社連合会",
+     "amount": 40086000,
+     "share": 0.6
+    },
+    {
+     "name": "岡崎市",
+     "amount": 32230000,
+     "share": 0.5
+    },
+    {
+     "name": "神戸地方法務局",
+     "amount": 32176000,
+     "share": 0.5
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2025": {
+   "recipientCount": 46,
+   "total": 21794149000,
+   "hhi": 3252,
+   "top": [
+    {
+     "name": "その他",
+     "amount": 10651327000,
+     "share": 48.9
+    },
+    {
+     "name": "富士フイルムシステムサービス株式会社",
+     "amount": 5775216000,
+     "share": 26.5
+    },
+    {
+     "name": "株式会社日立システムズ",
+     "amount": 2371207000,
+     "share": 10.9
+    },
+    {
+     "name": "富士通Ｊａｐａｎ株式会社",
+     "amount": 1212118000,
+     "share": 5.6
+    },
+    {
+     "name": "日本電気株式会社",
+     "amount": 696881000,
+     "share": 3.2
+    },
+    {
+     "name": "株式会社両毛システムズ",
+     "amount": 200002000,
+     "share": 0.9
+    },
+    {
+     "name": "リコージャパン株式会社",
+     "amount": 183040000,
+     "share": 0.8
+    },
+    {
+     "name": "東京法務局",
+     "amount": 69461000,
+     "share": 0.3
+    },
+    {
+     "name": "吉野広域行政組合",
+     "amount": 58696000,
+     "share": 0.3
+    },
+    {
+     "name": "秋田県町村電算システム共同事業組合",
+     "amount": 51876000,
+     "share": 0.2
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2026": {
+   "recipientCount": 40,
+   "total": 21096985000,
+   "hhi": 6887,
+   "top": [
+    {
+     "name": "その他",
+     "amount": 17474731000,
+     "share": 82.8
+    },
+    {
+     "name": "大阪市",
+     "amount": 627318000,
+     "share": 3.0
+    },
+    {
+     "name": "名古屋市",
+     "amount": 504876000,
+     "share": 2.4
+    },
+    {
+     "name": "川崎市",
+     "amount": 355520000,
+     "share": 1.7
+    },
+    {
+     "name": "福岡市",
+     "amount": 326673000,
+     "share": 1.5
+    },
+    {
+     "name": "横浜市",
+     "amount": 276109000,
+     "share": 1.3
+    },
+    {
+     "name": "株式会社ＪＴＢ",
+     "amount": 243210000,
+     "share": 1.2
+    },
+    {
+     "name": "神戸市",
+     "amount": 201590000,
+     "share": 1.0
+    },
+    {
+     "name": "江東区",
+     "amount": 159569000,
+     "share": 0.8
+    },
+    {
+     "name": "品川区",
+     "amount": 159562000,
+     "share": 0.8
+    }
+   ],
+   "rowsWithoutName": 0
+  }
+ },
+ "recipientChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "enteredTop5": [
+    "富士通Ｊａｐａｎ株式会社",
+    "日本電気株式会社"
+   ],
+   "leftTop5": [
+    "吉野広域行政組合",
+    "東京法務局"
+   ]
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "enteredTop5": [
+    "名古屋市",
+    "大阪市",
+    "川崎市",
+    "福岡市"
+   ],
+   "leftTop5": [
+    "富士フイルムシステムサービス株式会社",
+    "富士通Ｊａｐａｎ株式会社",
+    "日本電気株式会社",
+    "株式会社日立システムズ"
+   ]
+  }
+ ]
+}

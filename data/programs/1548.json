@@ -1,0 +1,1902 @@
+{
+ "id": "1548",
+ "name": "義務教育費国庫負担金に必要な経費",
+ "ministry": "文部科学省",
+ "policyMinistry": "文部科学省",
+ "selection": {
+  "rankInMinistry": 1,
+  "metric": 1626037771000
+ },
+ "reviewYears": [
+  2024,
+  2025,
+  2026
+ ],
+ "sheets": {
+  "2024": {
+   "name": "義務教育費国庫負担金に必要な経費",
+   "ministry": "文部科学省",
+   "policyMinistry": "文部科学省",
+   "bureau": "初等中等教育局 / 財務課",
+   "purpose": "義務教育の根幹（機会均等・水準確保・無償制）を国が責任を持って支えるため、義務教育費国庫負担制度に基づき、義務教育に必要な経費のうち最も重要な教職員給与費について国が３分の１を負担して、全国すべての学校に必要な教職員を確保する。",
+   "issues": "現状、義務教育費国庫負担法に基づき、毎年度、各都道府県・指定都市ごとに、公立の義務教育諸学校の教職員給与費等について、その実支出額の３分の１（ただし、特別の事情があるときは、各都道府県・指定都市ごとの国庫負担額の最高限度を政令で定めることができる）を負担している。引き続き、本制度により教育の機会均等とその水準の維持向上を図る必要がある。／このほか、義務教育９年間を見通した指導体制による新しい時代にふさわしい質の高い教育の実現を図るとともに、学校における働き方改革、複雑化・困難化する教育課題へ対応していく必要がある。",
+   "overview": "国は、毎年度、各都道府県・指定都市ごとに、公立の義務教育諸学校の教職員給与費等について、その実支出額の３分の１を負担する。ただし、特別の事情があるときは、各都道府県・指定都市ごとの国庫負担額の最高限度を政令で定めることができる。（義務教育費国庫負担法第二条及び第三条、義務教育費国庫負担法第二条ただし書及び第三条ただし書の規定に基づき教職員の給与及び報酬等に要する経費の国庫負担額の最高限度を定める政令）",
+   "overviewUrl": "https://www.mext.go.jp/a_menu/shotou/kyuyo/1394395.htm",
+   "category": "前年度事業",
+   "startYear": 1953,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "義務教育費国庫負担金",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     1164
+    ]
+   }
+  },
+  "2025": {
+   "name": "義務教育費国庫負担金に必要な経費",
+   "ministry": "文部科学省",
+   "policyMinistry": "文部科学省",
+   "bureau": "初等中等教育局 / 財務課",
+   "purpose": "義務教育の根幹（機会均等・水準確保・無償制）を国が責任を持って支えるため、義務教育費国庫負担制度に基づき、義務教育に必要な経費のうち最も重要な教職員給与費について国が３分の１を負担して、全国すべての学校に必要な教職員を確保する。",
+   "issues": "義務教育費国庫負担法に基づき、毎年度、各都道府県・指定都市ごとに、公立の義務教育諸学校の教職員給与費等について、その実支出額の３分の１（ただし、特別の事情があるときは、各都道府県・指定都市ごとの国庫負担額の最高限度を政令で定めることができる）を負担している。引き続き、本制度により教育の機会均等とその水準の維持向上を図る必要がある。／このほか、義務教育９年間を見通した指導体制による新しい時代にふさわしい質の高い教育の実現を図るとともに、学校における働き方改革、複雑化・困難化する教育課題へ対応していく必要がある。",
+   "overview": "国は、毎年度、各都道府県・指定都市ごとに、公立の義務教育諸学校の教職員給与費等について、その実支出額の３分の１を負担する。ただし、特別の事情があるときは、各都道府県・指定都市ごとの国庫負担額の最高限度を政令で定めることができる。（義務教育費国庫負担法第二条及び第三条、義務教育費国庫負担法第二条ただし書及び第三条ただし書の規定に基づき教職員の給与及び報酬等に要する経費の国庫負担額の最高限度を定める政令）",
+   "overviewUrl": "https://www.mext.go.jp/a_menu/shotou/kyuyo/1394395.htm",
+   "category": "前年度事業",
+   "startYear": 1953,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "義務教育費国庫負担金",
+   "methods": [],
+   "note": "予算額執行表　25年度　補正予算額／修正箇所:（修正前）未入力→（修正後）71,548,000千円／修正理由:補正予算額の追記／修正日:2025/12/17",
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     1114
+    ]
+   }
+  },
+  "2026": {
+   "name": "義務教育費国庫負担金に必要な経費",
+   "ministry": "文部科学省",
+   "policyMinistry": "文部科学省",
+   "bureau": "初等中等教育局 / 財務課",
+   "purpose": "義務教育の根幹（機会均等・水準確保・無償制）を国が責任を持って支えるため、義務教育費国庫負担制度に基づき、義務教育に必要な経費のうち最も重要な教職員給与費について国が３分の１を負担して、全国すべての学校に必要な教職員を確保する。",
+   "issues": "義務教育費国庫負担法に基づき、毎年度、各都道府県・指定都市ごとに、公立の義務教育諸学校の教職員給与費等について、その実支出額の３分の１（ただし、特別の事情があるときは、各都道府県・指定都市ごとの国庫負担額の最高限度を政令で定めることができる）を負担している。引き続き、本制度により教育の機会均等とその水準の維持向上を図る必要がある。\nこのほか、義務教育９年間を見通した指導体制による新しい時代にふさわしい質の高い教育の実現を図るとともに、学校における働き方改革、複雑化・困難化する教育課題へ対応していく必要がある。",
+   "overview": "国は、毎年度、各都道府県・指定都市ごとに、公立の義務教育諸学校の教職員給与費等について、その実支出額の３分の１を負担する。ただし、特別の事情があるときは、各都道府県・指定都市ごとの国庫負担額の最高限度を政令で定めることができる。（義務教育費国庫負担法第二条及び第三条、義務教育費国庫負担法第二条ただし書及び第三条ただし書の規定に基づき教職員の給与及び報酬等に要する経費の国庫負担額の最高限度を定める政令）",
+   "overviewUrl": "https://www.mext.go.jp/content/20251001-mxt_kaikesou02-000045013-03-1.pdf",
+   "category": "前年度事業",
+   "startYear": 1953,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "義務教育費国庫負担金",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     1077
+    ]
+   }
+  }
+ },
+ "financials": {
+  "2024": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 1516381000000,
+    "supplementaryBudget": 10744700000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 1527125700000,
+    "expenditure": 1525359000000,
+    "nextYearRequest": 1514735000000,
+    "executionRateReported": 99.9,
+    "changeReason": "※金額は単位未満四捨五入して記載していることから、合計が一致しない場合がある。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      4683
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 1501467000000,
+    "supplementaryBudget": 14182600000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 1515649600000,
+    "expenditure": 1515647000000,
+    "nextYearRequest": 1510803000000,
+    "executionRateReported": 100.0,
+    "changeReason": "※金額は単位未満四捨五入して記載していることから、合計が一致しない場合がある。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      4682
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 1521553000000,
+    "supplementaryBudget": 38534900000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 1560087900000,
+    "expenditure": 1559580220000,
+    "nextYearRequest": 1530159000000,
+    "executionRateReported": 100.0,
+    "changeReason": "定年引上げに伴う特例定員の計上等のため。\n重要政策推進枠　5,824百万円",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      4681
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 1562712000000,
+    "supplementaryBudget": 63325771000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 1626037771000,
+    "expenditure": null,
+    "nextYearRequest": 1580722000000,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      4680
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 1516381000000,
+    "supplementaryBudget": 10744700000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 1527125700000,
+    "expenditure": 1525359000000,
+    "nextYearRequest": 1514735000000,
+    "executionRateReported": 99.9,
+    "changeReason": "※金額は単位未満四捨五入して記載していることから、合計が一致しない場合がある。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      5603
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 1501467000000,
+    "supplementaryBudget": 14182600000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 1515649600000,
+    "expenditure": 1515647000000,
+    "nextYearRequest": 1510803000000,
+    "executionRateReported": 100.0,
+    "changeReason": "※金額は単位未満四捨五入して記載していることから、合計が一致しない場合がある。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      5602
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 1521553000000,
+    "supplementaryBudget": 38534900000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 1560087900000,
+    "expenditure": 1559580220000,
+    "nextYearRequest": 1530159000000,
+    "executionRateReported": 100.0,
+    "changeReason": "定年引上げに伴う特例定員の計上等のため。\n重要政策推進枠　5,824百万円",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      5601
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 1562712000000,
+    "supplementaryBudget": 63325771000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 1626037771000,
+    "expenditure": 1617253582000,
+    "nextYearRequest": 1580722000000,
+    "executionRateReported": 99.5,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      5600
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 1620953000000,
+    "supplementaryBudget": 71548000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 1692501000000,
+    "expenditure": null,
+    "nextYearRequest": 1650356000000,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      5599
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 1516381000000,
+    "supplementaryBudget": 10744700000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 1527125700000,
+    "expenditure": 1525359000000,
+    "nextYearRequest": 1514735000000,
+    "executionRateReported": 99.9,
+    "changeReason": "※金額は単位未満四捨五入して記載していることから、合計が一致しない場合がある。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      6469
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 1501467000000,
+    "supplementaryBudget": 14182600000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 1515649600000,
+    "expenditure": 1515647000000,
+    "nextYearRequest": 1510803000000,
+    "executionRateReported": 100.0,
+    "changeReason": "※金額は単位未満四捨五入して記載していることから、合計が一致しない場合がある。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      6468
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 1521553000000,
+    "supplementaryBudget": 38534900000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 1560087900000,
+    "expenditure": 1559580220000,
+    "nextYearRequest": 1530159000000,
+    "executionRateReported": 100.0,
+    "changeReason": "定年引上げに伴う特例定員の計上等のため。\n重要政策推進枠　5,824百万円",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      6467
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 1562712000000,
+    "supplementaryBudget": 63325771000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 1626037771000,
+    "expenditure": 1617253582000,
+    "nextYearRequest": 1580722000000,
+    "executionRateReported": 99.5,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      6466
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 1620953000000,
+    "supplementaryBudget": 71548000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 1692501000000,
+    "expenditure": 1692056488059,
+    "nextYearRequest": 1650356000000,
+    "executionRateReported": 100.0,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      6465
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2026,
+    "initialBudget": 1711817000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 1711817000000,
+    "expenditure": null,
+    "nextYearRequest": 1725133000000,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      6464
+     ]
+    }
+   }
+  ]
+ },
+ "kpis": {
+  "2024": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "各都道府県・指定都市を対象として、公立の義務教育諸学校の教職員給与費等について、その実支出額の３分の１を負担する。ただし、特別の事情があるときは、各都道府県・指定都市ごとの国庫負担額の最高限度を政令で定めることができる。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      23621,
+      23623,
+      23624,
+      23625,
+      23626,
+      23631,
+      23632,
+      23633,
+      23634,
+      23635,
+      23636,
+      23637,
+      23638,
+      23639,
+      23640,
+      23641,
+      23642
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "学習内容が高度化する小学校高学年において、各教科の系統性を踏まえながら、専門性の高い教科指導を行い教育の質の向上等を図るため、各都道府県・指定都市に対して、小学校高学年における教科担任制推進のための定数措置を行う。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      23622,
+      23627,
+      23628,
+      23629,
+      23630,
+      23643,
+      23644,
+      23645,
+      23646,
+      23647,
+      23648,
+      23649,
+      23650,
+      23651,
+      23652,
+      23653,
+      23654
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "各都道府県・指定都市を対象として、公立の義務教育諸学校の教職員給与費等について、その実支出額の３分の１を負担する。ただし、特別の事情があるときは、各都道府県・指定都市ごとの国庫負担額の最高限度を政令で定めることができる。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      23886
+     ]
+    }
+   },
+   {
+    "number": "102",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "学びの質の向上と教師の持ち授業時数の軽減のため、各都道府県・指定都市に対して、小学校高学年・４年生における教科担任制推進のための定数措置を行う。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      23887
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "すべての都道府県・指定都市に対し、上記根拠法令に基づき、確実に国庫負担する。",
+    "indicator": "各都道府県・指定都市への執行実績",
+    "unit": "県・市",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      23888,
+      23889,
+      23890,
+      23891
+     ]
+    }
+   },
+   {
+    "number": "202",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "全ての都道府県・指定都市に対して、小学校高学年・４年生における教科担任制推進のための定数措置を行う。",
+    "indicator": "定数措置数",
+    "unit": "人",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      23892,
+      23893,
+      23894,
+      23895
+     ]
+    }
+   },
+   {
+    "number": "301",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "すべての都道府県及び指定都市において、標準的な数以上の教職員が確保されている。",
+    "indicator": "各都道府県・指定都市における公立小・中学校の校長・教諭等定数充足率の平均",
+    "unit": "%",
+    "direction": "上がると良い指標",
+    "dataSource": "（根拠として用いた統計・データ名）公立義務教育諸学校の学級編制及び教職員定数の標準に関する法律（昭和三十三年法律第百十六号）を踏まえ、文部科学省において調査した数",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      23896,
+      23897,
+      23898,
+      23899
+     ]
+    }
+   },
+   {
+    "number": "302",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "小学校における教科担任制の実施状況の向上※成果実績・目標値は別途記載。",
+    "indicator": "小学校４～６学年における教科担任制の実施割合",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": "（成果実績）算数　小４：14.6％、小５：21.6％、小６：21.9％理科　小４：56.0％、小５：68.3％、小６：70.8％体育　小４：17.1％、小５：24.0％、小６：24.7％外国語　小４：46.0％、小５：58.9％、小６：60.0％（参考：令和４年度調査結果）算数　小４：8.7％、小５：15.6％、小６：15.9％理科　小４：49.4％、小５：62.1％、小６：65.4％体育　小４：17.6％、小５：22.4％、小６：21.7％外国語　小４：34.8％、小５：47.8％、小６：48.9％（目標値）前回調査年度以上（根拠として用いた統計・データ名）令和６年度公立小・中学校等における教育課程の編成・実施状況調査",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      23900,
+      23901,
+      23902,
+      23903
+     ]
+    }
+   },
+   {
+    "number": "401",
+    "type": "アウトカム",
+    "period": "中期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "児童生徒の学習意欲の向上を図る。※成果実績・目標値は別途記載。",
+    "indicator": "国語、算数・数学、理科、英語に興味・関心がある児童生徒の割合",
+    "unit": "%",
+    "direction": "上がると良い指標",
+    "dataSource": "（成果実績）令和３年度（小）国語：58.4、算数：67.8、英語：68.3（中）国語：60.8、数学：59.1、英語：56.7令和４年度（小）国語：59.2、算数：62.5、理科：79.7（中）国語：61.9、数学：58.1、理科：66.4令和５年度（小）国語：61.5、算数：61.4、英語：69.3（中）国語：61.4、数学：56.7、英語：51.9令和６年度（小）国語：62.0、算数：61.0、理科：83.6（中）国語：64.3、数学：57.2、理科：68.3（目標値）前回調査年度以上（根拠として用いた統計・データ名）全国学力・学習状況調査、児童・生徒質問紙項目（公立）「国語、算数・数学、理科、英語の勉強は好きですか」に対して、①当てはまる、②どちらかといえば当てはまる、と回答した割合",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      23904,
+      23905,
+      23906,
+      23907
+     ]
+    }
+   },
+   {
+    "number": "402",
+    "type": "アウトカム",
+    "period": "中期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "児童生徒の学習意欲の向上を図る。※成果実績・目標値は別途記載。",
+    "indicator": "算数・数学、英語、理科に興味・関心がある児童の割合",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": "（成果実績）令和３年度（小）算数：67.8、英語：68.3、理科：ー令和４年度（小）算数：62.5、英語：ー、理科：79.7令和５年度（小）算数：61.4、英語：69.3、理科：ー令和６年度（小）算数：61.0、英語：ー、理科：83.6（目標値）前回調査年度以上（根拠として用いた統計・データ名）全国学力・学習状況調査、児童質問紙項目（公立）「算数・数学、英語、理科の勉強は好きですか」に対して、①当てはまる、②どちらかといえば当てはまる、と回答した割合",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      23908,
+      23909,
+      23910,
+      23911
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "知識・技能、思考力・判断力・表現力、主体性・協働性・人間性等の資質・能力の調和がとれた個人を育成し、OECD・PISA調査等の各種国際調査を通じて世界トップレベルの維持・向上を目標とするなど義務教育水準の維持向上を図る。※成果実績・目標値は別途記載。",
+    "indicator": "②国際数学・理科教育動向調査（TIMSS）の結果（算数・数学、理科における教育到達度の国際比較順位）※４年ごとに実施。",
+    "unit": "位",
+    "direction": "上がると良い指標",
+    "dataSource": "（成果実績）TIMSS2019算数（小）５位、（中）４位理科（小）４位、（中）３位TIMSS2023算数（小）５位、（中）４位理科（小）６位、（中）３位（目標値）前回調査年度以上（根拠として用いた統計・データ名）IEA国際数学・理科教育動向調査（TIMSS）",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      23912,
+      23913,
+      23914,
+      23915
+     ]
+    }
+   },
+   {
+    "number": "502",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "知識・技能、思考力・判断力・表現力、主体性・協働性・人間性等の資質・能力の調和がとれた個人を育成し、OECD・PISA調査等の各種国際調査を通じて世界トップレベルの維持・向上を目標とするなど義務教育水準の維持向上を図る。※成果実績・目標値は別途記載。",
+    "indicator": "生徒の学習到達度調査（PISA）の結果（読解力、数学的リテラシー、科学的リテラシ―の学習到達度の国際比較順位）※３年ごとに実施。",
+    "unit": "位",
+    "direction": "上がると良い指標",
+    "dataSource": "（成果実績）PISA2022読解２位、数学１位、科学１位（目標値）世界トップレベル※世界トップレベルとは、１位の国の平均得点と日本の平均得点との間に統計的な有意差がないこと等を想定。（根拠として用いた統計・データ名）OECD生徒の学習到達度調査（PISA）",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      23916,
+      23917,
+      23918,
+      23919
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "各都道府県・指定都市を対象として、公立の義務教育諸学校の教職員給与費等について、その実支出額の３分の１を負担する。\nただし、特別の事情があるときは、各都道府県・指定都市ごとの国庫負担額の最高限度を政令で定めることができる。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      24399
+     ]
+    }
+   },
+   {
+    "number": "102",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "学びの質の向上と教師の持ち授業時数の軽減のため、各都道府県・指定都市に対して、小学校高学年・４年生における教科担任制推進のための定数措置を行う。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      24400
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "すべての都道府県・指定都市に対し、上記根拠法令に基づき、確実に国庫負担する。",
+    "indicator": "各都道府県・指定都市への執行実績",
+    "unit": "県・市",
+    "direction": null,
+    "dataSource": "（根拠として用いた統計・データ名）\n文部科学省調べ",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2020": 67.0,
+      "2021": 67.0,
+      "2022": 67.0,
+      "2023": 67.0,
+      "2024": 67.0,
+      "2025": 67.0,
+      "2026": 67.0
+     },
+     "actual": {
+      "2020": 67.0,
+      "2021": 67.0,
+      "2022": 67.0,
+      "2023": 67.0,
+      "2024": 67.0,
+      "2025": 67.0
+     },
+     "achievement": {
+      "2020": 100.0,
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      24401,
+      24402,
+      24403,
+      24404
+     ]
+    }
+   },
+   {
+    "number": "202",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "全ての都道府県・指定都市に対して、小学校高学年・４年生における教科担任制推進のための定数措置を行う。",
+    "indicator": "定数措置数",
+    "unit": "人",
+    "direction": null,
+    "dataSource": "（根拠として用いた統計・データ名）\n文部科学省調べ",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2022": 950.0,
+      "2023": 1900.0,
+      "2024": 3800.0,
+      "2025": 4600.0,
+      "2026": 5400.0
+     },
+     "actual": {
+      "2022": 950.0,
+      "2023": 1900.0,
+      "2024": 3800.0,
+      "2025": 4600.0
+     },
+     "achievement": {
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      24405,
+      24406,
+      24407,
+      24408
+     ]
+    }
+   },
+   {
+    "number": "301",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "すべての都道府県及び指定都市において、標準的な数以上の教職員が確保されている。",
+    "indicator": "各都道府県・指定都市における公立小・中学校の校長・教諭等定数充足率の平均",
+    "unit": "%",
+    "direction": "上がると良い指標",
+    "dataSource": "（根拠として用いた統計・データ名）\n公立義務教育諸学校の学級編制及び教職員定数の標準に関する法律（昭和三十三年法律第百十六号）を踏まえ、文部科学省において調査した数",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2024": 1.0
+     },
+     "target": {
+      "2020": 100.0,
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0,
+      "2026": 100.0
+     },
+     "actual": {
+      "2020": 101.7,
+      "2021": 101.9,
+      "2022": 101.3,
+      "2023": 101.0,
+      "2024": 100.9,
+      "2025": 100.9
+     },
+     "achievement": {
+      "2020": 101.7,
+      "2021": 101.9,
+      "2022": 101.3,
+      "2023": 101.0,
+      "2024": 100.9,
+      "2025": 100.9
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      24409,
+      24410,
+      24411,
+      24412
+     ]
+    }
+   },
+   {
+    "number": "302",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "小学校における教科担任制の実施状況の向上\n※成果実績・目標値は別途記載。",
+    "indicator": "小学校４～６学年における教科担任制の実施割合",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": "（成果実績）\n算数　小４：14.6％、小５：21.6％、小６：21.9％\n理科　小４：56.0％、小５：68.3％、小６：70.8％\n体育　小４：17.1％、小５：24.0％、小６：24.7％\n外国語　小４：46.0％、小５：58.9％、小６：60.0％\n\n（参考：令和４年度調査結果）\n算数　小４：8.7％、小５：15.6％、小６：15.9％\n理科　小４：49.4％、小５：62.1％、小６：65.4％\n体育　小４：17.6％、小５：22.4％、小６：21.7％\n外国語　小４：34.8％、小５：47.8％、小６：48.9％\n\n（目標値）\n前回調査年度以上\n\n（根拠として用いた統計・データ名）\n令和６年度公立小・中学校等における教育課程の編成・実施状況調査",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2024": 1.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      24413,
+      24414,
+      24415,
+      24416
+     ]
+    }
+   },
+   {
+    "number": "401",
+    "type": "アウトカム",
+    "period": "中期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "児童生徒の学習意欲の向上を図る。\n※成果実績・目標値は別途記載。",
+    "indicator": "国語、算数・数学、理科、英語に興味・関心がある児童生徒の割合",
+    "unit": "%",
+    "direction": "上がると良い指標",
+    "dataSource": "（成果実績）\n令和３年度\n（小）国語：58.4、算数：67.8、英語：68.3\n（中）国語：60.8、数学：59.1、英語：56.7\n令和４年度\n（小）国語：59.2、算数：62.5、理科：79.7\n（中）国語：61.9、数学：58.1、理科：66.4\n令和５年度\n（小）国語：61.5、算数：61.4、英語：69.3\n（中）国語：61.4、数学：56.7、英語：51.9\n令和６年度\n（小）国語：62.0、算数：61.0、理科：83.6\n（中）国語：64.3、数学：57.2、理科：68.3\n令和７年度\n（小）国語：58.3、算数：57.9、理科：80.1\n（中）国語：57.9、数学：53.8、理科：63.8\n\n（目標値）\n前回調査年度以上\n\n（根拠として用いた統計・データ名）\n全国学力・学習状況調査、児童・生徒質問紙項目（公立）「国語、算数・数学、理科、英語の勉強は好きですか」に対して、①当てはまる、②どちらかといえば当てはまる、と回答した割合",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2024": 1.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      24417,
+      24418,
+      24419,
+      24420
+     ]
+    }
+   },
+   {
+    "number": "402",
+    "type": "アウトカム",
+    "period": "中期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "児童生徒の学習意欲の向上を図る。\n※成果実績・目標値は別途記載。",
+    "indicator": "算数・数学、英語、理科に興味・関心がある児童の割合",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": "（成果実績）\n令和３年度\n（小）算数：67.8、英語：68.3、理科：ー\n令和４年度\n（小）算数：62.5、英語：ー、理科：79.7\n令和５年度\n（小）算数：61.4、英語：69.3、理科：ー\n令和６年度\n（小）算数：61.0、英語：ー、理科：83.6\n令和７年度\n（小）算数：57.9、英語：－、理科：80.1\n\n（目標値）\n前回調査年度以上\n\n（根拠として用いた統計・データ名）\n全国学力・学習状況調査、児童質問紙項目（公立）「算数・数学、英語、理科の勉強は好きですか」に対して、①当てはまる、②どちらかといえば当てはまる、と回答した割合",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2024": 1.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      24421,
+      24422,
+      24423,
+      24424
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "知識・技能、思考力・判断力・表現力、主体性・協働性・人間性等の資質・能力の調和がとれた個人を育成し、OECD・PISA調査等の各種国際調査を通じて世界トップレベルの維持・向上を目標とするなど義務教育水準の維持向上を図る。\n※成果実績・目標値は別途記載。",
+    "indicator": "②国際数学・理科教育動向調査（TIMSS）の結果（算数・数学、理科における教育到達度の国際比較順位）\n※４年ごとに実施。",
+    "unit": "位",
+    "direction": "上がると良い指標",
+    "dataSource": "（成果実績）\nTIMSS2019\n算数（小）５位、（中）４位\n理科（小）４位、（中）３位\n\nTIMSS2023\n算数（小）５位、（中）４位\n理科（小）６位、（中）３位\n\n（目標値）\n前回調査年度以上\n\n（根拠として用いた統計・データ名）\nIEA国際数学・理科教育動向調査（TIMSS）",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2024": 1.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      24425,
+      24426,
+      24427,
+      24428
+     ]
+    }
+   },
+   {
+    "number": "502",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "知識・技能、思考力・判断力・表現力、主体性・協働性・人間性等の資質・能力の調和がとれた個人を育成し、OECD・PISA調査等の各種国際調査を通じて世界トップレベルの維持・向上を目標とするなど義務教育水準の維持向上を図る。\n※成果実績・目標値は別途記載。",
+    "indicator": "生徒の学習到達度調査（PISA）の結果（読解力、数学的リテラシー、科学的リテラシ―の学習到達度の国際比較順位）\n※３年ごとに実施。",
+    "unit": "位",
+    "direction": "上がると良い指標",
+    "dataSource": "（成果実績）\nPISA2022\n読解２位、数学１位、科学１位\n\n（目標値）\n世界トップレベル\n※世界トップレベルとは、１位の国の平均得点と日本の平均得点との間に統計的な有意差がないこと等を想定。\n\n（根拠として用いた統計・データ名）\nOECD生徒の学習到達度調査（PISA）",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2024": 1.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      24429,
+      24430,
+      24431,
+      24432
+     ]
+    }
+   }
+  ]
+ },
+ "recipients": {
+  "2024": [
+   {
+    "block": "A",
+    "blockName": "都道府県（全47機関）政令指定都市（全20機関）",
+    "role": null,
+    "blockTotal": 1559580220000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 952363541000,
+    "contractSummary": "公立義務教育諸学校の教職員給与費等を負担",
+    "amount": 952363541000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      22203
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "都道府県（全47機関）政令指定都市（全20機関）",
+    "role": null,
+    "blockTotal": null,
+    "name": "東京都",
+    "corporateNumber": "8000020130001",
+    "isOther": false,
+    "recipientTotal": 132663055000,
+    "contractSummary": "公立義務教育諸学校の教職員給与費等を負担",
+    "amount": 132663055000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      22204
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "都道府県（全47機関）政令指定都市（全20機関）",
+    "role": null,
+    "blockTotal": null,
+    "name": "大阪府",
+    "corporateNumber": "4000020270008",
+    "isOther": false,
+    "recipientTotal": 68284619000,
+    "contractSummary": "公立義務教育諸学校の教職員給与費等を負担",
+    "amount": 68284619000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      22205
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "都道府県（全47機関）政令指定都市（全20機関）",
+    "role": null,
+    "blockTotal": null,
+    "name": "愛知県",
+    "corporateNumber": "1000020230006",
+    "isOther": false,
+    "recipientTotal": 65136759000,
+    "contractSummary": "公立義務教育諸学校の教職員給与費等を負担",
+    "amount": 65136759000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      22206
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "都道府県（全47機関）政令指定都市（全20機関）",
+    "role": null,
+    "blockTotal": null,
+    "name": "埼玉県",
+    "corporateNumber": "1000020110001",
+    "isOther": false,
+    "recipientTotal": 63715181000,
+    "contractSummary": "公立義務教育諸学校の教職員給与費等を負担",
+    "amount": 63715181000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      22207
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "都道府県（全47機関）政令指定都市（全20機関）",
+    "role": null,
+    "blockTotal": null,
+    "name": "千葉県",
+    "corporateNumber": "4000020120006",
+    "isOther": false,
+    "recipientTotal": 58525118000,
+    "contractSummary": "公立義務教育諸学校の教職員給与費等を負担",
+    "amount": 58525118000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      22208
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "都道府県（全47機関）政令指定都市（全20機関）",
+    "role": null,
+    "blockTotal": null,
+    "name": "北海道",
+    "corporateNumber": "7000020010006",
+    "isOther": false,
+    "recipientTotal": 56542009000,
+    "contractSummary": "公立義務教育諸学校の教職員給与費等を負担",
+    "amount": 56542009000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      22209
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "都道府県（全47機関）政令指定都市（全20機関）",
+    "role": null,
+    "blockTotal": null,
+    "name": "兵庫県",
+    "corporateNumber": "8000020280003",
+    "isOther": false,
+    "recipientTotal": 49592729000,
+    "contractSummary": "公立義務教育諸学校の教職員給与費等を負担",
+    "amount": 49592729000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      22210
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "都道府県（全47機関）政令指定都市（全20機関）",
+    "role": null,
+    "blockTotal": null,
+    "name": "茨城県",
+    "corporateNumber": "2000020080004",
+    "isOther": false,
+    "recipientTotal": 38758324000,
+    "contractSummary": "公立義務教育諸学校の教職員給与費等を負担",
+    "amount": 38758324000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      22211
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "都道府県（全47機関）政令指定都市（全20機関）",
+    "role": null,
+    "blockTotal": null,
+    "name": "横浜市",
+    "corporateNumber": "3000020141003",
+    "isOther": false,
+    "recipientTotal": 37601294000,
+    "contractSummary": "公立義務教育諸学校の教職員給与費等を負担",
+    "amount": 37601294000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      22212
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "都道府県（全47機関）政令指定都市（全20機関）",
+    "role": null,
+    "blockTotal": null,
+    "name": "福岡県",
+    "corporateNumber": "6000020400009",
+    "isOther": false,
+    "recipientTotal": 36397591000,
+    "contractSummary": "公立義務教育諸学校の教職員給与費等を負担",
+    "amount": 36397591000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      22213
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "block": "A",
+    "blockName": "都道府県（全47機関）政令指定都市（全20機関）",
+    "role": "公立義務教育諸学校の教職員給与費等を負担",
+    "blockTotal": 1617253582000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 985953408000,
+    "contractSummary": "公立義務教育諸学校の教職員給与費等を負担",
+    "amount": 985953408000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      21942
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "都道府県（全47機関）政令指定都市（全20機関）",
+    "role": "公立義務教育諸学校の教職員給与費等を負担",
+    "blockTotal": null,
+    "name": "東京都",
+    "corporateNumber": "8000020130001",
+    "isOther": false,
+    "recipientTotal": 135913337000,
+    "contractSummary": "公立義務教育諸学校の教職員給与費等を負担",
+    "amount": 135913337000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      21943
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "都道府県（全47機関）政令指定都市（全20機関）",
+    "role": "公立義務教育諸学校の教職員給与費等を負担",
+    "blockTotal": null,
+    "name": "大阪府",
+    "corporateNumber": "4000020270008",
+    "isOther": false,
+    "recipientTotal": 70901749000,
+    "contractSummary": "公立義務教育諸学校の教職員給与費等を負担",
+    "amount": 70901749000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      21944
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "都道府県（全47機関）政令指定都市（全20機関）",
+    "role": "公立義務教育諸学校の教職員給与費等を負担",
+    "blockTotal": null,
+    "name": "愛知県",
+    "corporateNumber": "1000020230006",
+    "isOther": false,
+    "recipientTotal": 68835447000,
+    "contractSummary": "公立義務教育諸学校の教職員給与費等を負担",
+    "amount": 68835447000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      21945
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "都道府県（全47機関）政令指定都市（全20機関）",
+    "role": "公立義務教育諸学校の教職員給与費等を負担",
+    "blockTotal": null,
+    "name": "埼玉県",
+    "corporateNumber": "1000020110001",
+    "isOther": false,
+    "recipientTotal": 67296566000,
+    "contractSummary": "公立義務教育諸学校の教職員給与費等を負担",
+    "amount": 67296566000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      21946
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "都道府県（全47機関）政令指定都市（全20機関）",
+    "role": "公立義務教育諸学校の教職員給与費等を負担",
+    "blockTotal": null,
+    "name": "千葉県",
+    "corporateNumber": "4000020120006",
+    "isOther": false,
+    "recipientTotal": 60406425000,
+    "contractSummary": "公立義務教育諸学校の教職員給与費等を負担",
+    "amount": 60406425000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      21947
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "都道府県（全47機関）政令指定都市（全20機関）",
+    "role": "公立義務教育諸学校の教職員給与費等を負担",
+    "blockTotal": null,
+    "name": "北海道",
+    "corporateNumber": "7000020010006",
+    "isOther": false,
+    "recipientTotal": 57634773000,
+    "contractSummary": "公立義務教育諸学校の教職員給与費等を負担",
+    "amount": 57634773000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      21948
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "都道府県（全47機関）政令指定都市（全20機関）",
+    "role": "公立義務教育諸学校の教職員給与費等を負担",
+    "blockTotal": null,
+    "name": "兵庫県",
+    "corporateNumber": "8000020280003",
+    "isOther": false,
+    "recipientTotal": 51924473000,
+    "contractSummary": "公立義務教育諸学校の教職員給与費等を負担",
+    "amount": 51924473000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      21949
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "都道府県（全47機関）政令指定都市（全20機関）",
+    "role": "公立義務教育諸学校の教職員給与費等を負担",
+    "blockTotal": null,
+    "name": "横浜市",
+    "corporateNumber": "3000020141003",
+    "isOther": false,
+    "recipientTotal": 40506633000,
+    "contractSummary": "公立義務教育諸学校の教職員給与費等を負担",
+    "amount": 40506633000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      21950
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "都道府県（全47機関）政令指定都市（全20機関）",
+    "role": "公立義務教育諸学校の教職員給与費等を負担",
+    "blockTotal": null,
+    "name": "茨城県",
+    "corporateNumber": "2000020080004",
+    "isOther": false,
+    "recipientTotal": 39626339000,
+    "contractSummary": "公立義務教育諸学校の教職員給与費等を負担",
+    "amount": 39626339000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      21951
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "都道府県（全47機関）政令指定都市（全20機関）",
+    "role": "公立義務教育諸学校の教職員給与費等を負担",
+    "blockTotal": null,
+    "name": "神奈川県",
+    "corporateNumber": "1000020140007",
+    "isOther": false,
+    "recipientTotal": 38254432000,
+    "contractSummary": "公立義務教育諸学校の教職員給与費等を負担",
+    "amount": 38254432000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      21952
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "block": "A",
+    "blockName": "都道府県（全47機関）政令指定都市（全20機関）",
+    "role": "公立義務教育諸学校の教職員給与費等を負担",
+    "blockTotal": 1692056488059,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 1023996700925,
+    "contractSummary": "公立義務教育諸学校の教職員給与費等を負担",
+    "amount": 1023996700925,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      21911
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "都道府県（全47機関）政令指定都市（全20機関）",
+    "role": "公立義務教育諸学校の教職員給与費等を負担",
+    "blockTotal": null,
+    "name": "東京都",
+    "corporateNumber": "8000020130001",
+    "isOther": false,
+    "recipientTotal": 147769000369,
+    "contractSummary": "公立義務教育諸学校の教職員給与費等を負担",
+    "amount": 147769000369,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      21912
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "都道府県（全47機関）政令指定都市（全20機関）",
+    "role": "公立義務教育諸学校の教職員給与費等を負担",
+    "blockTotal": null,
+    "name": "大阪府",
+    "corporateNumber": "4000020270008",
+    "isOther": false,
+    "recipientTotal": 75823328509,
+    "contractSummary": "公立義務教育諸学校の教職員給与費等を負担",
+    "amount": 75823328509,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      21913
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "都道府県（全47機関）政令指定都市（全20機関）",
+    "role": "公立義務教育諸学校の教職員給与費等を負担",
+    "blockTotal": null,
+    "name": "愛知県",
+    "corporateNumber": "1000020230006",
+    "isOther": false,
+    "recipientTotal": 73316699842,
+    "contractSummary": "公立義務教育諸学校の教職員給与費等を負担",
+    "amount": 73316699842,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      21914
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "都道府県（全47機関）政令指定都市（全20機関）",
+    "role": "公立義務教育諸学校の教職員給与費等を負担",
+    "blockTotal": null,
+    "name": "埼玉県",
+    "corporateNumber": "1000020110001",
+    "isOther": false,
+    "recipientTotal": 70269240602,
+    "contractSummary": "公立義務教育諸学校の教職員給与費等を負担",
+    "amount": 70269240602,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      21915
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "都道府県（全47機関）政令指定都市（全20機関）",
+    "role": "公立義務教育諸学校の教職員給与費等を負担",
+    "blockTotal": null,
+    "name": "千葉県",
+    "corporateNumber": "4000020120006",
+    "isOther": false,
+    "recipientTotal": 63634596848,
+    "contractSummary": "公立義務教育諸学校の教職員給与費等を負担",
+    "amount": 63634596848,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      21916
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "都道府県（全47機関）政令指定都市（全20機関）",
+    "role": "公立義務教育諸学校の教職員給与費等を負担",
+    "blockTotal": null,
+    "name": "北海道",
+    "corporateNumber": "7000020010006",
+    "isOther": false,
+    "recipientTotal": 58883135012,
+    "contractSummary": "公立義務教育諸学校の教職員給与費等を負担",
+    "amount": 58883135012,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      21917
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "都道府県（全47機関）政令指定都市（全20機関）",
+    "role": "公立義務教育諸学校の教職員給与費等を負担",
+    "blockTotal": null,
+    "name": "兵庫県",
+    "corporateNumber": "8000020280003",
+    "isOther": false,
+    "recipientTotal": 54187019681,
+    "contractSummary": "公立義務教育諸学校の教職員給与費等を負担",
+    "amount": 54187019681,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      21918
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "都道府県（全47機関）政令指定都市（全20機関）",
+    "role": "公立義務教育諸学校の教職員給与費等を負担",
+    "blockTotal": null,
+    "name": "横浜市",
+    "corporateNumber": "3000020141003",
+    "isOther": false,
+    "recipientTotal": 41840992595,
+    "contractSummary": "公立義務教育諸学校の教職員給与費等を負担",
+    "amount": 41840992595,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      21919
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "都道府県（全47機関）政令指定都市（全20機関）",
+    "role": "公立義務教育諸学校の教職員給与費等を負担",
+    "blockTotal": null,
+    "name": "茨城県",
+    "corporateNumber": "2000020080004",
+    "isOther": false,
+    "recipientTotal": 41307783441,
+    "contractSummary": "公立義務教育諸学校の教職員給与費等を負担",
+    "amount": 41307783441,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      21920
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "都道府県（全47機関）政令指定都市（全20機関）",
+    "role": "公立義務教育諸学校の教職員給与費等を負担",
+    "blockTotal": null,
+    "name": "神奈川県",
+    "corporateNumber": "1000020140007",
+    "isOther": false,
+    "recipientTotal": 41027990235,
+    "contractSummary": "公立義務教育諸学校の教職員給与費等を負担",
+    "amount": 41027990235,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      21921
+     ]
+    }
+   }
+  ]
+ },
+ "inspection": {
+  "2024": {
+   "selfCheck": "成果実績、活動実績ともに適切な水準を維持している。",
+   "improvementDirection": "各都道府県・指定都市において、一層の教職員配置の改善等に努めるよう促すとともに、必要に応じて各都道府県・指定都市から教職員定数に関する聞き取りを行うなどして、実態把握を行っている。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "この事業は、昭和28年度から行われている長期継続事業であり、現行において特段の見直す内容は認められず、現在の事業内容を引き続き維持すべきである。",
+   "reflection": "現状通り",
+   "reflectionDetail": null,
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2024-4-1",
+    "sha256": "73aa5512b664cb78499c381e6fa3bc786e95500c166bc94f1f3def07f9f388db",
+    "records": [
+     1139
+    ]
+   }
+  },
+  "2025": {
+   "selfCheck": "成果実績、活動実績ともに適切な水準を維持している。",
+   "improvementDirection": "各都道府県・指定都市において、一層の教職員配置の改善等に努めるよう促すとともに、必要に応じて各都道府県・指定都市から教職員定数に関する聞き取りを行うなどして、実態把握を行っている。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "この事業は、昭和28年度から行われている長期継続事業であり、現行において特段の見直す内容は認められず、現在の事業内容を引き続き維持すべきである。",
+   "reflection": "現状通り",
+   "reflectionDetail": "引き続き適切な業務執行に努めたい。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2025-4-1",
+    "sha256": "93248128997ba9cef4ada8f49c4d012dcb5f6fbb72a9a3148e9c07d1ae98184d",
+    "records": [
+     1093
+    ]
+   }
+  },
+  "2026": {
+   "selfCheck": "成果実績、活動実績ともに適切な水準を維持している。",
+   "improvementDirection": "各都道府県・指定都市において、一層の教職員配置の改善等に努めるよう促すとともに、必要に応じて各都道府県・指定都市から教職員定数に関する聞き取りを行うなどして、実態把握を行っている。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "この事業は、昭和28年度から行われている長期継続事業であり、現行において特段の見直す内容は認められず、現在の事業内容を引き続き維持すべきである。",
+   "reflection": "現状通り",
+   "reflectionDetail": "引き続き適切な業務執行に努めたい。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2026-4-1",
+    "sha256": "6abc32bdc32f8e658d1c040d4bbb4ac0aaaf7c6589000292090a63b58877e242",
+    "records": [
+     1052
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,6794 @@
+{
+ "id": "832",
+ "name": "恩給支給事業",
+ "ministry": "総務省",
+ "policyMinistry": "総務省",
+ "selection": {
+  "rankInMinistry": 2,
+  "metric": 70464551000
+ },
+ "reviewYears": [
+  2024,
+  2025,
+  2026
+ ],
+ "sheets": {
+  "2024": {
+   "name": "恩給支給事業",
+   "ministry": "総務省",
+   "policyMinistry": "総務省",
+   "bureau": "政策統括官（恩給担当）室 / 恩給管理官室 / 恩給経理官室",
+   "purpose": "本事業は、公務員（旧軍人、官史など）が公務のために死亡した場合、公務による傷病のために退職した場合及び相当年限忠実に勤務して退職した場合において、国家に身体、生命を捧げて尽くすべき関係にあった、これらの者及びその御家族の生活の支えとして給付される国家補償を基本とする恩給を確実に支給すること等を目的とする。",
+   "issues": "恩給受給者の平均年齢が９５．２歳（令和４年度末）と高齢化が進んでいる現状を踏まえ、恩給受給者の生活の支えとなる恩給等を確実に支給する必要がある。",
+   "overview": "恩給を受ける権利の裁定、恩給相談、恩給の支給に関する事務等",
+   "overviewUrl": "https://www.soumu.go.jp/main_sosiki/onkyu_toukatsu/onkyu.html",
+   "category": "前年度事業",
+   "startYear": 1926,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "恩給関係費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     575
+    ]
+   }
+  },
+  "2025": {
+   "name": "恩給支給事業",
+   "ministry": "総務省",
+   "policyMinistry": "総務省",
+   "bureau": "政策統括官（恩給担当）室 / 恩給管理官室 / 恩給経理官室",
+   "purpose": "本事業は、公務員（旧軍人、官史など）が公務のために死亡した場合、公務による傷病のために退職した場合及び相当年限忠実に勤務して退職した場合において、国家に身体、生命を捧げて尽くすべき関係にあった、これらの者及びその御家族の生活の支えとして給付される国家補償を基本とする恩給を確実に支給すること等を目的とする。",
+   "issues": "恩給受給者の平均年齢が９５．６歳（令和５年度末）と高齢化が進んでいる現状を踏まえ、恩給受給者の生活の支えとなる恩給等を確実に支給する必要がある。",
+   "overview": "恩給を受ける権利の裁定、恩給相談、恩給の支給に関する事務等",
+   "overviewUrl": "https://www.soumu.go.jp/main_sosiki/onkyu_toukatsu/onkyu.htm",
+   "category": "前年度事業",
+   "startYear": 1926,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "恩給関係費",
+   "methods": [],
+   "note": "令和７年度補正予算措置に伴う予算額の追記　更新日 2025年12月26日",
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     549
+    ]
+   }
+  },
+  "2026": {
+   "name": "恩給支給事業",
+   "ministry": "総務省",
+   "policyMinistry": "総務省",
+   "bureau": "政策統括官（恩給担当）室 / 恩給管理官室 / 恩給経理官室",
+   "purpose": "本事業は、公務員（旧軍人、官史など）が公務のために死亡した場合、公務による傷病のために退職した場合及び相当年限忠実に勤務して退職した場合において、国家に身体、生命を捧げて尽くすべき関係にあった、これらの者及びその御家族の生活の支えとして給付される国家補償を基本とする恩給を確実に支給すること等を目的とする。",
+   "issues": "恩給受給者の平均年齢が９６．２歳（令和７年度末）と高齢化が進んでいる現状を踏まえ、恩給受給者の生活の支えとなる恩給等を確実に支給する必要がある。",
+   "overview": "恩給を受ける権利の裁定、恩給相談、恩給の支給に関する事務等",
+   "overviewUrl": "https://www.soumu.go.jp/main_sosiki/onkyu_toukatsu/onkyu.htm",
+   "category": "前年度事業",
+   "startYear": 1926,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "恩給関係費",
+   "methods": [],
+   "note": "フルコスト情報（令和６年度）\nhttps://www.soumu.go.jp/menu_yosan/kesan.html\n【修正概要】\nフルコスト情報を追加\n【修正日】\n令和８年９月25日",
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     530
+    ]
+   }
+  }
+ },
+ "financials": {
+  "2024": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 135983000000,
+    "supplementaryBudget": -128000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 135855000000,
+    "expenditure": 131049000000,
+    "nextYearRequest": 116295000000,
+    "executionRateReported": 96.5,
+    "changeReason": "恩給受給者等の減少によるもの",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      2369
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 114086000000,
+    "supplementaryBudget": -141000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 113945000000,
+    "expenditure": 104966000000,
+    "nextYearRequest": 93652426000,
+    "executionRateReported": 92.1,
+    "changeReason": "恩給受給者等の減少によるもの",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      2368
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 89735032000,
+    "supplementaryBudget": -150671000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 89584361000,
+    "expenditure": 81726513000,
+    "nextYearRequest": 73174756000,
+    "executionRateReported": 91.2,
+    "changeReason": "恩給受給者等の減少によるもの",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      2367
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 70545121000,
+    "supplementaryBudget": -80570000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 70464551000,
+    "expenditure": null,
+    "nextYearRequest": 57286656000,
+    "executionRateReported": null,
+    "changeReason": "恩給受給者等の減少によるもの",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      2366
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 135983000000,
+    "supplementaryBudget": -128000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 135855000000,
+    "expenditure": 131049000000,
+    "nextYearRequest": 116295000000,
+    "executionRateReported": 96.5,
+    "changeReason": "恩給受給者等の減少によるもの",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      2815
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 114086000000,
+    "supplementaryBudget": -141000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 113945000000,
+    "expenditure": 104966000000,
+    "nextYearRequest": 93652426000,
+    "executionRateReported": 92.1,
+    "changeReason": "恩給受給者等の減少によるもの",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      2814
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 89735032000,
+    "supplementaryBudget": -150671000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 89584361000,
+    "expenditure": 81726513000,
+    "nextYearRequest": 73174756000,
+    "executionRateReported": 91.2,
+    "changeReason": "恩給受給者等の減少によるもの",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      2813
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 70545121000,
+    "supplementaryBudget": -80570000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 70464551000,
+    "expenditure": 64417295624,
+    "nextYearRequest": 57286656000,
+    "executionRateReported": 91.4,
+    "changeReason": "恩給受給者等の減少によるもの",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      2812
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 55719040000,
+    "supplementaryBudget": -109650000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 55609390000,
+    "expenditure": null,
+    "nextYearRequest": 44668156000,
+    "executionRateReported": null,
+    "changeReason": "恩給受給者等の減少によるもの。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      2811
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 135983000000,
+    "supplementaryBudget": -128000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 135855000000,
+    "expenditure": 131049000000,
+    "nextYearRequest": 116295000000,
+    "executionRateReported": 96.5,
+    "changeReason": "恩給受給者等の減少によるもの",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      3213
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 114086000000,
+    "supplementaryBudget": -141000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 113945000000,
+    "expenditure": 104966000000,
+    "nextYearRequest": 93652426000,
+    "executionRateReported": 92.1,
+    "changeReason": "恩給受給者等の減少によるもの",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      3212
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 89735032000,
+    "supplementaryBudget": -150671000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 89584361000,
+    "expenditure": 81726513000,
+    "nextYearRequest": 73174756000,
+    "executionRateReported": 91.2,
+    "changeReason": "恩給受給者等の減少によるもの",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      3211
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 70545121000,
+    "supplementaryBudget": -80570000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 70464551000,
+    "expenditure": 64417295624,
+    "nextYearRequest": 57286656000,
+    "executionRateReported": 91.4,
+    "changeReason": "恩給受給者等の減少によるもの",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      3210
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 55719040000,
+    "supplementaryBudget": -109650000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 55609390000,
+    "expenditure": 50385511000,
+    "nextYearRequest": 44668156000,
+    "executionRateReported": 90.6,
+    "changeReason": "恩給受給者等の減少によるもの。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      3209
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2026,
+    "initialBudget": 43196840000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 43196840000,
+    "expenditure": null,
+    "nextYearRequest": 34722842000,
+    "executionRateReported": null,
+    "changeReason": "恩給受給者等の減少によるもの",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      3208
+     ]
+    }
+   }
+  ]
+ },
+ "kpis": {
+  "2024": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "住民基本台帳ネットワークシステムを活用し、恩給等の確実な支給を行う。（活動指標の当初見込みは予算件数、活動実績は決算件数。その差は、受給者減が見込みを上回ったことによる。）",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      11352,
+      11353,
+      11354,
+      11355,
+      11356
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "住民基本台帳ネットワークシステムの活用による過払い発生の抑制",
+    "indicator": "住民基本台帳ネットワークシステムによる生存確認件数に対する過払い発生件数（支払件数10万件あたりの件数）",
+    "unit": "件",
+    "direction": "下がると良い指標",
+    "dataSource": "恩給管理官室調べ（2021年度～2023年度）",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      11357,
+      11358,
+      11359,
+      11360
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "恩給等の確実な支給",
+    "indicator": "ー",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "本事業は、恩給等を確実に支給するものであり、定量的な評価になじまないと判断したため。（前年度の行政事業レビューにおける有識者からの指摘を踏まえて定量的な目標設定について検討を行ったが、定量的な目標を設定するとすれば「全受給者に恩給等を支給」という目標設定を設定し、「目標値」と「実績」は、全受給者数で一致し、「達成率」が100％となるという設定を行うこととなり、それが毎年度続くことになる、という結論に達し、定量的な目標設定にはなじまないと判断した。）",
+    "qualitativeResult": "恩給等の確実な支給",
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      11361,
+      11362,
+      11363,
+      11364
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "住民基本台帳ネットワークシステムを活用し、恩給等の確実な支給を行う。（活動指標の当初見込みは予算件数、活動実績は決算件数。その差は、受給者減が見込みを上回ったことによる。）",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      11397
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "恩給等の確実な支給",
+    "indicator": "住民基本台帳ネットワークシステムを活用した生存確認件数",
+    "unit": "千件",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      11398,
+      11399,
+      11400,
+      11401
+     ]
+    }
+   },
+   {
+    "number": "301",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "住民基本台帳ネットワークシステムの活用による過払い発生の抑制",
+    "indicator": "住民基本台帳ネットワークシステムによる生存確認件数に対する過払い発生件数（支払件数10万件あたりの件数）",
+    "unit": "件",
+    "direction": "下がると良い指標",
+    "dataSource": "恩給管理官室調べ（2022年度～2024年度）",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      11402,
+      11403,
+      11404,
+      11405
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "恩給等の確実な支給",
+    "indicator": "ー",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "本事業は、恩給等を確実に支給するものであり、定量的な評価になじまないと判断したため。",
+    "qualitativeResult": "恩給等の確実な支給",
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      11406,
+      11407,
+      11408,
+      11409
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "住民基本台帳ネットワークシステムを活用し、恩給等の確実な支給を行う。\n（活動指標の当初見込みは予算件数、活動実績は決算件数。その差は、受給者減が見込みを上回ったことによる。）",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      11525
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "恩給等の確実な支給",
+    "indicator": "住民基本台帳ネットワークシステムを活用した生存確認件数",
+    "unit": "千件",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2021": 773.0,
+      "2022": 639.0,
+      "2023": 595.0,
+      "2024": 446.0,
+      "2025": 344.0,
+      "2026": 222.0
+     },
+     "actual": {
+      "2021": 721.0,
+      "2022": 578.0,
+      "2023": 433.0,
+      "2024": 333.0,
+      "2025": 265.0
+     },
+     "achievement": {
+      "2021": 93.3,
+      "2022": 90.5,
+      "2023": 72.8,
+      "2024": 74.7,
+      "2025": 77.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      11526,
+      11527,
+      11528,
+      11529
+     ]
+    }
+   },
+   {
+    "number": "301",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "住民基本台帳ネットワークシステムの活用による過払い発生の抑制",
+    "indicator": "住民基本台帳ネットワークシステムによる生存確認件数に対する過払い発生件数（支払件数10万件あたりの件数）",
+    "unit": "件",
+    "direction": "下がると良い指標",
+    "dataSource": "恩給管理官室調べ（2023年度～2025年度）",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2025": 1.0
+     },
+     "target": {
+      "2021": 0.0,
+      "2022": 0.0,
+      "2023": 0.0,
+      "2024": 0.0,
+      "2025": 0.0
+     },
+     "actual": {
+      "2021": 5.7,
+      "2022": 7.6,
+      "2023": 6.9,
+      "2024": 8.4,
+      "2025": 15.1
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      11530,
+      11531,
+      11532,
+      11533
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "恩給等の確実な支給",
+    "indicator": "ー",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "本事業は、恩給等を確実に支給するものであり、定量的な評価になじまないと判断したため。",
+    "qualitativeResult": "恩給等の確実な支給",
+    "values": {
+     "targetYear": {
+      "2024": 1.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      11534,
+      11535,
+      11536,
+      11537
+     ]
+    }
+   }
+  ]
+ },
+ "recipients": {
+  "2024": [
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与",
+    "blockTotal": 325615000,
+    "name": "その他の常勤職員",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 217541000,
+    "contractSummary": "その他",
+    "amount": 217541000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11544
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与",
+    "blockTotal": null,
+    "name": "個人Ａ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 14282000,
+    "contractSummary": "給与",
+    "amount": 14282000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11545
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与",
+    "blockTotal": null,
+    "name": "個人Ｂ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 11112000,
+    "contractSummary": "給与",
+    "amount": 11112000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11546
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与",
+    "blockTotal": null,
+    "name": "個人Ｃ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 11021000,
+    "contractSummary": "給与",
+    "amount": 11021000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11547
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与",
+    "blockTotal": null,
+    "name": "個人Ｄ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 10926000,
+    "contractSummary": "給与",
+    "amount": 10926000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11548
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与",
+    "blockTotal": null,
+    "name": "個人Ｅ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 10911000,
+    "contractSummary": "給与",
+    "amount": 10911000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11549
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与",
+    "blockTotal": null,
+    "name": "個人Ｆ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 10473000,
+    "contractSummary": "給与",
+    "amount": 10473000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11550
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与",
+    "blockTotal": null,
+    "name": "個人Ｇ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 9956000,
+    "contractSummary": "給与",
+    "amount": 9956000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11551
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与",
+    "blockTotal": null,
+    "name": "個人Ｈ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 9925000,
+    "contractSummary": "給与",
+    "amount": 9925000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11552
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与",
+    "blockTotal": null,
+    "name": "個人Ｉ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 9743000,
+    "contractSummary": "給与",
+    "amount": 9743000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11553
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与",
+    "blockTotal": null,
+    "name": "個人Ｊ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 9725000,
+    "contractSummary": "給与",
+    "amount": 9725000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11554
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用職員への給与",
+    "blockTotal": 50275000,
+    "name": "その他の再任用職員",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 7790000,
+    "contractSummary": "給与",
+    "amount": 7790000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11555
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用職員への給与",
+    "blockTotal": null,
+    "name": "個人Ａ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 5162000,
+    "contractSummary": "給与",
+    "amount": 5162000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11556
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用職員への給与",
+    "blockTotal": null,
+    "name": "個人Ｂ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 4552000,
+    "contractSummary": "給与",
+    "amount": 4552000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11557
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用職員への給与",
+    "blockTotal": null,
+    "name": "個人Ｃ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 4250000,
+    "contractSummary": "給与",
+    "amount": 4250000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11558
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用職員への給与",
+    "blockTotal": null,
+    "name": "個人Ｄ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 4231000,
+    "contractSummary": "給与",
+    "amount": 4231000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11559
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用職員への給与",
+    "blockTotal": null,
+    "name": "個人Ｅ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 4222000,
+    "contractSummary": "給与",
+    "amount": 4222000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11560
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用職員への給与",
+    "blockTotal": null,
+    "name": "個人Ｆ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 4156000,
+    "contractSummary": "給与",
+    "amount": 4156000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11561
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用職員への給与",
+    "blockTotal": null,
+    "name": "個人Ｇ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 4130000,
+    "contractSummary": "給与",
+    "amount": 4130000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11562
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用職員への給与",
+    "blockTotal": null,
+    "name": "個人Ｈ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 4108000,
+    "contractSummary": "給与",
+    "amount": 4108000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11563
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用職員への給与",
+    "blockTotal": null,
+    "name": "個人Ｉ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 3867000,
+    "contractSummary": "給与",
+    "amount": 3867000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11564
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用職員への給与",
+    "blockTotal": null,
+    "name": "個人Ｊ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 3807000,
+    "contractSummary": "給与",
+    "amount": 3807000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11565
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "恩給審査会委員",
+    "role": "総務大臣の諮問機関の委員への手当",
+    "blockTotal": 341100,
+    "name": "個人Ａ",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 45600,
+    "contractSummary": "委員手当",
+    "amount": 45600,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11566
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "恩給審査会委員",
+    "role": "総務大臣の諮問機関の委員への手当",
+    "blockTotal": null,
+    "name": "個人Ｂ",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 39400,
+    "contractSummary": "委員手当",
+    "amount": 39400,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11567
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "恩給審査会委員",
+    "role": "総務大臣の諮問機関の委員への手当",
+    "blockTotal": null,
+    "name": "個人Ｃ",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 39400,
+    "contractSummary": "委員手当",
+    "amount": 39400,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11568
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "恩給審査会委員",
+    "role": "総務大臣の諮問機関の委員への手当",
+    "blockTotal": null,
+    "name": "個人Ｄ",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 39400,
+    "contractSummary": "委員手当",
+    "amount": 39400,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11569
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "恩給審査会委員",
+    "role": "総務大臣の諮問機関の委員への手当",
+    "blockTotal": null,
+    "name": "個人Ｅ",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 39400,
+    "contractSummary": "委員手当",
+    "amount": 39400,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11570
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "恩給審査会委員",
+    "role": "総務大臣の諮問機関の委員への手当",
+    "blockTotal": null,
+    "name": "個人Ｆ",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 39400,
+    "contractSummary": "委員手当",
+    "amount": 39400,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11571
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "恩給審査会委員",
+    "role": "総務大臣の諮問機関の委員への手当",
+    "blockTotal": null,
+    "name": "個人Ｇ",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 39400,
+    "contractSummary": "委員手当",
+    "amount": 39400,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11572
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "恩給審査会委員",
+    "role": "総務大臣の諮問機関の委員への手当",
+    "blockTotal": null,
+    "name": "個人Ｈ",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 39400,
+    "contractSummary": "委員手当",
+    "amount": 39400,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11573
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "恩給審査会委員",
+    "role": "総務大臣の諮問機関の委員への手当",
+    "blockTotal": null,
+    "name": "個人Ｉ",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 19700,
+    "contractSummary": "委員手当",
+    "amount": 19700,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11574
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "非常勤職員",
+    "role": "傷病恩給に係る医学的鑑定を行う顧問医等への手当",
+    "blockTotal": 2181500,
+    "name": "個人Ａ",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 935900,
+    "contractSummary": "非常勤職員手当",
+    "amount": 935900,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11575
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "非常勤職員",
+    "role": "傷病恩給に係る医学的鑑定を行う顧問医等への手当",
+    "blockTotal": null,
+    "name": "個人Ｂ",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 396000,
+    "contractSummary": "非常勤職員手当",
+    "amount": 396000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11576
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "非常勤職員",
+    "role": "傷病恩給に係る医学的鑑定を行う顧問医等への手当",
+    "blockTotal": null,
+    "name": "個人Ｃ",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 264000,
+    "contractSummary": "非常勤職員手当",
+    "amount": 264000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11577
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "非常勤職員",
+    "role": "傷病恩給に係る医学的鑑定を行う顧問医等への手当",
+    "blockTotal": null,
+    "name": "個人Ｄ",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 184800,
+    "contractSummary": "非常勤職員手当",
+    "amount": 184800,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11578
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "非常勤職員",
+    "role": "傷病恩給に係る医学的鑑定を行う顧問医等への手当",
+    "blockTotal": null,
+    "name": "個人Ｅ",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 105600,
+    "contractSummary": "非常勤職員手当",
+    "amount": 105600,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11579
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "非常勤職員",
+    "role": "傷病恩給に係る医学的鑑定を行う顧問医等への手当",
+    "blockTotal": null,
+    "name": "個人Ｆ",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 84000,
+    "contractSummary": "非常勤職員手当",
+    "amount": 84000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11580
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "非常勤職員",
+    "role": "傷病恩給に係る医学的鑑定を行う顧問医等への手当",
+    "blockTotal": null,
+    "name": "個人Ｇ",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 79200,
+    "contractSummary": "非常勤職員手当",
+    "amount": 79200,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11581
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "非常勤職員",
+    "role": "傷病恩給に係る医学的鑑定を行う顧問医等への手当",
+    "blockTotal": null,
+    "name": "個人Ｈ",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 52800,
+    "contractSummary": "非常勤職員手当",
+    "amount": 52800,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11582
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "非常勤職員",
+    "role": "傷病恩給に係る医学的鑑定を行う顧問医等への手当",
+    "blockTotal": null,
+    "name": "個人Ｉ",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 52800,
+    "contractSummary": "非常勤職員手当",
+    "amount": 52800,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11583
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "非常勤職員",
+    "role": "傷病恩給に係る医学的鑑定を行う顧問医等への手当",
+    "blockTotal": null,
+    "name": "個人Ｊ",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 26400,
+    "contractSummary": "非常勤職員手当",
+    "amount": 26400,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11584
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料等",
+    "blockTotal": 59374000,
+    "name": "日本郵便株式会社",
+    "corporateNumber": "1010001112577",
+    "isOther": false,
+    "recipientTotal": 13366000,
+    "contractSummary": "郵便料金",
+    "amount": 13366000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11585
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料等",
+    "blockTotal": null,
+    "name": "ゼロワットパワー株式会社",
+    "corporateNumber": "1040001089656",
+    "isOther": false,
+    "recipientTotal": 12590000,
+    "contractSummary": "電気料金",
+    "amount": 12590000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 92.1,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11586
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料等",
+    "blockTotal": null,
+    "name": "株式会社徳河",
+    "corporateNumber": "9013301008743",
+    "isOther": false,
+    "recipientTotal": 9752000,
+    "contractSummary": "肘掛回転椅子等の購入",
+    "amount": 9716000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 93.7,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11587
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料等",
+    "blockTotal": null,
+    "name": "株式会社徳河",
+    "corporateNumber": "9013301008743",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ｍｉｃｒｏＳＤカードの購入",
+    "amount": 21000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11588
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料等",
+    "blockTotal": null,
+    "name": "株式会社徳河",
+    "corporateNumber": "9013301008743",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＨＤＭＩケーブル　他１品目の購入",
+    "amount": 14000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11589
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料等",
+    "blockTotal": null,
+    "name": "株式会社徳河",
+    "corporateNumber": "9013301008743",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "業務用手提げバッグの購入",
+    "amount": 1000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11590
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料等",
+    "blockTotal": null,
+    "name": "その他の民間会社",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 9465000,
+    "contractSummary": "その他の民間会社",
+    "amount": 9465000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11591
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料等",
+    "blockTotal": null,
+    "name": "株式会社ＣＤエナジーダイレクト",
+    "corporateNumber": "2010001190770",
+    "isOther": false,
+    "recipientTotal": 3425000,
+    "contractSummary": "ガス料金",
+    "amount": 3425000,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11592
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料等",
+    "blockTotal": null,
+    "name": "国内ロジスティクス株式会社",
+    "corporateNumber": "6120001159768",
+    "isOther": false,
+    "recipientTotal": 2609000,
+    "contractSummary": "自動車運行管理業務",
+    "amount": 2609000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 97.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11593
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料等",
+    "blockTotal": null,
+    "name": "カワセコンピュータサプライ株式会社",
+    "corporateNumber": "2120001077131",
+    "isOther": false,
+    "recipientTotal": 2467000,
+    "contractSummary": "令和５年度「年額のお知らせ」及び「年金恩給等支払通知書」発送等業務",
+    "amount": 2467000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11594
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料等",
+    "blockTotal": null,
+    "name": "エヌ・ティ・ティ・コミュニケーションズ株式会社",
+    "corporateNumber": "7010001064648",
+    "isOther": false,
+    "recipientTotal": 1910000,
+    "contractSummary": "電話料金",
+    "amount": 1794000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11595
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料等",
+    "blockTotal": null,
+    "name": "エヌ・ティ・ティ・コミュニケーションズ株式会社",
+    "corporateNumber": "7010001064648",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "多機能電話機の移設作業",
+    "amount": 116000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11596
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料等",
+    "blockTotal": null,
+    "name": "テレネット株式会社",
+    "corporateNumber": "3010401018950",
+    "isOther": false,
+    "recipientTotal": 1610000,
+    "contractSummary": "災害時対応通信機器の通信料等",
+    "amount": 1073000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11597
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料等",
+    "blockTotal": null,
+    "name": "テレネット株式会社",
+    "corporateNumber": "3010401018950",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "災害時対応通信機器の賃貸借",
+    "amount": 537000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11598
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料等",
+    "blockTotal": null,
+    "name": "セキュリン・テクノ株式会社",
+    "corporateNumber": "1011101045196",
+    "isOther": false,
+    "recipientTotal": 1300000,
+    "contractSummary": "入退室管理装置購入等",
+    "amount": 1300000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11599
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料等",
+    "blockTotal": null,
+    "name": "株式会社東京クレジットサービス",
+    "corporateNumber": "3010001034101",
+    "isOther": false,
+    "recipientTotal": 880000,
+    "contractSummary": "水道料金",
+    "amount": 880000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11600
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "公益法人等",
+    "role": "住基ネットの利用料等",
+    "blockTotal": 6250000,
+    "name": "地方公共団体情報システム機構",
+    "corporateNumber": "3010005022218",
+    "isOther": false,
+    "recipientTotal": 4807000,
+    "contractSummary": "住民基本台帳ネットワークシステムの利用",
+    "amount": 4510000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11601
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "公益法人等",
+    "role": "住基ネットの利用料等",
+    "blockTotal": null,
+    "name": "地方公共団体情報システム機構",
+    "corporateNumber": "3010005022218",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "全国町・字ファイルの保守等",
+    "amount": 297000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11602
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "公益法人等",
+    "role": "住基ネットの利用料等",
+    "blockTotal": null,
+    "name": "独立行政法人国立印刷局",
+    "corporateNumber": "6010405003434",
+    "isOther": false,
+    "recipientTotal": 717000,
+    "contractSummary": "官報掲載料",
+    "amount": 698000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11603
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "公益法人等",
+    "role": "住基ネットの利用料等",
+    "blockTotal": null,
+    "name": "独立行政法人国立印刷局",
+    "corporateNumber": "6010405003434",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "図書購入",
+    "amount": 19000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11604
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "公益法人等",
+    "role": "住基ネットの利用料等",
+    "blockTotal": null,
+    "name": "一般財団法人日本健診財団",
+    "corporateNumber": "6011305000018",
+    "isOther": false,
+    "recipientTotal": 455000,
+    "contractSummary": "一般定期健康診断（一次検査、情報機器作業健診及びストレスチェック）",
+    "amount": 455000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 98.4,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11605
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "公益法人等",
+    "role": "住基ネットの利用料等",
+    "blockTotal": null,
+    "name": "一般財団法人日本健康管理協会",
+    "corporateNumber": "6010005017066",
+    "isOther": false,
+    "recipientTotal": 184000,
+    "contractSummary": "臨時健康診断（女子がん検診）",
+    "amount": 184000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11606
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "公益法人等",
+    "role": "住基ネットの利用料等",
+    "blockTotal": null,
+    "name": "日本放送協会",
+    "corporateNumber": "8011005000968",
+    "isOther": false,
+    "recipientTotal": 87000,
+    "contractSummary": "NHK受信料",
+    "amount": 87000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11607
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": 30574000,
+    "name": "厚生労働省",
+    "corporateNumber": "6000012070001",
+    "isOther": false,
+    "recipientTotal": 7559000,
+    "contractSummary": "再任用職員等に係る厚生年金保険料、子ども・子育て拠出金の事業主負担分",
+    "amount": 5764000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11608
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": null,
+    "name": "厚生労働省",
+    "corporateNumber": "6000012070001",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "再任用職員に係る労働保険料",
+    "amount": 1795000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11609
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": null,
+    "name": "その他の他府省等",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 5636000,
+    "contractSummary": "その他の他府省等",
+    "amount": 5636000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11610
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": null,
+    "name": "個人Ａ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 3876000,
+    "contractSummary": "賃金",
+    "amount": 3876000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11611
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": null,
+    "name": "個人Ｂ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 1764000,
+    "contractSummary": "賃金",
+    "amount": 1764000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11612
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": null,
+    "name": "個人Ｃ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 1723000,
+    "contractSummary": "賃金",
+    "amount": 1723000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11613
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": null,
+    "name": "個人Ｄ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 1701000,
+    "contractSummary": "賃金",
+    "amount": 1701000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11614
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": null,
+    "name": "個人Ｅ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 1701000,
+    "contractSummary": "賃金",
+    "amount": 1701000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11615
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": null,
+    "name": "個人Ｆ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 1678000,
+    "contractSummary": "賃金",
+    "amount": 1678000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11616
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": null,
+    "name": "個人Ｇ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 1676000,
+    "contractSummary": "賃金",
+    "amount": 1676000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11617
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": null,
+    "name": "個人Ｈ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 1673000,
+    "contractSummary": "賃金",
+    "amount": 1673000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11618
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": null,
+    "name": "個人Ｉ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 1587000,
+    "contractSummary": "賃金",
+    "amount": 1587000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11619
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "国会議員互助年金",
+    "role": "退職した国会議員に対する互助年金の支給",
+    "blockTotal": 1531368000,
+    "name": "国会議員互助年金受給者",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 1531368000,
+    "contractSummary": "国会議員互助年金の支給",
+    "amount": 1531368000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11620
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "文官等恩給費",
+    "role": "「恩給法」等に基づく退職した文官等に対する恩給の支給",
+    "blockTotal": 2041623000,
+    "name": "文官等恩給受給者",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 2041623000,
+    "contractSummary": "恩給の支給",
+    "amount": 2041623000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11621
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "旧軍人遺族等恩給費",
+    "role": "「恩給法」等に基づく退職した旧軍人等に対する恩給の支給",
+    "blockTotal": 77678911000,
+    "name": "旧軍人遺族等恩給受給者",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 77678911000,
+    "contractSummary": "恩給の支給",
+    "amount": 77678911000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11622
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "人件費",
+    "role": null,
+    "blockTotal": 378413000,
+    "name": "人件費",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 378413000,
+    "contractSummary": "人件費",
+    "amount": 378413000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11623
+     ]
+    }
+   },
+   {
+    "block": "L",
+    "blockName": "物件費",
+    "role": null,
+    "blockTotal": 96198000,
+    "name": "物件費",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 96198000,
+    "contractSummary": "物件費",
+    "amount": 96198000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11624
+     ]
+    }
+   },
+   {
+    "block": "M",
+    "blockName": "事務費",
+    "role": null,
+    "blockTotal": 474611000,
+    "name": "事務費",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 474611000,
+    "contractSummary": "事務費",
+    "amount": 474611000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11625
+     ]
+    }
+   },
+   {
+    "block": "N",
+    "blockName": "恩給費",
+    "role": null,
+    "blockTotal": 81251902000,
+    "name": "恩給費",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 81251902000,
+    "contractSummary": "恩給費",
+    "amount": 81251902000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      11626
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与等",
+    "blockTotal": 304500000,
+    "name": "その他の常勤職員",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 174675000,
+    "contractSummary": "給与等",
+    "amount": 174675000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11546
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与等",
+    "blockTotal": null,
+    "name": "総務省共済組合本省支部長",
+    "corporateNumber": "9700150001066",
+    "isOther": false,
+    "recipientTotal": 49599000,
+    "contractSummary": "給与等（長期経理）",
+    "amount": 29285000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11547
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与等",
+    "blockTotal": null,
+    "name": "総務省共済組合本省支部長",
+    "corporateNumber": "9700150001066",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "給与等（短期経理）",
+    "amount": 14033000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11548
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与等",
+    "blockTotal": null,
+    "name": "総務省共済組合本省支部長",
+    "corporateNumber": "9700150001066",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "給与等（貯金経理）",
+    "amount": 5185000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11549
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与等",
+    "blockTotal": null,
+    "name": "総務省共済組合本省支部長",
+    "corporateNumber": "9700150001066",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "給与等（貸付経理）",
+    "amount": 624000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11550
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与等",
+    "blockTotal": null,
+    "name": "総務省共済組合本省支部長",
+    "corporateNumber": "9700150001066",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "給与等（保険経理）",
+    "amount": 308000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11551
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与等",
+    "blockTotal": null,
+    "name": "総務省共済組合本省支部長",
+    "corporateNumber": "9700150001066",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "給与等（医療経理）",
+    "amount": 164000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11552
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与等",
+    "blockTotal": null,
+    "name": "四谷税務署",
+    "corporateNumber": "7000012050002",
+    "isOther": false,
+    "recipientTotal": 14367000,
+    "contractSummary": "給与等（所得税）",
+    "amount": 14367000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11553
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与等",
+    "blockTotal": null,
+    "name": "個人Ａ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 10434000,
+    "contractSummary": "給与",
+    "amount": 10434000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11554
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与等",
+    "blockTotal": null,
+    "name": "個人Ｂ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 8513000,
+    "contractSummary": "給与",
+    "amount": 8513000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11555
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与等",
+    "blockTotal": null,
+    "name": "個人Ｃ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 8455000,
+    "contractSummary": "給与",
+    "amount": 8455000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11556
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与等",
+    "blockTotal": null,
+    "name": "個人Ｄ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 8151000,
+    "contractSummary": "給与",
+    "amount": 8151000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11557
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与等",
+    "blockTotal": null,
+    "name": "個人Ｅ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 7663000,
+    "contractSummary": "給与",
+    "amount": 7663000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11558
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与等",
+    "blockTotal": null,
+    "name": "個人Ｆ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 7638000,
+    "contractSummary": "給与",
+    "amount": 7638000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11559
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与等",
+    "blockTotal": null,
+    "name": "個人Ｇ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 7599000,
+    "contractSummary": "給与",
+    "amount": 7599000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11560
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与等",
+    "blockTotal": null,
+    "name": "個人Ｈ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 7406000,
+    "contractSummary": "給与",
+    "amount": 7406000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11561
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用短時間勤務職員への給与等",
+    "blockTotal": 62738000,
+    "name": "その他の再任用職員等",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 23705000,
+    "contractSummary": "給与等",
+    "amount": 23705000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11562
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用短時間勤務職員への給与等",
+    "blockTotal": null,
+    "name": "厚生労働省",
+    "corporateNumber": "6000012070001",
+    "isOther": false,
+    "recipientTotal": 5657000,
+    "contractSummary": "再任用職員に係る厚生年金保険料の被用者負担分",
+    "amount": 5657000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11563
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用短時間勤務職員への給与等",
+    "blockTotal": null,
+    "name": "個人Ａ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 4158000,
+    "contractSummary": "給与",
+    "amount": 4158000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11564
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用短時間勤務職員への給与等",
+    "blockTotal": null,
+    "name": "個人Ｂ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 4025000,
+    "contractSummary": "給与",
+    "amount": 4025000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11565
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用短時間勤務職員への給与等",
+    "blockTotal": null,
+    "name": "個人Ｃ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 3892000,
+    "contractSummary": "給与",
+    "amount": 3892000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11566
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用短時間勤務職員への給与等",
+    "blockTotal": null,
+    "name": "個人Ｄ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 3742000,
+    "contractSummary": "給与",
+    "amount": 3742000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11567
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用短時間勤務職員への給与等",
+    "blockTotal": null,
+    "name": "個人Ｅ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 3624000,
+    "contractSummary": "給与",
+    "amount": 3624000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11568
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用短時間勤務職員への給与等",
+    "blockTotal": null,
+    "name": "個人Ｆ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 3553000,
+    "contractSummary": "給与",
+    "amount": 3553000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11569
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用短時間勤務職員への給与等",
+    "blockTotal": null,
+    "name": "個人Ｇ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 3487000,
+    "contractSummary": "給与",
+    "amount": 3487000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11570
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用短時間勤務職員への給与等",
+    "blockTotal": null,
+    "name": "個人Ｈ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 3448000,
+    "contractSummary": "給与",
+    "amount": 3448000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11571
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用短時間勤務職員への給与等",
+    "blockTotal": null,
+    "name": "個人Ｉ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 3447000,
+    "contractSummary": "給与",
+    "amount": 3447000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11572
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "恩給審査会員",
+    "role": "総務大臣の諮問機関の委員への手当",
+    "blockTotal": 162000,
+    "name": "個人Ａ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 22000,
+    "contractSummary": "委員手当",
+    "amount": 22000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11573
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "恩給審査会員",
+    "role": "総務大臣の諮問機関の委員への手当",
+    "blockTotal": null,
+    "name": "個人Ｂ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 20000,
+    "contractSummary": "委員手当",
+    "amount": 20000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11574
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "恩給審査会員",
+    "role": "総務大臣の諮問機関の委員への手当",
+    "blockTotal": null,
+    "name": "個人Ｃ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 20000,
+    "contractSummary": "委員手当",
+    "amount": 20000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11575
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "恩給審査会員",
+    "role": "総務大臣の諮問機関の委員への手当",
+    "blockTotal": null,
+    "name": "個人Ｄ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 19000,
+    "contractSummary": "委員手当",
+    "amount": 19000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11576
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "恩給審査会員",
+    "role": "総務大臣の諮問機関の委員への手当",
+    "blockTotal": null,
+    "name": "個人Ｅ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 19000,
+    "contractSummary": "委員手当",
+    "amount": 19000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11577
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "恩給審査会員",
+    "role": "総務大臣の諮問機関の委員への手当",
+    "blockTotal": null,
+    "name": "個人Ｆ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 19000,
+    "contractSummary": "委員手当",
+    "amount": 19000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11578
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "恩給審査会員",
+    "role": "総務大臣の諮問機関の委員への手当",
+    "blockTotal": null,
+    "name": "個人Ｇ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 19000,
+    "contractSummary": "委員手当",
+    "amount": 19000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11579
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "恩給審査会員",
+    "role": "総務大臣の諮問機関の委員への手当",
+    "blockTotal": null,
+    "name": "個人Ｈ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 19000,
+    "contractSummary": "委員手当",
+    "amount": 19000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11580
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "恩給審査会員",
+    "role": "総務大臣の諮問機関の委員への手当",
+    "blockTotal": null,
+    "name": "四谷税務署",
+    "corporateNumber": "7000012050002",
+    "isOther": false,
+    "recipientTotal": 5000,
+    "contractSummary": "委員手当（所得税）",
+    "amount": 5000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11581
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "非常勤職員",
+    "role": "傷病恩給に係る医学的鑑定を行う顧問医等への手当",
+    "blockTotal": 1971000,
+    "name": "個人Ａ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 897000,
+    "contractSummary": "非常勤職員手当",
+    "amount": 897000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11582
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "非常勤職員",
+    "role": "傷病恩給に係る医学的鑑定を行う顧問医等への手当",
+    "blockTotal": null,
+    "name": "個人Ｂ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 336000,
+    "contractSummary": "非常勤職員手当",
+    "amount": 336000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11583
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "非常勤職員",
+    "role": "傷病恩給に係る医学的鑑定を行う顧問医等への手当",
+    "blockTotal": null,
+    "name": "個人Ｃ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 233000,
+    "contractSummary": "非常勤職員手当",
+    "amount": 233000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11584
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "非常勤職員",
+    "role": "傷病恩給に係る医学的鑑定を行う顧問医等への手当",
+    "blockTotal": null,
+    "name": "個人Ｄ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 181000,
+    "contractSummary": "非常勤職員手当",
+    "amount": 181000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11585
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "非常勤職員",
+    "role": "傷病恩給に係る医学的鑑定を行う顧問医等への手当",
+    "blockTotal": null,
+    "name": "個人Ｅ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 103000,
+    "contractSummary": "非常勤職員手当",
+    "amount": 103000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11586
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "非常勤職員",
+    "role": "傷病恩給に係る医学的鑑定を行う顧問医等への手当",
+    "blockTotal": null,
+    "name": "個人Ｆ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 78000,
+    "contractSummary": "非常勤職員手当",
+    "amount": 78000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11587
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "非常勤職員",
+    "role": "傷病恩給に係る医学的鑑定を行う顧問医等への手当",
+    "blockTotal": null,
+    "name": "四谷税務署",
+    "corporateNumber": "7000012050002",
+    "isOther": false,
+    "recipientTotal": 62000,
+    "contractSummary": "非常勤職員手当（所得税）",
+    "amount": 62000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11588
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "非常勤職員",
+    "role": "傷病恩給に係る医学的鑑定を行う顧問医等への手当",
+    "blockTotal": null,
+    "name": "個人Ｇ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 55000,
+    "contractSummary": "非常勤職員手当",
+    "amount": 55000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11589
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "非常勤職員",
+    "role": "傷病恩給に係る医学的鑑定を行う顧問医等への手当",
+    "blockTotal": null,
+    "name": "個人Ｈ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 26000,
+    "contractSummary": "非常勤職員手当",
+    "amount": 26000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11590
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "庁舎で使用する電気料金等（庁舎分担金）",
+    "blockTotal": 46216000,
+    "name": "ゼロワットパワー株式会社",
+    "corporateNumber": "1040001089656",
+    "isOther": false,
+    "recipientTotal": 12155000,
+    "contractSummary": "電気料金",
+    "amount": 12155000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 86.2,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11591
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "庁舎で使用する電気料金等（庁舎分担金）",
+    "blockTotal": null,
+    "name": "日本郵便株式会社",
+    "corporateNumber": "1010001112577",
+    "isOther": false,
+    "recipientTotal": 11248000,
+    "contractSummary": "各種通知書等の郵便料金",
+    "amount": 11248000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11592
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "庁舎で使用する電気料金等（庁舎分担金）",
+    "blockTotal": null,
+    "name": "その他の民間会社",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 6901000,
+    "contractSummary": "その他",
+    "amount": 6901000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11593
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "庁舎で使用する電気料金等（庁舎分担金）",
+    "blockTotal": null,
+    "name": "日本瓦斯株式会社",
+    "corporateNumber": "9010001061924",
+    "isOther": false,
+    "recipientTotal": 3358000,
+    "contractSummary": "ガス料金",
+    "amount": 3358000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 80.3,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11594
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "庁舎で使用する電気料金等（庁舎分担金）",
+    "blockTotal": null,
+    "name": "国内ロジスティクス株式会社",
+    "corporateNumber": "6120001159768",
+    "isOther": false,
+    "recipientTotal": 3180000,
+    "contractSummary": "自動車運行管理業務",
+    "amount": 3180000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 98.8,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11595
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "庁舎で使用する電気料金等（庁舎分担金）",
+    "blockTotal": null,
+    "name": "株式会社徳河",
+    "corporateNumber": "9013301008743",
+    "isOther": false,
+    "recipientTotal": 2273000,
+    "contractSummary": "液晶テレビ",
+    "amount": 1046000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11596
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "庁舎で使用する電気料金等（庁舎分担金）",
+    "blockTotal": null,
+    "name": "株式会社徳河",
+    "corporateNumber": "9013301008743",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ヒータークッション",
+    "amount": 508000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11597
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "庁舎で使用する電気料金等（庁舎分担金）",
+    "blockTotal": null,
+    "name": "株式会社徳河",
+    "corporateNumber": "9013301008743",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ミーティング用テーブル",
+    "amount": 269000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11598
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "庁舎で使用する電気料金等（庁舎分担金）",
+    "blockTotal": null,
+    "name": "株式会社徳河",
+    "corporateNumber": "9013301008743",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "USB充電機能付タップ",
+    "amount": 174000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11599
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "庁舎で使用する電気料金等（庁舎分担金）",
+    "blockTotal": null,
+    "name": "株式会社徳河",
+    "corporateNumber": "9013301008743",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ETカートリッジ他3品目",
+    "amount": 160000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11600
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "庁舎で使用する電気料金等（庁舎分担金）",
+    "blockTotal": null,
+    "name": "株式会社徳河",
+    "corporateNumber": "9013301008743",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "通話録音型ボイスレコーダー他1品目",
+    "amount": 78000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11601
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "庁舎で使用する電気料金等（庁舎分担金）",
+    "blockTotal": null,
+    "name": "株式会社徳河",
+    "corporateNumber": "9013301008743",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "製本カバー他1品目",
+    "amount": 28000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11602
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "庁舎で使用する電気料金等（庁舎分担金）",
+    "blockTotal": null,
+    "name": "株式会社徳河",
+    "corporateNumber": "9013301008743",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ICレコーダー",
+    "amount": 10000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11603
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "庁舎で使用する電気料金等（庁舎分担金）",
+    "blockTotal": null,
+    "name": "エヌ・ティ・ティ・コミュニケーションズ株式会社",
+    "corporateNumber": "7010001064648",
+    "isOther": false,
+    "recipientTotal": 1698000,
+    "contractSummary": "電話料金",
+    "amount": 1654000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11604
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "庁舎で使用する電気料金等（庁舎分担金）",
+    "blockTotal": null,
+    "name": "エヌ・ティ・ティ・コミュニケーションズ株式会社",
+    "corporateNumber": "7010001064648",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "多機能電話機の移設作業",
+    "amount": 44000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11605
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "庁舎で使用する電気料金等（庁舎分担金）",
+    "blockTotal": null,
+    "name": "テレネット株式会社",
+    "corporateNumber": "3010401018950",
+    "isOther": false,
+    "recipientTotal": 1610000,
+    "contractSummary": "災害時対応通信機器の通信料等",
+    "amount": 1073000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11606
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "庁舎で使用する電気料金等（庁舎分担金）",
+    "blockTotal": null,
+    "name": "テレネット株式会社",
+    "corporateNumber": "3010401018950",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "災害時対応通信機器の賃貸借",
+    "amount": 537000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11607
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "庁舎で使用する電気料金等（庁舎分担金）",
+    "blockTotal": null,
+    "name": "株式会社アテナ",
+    "corporateNumber": "4011701000317",
+    "isOther": false,
+    "recipientTotal": 1609000,
+    "contractSummary": "令和６年度「恩給年額改定通知書」、「年金恩給支払通知書」発送業務等",
+    "amount": 1609000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11608
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "庁舎で使用する電気料金等（庁舎分担金）",
+    "blockTotal": null,
+    "name": "株式会社オカモトヤ",
+    "corporateNumber": "1010401006180",
+    "isOther": false,
+    "recipientTotal": 1198000,
+    "contractSummary": "キャリングケース他3品目",
+    "amount": 665000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11609
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "庁舎で使用する電気料金等（庁舎分担金）",
+    "blockTotal": null,
+    "name": "株式会社オカモトヤ",
+    "corporateNumber": "1010401006180",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "除細動機器（ＡＥＤ）",
+    "amount": 286000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11610
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "庁舎で使用する電気料金等（庁舎分担金）",
+    "blockTotal": null,
+    "name": "株式会社オカモトヤ",
+    "corporateNumber": "1010401006180",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "経常消耗品",
+    "amount": 206000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 80.8,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11611
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "庁舎で使用する電気料金等（庁舎分担金）",
+    "blockTotal": null,
+    "name": "株式会社オカモトヤ",
+    "corporateNumber": "1010401006180",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "環境共生トナー他1品目",
+    "amount": 41000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11612
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "庁舎で使用する電気料金等（庁舎分担金）",
+    "blockTotal": null,
+    "name": "富士フイルムビジネスイノベーションジャパン株式会社",
+    "corporateNumber": "1011101015050",
+    "isOther": false,
+    "recipientTotal": 986000,
+    "contractSummary": "LAN複合機等の保守",
+    "amount": 753000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11613
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "庁舎で使用する電気料金等（庁舎分担金）",
+    "blockTotal": null,
+    "name": "富士フイルムビジネスイノベーションジャパン株式会社",
+    "corporateNumber": "1011101015050",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "PPC用紙の調達",
+    "amount": 233000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 87.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11614
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "公益法人等",
+    "role": "住基ネットの利用料等",
+    "blockTotal": 4606000,
+    "name": "地方公共団体情報システム機構",
+    "corporateNumber": "3010005022218",
+    "isOther": false,
+    "recipientTotal": 3786000,
+    "contractSummary": "住民基本台帳ネットワークシステムの利用",
+    "amount": 3489000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11615
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "公益法人等",
+    "role": "住基ネットの利用料等",
+    "blockTotal": null,
+    "name": "地方公共団体情報システム機構",
+    "corporateNumber": "3010005022218",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "全国町・字ファイルの保守等",
+    "amount": 297000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11616
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "公益法人等",
+    "role": "住基ネットの利用料等",
+    "blockTotal": null,
+    "name": "一般財団法人　日本健診財団",
+    "corporateNumber": "6011305000018",
+    "isOther": false,
+    "recipientTotal": 551000,
+    "contractSummary": "一般定期健康診断（一次検査、情報機器作業健診及びストレスチェック）",
+    "amount": 551000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 87.3,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11617
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "公益法人等",
+    "role": "住基ネットの利用料等",
+    "blockTotal": null,
+    "name": "独立行政法人　国立印刷局",
+    "corporateNumber": "6010405003434",
+    "isOther": false,
+    "recipientTotal": 189000,
+    "contractSummary": "官報掲載料",
+    "amount": 166000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11618
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "公益法人等",
+    "role": "住基ネットの利用料等",
+    "blockTotal": null,
+    "name": "独立行政法人　国立印刷局",
+    "corporateNumber": "6010405003434",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "図書購入",
+    "amount": 23000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11619
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "公益法人等",
+    "role": "住基ネットの利用料等",
+    "blockTotal": null,
+    "name": "日本放送協会",
+    "corporateNumber": "8011005000968",
+    "isOther": false,
+    "recipientTotal": 80000,
+    "contractSummary": "NHK受信料",
+    "amount": 80000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11620
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": 38307000,
+    "name": "厚生労働省",
+    "corporateNumber": "6000012070001",
+    "isOther": false,
+    "recipientTotal": 11547000,
+    "contractSummary": "再任用職員等に係る厚生年金保険料、子ども・子育て拠出金の事業主負担分",
+    "amount": 9810000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11621
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": null,
+    "name": "厚生労働省",
+    "corporateNumber": "6000012070001",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "再任用職員に係る労働保険料",
+    "amount": 1737000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11622
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": null,
+    "name": "その他の他府省等",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 8096000,
+    "contractSummary": "その他の他府省等",
+    "amount": 8096000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11623
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": null,
+    "name": "個人Ａ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 3459000,
+    "contractSummary": "賃金",
+    "amount": 3459000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11624
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": null,
+    "name": "個人Ｂ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 2185000,
+    "contractSummary": "賃金",
+    "amount": 2185000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11625
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": null,
+    "name": "個人Ｃ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 2001000,
+    "contractSummary": "賃金",
+    "amount": 2001000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11626
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": null,
+    "name": "個人Ｄ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1931000,
+    "contractSummary": "賃金",
+    "amount": 1931000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11627
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": null,
+    "name": "個人Ｅ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1868000,
+    "contractSummary": "賃金",
+    "amount": 1868000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11628
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": null,
+    "name": "個人Ｆ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1857000,
+    "contractSummary": "賃金",
+    "amount": 1857000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11629
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": null,
+    "name": "個人Ｇ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1820000,
+    "contractSummary": "賃金",
+    "amount": 1820000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11630
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": null,
+    "name": "個人Ｈ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1807000,
+    "contractSummary": "賃金",
+    "amount": 1807000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11631
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": null,
+    "name": "個人Ｉ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1736000,
+    "contractSummary": "賃金",
+    "amount": 1736000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11632
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "国会議員互助年金",
+    "role": "退職した国会議員に対する互助年金の支給",
+    "blockTotal": 1435688000,
+    "name": "国会議員互助年金受給者",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1435688000,
+    "contractSummary": "国会議員互助年金の支給",
+    "amount": 1435688000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11633
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "文官等恩給費",
+    "role": "「恩給法」等に基づく退職した文官等に対する恩給の支給",
+    "blockTotal": 1688641000,
+    "name": "文官等恩給受給者",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1688641000,
+    "contractSummary": "恩給の支給",
+    "amount": 1688641000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11634
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "旧軍人遺族等恩給費",
+    "role": "「恩給法」等に基づく退職した旧軍人等に対する恩給の支給",
+    "blockTotal": 60834466000,
+    "name": "旧軍人遺族等恩給受給者",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 60834466000,
+    "contractSummary": "恩給の支給",
+    "amount": 60834466000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11635
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "人件費",
+    "role": "人件費",
+    "blockTotal": 369371000,
+    "name": "人件費",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 369371000,
+    "contractSummary": "人件費",
+    "amount": 369371000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11636
+     ]
+    }
+   },
+   {
+    "block": "L",
+    "blockName": "物件費",
+    "role": "物件費",
+    "blockTotal": 89129000,
+    "name": "物件費",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 89129000,
+    "contractSummary": "物件費",
+    "amount": 89129000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11637
+     ]
+    }
+   },
+   {
+    "block": "M",
+    "blockName": "事務費",
+    "role": "事務費",
+    "blockTotal": 458500000,
+    "name": "事務費",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 458500000,
+    "contractSummary": "事務費",
+    "amount": 458500000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11638
+     ]
+    }
+   },
+   {
+    "block": "N",
+    "blockName": "恩給費",
+    "role": "恩給費",
+    "blockTotal": 63958795000,
+    "name": "恩給費",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 63958795000,
+    "contractSummary": "恩給費",
+    "amount": 63958795000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      11639
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与等",
+    "blockTotal": 312699000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 183140000,
+    "contractSummary": "給与等",
+    "amount": 183140000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11541
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与等",
+    "blockTotal": null,
+    "name": "総務省共済組合",
+    "corporateNumber": "9700150001066",
+    "isOther": false,
+    "recipientTotal": 48724000,
+    "contractSummary": "給与等（長期経理）",
+    "amount": 29461000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11542
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与等",
+    "blockTotal": null,
+    "name": "総務省共済組合",
+    "corporateNumber": "9700150001066",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "給与等（短期経理）",
+    "amount": 15008000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11543
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与等",
+    "blockTotal": null,
+    "name": "総務省共済組合",
+    "corporateNumber": "9700150001066",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "給与等（貯金経理）",
+    "amount": 3533000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11544
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与等",
+    "blockTotal": null,
+    "name": "総務省共済組合",
+    "corporateNumber": "9700150001066",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "給与等（保健経理）",
+    "amount": 312000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11545
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与等",
+    "blockTotal": null,
+    "name": "総務省共済組合",
+    "corporateNumber": "9700150001066",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "給与等（貸付経理）",
+    "amount": 280000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11546
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与等",
+    "blockTotal": null,
+    "name": "総務省共済組合",
+    "corporateNumber": "9700150001066",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "給与等（医療経理）",
+    "amount": 130000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11547
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与等",
+    "blockTotal": null,
+    "name": "四谷税務署",
+    "corporateNumber": "7000012050002",
+    "isOther": false,
+    "recipientTotal": 16541000,
+    "contractSummary": "給与等（所得税）",
+    "amount": 16541000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11548
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与等",
+    "blockTotal": null,
+    "name": "個人Ａ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 9024000,
+    "contractSummary": "給与",
+    "amount": 9024000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11549
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与等",
+    "blockTotal": null,
+    "name": "個人Ｂ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 8737000,
+    "contractSummary": "給与",
+    "amount": 8737000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11550
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与等",
+    "blockTotal": null,
+    "name": "個人Ｃ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 8316000,
+    "contractSummary": "給与",
+    "amount": 8316000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11551
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与等",
+    "blockTotal": null,
+    "name": "個人Ｄ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 8164000,
+    "contractSummary": "給与",
+    "amount": 8164000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11552
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与等",
+    "blockTotal": null,
+    "name": "個人Ｅ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 7909000,
+    "contractSummary": "給与",
+    "amount": 7909000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11553
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与等",
+    "blockTotal": null,
+    "name": "個人Ｆ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 7517000,
+    "contractSummary": "給与",
+    "amount": 7517000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11554
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与等",
+    "blockTotal": null,
+    "name": "個人Ｇ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 7447000,
+    "contractSummary": "給与",
+    "amount": 7447000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11555
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "常勤職員",
+    "role": "定員内職員への給与等",
+    "blockTotal": null,
+    "name": "個人Ｈ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 7180000,
+    "contractSummary": "給与",
+    "amount": 7180000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11556
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用短時間勤務職員への給与等",
+    "blockTotal": 34447000,
+    "name": "個人Ａ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 4236000,
+    "contractSummary": "給与",
+    "amount": 4236000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11557
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用短時間勤務職員への給与等",
+    "blockTotal": null,
+    "name": "個人Ｂ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 4176000,
+    "contractSummary": "給与",
+    "amount": 4176000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11558
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用短時間勤務職員への給与等",
+    "blockTotal": null,
+    "name": "個人Ｃ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 3840000,
+    "contractSummary": "給与",
+    "amount": 3840000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11559
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用短時間勤務職員への給与等",
+    "blockTotal": null,
+    "name": "個人Ｄ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 3565000,
+    "contractSummary": "給与",
+    "amount": 3565000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11560
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用短時間勤務職員への給与等",
+    "blockTotal": null,
+    "name": "個人Ｅ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 3421000,
+    "contractSummary": "給与",
+    "amount": 3421000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11561
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用短時間勤務職員への給与等",
+    "blockTotal": null,
+    "name": "個人Ｆ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 3347000,
+    "contractSummary": "給与",
+    "amount": 3347000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11562
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用短時間勤務職員への給与等",
+    "blockTotal": null,
+    "name": "個人Ｇ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 3273000,
+    "contractSummary": "給与",
+    "amount": 3273000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11563
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用短時間勤務職員への給与等",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 3185000,
+    "contractSummary": "給与等",
+    "amount": 3185000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11564
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用短時間勤務職員への給与等",
+    "blockTotal": null,
+    "name": "厚生労働省",
+    "corporateNumber": "6000012070001",
+    "isOther": false,
+    "recipientTotal": 2993000,
+    "contractSummary": "再任用職員における厚生年金保険料の被用者負担分",
+    "amount": 2993000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11565
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用短時間勤務職員への給与等",
+    "blockTotal": null,
+    "name": "総務省共済組合",
+    "corporateNumber": "9700150001066",
+    "isOther": false,
+    "recipientTotal": 1647000,
+    "contractSummary": "再任用職員給与（短期経理）",
+    "amount": 1527000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11566
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用短時間勤務職員への給与等",
+    "blockTotal": null,
+    "name": "総務省共済組合",
+    "corporateNumber": "9700150001066",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "再任用職員給与（医療経理）",
+    "amount": 87000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11567
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用短時間勤務職員への給与等",
+    "blockTotal": null,
+    "name": "総務省共済組合",
+    "corporateNumber": "9700150001066",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "再任用職員給与（保険経理）",
+    "amount": 33000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11568
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "再任用職員",
+    "role": "再任用短時間勤務職員への給与等",
+    "blockTotal": null,
+    "name": "四谷税務署",
+    "corporateNumber": "7000012050002",
+    "isOther": false,
+    "recipientTotal": 764000,
+    "contractSummary": "再任用職員給与（所得税）",
+    "amount": 764000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11569
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "恩給審査会員",
+    "role": "総務大臣の諮問機関の委員への手当",
+    "blockTotal": 167000,
+    "name": "個人Ａ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 23000,
+    "contractSummary": "委員手当",
+    "amount": 23000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11570
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "恩給審査会員",
+    "role": "総務大臣の諮問機関の委員への手当",
+    "blockTotal": null,
+    "name": "個人Ｂ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 20000,
+    "contractSummary": "委員手当",
+    "amount": 20000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11571
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "恩給審査会員",
+    "role": "総務大臣の諮問機関の委員への手当",
+    "blockTotal": null,
+    "name": "個人Ｃ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 20000,
+    "contractSummary": "委員手当",
+    "amount": 20000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11572
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "恩給審査会員",
+    "role": "総務大臣の諮問機関の委員への手当",
+    "blockTotal": null,
+    "name": "個人Ｄ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 20000,
+    "contractSummary": "委員手当",
+    "amount": 20000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11573
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "恩給審査会員",
+    "role": "総務大臣の諮問機関の委員への手当",
+    "blockTotal": null,
+    "name": "個人Ｅ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 20000,
+    "contractSummary": "委員手当",
+    "amount": 20000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11574
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "恩給審査会員",
+    "role": "総務大臣の諮問機関の委員への手当",
+    "blockTotal": null,
+    "name": "個人Ｆ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 20000,
+    "contractSummary": "委員手当",
+    "amount": 20000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11575
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "恩給審査会員",
+    "role": "総務大臣の諮問機関の委員への手当",
+    "blockTotal": null,
+    "name": "個人Ｇ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 20000,
+    "contractSummary": "委員手当",
+    "amount": 20000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11576
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "恩給審査会員",
+    "role": "総務大臣の諮問機関の委員への手当",
+    "blockTotal": null,
+    "name": "個人Ｈ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 19000,
+    "contractSummary": "委員手当",
+    "amount": 19000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11577
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "恩給審査会員",
+    "role": "総務大臣の諮問機関の委員への手当",
+    "blockTotal": null,
+    "name": "四谷税務署",
+    "corporateNumber": "7000012050002",
+    "isOther": false,
+    "recipientTotal": 5000,
+    "contractSummary": "委員手当（所得税）",
+    "amount": 5000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11578
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "非常勤職員",
+    "role": "傷病恩給に係る医学的鑑定を行う顧問医等への手当",
+    "blockTotal": 1876000,
+    "name": "個人Ａ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 906000,
+    "contractSummary": "非常勤職員手当",
+    "amount": 906000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11579
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "非常勤職員",
+    "role": "傷病恩給に係る医学的鑑定を行う顧問医等への手当",
+    "blockTotal": null,
+    "name": "個人Ｂ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 373000,
+    "contractSummary": "非常勤職員手当",
+    "amount": 373000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11580
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "非常勤職員",
+    "role": "傷病恩給に係る医学的鑑定を行う顧問医等への手当",
+    "blockTotal": null,
+    "name": "個人Ｃ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 192000,
+    "contractSummary": "非常勤職員手当",
+    "amount": 192000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11581
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "非常勤職員",
+    "role": "傷病恩給に係る医学的鑑定を行う顧問医等への手当",
+    "blockTotal": null,
+    "name": "個人Ｄ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 107000,
+    "contractSummary": "非常勤職員手当",
+    "amount": 107000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11582
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "非常勤職員",
+    "role": "傷病恩給に係る医学的鑑定を行う顧問医等への手当",
+    "blockTotal": null,
+    "name": "個人Ｅ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 80000,
+    "contractSummary": "非常勤職員手当",
+    "amount": 80000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11583
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "非常勤職員",
+    "role": "傷病恩給に係る医学的鑑定を行う顧問医等への手当",
+    "blockTotal": null,
+    "name": "個人Ｆ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 80000,
+    "contractSummary": "非常勤職員手当",
+    "amount": 80000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11584
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "非常勤職員",
+    "role": "傷病恩給に係る医学的鑑定を行う顧問医等への手当",
+    "blockTotal": null,
+    "name": "四谷税務署",
+    "corporateNumber": "7000012050002",
+    "isOther": false,
+    "recipientTotal": 58000,
+    "contractSummary": "非常勤職員手当（所得税）",
+    "amount": 58000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11585
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "非常勤職員",
+    "role": "傷病恩給に係る医学的鑑定を行う顧問医等への手当",
+    "blockTotal": null,
+    "name": "個人Ｇ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 53000,
+    "contractSummary": "非常勤職員手当",
+    "amount": 53000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11586
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "非常勤職員",
+    "role": "傷病恩給に係る医学的鑑定を行う顧問医等への手当",
+    "blockTotal": null,
+    "name": "個人Ｈ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 27000,
+    "contractSummary": "非常勤職員手当",
+    "amount": 27000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11587
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料金等",
+    "blockTotal": 50998000,
+    "name": "日本郵便株式会社",
+    "corporateNumber": "1010001112577",
+    "isOther": false,
+    "recipientTotal": 10686000,
+    "contractSummary": "各種通知書等の郵便料金",
+    "amount": 10686000,
+    "contractMethod": "その他",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11588
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料金等",
+    "blockTotal": null,
+    "name": "株式会社Ｕ‐ＰＯＷＥＲ",
+    "corporateNumber": "1010701041869",
+    "isOther": false,
+    "recipientTotal": 9464000,
+    "contractSummary": "電気料金",
+    "amount": 9464000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 70.8,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11589
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料金等",
+    "blockTotal": null,
+    "name": "株式会社オカモトヤ",
+    "corporateNumber": "1010401006180",
+    "isOther": false,
+    "recipientTotal": 8562000,
+    "contractSummary": "事務室のレイアウト変更等に係る請負",
+    "amount": 5720000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 4,
+    "winRate": 89.2,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11590
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料金等",
+    "blockTotal": null,
+    "name": "株式会社オカモトヤ",
+    "corporateNumber": "1010401006180",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "事務室内間仕切りパネル設置作業等",
+    "amount": 1964000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11591
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料金等",
+    "blockTotal": null,
+    "name": "株式会社オカモトヤ",
+    "corporateNumber": "1010401006180",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "事務室レイアウト変更に伴う温湿度センサーの取付作業",
+    "amount": 276000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11592
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料金等",
+    "blockTotal": null,
+    "name": "株式会社オカモトヤ",
+    "corporateNumber": "1010401006180",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "事務室レイアウト変更に伴う照明スイッチの配線切り替え等作業",
+    "amount": 263000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11593
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料金等",
+    "blockTotal": null,
+    "name": "株式会社オカモトヤ",
+    "corporateNumber": "1010401006180",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "経常消耗品",
+    "amount": 255000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 83.3,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11594
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料金等",
+    "blockTotal": null,
+    "name": "株式会社オカモトヤ",
+    "corporateNumber": "1010401006180",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "扇風機他２品目",
+    "amount": 44000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11595
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料金等",
+    "blockTotal": null,
+    "name": "株式会社オカモトヤ",
+    "corporateNumber": "1010401006180",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "コンピュータ用ファイル",
+    "amount": 40000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11596
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料金等",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 7642000,
+    "contractSummary": "その他",
+    "amount": 7642000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11597
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料金等",
+    "blockTotal": null,
+    "name": "国内ロジスティクス株式会社",
+    "corporateNumber": "6120001159768",
+    "isOther": false,
+    "recipientTotal": 3679000,
+    "contractSummary": "自動車運行管理業務",
+    "amount": 2757000,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11598
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料金等",
+    "blockTotal": null,
+    "name": "国内ロジスティクス株式会社",
+    "corporateNumber": "6120001159768",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "自動車運行管理業務",
+    "amount": 922000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11599
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料金等",
+    "blockTotal": null,
+    "name": "日本瓦斯株式会社",
+    "corporateNumber": "9010001061924",
+    "isOther": false,
+    "recipientTotal": 3225000,
+    "contractSummary": "ガス料金",
+    "amount": 3225000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11600
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料金等",
+    "blockTotal": null,
+    "name": "ＮＴＴドコモビジネス株式会社",
+    "corporateNumber": "7010001064648",
+    "isOther": false,
+    "recipientTotal": 2197000,
+    "contractSummary": "電話料金",
+    "amount": 1606000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11601
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料金等",
+    "blockTotal": null,
+    "name": "ＮＴＴドコモビジネス株式会社",
+    "corporateNumber": "7010001064648",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "多機能電話機の移設作業等",
+    "amount": 591000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11602
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料金等",
+    "blockTotal": null,
+    "name": "カワセコンピュータサプライ株式会社",
+    "corporateNumber": "2120001077131",
+    "isOther": false,
+    "recipientTotal": 1623000,
+    "contractSummary": "令和７年度「恩給根額改定通知書」、「年金恩給支払通知書」等に係る印刷・発送業務等",
+    "amount": 1623000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11603
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料金等",
+    "blockTotal": null,
+    "name": "テレネット株式会社",
+    "corporateNumber": "3100001009977",
+    "isOther": false,
+    "recipientTotal": 1462000,
+    "contractSummary": "災害時対応通信機器の賃貸借等",
+    "amount": 1462000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 99.7,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11604
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料金等",
+    "blockTotal": null,
+    "name": "富士フイルムビジネスイノベーションジャパン株式会社",
+    "corporateNumber": "1011101015050",
+    "isOther": false,
+    "recipientTotal": 1293000,
+    "contractSummary": "LAN複合機の保守（4月～12月）",
+    "amount": 702000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11605
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料金等",
+    "blockTotal": null,
+    "name": "富士フイルムビジネスイノベーションジャパン株式会社",
+    "corporateNumber": "1011101015050",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "PPC用紙の調達",
+    "amount": 335000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 88.9,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11606
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料金等",
+    "blockTotal": null,
+    "name": "富士フイルムビジネスイノベーションジャパン株式会社",
+    "corporateNumber": "1011101015050",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "LAN複合機の保守（1月～3月）",
+    "amount": 256000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11607
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間会社",
+    "role": "各種通知書等の郵便料金等",
+    "blockTotal": null,
+    "name": "ダイキンエアテクノ株式会社",
+    "corporateNumber": "5010601035686",
+    "isOther": false,
+    "recipientTotal": 1165000,
+    "contractSummary": "エアコンディショナーの調達",
+    "amount": 1165000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11608
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "公益法人等",
+    "role": "住基ネットの利用料等",
+    "blockTotal": 3853000,
+    "name": "地方公共団体情報システム機構",
+    "corporateNumber": "3010005022218",
+    "isOther": false,
+    "recipientTotal": 2952000,
+    "contractSummary": "住民基本台帳ネットワークシステムの利用",
+    "amount": 2655000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11609
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "公益法人等",
+    "role": "住基ネットの利用料等",
+    "blockTotal": null,
+    "name": "地方公共団体情報システム機構",
+    "corporateNumber": "3010005022218",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "全国町・字ファイルの保守等",
+    "amount": 297000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11610
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "公益法人等",
+    "role": "住基ネットの利用料等",
+    "blockTotal": null,
+    "name": "一般財団法人日本健診財団",
+    "corporateNumber": "6011305000018",
+    "isOther": false,
+    "recipientTotal": 549000,
+    "contractSummary": "一般定期健康診断（一次検査、情報機器作業健診及びストレスチェック）",
+    "amount": 549000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 99.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11611
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "公益法人等",
+    "role": "住基ネットの利用料等",
+    "blockTotal": null,
+    "name": "独立行政法人国立印刷局",
+    "corporateNumber": "6010405003434",
+    "isOther": false,
+    "recipientTotal": 272000,
+    "contractSummary": "官報掲載料",
+    "amount": 250000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11612
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "公益法人等",
+    "role": "住基ネットの利用料等",
+    "blockTotal": null,
+    "name": "独立行政法人国立印刷局",
+    "corporateNumber": "6010405003434",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "図書購入",
+    "amount": 22000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11613
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "公益法人等",
+    "role": "住基ネットの利用料等",
+    "blockTotal": null,
+    "name": "日本放送協会",
+    "corporateNumber": "8011005000968",
+    "isOther": false,
+    "recipientTotal": 80000,
+    "contractSummary": "NHK受信料",
+    "amount": 80000,
+    "contractMethod": "その他",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11614
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": 34277000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 9955000,
+    "contractSummary": "賃金等",
+    "amount": 9955000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11615
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": null,
+    "name": "厚生労働省",
+    "corporateNumber": "6000012070001",
+    "isOther": false,
+    "recipientTotal": 6483000,
+    "contractSummary": "再任用職員等に係る厚生年金保険料、子ども・子育て拠出金の事業主負担分",
+    "amount": 5035000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11616
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": null,
+    "name": "厚生労働省",
+    "corporateNumber": "6000012070001",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "再任用職員に係る労働保険料",
+    "amount": 1448000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11617
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": null,
+    "name": "個人Ａ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 3981000,
+    "contractSummary": "賃金",
+    "amount": 3981000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11618
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": null,
+    "name": "個人Ｂ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 2021000,
+    "contractSummary": "賃金",
+    "amount": 2021000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11619
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": null,
+    "name": "個人Ｃ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1970000,
+    "contractSummary": "賃金",
+    "amount": 1970000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11620
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": null,
+    "name": "個人Ｄ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1815000,
+    "contractSummary": "賃金",
+    "amount": 1815000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11621
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": null,
+    "name": "個人Ｅ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1754000,
+    "contractSummary": "賃金",
+    "amount": 1754000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11622
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": null,
+    "name": "個人Ｆ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1738000,
+    "contractSummary": "賃金",
+    "amount": 1738000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11623
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": null,
+    "name": "個人Ｇ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1674000,
+    "contractSummary": "賃金",
+    "amount": 1674000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11624
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": null,
+    "name": "個人Ｈ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1482000,
+    "contractSummary": "賃金",
+    "amount": 1482000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11625
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "各府省他",
+    "role": "事業主負担分の保険料等",
+    "blockTotal": null,
+    "name": "個人Ⅰ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1404000,
+    "contractSummary": "賃金",
+    "amount": 1404000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11626
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "国会議員互助年金",
+    "role": "退職した国会議員に対する互助年金の支給",
+    "blockTotal": 1374794000,
+    "name": "国会議員互助年金受給者",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 1374794000,
+    "contractSummary": "国会議員互助年金の支給",
+    "amount": 1374794000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11627
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "文官等恩給費",
+    "role": "「恩給法」等に基づく退職した文官等に対する恩給の支給",
+    "blockTotal": 1374312000,
+    "name": "文官等恩給受給者",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 1374312000,
+    "contractSummary": "恩給の支給",
+    "amount": 1374312000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11628
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "旧軍人遺族等等恩給費",
+    "role": "「恩給法」等に基づく退職した旧軍人等に対する恩給の支給",
+    "blockTotal": 47198088000,
+    "name": "旧軍人遺族等恩給受給者",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 47198088000,
+    "contractSummary": "恩給の支給",
+    "amount": 47198088000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11629
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "人件費",
+    "role": "人件費",
+    "blockTotal": 349189000,
+    "name": "人件費",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 349189000,
+    "contractSummary": "人件費",
+    "amount": 349189000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11630
+     ]
+    }
+   },
+   {
+    "block": "L",
+    "blockName": "物件費",
+    "role": "物件費",
+    "blockTotal": 89128000,
+    "name": "物件費",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 89128000,
+    "contractSummary": "物件費",
+    "amount": 89128000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11631
+     ]
+    }
+   },
+   {
+    "block": "M",
+    "blockName": "事務費",
+    "role": "事務費",
+    "blockTotal": 438317000,
+    "name": "事務費",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 438317000,
+    "contractSummary": "事務費",
+    "amount": 438317000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11632
+     ]
+    }
+   },
+   {
+    "block": "N",
+    "blockName": "恩給費",
+    "role": "恩給費",
+    "blockTotal": 49947194000,
+    "name": "恩給費",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 49947194000,
+    "contractSummary": "恩給費",
+    "amount": 49947194000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11633
+     ]
+    }
+   },
+   {
+    "block": "O",
+    "blockName": "国庫債務負担行為",
+    "role": "国庫債務負担行為による複数年度契約",
+    "blockTotal": null,
+    "name": null,
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": null,
+    "amount": null,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      11634
+     ]
+    }
+   }
+  ]
+ },
+ "inspection": {
+  "2024": {
+   "selfCheck": "・受給者の生活の支えとなっている恩給等を支給する事業であり、引き続き継続する必要がある事業である。・恩給等の確実な支給に努めるとともに、事務費の抑制に努めている。",
+   "improvementDirection": "引き続き、恩給等の確実な支給に努めるとともに、事務費の抑制に努める。",
+   "externalReviewTarget": null,
+   "externalReviewFinding": null,
+   "teamFinding": "事業内容の一部改善",
+   "teamFindingDetail": "更なる経費の効率化を図り、適正な予算執行に努めること。引き続き、成果指標の目標達成に向け、着実な事業の実施に努めること。",
+   "reflection": "縮減",
+   "reflectionDetail": "恩給受給者の減少に伴う経費を精査するとともに、既存経費の見直しを図り、適切に概算要求に反映させた。",
+   "reflectedAmountGeneral": -6689000,
+   "source": {
+    "documentId": "rs-2024-4-1",
+    "sha256": "73aa5512b664cb78499c381e6fa3bc786e95500c166bc94f1f3def07f9f388db",
+    "records": [
+     562
+    ]
+   }
+  },
+  "2025": {
+   "selfCheck": "・受給者の生活の支えとなっている恩給等を支給する事業であり、引き続き継続する必要がある事業である。・恩給等の確実な支給に努めるとともに、事務費の抑制に努めている。",
+   "improvementDirection": "引き続き、恩給等の確実な支給に努めるとともに、事務費の抑制に努める。",
+   "externalReviewTarget": "書面点検",
+   "externalReviewFinding": "特にありません。",
+   "teamFinding": "事業内容の一部改善",
+   "teamFindingDetail": "・更なる経費の効率化を図り、適正な予算執行に努めること。・長期アウトカムは抽象的な定性的アウトカムであり、当該事業の効果を計ることができないので、定量的な指標の設定について、引き続き検討すること。",
+   "reflection": "縮減",
+   "reflectionDetail": "・恩給受給者の減少に伴う経費を精査するとともに、既存経費の見直しを図り、適切に概算要求に反映させた。・長期アウトカムの指標の設定については、2024年度の行政事業レビューにおいて、前年度の有識者からの指摘を踏まえて検討した結果、定量的な目標を設定するとすれば「全受給者に恩給等を支給」という目標設定を設定し、「目標値」と「実績」は、全受給者数で一致し、「達成率」が100%となるという設定を行うこととなり、それが毎年度続くことになる、という結論に達し、定量的な目標設定になじまないと判断したものである。",
+   "reflectedAmountGeneral": 7135000,
+   "source": {
+    "documentId": "rs-2025-4-1",
+    "sha256": "93248128997ba9cef4ada8f49c4d012dcb5f6fbb72a9a3148e9c07d1ae98184d",
+    "records": [
+     539
+    ]
+   }
+  },
+  "2026": {
+   "selfCheck": "・受給者の生活の支えとなっている恩給等を支給する事業であり、引き続き継続する必要がある事業である。\n・恩給等の確実な支給に努めるとともに、事務費の抑制に努めている。",
+   "improvementDirection": "引き続き、恩給等の確実な支給に努めるとともに、事務費の抑制に努める。",
+   "externalReviewTarget": null,
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "・引き続き経費の効率化を図り、適正な予算執行に努めること。\n・引き続き、成果指標の目標達成に向け、着実な事業の実施に努めること。",
+   "reflection": "縮減",
+   "reflectionDetail": "・今後も適正な予算執行に努める。\n・今後も着実な事業の実施に努める。",
+   "reflectedAmountGeneral": 3485000,
+   "source": {
+    "documentId": "rs-2026-4-1",
+    "sha256": "6abc32bdc32f8e658d1c040d4bbb4ac0aaaf7c6589000292090a63b58877e242",
+    "records": [
+     515
+    ]
+   }
+  }
+ }
+}

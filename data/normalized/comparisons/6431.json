@@ -1,0 +1,746 @@
+{
+ "id": "6431",
+ "financialSeries": [
+  {
+   "initialBudget": 466037000,
+   "supplementaryBudget": 136488000,
+   "carryoverFromPrevious": 258000000,
+   "reserveFunds": -2555000,
+   "totalBudget": 857970000,
+   "expenditure": 683992000,
+   "nextYearRequest": 537000000,
+   "fiscalYear": 2023,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 79.7,
+   "executionRateReported": 79.7,
+   "unexecuted": 173978000,
+   "changeReason": "重要政策推進枠\n(公正取引委員会分)23\n（デジタル庁一括計上分）62",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     22321
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": 476759000,
+   "supplementaryBudget": 42595000,
+   "carryoverFromPrevious": 136488000,
+   "reserveFunds": -957341,
+   "totalBudget": 654884659,
+   "expenditure": 586216306,
+   "nextYearRequest": 533785000,
+   "fiscalYear": 2024,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 89.5,
+   "executionRateReported": 89.5,
+   "unexecuted": 68668353,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     22320
+    ]
+   },
+   "initialBudgetChangePct": 2.3
+  },
+  {
+   "initialBudget": 478936000,
+   "supplementaryBudget": 1647415000,
+   "carryoverFromPrevious": 43418000,
+   "reserveFunds": -18172000,
+   "totalBudget": 2151597000,
+   "expenditure": 498474000,
+   "nextYearRequest": 519047000,
+   "fiscalYear": 2025,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 23.2,
+   "executionRateReported": 23.2,
+   "unexecuted": 1653123000,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     22319
+    ]
+   },
+   "initialBudgetChangePct": 0.5
+  },
+  {
+   "initialBudget": 517957000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": 1647415000,
+   "reserveFunds": null,
+   "totalBudget": 2165372000,
+   "expenditure": null,
+   "nextYearRequest": 504910000,
+   "fiscalYear": 2026,
+   "reportedIn": 2026,
+   "completed": false,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     22318
+    ]
+   },
+   "initialBudgetChangePct": 8.1
+  }
+ ],
+ "restatements": [],
+ "textChanges": [
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "独占禁止法違反行為に厳正かつ迅速に対処し、これらを排除することにより、公正かつ自由な競争を維持・促進させ、一般消費者の利益確保と国民経済の民主的で健全な発達に資する。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     4315
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     4032
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2024,
+   "to": 2025,
+   "changed": true,
+   "similarity": 0.9558,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": " ",
+     "text": "これまで、国民生活に密着した分野における事案、国際的に影響力のあるデジタルプラットフォーム等に対する事案を含め、IT・デジタル、スタートアップといった国民の関心が高い事案などについて、積極的に審査を行い、社会的ニーズに的確に対応した多様な事件に取り組んできた。"
+    },
+    {
+     "op": " ",
+     "text": "／今後も、国民生活に影響の大きい価格カルテル・入札談合、不公正な取引方法について、厳正かつ積極的に対処するとともに、社会的ニーズに対応して多様な分野の事件に取り組んでいく。"
+    },
+    {
+     "op": "-",
+     "text": "／法的措置の件数については、事案の複雑さ等の種々の要因にも左右されるので件数の多寡のみによって評価し得ないところがあるが、令和元年度以降のトレンドでみると、法的措置の件数が微減傾向にある。"
+    },
+    {
+     "op": "+",
+     "text": "／法的措置の件数については、事案の複雑さ等の種々の要因にも左右されるので件数の多寡のみによって評価し得ないところがあるが、令和６年度は法的措置の件数が大幅に増加している。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     4315
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     4032
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "独占禁止法に違反する疑いのある行為について所要の調査（立入検査、事情聴取等）を行い、違反行為が認められた場合には排除措置命令を行うほか、確約認定、警告等の必要な措置を講ずる。"
+    },
+    {
+     "op": " ",
+     "text": "／排除措置命令及び課徴金納付命令をしようとする場合に、その名宛人となるべき者について、意見聴取を行う。"
+    },
+    {
+     "op": " ",
+     "text": "／独占禁止法違反被疑事件審査、企業結合審査、各種実態調査等における経済分析業務を専門に担当し、法執行及び政策立案への経済分析の一層の活用を図る。"
+    },
+    {
+     "op": " ",
+     "text": "／訴訟業務を適正かつ円滑に処理するため、裁判所へ提出する書面の作成、裁判期日への出頭、訴訟上の論点について学識経験者等からの意見聴取等を実施。"
+    },
+    {
+     "op": " ",
+     "text": "／独占禁止法違反事件審査業務の高度化・効率化を図り、独占禁止法や下請法に違反する事案については、命令・警告・勧告など、これまで以上に厳正な執行を行うため、次期審査情報解析システムの構築等に向けた調査研究を実施。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     4315
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     4032
+    ]
+   }
+  },
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "独占禁止法違反行為に厳正かつ迅速に対処し、これらを排除することにより、公正かつ自由な競争を維持・促進させ、一般消費者の利益確保と国民経済の民主的で健全な発達に資する。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     4032
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     3791
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.9168,
+   "added": 2,
+   "removed": 2,
+   "lines": [
+    {
+     "op": " ",
+     "text": "これまで、国民生活に密着した分野における事案、国際的に影響力のあるデジタルプラットフォーム等に対する事案を含め、IT・デジタル、スタートアップといった国民の関心が高い事案などについて、積極的に審査を行い、社会的ニーズに的確に対応した多様な事件に取り組んできた。"
+    },
+    {
+     "op": "-",
+     "text": "／今後も、国民生活に影響の大きい価格カルテル・入札談合、不公正な取引方法について、厳正かつ積極的に対処するとともに、社会的ニーズに対応して多様な分野の事件に取り組んでいく。"
+    },
+    {
+     "op": "-",
+     "text": "／法的措置の件数については、事案の複雑さ等の種々の要因にも左右されるので件数の多寡のみによって評価し得ないところがあるが、令和６年度は法的措置の件数が大幅に増加している。"
+    },
+    {
+     "op": "+",
+     "text": "今後も、国民生活に影響の大きい価格カルテル・入札談合、不公正な取引方法について、厳正かつ積極的に対処するとともに、社会的ニーズに対応して多様な分野の事件に取り組んでいく。"
+    },
+    {
+     "op": "+",
+     "text": "法的措置の件数については、事案の複雑さ等の種々の要因にも左右されるので件数の多寡のみによって評価し得ないところがあるが、令和７年度の法的措置の件数は、過去10年で最多であった令和６年度には及ばないものの、それに次ぐ高い水準を維持している。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     4032
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     3791
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.9791,
+   "added": 4,
+   "removed": 4,
+   "lines": [
+    {
+     "op": " ",
+     "text": "独占禁止法に違反する疑いのある行為について所要の調査（立入検査、事情聴取等）を行い、違反行為が認められた場合には排除措置命令を行うほか、確約認定、警告等の必要な措置を講ずる。"
+    },
+    {
+     "op": "-",
+     "text": "／排除措置命令及び課徴金納付命令をしようとする場合に、その名宛人となるべき者について、意見聴取を行う。"
+    },
+    {
+     "op": "-",
+     "text": "／独占禁止法違反被疑事件審査、企業結合審査、各種実態調査等における経済分析業務を専門に担当し、法執行及び政策立案への経済分析の一層の活用を図る。"
+    },
+    {
+     "op": "-",
+     "text": "／訴訟業務を適正かつ円滑に処理するため、裁判所へ提出する書面の作成、裁判期日への出頭、訴訟上の論点について学識経験者等からの意見聴取等を実施。"
+    },
+    {
+     "op": "-",
+     "text": "／独占禁止法違反事件審査業務の高度化・効率化を図り、独占禁止法や下請法に違反する事案については、命令・警告・勧告など、これまで以上に厳正な執行を行うため、次期審査情報解析システムの構築等に向けた調査研究を実施。"
+    },
+    {
+     "op": "+",
+     "text": "排除措置命令及び課徴金納付命令をしようとする場合に、その名宛人となるべき者について、意見聴取を行う。"
+    },
+    {
+     "op": "+",
+     "text": "独占禁止法違反被疑事件審査、企業結合審査、各種実態調査等における経済分析業務を専門に担当し、法執行及び政策立案への経済分析の一層の活用を図る。"
+    },
+    {
+     "op": "+",
+     "text": "訴訟業務を適正かつ円滑に処理するため、裁判所へ提出する書面の作成、裁判期日への出頭、訴訟上の論点について学識経験者等からの意見聴取等を実施。"
+    },
+    {
+     "op": "+",
+     "text": "独占禁止法違反事件審査業務の高度化・効率化を図り、独占禁止法や下請法に違反する事案については、命令・警告・勧告など、これまで以上に厳正な執行を行うため、次期審査情報解析システムの構築等を実施。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     4032
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     3791
+    ]
+   }
+  }
+ ],
+ "schedule": [
+  {
+   "reviewYear": 2024,
+   "startYear": 1947,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     4315
+    ]
+   }
+  },
+  {
+   "reviewYear": 2025,
+   "startYear": 1947,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     4032
+    ]
+   }
+  },
+  {
+   "reviewYear": 2026,
+   "startYear": 1947,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     3791
+    ]
+   }
+  }
+ ],
+ "kpiChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "removed": [],
+   "added": [
+    {
+     "type": "アウトプット",
+     "indicator": "法的措置件数",
+     "goal": "独占禁止法違反行為に対して、排除措置命令等の法的措置を採る。",
+     "unit": "件",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       85863,
+       85864,
+       85865,
+       85866
+      ]
+     }
+    },
+    {
+     "type": "アウトプット",
+     "indicator": "酒類、石油製品及び家庭用電気製品の小売業における不当廉売事件の注意件数",
+     "goal": "酒類・石油製品・家庭用電気製品等の小売業に係る不当廉売事件について迅速に対処する。",
+     "unit": "件",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       85867,
+       85868,
+       85869,
+       85870
+      ]
+     }
+    },
+    {
+     "type": "アウトプット",
+     "indicator": "--",
+     "goal": "市場構造要件に係る事業活動及び経済実態を調査し、必要に応じて公表する。",
+     "unit": "--",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       85871,
+       85872,
+       85873,
+       85874
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "--",
+     "goal": "市場構造要件に係る事業活動及び経済実態を調査し、必要に応じて調査結果を公表することにより、事業者の予見可能性を確保する。",
+     "unit": null,
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       85891,
+       85892,
+       85893,
+       85894
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "法的措置によって保護された消費者利益額",
+     "goal": "独占禁止法違反行為の是正を通じた市場における公正かつ自由な競争の促進による一般消費者の利益の確保",
+     "unit": null,
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       85883,
+       85884,
+       85885,
+       85886
+      ]
+     }
+    }
+   ],
+   "targetChanges": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "removed": [
+    {
+     "type": "アウトプット",
+     "indicator": "--",
+     "goal": "市場構造要件に係る事業活動及び経済実態を調査し、必要に応じて公表する。",
+     "unit": "--",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       85871,
+       85872,
+       85873,
+       85874
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "法的措置によって保護された消費者利益額",
+     "goal": "独占禁止法違反行為の是正を通じた市場における公正かつ自由な競争の促進による一般消費者の利益の確保",
+     "unit": null,
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       85883,
+       85884,
+       85885,
+       85886
+      ]
+     }
+    }
+   ],
+   "added": [
+    {
+     "type": "アウトプット",
+     "indicator": "経済実態等の調査の公表件数",
+     "goal": "市場構造要件に係る事業活動及び経済実態を調査し、必要に応じて公表する。",
+     "unit": "件",
+     "source": {
+      "documentId": "rs-2026-3-1",
+      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "records": [
+       85162,
+       85163,
+       85164,
+       85165
+      ]
+     }
+    }
+   ],
+   "targetChanges": []
+  }
+ ],
+ "recipients": {
+  "2024": {
+   "recipientCount": 51,
+   "total": 683992074,
+   "hhi": 1387,
+   "top": [
+    {
+     "name": "その他",
+     "amount": 147667000,
+     "share": 21.6
+    },
+    {
+     "name": "三井情報株式会社",
+     "amount": 132550000,
+     "share": 19.4
+    },
+    {
+     "name": "クオリティネット株式会社",
+     "amount": 111085700,
+     "share": 16.2
+    },
+    {
+     "name": "三菱ＨＣキャピタル株式会社",
+     "amount": 96913080,
+     "share": 14.2
+    },
+    {
+     "name": "富士フイルムサービスクリエイティブ株式会社",
+     "amount": 35015572,
+     "share": 5.1
+    },
+    {
+     "name": "東京センチュリー株式会社",
+     "amount": 32551200,
+     "share": 4.8
+    },
+    {
+     "name": "株式会社グローバル・パートナーズ・テクノロジー",
+     "amount": 27500000,
+     "share": 4.0
+    },
+    {
+     "name": "Ｃｅｌｌｅｂｒｉｔｅ　Ｊａｐａｎ株式会社",
+     "amount": 16811960,
+     "share": 2.5
+    },
+    {
+     "name": "株式会社トゥモロー・ネット",
+     "amount": 10950188,
+     "share": 1.6
+    },
+    {
+     "name": "株式会社オカモトヤ",
+     "amount": 9021468,
+     "share": 1.3
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2025": {
+   "recipientCount": 54,
+   "total": 586216012,
+   "hhi": 1237,
+   "top": [
+    {
+     "name": "その他",
+     "amount": 121207256,
+     "share": 20.7
+    },
+    {
+     "name": "三菱ＨＣキャピタル株式会社",
+     "amount": 115453740,
+     "share": 19.7
+    },
+    {
+     "name": "クオリティネット株式会社",
+     "amount": 84841900,
+     "share": 14.5
+    },
+    {
+     "name": "加賀ソルネット株式会社",
+     "amount": 56945900,
+     "share": 9.7
+    },
+    {
+     "name": "富士フイルムサービスクリエイティブ株式会社",
+     "amount": 34472883,
+     "share": 5.9
+    },
+    {
+     "name": "三井情報株式会社",
+     "amount": 32780000,
+     "share": 5.6
+    },
+    {
+     "name": "東京センチュリー株式会社",
+     "amount": 32551200,
+     "share": 5.6
+    },
+    {
+     "name": "Ｃｅｌｌｅｂｒｉｔｅ　Ｊａｐａｎ株式会社",
+     "amount": 15999500,
+     "share": 2.7
+    },
+    {
+     "name": "サン電子株式会社",
+     "amount": 10560000,
+     "share": 1.8
+    },
+    {
+     "name": "株式会社ソフマップ",
+     "amount": 8900564,
+     "share": 1.5
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2026": {
+   "recipientCount": 53,
+   "total": 498473000,
+   "hhi": 1241,
+   "top": [
+    {
+     "name": "その他",
+     "amount": 114805000,
+     "share": 23.0
+    },
+    {
+     "name": "三菱ＨＣキャピタル株式会社",
+     "amount": 110349000,
+     "share": 22.1
+    },
+    {
+     "name": "加賀ソルネット株式会社",
+     "amount": 33957000,
+     "share": 6.8
+    },
+    {
+     "name": "富士フイルムサービスクリエイティブ株式会社",
+     "amount": 32753000,
+     "share": 6.6
+    },
+    {
+     "name": "東京センチュリー株式会社",
+     "amount": 32551000,
+     "share": 6.5
+    },
+    {
+     "name": "クオリティネット株式会社",
+     "amount": 26265000,
+     "share": 5.3
+    },
+    {
+     "name": "サン電子株式会社",
+     "amount": 24302000,
+     "share": 4.9
+    },
+    {
+     "name": "株式会社ＨＢＡ",
+     "amount": 15598000,
+     "share": 3.1
+    },
+    {
+     "name": "株式会社グローバル・パートナーズ・テクノロジー",
+     "amount": 13200000,
+     "share": 2.6
+    },
+    {
+     "name": "株式会社サイバー創研",
+     "amount": 9654000,
+     "share": 1.9
+    }
+   ],
+   "rowsWithoutName": 0
+  }
+ },
+ "recipientChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "enteredTop5": [
+    "加賀ソルネット株式会社"
+   ],
+   "leftTop5": [
+    "三井情報株式会社"
+   ]
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "enteredTop5": [
+    "東京センチュリー株式会社"
+   ],
+   "leftTop5": [
+    "クオリティネット株式会社"
+   ]
+  }
+ ]
+}

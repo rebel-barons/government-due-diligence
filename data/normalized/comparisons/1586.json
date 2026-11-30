@@ -1,0 +1,662 @@
+{
+ "id": "1586",
+ "financialSeries": [
+  {
+   "initialBudget": 1079024226000,
+   "supplementaryBudget": 2630919000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 1081655145000,
+   "expenditure": 1081655145000,
+   "nextYearRequest": 1116681450000,
+   "fiscalYear": 2021,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 100.0,
+   "executionRateReported": 100.0,
+   "unexecuted": 0,
+   "changeReason": "※金額は単位未満四捨五入して記載していることから、合計が一致しない場合がある。\n\n新たな成長推進枠：156,695百万円",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     6588
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": 1078633649000,
+   "supplementaryBudget": 12852408000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 1091486057000,
+   "expenditure": 1091486057000,
+   "nextYearRequest": 1111649114000,
+   "fiscalYear": 2022,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 100.0,
+   "executionRateReported": 100.0,
+   "unexecuted": 0,
+   "changeReason": "※金額は単位未満四捨五入して記載していることから、合計が一致しない場合がある。\n重要政策推進枠：140，599百万円",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     6587
+    ]
+   },
+   "initialBudgetChangePct": -0.0
+  },
+  {
+   "initialBudget": 1078353054000,
+   "supplementaryBudget": 6515394000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 1084868448000,
+   "expenditure": 1084868448000,
+   "nextYearRequest": 1108881677000,
+   "fiscalYear": 2023,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 100.0,
+   "executionRateReported": 100.0,
+   "unexecuted": 0,
+   "changeReason": "重要政策推進枠　147,610百万円",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     6586
+    ]
+   },
+   "initialBudgetChangePct": -0.0
+  },
+  {
+   "initialBudget": 1078350085000,
+   "supplementaryBudget": 9265769000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 1087615854000,
+   "expenditure": 1087615854000,
+   "nextYearRequest": 1114453128000,
+   "fiscalYear": 2024,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 100.0,
+   "executionRateReported": 100.0,
+   "unexecuted": 0,
+   "changeReason": "重要政策推進枠　148,213百万円",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     6585
+    ]
+   },
+   "initialBudgetChangePct": -0.0
+  },
+  {
+   "initialBudget": 1078350085000,
+   "supplementaryBudget": 42059294000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 1120409379000,
+   "expenditure": 1120409379000,
+   "nextYearRequest": 1141642960000,
+   "fiscalYear": 2025,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 100.0,
+   "executionRateReported": 100.0,
+   "unexecuted": 0,
+   "changeReason": "重要政策推進枠増　63,292,875千円",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     6584
+    ]
+   },
+   "initialBudgetChangePct": 0.0
+  },
+  {
+   "initialBudget": 1097136487000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 1097136487000,
+   "expenditure": null,
+   "nextYearRequest": 1251230487000,
+   "fiscalYear": 2026,
+   "reportedIn": 2026,
+   "completed": false,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": "「強く豊かな日本」投資枠増　155,382,914千円",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     6583
+    ]
+   },
+   "initialBudgetChangePct": 1.7
+  }
+ ],
+ "restatements": [
+  {
+   "fiscalYear": 2024,
+   "field": "nextYearRequest",
+   "values": [
+    {
+     "reviewYear": 2025,
+     "value": 1115040964000,
+     "source": {
+      "documentId": "rs-2025-2-1",
+      "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+      "records": [
+       5709,
+       5710
+      ]
+     }
+    },
+    {
+     "reviewYear": 2026,
+     "value": 1114453128000,
+     "source": {
+      "documentId": "rs-2026-2-1",
+      "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+      "records": [
+       6585
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "textChanges": [
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "各国立大学法人は、我が国の学術研究と研究者等の人材養成の中核的機関としての機能を担うほか、全国的に均衡のとれた配置により、地域の教育、文化、産業の基盤を支え、学生の経済状況に左右されない進学機会を提供している。"
+    },
+    {
+     "op": " ",
+     "text": "／各法人が各々の中期目標・中期計画に定められた教育研究活動等を継続的・安定的に実施するため、運営に必要な経費を措置し、教育研究の充実と活性化を図る。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     1194
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     1138
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2024,
+   "to": 2025,
+   "changed": true,
+   "similarity": 0.9907,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "令和６年度予算において全８６法人に措置。"
+    },
+    {
+     "op": "+",
+     "text": "令和７年度予算において全８５法人に措置。"
+    },
+    {
+     "op": " ",
+     "text": "令和４年度から開始した第４期中期目標期間においては、各法人がそれぞれのミッションに基づいて、自律的・戦略的な経営を進め、社会変革や地域の課題解決を主導していくことが求められていることから、６年間の中期目標期間を通じて各法人が担う特有のミッション実現のために必要な取組を支援するとともに、各法人の活動全体の実績・成果等について共通指標により客観的に評価を行うことで一層の経営改革を促進する。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     1194
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     1138
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "平成１６年度の国立大学法人化以降、国立大学法人の教育研究の特性に配慮するとともに、教育研究の活性化につなげるため、全ての法人が安定的・継続的に運営を行うための基盤的な経費として国立大学法人運営費交付金を措置。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     1194
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     1138
+    ]
+   }
+  },
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.9944,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": " ",
+     "text": "各国立大学法人は、我が国の学術研究と研究者等の人材養成の中核的機関としての機能を担うほか、全国的に均衡のとれた配置により、地域の教育、文化、産業の基盤を支え、学生の経済状況に左右されない進学機会を提供している。"
+    },
+    {
+     "op": "-",
+     "text": "／各法人が各々の中期目標・中期計画に定められた教育研究活動等を継続的・安定的に実施するため、運営に必要な経費を措置し、教育研究の充実と活性化を図る。"
+    },
+    {
+     "op": "+",
+     "text": "各法人が各々の中期目標・中期計画に定められた教育研究活動等を継続的・安定的に実施するため、運営に必要な経費を措置し、教育研究の充実と活性化を図る。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     1138
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     1099
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.9953,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "令和７年度予算において全８５法人に措置。"
+    },
+    {
+     "op": "+",
+     "text": "令和８年度予算において全８５法人に措置。"
+    },
+    {
+     "op": " ",
+     "text": "令和４年度から開始した第４期中期目標期間においては、各法人がそれぞれのミッションに基づいて、自律的・戦略的な経営を進め、社会変革や地域の課題解決を主導していくことが求められていることから、６年間の中期目標期間を通じて各法人が担う特有のミッション実現のために必要な取組を支援するとともに、各法人の活動全体の実績・成果等について共通指標により客観的に評価を行うことで一層の経営改革を促進する。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     1138
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     1099
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "平成１６年度の国立大学法人化以降、国立大学法人の教育研究の特性に配慮するとともに、教育研究の活性化につなげるため、全ての法人が安定的・継続的に運営を行うための基盤的な経費として国立大学法人運営費交付金を措置。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     1138
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     1099
+    ]
+   }
+  }
+ ],
+ "schedule": [
+  {
+   "reviewYear": 2024,
+   "startYear": 2004,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     1194
+    ]
+   }
+  },
+  {
+   "reviewYear": 2025,
+   "startYear": 2004,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     1138
+    ]
+   }
+  },
+  {
+   "reviewYear": 2026,
+   "startYear": 2004,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     1099
+    ]
+   }
+  }
+ ],
+ "kpiChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "removed": [],
+   "added": [],
+   "targetChanges": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "removed": [],
+   "added": [
+    {
+     "type": "アウトプット",
+     "indicator": "交付法人数",
+     "goal": "全法人における教育研究活動の安定的、継続的な運営の実施",
+     "unit": "法人",
+     "source": {
+      "documentId": "rs-2026-3-1",
+      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "records": [
+       24852,
+       24853,
+       24854,
+       24855
+      ]
+     }
+    }
+   ],
+   "targetChanges": []
+  }
+ ],
+ "recipients": {
+  "2024": {
+   "recipientCount": 11,
+   "total": 1084868448000,
+   "hhi": 3757,
+   "top": [
+    {
+     "name": "その他",
+     "amount": 648712005000,
+     "share": 59.8
+    },
+    {
+     "name": "国立大学法人東京大学",
+     "amount": 81660112000,
+     "share": 7.5
+    },
+    {
+     "name": "国立大学法人京都大学",
+     "amount": 56175135000,
+     "share": 5.2
+    },
+    {
+     "name": "国立大学法人東北大学",
+     "amount": 46063569000,
+     "share": 4.2
+    },
+    {
+     "name": "国立大学法人大阪大学",
+     "amount": 44771932000,
+     "share": 4.1
+    },
+    {
+     "name": "国立大学法人東海国立大学機構",
+     "amount": 42650616000,
+     "share": 3.9
+    },
+    {
+     "name": "国立大学法人九州大学",
+     "amount": 39325473000,
+     "share": 3.6
+    },
+    {
+     "name": "国立大学法人筑波大学",
+     "amount": 37178817000,
+     "share": 3.4
+    },
+    {
+     "name": "国立大学法人北海道大学",
+     "amount": 36726440000,
+     "share": 3.4
+    },
+    {
+     "name": "国立大学法人広島大学",
+     "amount": 26068506000,
+     "share": 2.4
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2025": {
+   "recipientCount": 11,
+   "total": 1087615854000,
+   "hhi": 3670,
+   "top": [
+    {
+     "name": "国立大学法人広島大学ほか",
+     "amount": 641996451000,
+     "share": 59.0
+    },
+    {
+     "name": "国立大学法人東京大学",
+     "amount": 81278987000,
+     "share": 7.5
+    },
+    {
+     "name": "国立大学法人京都大学",
+     "amount": 56136458000,
+     "share": 5.2
+    },
+    {
+     "name": "国立大学法人大阪大学",
+     "amount": 46866577000,
+     "share": 4.3
+    },
+    {
+     "name": "国立大学法人東北大学",
+     "amount": 45955209000,
+     "share": 4.2
+    },
+    {
+     "name": "国立大学法人東海国立大学機構",
+     "amount": 42252878000,
+     "share": 3.9
+    },
+    {
+     "name": "国立大学法人九州大学",
+     "amount": 38440093000,
+     "share": 3.5
+    },
+    {
+     "name": "国立大学法人東京科学大学",
+     "amount": 36756825000,
+     "share": 3.4
+    },
+    {
+     "name": "国立大学法人北海道大学",
+     "amount": 36162691000,
+     "share": 3.3
+    },
+    {
+     "name": "国立大学法人筑波大学",
+     "amount": 35567325000,
+     "share": 3.3
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2026": {
+   "recipientCount": 11,
+   "total": 1120409379000,
+   "hhi": 3605,
+   "top": [
+    {
+     "name": "大学共同利用機関法人自然科学研究機構ほか",
+     "amount": 654751902000,
+     "share": 58.4
+    },
+    {
+     "name": "国立大学法人東京大学",
+     "amount": 84193253000,
+     "share": 7.5
+    },
+    {
+     "name": "国立大学法人京都大学",
+     "amount": 57914782000,
+     "share": 5.2
+    },
+    {
+     "name": "国立大学法人大阪大学",
+     "amount": 48016622000,
+     "share": 4.3
+    },
+    {
+     "name": "国立大学法人東北大学",
+     "amount": 48006360000,
+     "share": 4.3
+    },
+    {
+     "name": "国立大学法人東海国立大学機構",
+     "amount": 44664769000,
+     "share": 4.0
+    },
+    {
+     "name": "国立大学法人九州大学",
+     "amount": 40922894000,
+     "share": 3.7
+    },
+    {
+     "name": "国立大学法人筑波大学",
+     "amount": 39030906000,
+     "share": 3.5
+    },
+    {
+     "name": "国立大学法人北海道大学",
+     "amount": 38016955000,
+     "share": 3.4
+    },
+    {
+     "name": "国立大学法人東京科学大学",
+     "amount": 37152524000,
+     "share": 3.3
+    }
+   ],
+   "rowsWithoutName": 0
+  }
+ },
+ "recipientChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "enteredTop5": [
+    "国立大学法人広島大学ほか"
+   ],
+   "leftTop5": [
+    "その他"
+   ]
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "enteredTop5": [
+    "大学共同利用機関法人自然科学研究機構ほか"
+   ],
+   "leftTop5": [
+    "国立大学法人広島大学ほか"
+   ]
+  }
+ ]
+}

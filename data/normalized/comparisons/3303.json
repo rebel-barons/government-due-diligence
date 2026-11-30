@@ -1,0 +1,702 @@
+{
+ "id": "3303",
+ "financialSeries": [
+  {
+   "initialBudget": 305000000000,
+   "supplementaryBudget": 24046000000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 329046000000,
+   "expenditure": 328021000000,
+   "nextYearRequest": 332000000000,
+   "fiscalYear": 2021,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 99.7,
+   "executionRateReported": 99.7,
+   "unexecuted": 1025000000,
+   "changeReason": "新規メニュー（水田リノベーション助成等）の創設に伴う増額。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     14346
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": 303000000000,
+   "supplementaryBudget": 19000000000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": 870000000,
+   "totalBudget": 322870000000,
+   "expenditure": 322756000000,
+   "nextYearRequest": 303000000000,
+   "fiscalYear": 2022,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 100.0,
+   "executionRateReported": 100.0,
+   "unexecuted": 114000000,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     14345
+    ]
+   },
+   "initialBudgetChangePct": -0.7
+  },
+  {
+   "initialBudget": 291785062000,
+   "supplementaryBudget": 11000000000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": -870000000,
+   "totalBudget": 301915062000,
+   "expenditure": 296860069000,
+   "nextYearRequest": 291785062000,
+   "fiscalYear": 2023,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 98.3,
+   "executionRateReported": 98.3,
+   "unexecuted": 5054993000,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     14344
+    ]
+   },
+   "initialBudgetChangePct": -3.7
+  },
+  {
+   "initialBudget": 290300000000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 290300000000,
+   "expenditure": 274758455000,
+   "nextYearRequest": 290300000000,
+   "fiscalYear": 2024,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 94.6,
+   "executionRateReported": 94.6,
+   "unexecuted": 15541545000,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     14343
+    ]
+   },
+   "initialBudgetChangePct": -0.5
+  },
+  {
+   "initialBudget": 275800000000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": -1207279000,
+   "totalBudget": 274592721000,
+   "expenditure": 223138298000,
+   "nextYearRequest": 275800000000,
+   "fiscalYear": 2025,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 81.3,
+   "executionRateReported": 81.3,
+   "unexecuted": 51454423000,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     14342
+    ]
+   },
+   "initialBudgetChangePct": -5.0
+  },
+  {
+   "initialBudget": 261000000000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 261000000000,
+   "expenditure": null,
+   "nextYearRequest": null,
+   "fiscalYear": 2026,
+   "reportedIn": 2026,
+   "completed": false,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     14341
+    ]
+   },
+   "initialBudgetChangePct": -5.4
+  }
+ ],
+ "restatements": [],
+ "textChanges": [
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2024,
+   "to": 2025,
+   "changed": true,
+   "similarity": 0.6429,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "我が国においては、主食用米の需要が毎年減少することが見込まれる中で、本交付金により麦、大豆、飼料用米、米粉用米など主食用米以外の作物への転換を支援することで、食料自給率・自給力の向上を図る。"
+    },
+    {
+     "op": "+",
+     "text": "麦、大豆、飼料用米、米粉用米など主食用米以外の作物への転換を支援することで、主食用米の需要に応じた生産を進めつつ、食料自給率・自給力の向上を図る。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     2625
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2528
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2024,
+   "to": 2025,
+   "changed": true,
+   "similarity": 0.7552,
+   "added": 1,
+   "removed": 2,
+   "lines": [
+    {
+     "op": "-",
+     "text": "主食用米の全国ベースの需要量は一貫して減少傾向にあり、最近は人口減少等を背景に年10万トン程度に減少幅が拡大している。"
+    },
+    {
+     "op": "-",
+     "text": "／このような状況の中、主食用米の需要に応じた生産を進めつつ、食料自給率・自給力の向上を図るためには、小麦や大豆等の海外からの輸入に依存している品目や米粉用米等の非主食用米、加工・業務用野菜等の高収益作物の作付け等の取組を進める必要がある。"
+    },
+    {
+     "op": "+",
+     "text": "主食用米の需要に応じた生産を進めつつ、食料自給率・自給力の向上を図るためには、小麦や大豆等の海外からの輸入に依存している品目や米粉用米等の非主食用米、加工・業務用野菜等の高収益作物の作付け等の取組を進める必要がある。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     2625
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2528
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "水田を活用して、主食用米以外の作物（麦、大豆、飼料用米、米粉用米等）を生産・販売する農業者等に対して、交付金を交付（補助率：定額）。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     2625
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2528
+    ]
+   }
+  },
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.7391,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "麦、大豆、飼料用米、米粉用米など主食用米以外の作物への転換を支援することで、主食用米の需要に応じた生産を進めつつ、食料自給率・自給力の向上を図る。"
+    },
+    {
+     "op": "+",
+     "text": "水田において、麦、大豆や米粉用米等の多様な米などへの転換を支援することで、需要に応じた生産を進め、食料自給率・自給力の向上を図る。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2528
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     2429
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.8208,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "主食用米の需要に応じた生産を進めつつ、食料自給率・自給力の向上を図るためには、小麦や大豆等の海外からの輸入に依存している品目や米粉用米等の非主食用米、加工・業務用野菜等の高収益作物の作付け等の取組を進める必要がある。"
+    },
+    {
+     "op": "+",
+     "text": "食料自給率・自給力の向上を図るためには、麦や大豆等の海外からの輸入に依存している品目や米粉用米等の非主食用米、加工・業務用野菜等の高収益作物の作付けに関して、それぞれ需要に応じた生産の取組を進める必要がある。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2528
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     2429
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.8621,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "水田を活用して、主食用米以外の作物（麦、大豆、飼料用米、米粉用米等）を生産・販売する農業者等に対して、交付金を交付（補助率：定額）。"
+    },
+    {
+     "op": "+",
+     "text": "水田を活用して、麦、大豆、米粉用米等を生産・販売する農業者等に対して、交付金を交付（補助率：定額）。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2528
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     2429
+    ]
+   }
+  }
+ ],
+ "schedule": [
+  {
+   "reviewYear": 2024,
+   "startYear": 2013,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     2625
+    ]
+   }
+  },
+  {
+   "reviewYear": 2025,
+   "startYear": 2013,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2528
+    ]
+   }
+  },
+  {
+   "reviewYear": 2026,
+   "startYear": 2013,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     2429
+    ]
+   }
+  }
+ ],
+ "kpiChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "removed": [],
+   "added": [
+    {
+     "type": "アウトカム",
+     "indicator": "米の単収",
+     "goal": "米の単収の増加（新）",
+     "unit": "kg/10a",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       51740,
+       51741,
+       51742,
+       51743
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "米（加工用米・新規需要米を含む）の生産量",
+     "goal": "米（加工用米・新規需要米を含む）の生産量818万トンの達成（新）",
+     "unit": "万トン",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       51756,
+       51757,
+       51758,
+       51759
+      ]
+     }
+    }
+   ],
+   "targetChanges": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "removed": [
+    {
+     "type": "アウトプット",
+     "indicator": "水田活用の直接支払交付金の交付対象面積（戦略作物の作付面積）",
+     "goal": "水田における戦略作物の作付",
+     "unit": "万ha",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       51724,
+       51725,
+       51726,
+       51727
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "米粉用米の作付面積",
+     "goal": "米粉用米の作付面積の増加（旧）",
+     "unit": "万ha",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       51732,
+       51733,
+       51734,
+       51735
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "米粉用米の生産数量",
+     "goal": "米粉用米の生産努力目標（13万トン）の達成（旧）",
+     "unit": "トン",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       51748,
+       51749,
+       51750,
+       51751
+      ]
+     }
+    }
+   ],
+   "added": [
+    {
+     "type": "アウトプット",
+     "indicator": "水田活用の直接支払交付金の交付対象面積\n（戦略作物の作付面積）",
+     "goal": "水田における戦略作物の作付",
+     "unit": "万ha",
+     "source": {
+      "documentId": "rs-2026-3-1",
+      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "records": [
+       52075,
+       52076,
+       52077,
+       52078
+      ]
+     }
+    }
+   ],
+   "targetChanges": []
+  }
+ ],
+ "recipients": {
+  "2024": {
+   "recipientCount": 10,
+   "total": 593720138000,
+   "hhi": 2929,
+   "top": [
+    {
+     "name": "農業者等",
+     "amount": 296860069000,
+     "share": 50.0
+    },
+    {
+     "name": "東北農政局",
+     "amount": 73193049000,
+     "share": 12.3
+    },
+    {
+     "name": "関東農政局",
+     "amount": 61418020000,
+     "share": 10.3
+    },
+    {
+     "name": "九州農政局",
+     "amount": 59584214000,
+     "share": 10.0
+    },
+    {
+     "name": "北海道農政事務所",
+     "amount": 35565681000,
+     "share": 6.0
+    },
+    {
+     "name": "北陸農政局",
+     "amount": 20340098000,
+     "share": 3.4
+    },
+    {
+     "name": "中国四国農政局",
+     "amount": 19224431000,
+     "share": 3.2
+    },
+    {
+     "name": "東海農政局",
+     "amount": 16835326000,
+     "share": 2.8
+    },
+    {
+     "name": "近畿農政局",
+     "amount": 10651519000,
+     "share": 1.8
+    },
+    {
+     "name": "沖縄総合事務局",
+     "amount": 47731000,
+     "share": 0.0
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2025": {
+   "recipientCount": 10,
+   "total": 549516908000,
+   "hhi": 2915,
+   "top": [
+    {
+     "name": "農業者等",
+     "amount": 274758454000,
+     "share": 50.0
+    },
+    {
+     "name": "東北農政局",
+     "amount": 64936613000,
+     "share": 11.8
+    },
+    {
+     "name": "九州農政局",
+     "amount": 59764043000,
+     "share": 10.9
+    },
+    {
+     "name": "関東農政局",
+     "amount": 48591099000,
+     "share": 8.8
+    },
+    {
+     "name": "北海道農政事務所",
+     "amount": 35717462000,
+     "share": 6.5
+    },
+    {
+     "name": "北陸農政局",
+     "amount": 19993977000,
+     "share": 3.6
+    },
+    {
+     "name": "中国四国農政局",
+     "amount": 18044510000,
+     "share": 3.3
+    },
+    {
+     "name": "東海農政局",
+     "amount": 16414862000,
+     "share": 3.0
+    },
+    {
+     "name": "近畿農政局",
+     "amount": 11229571000,
+     "share": 2.0
+    },
+    {
+     "name": "沖縄総合事務局",
+     "amount": 66317000,
+     "share": 0.0
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2026": {
+   "recipientCount": 10,
+   "total": 446276596000,
+   "hhi": 2912,
+   "top": [
+    {
+     "name": "農業者等",
+     "amount": 223138298000,
+     "share": 50.0
+    },
+    {
+     "name": "九州農政局",
+     "amount": 53671564000,
+     "share": 12.0
+    },
+    {
+     "name": "東北農政局",
+     "amount": 49415804000,
+     "share": 11.1
+    },
+    {
+     "name": "北海道農政事務所",
+     "amount": 32603909000,
+     "share": 7.3
+    },
+    {
+     "name": "関東農政局",
+     "amount": 32108289000,
+     "share": 7.2
+    },
+    {
+     "name": "北陸農政局",
+     "amount": 16048587000,
+     "share": 3.6
+    },
+    {
+     "name": "中国四国農政局",
+     "amount": 14670898000,
+     "share": 3.3
+    },
+    {
+     "name": "東海農政局",
+     "amount": 14499435000,
+     "share": 3.2
+    },
+    {
+     "name": "近畿農政局",
+     "amount": 10057076000,
+     "share": 2.3
+    },
+    {
+     "name": "沖縄総合事務局",
+     "amount": 62736000,
+     "share": 0.0
+    }
+   ],
+   "rowsWithoutName": 0
+  }
+ },
+ "recipientChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "enteredTop5": [],
+   "leftTop5": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "enteredTop5": [],
+   "leftTop5": []
+  }
+ ]
+}

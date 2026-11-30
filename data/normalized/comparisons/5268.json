@@ -1,0 +1,895 @@
+{
+ "id": "5268",
+ "financialSeries": [
+  {
+   "initialBudget": 21848000000,
+   "supplementaryBudget": 23300000000,
+   "carryoverFromPrevious": 4188000000,
+   "reserveFunds": null,
+   "totalBudget": 49336000000,
+   "expenditure": 38303000000,
+   "nextYearRequest": 39998000000,
+   "fiscalYear": 2021,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 77.6,
+   "executionRateReported": 77.6,
+   "unexecuted": 11033000000,
+   "changeReason": "対象となる機種及び機数等が年度によって変動することによるもの。\nたな成長推進枠：15",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     20681
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": 16698000000,
+   "supplementaryBudget": 48140000000,
+   "carryoverFromPrevious": 1377000000,
+   "reserveFunds": null,
+   "totalBudget": 66215000000,
+   "expenditure": 236119000000,
+   "nextYearRequest": 43913000000,
+   "fiscalYear": 2022,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 356.6,
+   "executionRateReported": 356.6,
+   "unexecuted": -169904000000,
+   "changeReason": "対象となる機種及び機数等が年度によって変動することによるため。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     20680
+    ]
+   },
+   "initialBudgetChangePct": -23.6
+  },
+  {
+   "initialBudget": 407078000000,
+   "supplementaryBudget": 77365000000,
+   "carryoverFromPrevious": 18891000000,
+   "reserveFunds": null,
+   "totalBudget": 503334000000,
+   "expenditure": 405974217000,
+   "nextYearRequest": 348249000000,
+   "fiscalYear": 2023,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 80.7,
+   "executionRateReported": 80.7,
+   "unexecuted": 97359783000,
+   "changeReason": "・企業の生産能力を踏まえた調整を行う必要があり、現時点において計上すべき予算をあらかじめ確定することが困難な可動数向上に必要な経費について、事項要求としている。\n・防衛産業からの撤退や大幅な事業縮小を表明している企業が製造・修理を担当する部品等を、代替調達先企業による製造・修理を早期に軌道に乗せる必要があり、現時点において計上すべき予算をあらかじめ確定することが困難な企業撤退に起因する維持基盤再構築に必要な経費について、事項要求としている。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     20679
+    ]
+   },
+   "initialBudgetChangePct": 2337.9
+  },
+  {
+   "initialBudget": 612735166000,
+   "supplementaryBudget": 55408211000,
+   "carryoverFromPrevious": 23125910075,
+   "reserveFunds": -26041047620,
+   "totalBudget": 665228239455,
+   "expenditure": 566561698956,
+   "nextYearRequest": 502545756000,
+   "fiscalYear": 2024,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 85.2,
+   "executionRateReported": 85.2,
+   "unexecuted": 98666540499,
+   "changeReason": "令和７年度に計上すべき経費について、企業の生産能力を踏まえた調整を行う必要があり、現時点において計上すべき予算をあらかじめ確定することが困難な装備品の可動確保・向上に必要な経費について、事項要求としている。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     20678
+    ]
+   },
+   "initialBudgetChangePct": 50.5
+  },
+  {
+   "initialBudget": 578383091000,
+   "supplementaryBudget": 25335150000,
+   "carryoverFromPrevious": 47879749975,
+   "reserveFunds": 8202287000,
+   "totalBudget": 659800277975,
+   "expenditure": 539128062000,
+   "nextYearRequest": 474747041000,
+   "fiscalYear": 2025,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 81.7,
+   "executionRateReported": 81.7,
+   "unexecuted": 120672215975,
+   "changeReason": "令和８年度に計上すべき経費について、企業の生産能力を踏まえた調整を行う必要があり、現時点において計上すべき予算をあらかじめ確定することが困難な装備品の可動確保・向上に必要な経費について、事項要求としている。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     20677
+    ]
+   },
+   "initialBudgetChangePct": -5.6
+  },
+  {
+   "initialBudget": 590889512000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": 50416267000,
+   "reserveFunds": null,
+   "totalBudget": 641305779000,
+   "expenditure": null,
+   "nextYearRequest": 363953456000,
+   "fiscalYear": 2026,
+   "reportedIn": 2026,
+   "completed": false,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": "・「経済財政運営と改革の基本方針2026」に基づき、本年中に改定する「国家安全保障戦略」、「国家防衛戦略」、「防衛力整備計画」を踏まえた事業に係る経費については、事項要求としている。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     20676
+    ]
+   },
+   "initialBudgetChangePct": 2.2
+  }
+ ],
+ "restatements": [],
+ "textChanges": [
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "航空機部隊が常に任務を遂行可能な状態に維持するため、自衛隊が保有する航空機全機に対して、必要な部品／役務、整備マニュアルの作成などを行うために必要な予算を確保する必要がある。"
+    },
+    {
+     "op": " ",
+     "text": "／特に、Ｆ－３５は、配備数の増加に対応するため、一元的管理を行っている米国政府と調整し、パッケージ化された維持整備や改修に必要な部品／役務等の取得に要する経費について、タイムリーに把握・維持するとともに、英語能力を始め必要な素養を備えた整備員を養成することにより、部隊の整備態勢を維持し、任務遂行可能なＦ－３５を確保する必要がある。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     3894
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     3688
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "航空機は、乗用車等と異なり、常に任務遂行可能な状態に維持するためには、整備マニュアルに基づき、専門的な知識及び技能を有する者が日常的に整備作業を行う必要があり、これを行うために必要な部品やサービスを外部から調達する必要がある。"
+    },
+    {
+     "op": " ",
+     "text": "また、従来機では整備マニュアルは日本語翻訳されたものを使用していたものの、Ｆ－３５の整備マニュアルは、オンライン化され、頻繁に更新されることから、日本語に翻訳することなく、英語のものを使用せざるを得ず、英語能力を有する整備員の確保も必要となっている。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     3894
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     3688
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2024,
+   "to": 2025,
+   "changed": true,
+   "similarity": 0.9768,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": " ",
+     "text": "【事業全体】／○　本事業は、任務遂行に必要な航空機及びその部隊を維持することを目的とし、自衛隊が保有する機体、エンジン及び関連部品について、維持整備や改修に必要な役務／部品の取得及び維持管理に必要な技術活動を実施するものである。"
+    },
+    {
+     "op": "-",
+     "text": "／　（主な活動内容）／　①　機体、エンジン及び関連部品の維持整備や改修に必要な役務／部品の取得／　②　航空機の維持管理に必要な整備マニュアルの作成等の技術活動／【Ｆ－３５ＡＬＧＳ関連経費】／○　我が国に納入されているＦ－３５Ａは、令和５年度末時点で３８機配備。"
+    },
+    {
+     "op": "+",
+     "text": "／　（主な活動内容）／　①　機体、エンジン及び関連部品の維持整備や改修に必要な役務／部品の取得／　②　航空機の維持管理に必要な整備マニュアルの作成等の技術活動／【Ｆ－３５ＡＬＧＳ関連経費】／○　我が国が保有しているＦ－３５Ａ／Ｂは、令和７年度末時点で５４機配備。"
+    },
+    {
+     "op": " ",
+     "text": "今後、Ｆ－３５Ａ／Ｂ合わせて１４７機まで増勢する計画であるところ、その整備の所要は配備数増に応じて増加。"
+    },
+    {
+     "op": " ",
+     "text": "／　（主な活動内容）／　・　国際的な後方支援システム（ＡＬＧＳ）への参加／　　（部隊におけるＦ－３５Ａ／Ｂの整備態勢の維持（整備員の育成））"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     3894
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     3688
+    ]
+   }
+  },
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.996,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": " ",
+     "text": "航空機部隊が常に任務を遂行可能な状態に維持するため、自衛隊が保有する航空機全機に対して、必要な部品／役務、整備マニュアルの作成などを行うために必要な予算を確保する必要がある。"
+    },
+    {
+     "op": "-",
+     "text": "／特に、Ｆ－３５は、配備数の増加に対応するため、一元的管理を行っている米国政府と調整し、パッケージ化された維持整備や改修に必要な部品／役務等の取得に要する経費について、タイムリーに把握・維持するとともに、英語能力を始め必要な素養を備えた整備員を養成することにより、部隊の整備態勢を維持し、任務遂行可能なＦ－３５を確保する必要がある。"
+    },
+    {
+     "op": "+",
+     "text": "特に、Ｆ－３５は、配備数の増加に対応するため、一元的管理を行っている米国政府と調整し、パッケージ化された維持整備や改修に必要な部品／役務等の取得に要する経費について、タイムリーに把握・維持するとともに、英語能力を始め必要な素養を備えた整備員を養成することにより、部隊の整備態勢を維持し、任務遂行可能なＦ－３５を確保する必要がある。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     3688
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     3483
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "航空機は、乗用車等と異なり、常に任務遂行可能な状態に維持するためには、整備マニュアルに基づき、専門的な知識及び技能を有する者が日常的に整備作業を行う必要があり、これを行うために必要な部品やサービスを外部から調達する必要がある。"
+    },
+    {
+     "op": " ",
+     "text": "また、従来機では整備マニュアルは日本語翻訳されたものを使用していたものの、Ｆ－３５の整備マニュアルは、オンライン化され、頻繁に更新されることから、日本語に翻訳することなく、英語のものを使用せざるを得ず、英語能力を有する整備員の確保も必要となっている。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     3688
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     3483
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.9755,
+   "added": 10,
+   "removed": 3,
+   "lines": [
+    {
+     "op": "-",
+     "text": "【事業全体】／○　本事業は、任務遂行に必要な航空機及びその部隊を維持することを目的とし、自衛隊が保有する機体、エンジン及び関連部品について、維持整備や改修に必要な役務／部品の取得及び維持管理に必要な技術活動を実施するものである。"
+    },
+    {
+     "op": "-",
+     "text": "／　（主な活動内容）／　①　機体、エンジン及び関連部品の維持整備や改修に必要な役務／部品の取得／　②　航空機の維持管理に必要な整備マニュアルの作成等の技術活動／【Ｆ－３５ＡＬＧＳ関連経費】／○　我が国が保有しているＦ－３５Ａ／Ｂは、令和７年度末時点で５４機配備。"
+    },
+    {
+     "op": "+",
+     "text": "【事業全体】"
+    },
+    {
+     "op": "+",
+     "text": "○　本事業は、任務遂行に必要な航空機及びその部隊を維持することを目的とし、自衛隊が保有する機体、エンジン及び関連部品について、維持整備や改修に必要な役務／部品の取得及び維持管理に必要な技術活動を実施するものである。"
+    },
+    {
+     "op": "+",
+     "text": "（主な活動内容）"
+    },
+    {
+     "op": "+",
+     "text": "①　機体、エンジン及び関連部品の維持整備や改修に必要な役務／部品の取得"
+    },
+    {
+     "op": "+",
+     "text": "②　航空機の維持管理に必要な整備マニュアルの作成等の技術活動"
+    },
+    {
+     "op": "+",
+     "text": "【Ｆ－３５ＡＬＧＳ関連経費】"
+    },
+    {
+     "op": "+",
+     "text": "○　我が国が保有しているＦ－３５Ａ／Ｂは、令和７年度末時点で５４機配備。"
+    },
+    {
+     "op": " ",
+     "text": "今後、Ｆ－３５Ａ／Ｂ合わせて１４７機まで増勢する計画であるところ、その整備の所要は配備数増に応じて増加。"
+    },
+    {
+     "op": "-",
+     "text": "／　（主な活動内容）／　・　国際的な後方支援システム（ＡＬＧＳ）への参加／　　（部隊におけるＦ－３５Ａ／Ｂの整備態勢の維持（整備員の育成））"
+    },
+    {
+     "op": "+",
+     "text": "（主な活動内容）"
+    },
+    {
+     "op": "+",
+     "text": "・　国際的な後方支援システム（ＡＬＧＳ）への参加"
+    },
+    {
+     "op": "+",
+     "text": "（部隊におけるＦ－３５Ａ／Ｂの整備態勢の維持（整備員の育成））"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     3688
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     3483
+    ]
+   }
+  }
+ ],
+ "schedule": [
+  {
+   "reviewYear": 2024,
+   "startYear": null,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     3894
+    ]
+   }
+  },
+  {
+   "reviewYear": 2025,
+   "startYear": null,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     3688
+    ]
+   }
+  },
+  {
+   "reviewYear": 2026,
+   "startYear": null,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     3483
+    ]
+   }
+  }
+ ],
+ "kpiChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "removed": [
+    {
+     "type": "アウトプット",
+     "indicator": "・ＡＬＧＳ関連経費の予算額",
+     "goal": "①飛行時間などの計画を示した上で、米国政府による所要経費の見積りをタイムリーに入手し、必要な予算を確保する。",
+     "unit": "千円",
+     "source": {
+      "documentId": "rs-2024-3-1",
+      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+      "records": [
+       77474,
+       77475,
+       77476,
+       77477,
+       77478,
+       77479,
+       77480,
+       77481,
+       77482,
+       77483,
+       77484,
+       77485
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "・可動機数（可動率）",
+     "goal": "①②　任務遂行可能なＦ－３５を確保できる。",
+     "unit": null,
+     "source": {
+      "documentId": "rs-2024-3-1",
+      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+      "records": [
+       77502,
+       77503,
+       77504,
+       77505,
+       77506,
+       77507,
+       77508,
+       77509
+      ]
+     }
+    }
+   ],
+   "added": [
+    {
+     "type": "アウトプット",
+     "indicator": "維持整備の対象とした機数",
+     "goal": "定期的な検査等の維持整備を行うことにより、航空機の機能・性能等を確保する。",
+     "unit": "機",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       77330,
+       77331,
+       77332,
+       77333
+      ]
+     }
+    },
+    {
+     "type": "アウトプット",
+     "indicator": "ＡＬＧＳ関連経費の予算額",
+     "goal": "①飛行時間などの計画を示した上で、米国政府による所要経費の見積りをタイムリーに入手し、必要な予算を確保する。",
+     "unit": "千円",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       77334,
+       77335,
+       77336,
+       77337
+      ]
+     }
+    },
+    {
+     "type": "アウトプット",
+     "indicator": "・空自英検の取得者数・課程教育への入校者数",
+     "goal": "②　整備員に対して、Ｆ－３５を整備するために必要な知識及び技能を付与するために必要な教育を実施する。",
+     "unit": "人",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       77338,
+       77339,
+       77340,
+       77341
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "課程教育の卒業者数",
+     "goal": "②　整備員が英語の整備マニュアルを使用して、Ｆ－３５の整備を実施できるようになる。",
+     "unit": "人",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       77354,
+       77355,
+       77356,
+       77357
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "維持することができた航空機の機数",
+     "goal": "航空自衛隊において任務可能な航空機を維持する。",
+     "unit": "機",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       77346,
+       77347,
+       77348,
+       77349
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "維持することができた航空機部隊数",
+     "goal": "任務遂行可能な航空機部隊を確保する。",
+     "unit": "航空団",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       77358,
+       77359,
+       77360,
+       77361
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "可動機数（可動率）",
+     "goal": "①②　任務遂行可能なＦ－３５を確保できる。",
+     "unit": "機",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       77362,
+       77363,
+       77364,
+       77365
+      ]
+     }
+    }
+   ],
+   "targetChanges": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "removed": [
+    {
+     "type": "アウトプット",
+     "indicator": "・空自英検の取得者数・課程教育への入校者数",
+     "goal": "②　整備員に対して、Ｆ－３５を整備するために必要な知識及び技能を付与するために必要な教育を実施する。",
+     "unit": "人",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       77338,
+       77339,
+       77340,
+       77341
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "・整備に起因する非可動率・部品に起因する非可動率",
+     "goal": "①　米国政府からＡＬＧＳを通じて、Ｆ－３５を任務遂行可能な状態に維持するために必要な質の高いサービスを受けられるようになる。",
+     "unit": "％",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       77350,
+       77351,
+       77352,
+       77353
+      ]
+     }
+    }
+   ],
+   "added": [
+    {
+     "type": "アウトプット",
+     "indicator": "・空自英検の取得者数\n・課程教育への入校者数",
+     "goal": "②　整備員に対して、Ｆ－３５を整備するために必要な知識及び技能を付与するために必要な教育を実施する。",
+     "unit": "人",
+     "source": {
+      "documentId": "rs-2026-3-1",
+      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "records": [
+       76708,
+       76709,
+       76710,
+       76711
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "・整備に起因する非可動率\n・部品に起因する非可動率",
+     "goal": "①　米国政府からＡＬＧＳを通じて、Ｆ－３５を任務遂行可能な状態に維持するために必要な質の高いサービスを受けられるようになる。",
+     "unit": "％",
+     "source": {
+      "documentId": "rs-2026-3-1",
+      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "records": [
+       76716,
+       76717,
+       76718,
+       76719
+      ]
+     }
+    }
+   ],
+   "targetChanges": []
+  }
+ ],
+ "recipients": {
+  "2024": {
+   "recipientCount": 36,
+   "total": 405974217092,
+   "hhi": 1931,
+   "top": [
+    {
+     "name": "その他",
+     "amount": 126270306934,
+     "share": 31.1
+    },
+    {
+     "name": "米空軍省",
+     "amount": 106146877048,
+     "share": 26.1
+    },
+    {
+     "name": "株式会社ＩＨＩ",
+     "amount": 55330297750,
+     "share": 13.6
+    },
+    {
+     "name": "川崎重工業株式会社",
+     "amount": 26089211430,
+     "share": 6.4
+    },
+    {
+     "name": "三菱重工業株式会社",
+     "amount": 18402606706,
+     "share": 4.5
+    },
+    {
+     "name": "米海軍省",
+     "amount": 13097612093,
+     "share": 3.2
+    },
+    {
+     "name": "伊藤忠アビエーション株式会社",
+     "amount": 12167357176,
+     "share": 3.0
+    },
+    {
+     "name": "全日本空輸株式会社",
+     "amount": 7716394584,
+     "share": 1.9
+    },
+    {
+     "name": "住商エアロシステム株式会社",
+     "amount": 6562271123,
+     "share": 1.6
+    },
+    {
+     "name": "三菱電機ディフェンス＆スペーステクノロジーズ株式会社",
+     "amount": 5223392084,
+     "share": 1.3
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2025": {
+   "recipientCount": 11,
+   "total": 566561698956,
+   "hhi": 1800,
+   "top": [
+    {
+     "name": "その他",
+     "amount": 187207972153,
+     "share": 33.0
+    },
+    {
+     "name": "米国（空軍省）",
+     "amount": 105037373174,
+     "share": 18.5
+    },
+    {
+     "name": "株式会社ＩＨＩ",
+     "amount": 69270974335,
+     "share": 12.2
+    },
+    {
+     "name": "川崎重工業株式会社",
+     "amount": 47487868903,
+     "share": 8.4
+    },
+    {
+     "name": "三菱重工業株式会社",
+     "amount": 42761362274,
+     "share": 7.5
+    },
+    {
+     "name": "伊藤忠アビエーション株式会社",
+     "amount": 41555713099,
+     "share": 7.3
+    },
+    {
+     "name": "三菱電機株式会社",
+     "amount": 17180430637,
+     "share": 3.0
+    },
+    {
+     "name": "住商エアロシステム株式会社",
+     "amount": 16941383631,
+     "share": 3.0
+    },
+    {
+     "name": "米国（海軍省）",
+     "amount": 15072443350,
+     "share": 2.7
+    },
+    {
+     "name": "新東亜交易株式会社",
+     "amount": 12308477170,
+     "share": 2.2
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2026": {
+   "recipientCount": 11,
+   "total": 539128062000,
+   "hhi": 1850,
+   "top": [
+    {
+     "name": "その他",
+     "amount": 188245317000,
+     "share": 34.9
+    },
+    {
+     "name": "米国（空軍省）",
+     "amount": 88296896000,
+     "share": 16.4
+    },
+    {
+     "name": "株式会社ＩＨＩ",
+     "amount": 59437923000,
+     "share": 11.0
+    },
+    {
+     "name": "三菱重工業株式会社",
+     "amount": 57115095000,
+     "share": 10.6
+    },
+    {
+     "name": "川崎重工業株式会社",
+     "amount": 39659123000,
+     "share": 7.4
+    },
+    {
+     "name": "伊藤忠アビエーション株式会社",
+     "amount": 31238688000,
+     "share": 5.8
+    },
+    {
+     "name": "住商エアロシステム株式会社",
+     "amount": 20676100000,
+     "share": 3.8
+    },
+    {
+     "name": "三菱電機株式会社",
+     "amount": 17124765000,
+     "share": 3.2
+    },
+    {
+     "name": "全日本空輸株式会社",
+     "amount": 14504473000,
+     "share": 2.7
+    },
+    {
+     "name": "日本飛行機株式会社",
+     "amount": 12256504000,
+     "share": 2.3
+    }
+   ],
+   "rowsWithoutName": 0
+  }
+ },
+ "recipientChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "enteredTop5": [
+    "米国（空軍省）"
+   ],
+   "leftTop5": [
+    "米空軍省"
+   ]
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "enteredTop5": [],
+   "leftTop5": []
+  }
+ ]
+}

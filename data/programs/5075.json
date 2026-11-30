@@ -1,0 +1,1770 @@
+{
+ "id": "5075",
+ "name": "放射線監視等交付金",
+ "ministry": "原子力規制委員会",
+ "policyMinistry": "原子力規制委員会",
+ "selection": {
+  "rankInMinistry": 1,
+  "metric": 9487979000
+ },
+ "reviewYears": [
+  2024,
+  2025,
+  2026
+ ],
+ "sheets": {
+  "2024": {
+   "name": "放射線監視等交付金",
+   "ministry": "原子力規制委員会",
+   "policyMinistry": "原子力規制委員会",
+   "bureau": "原子力規制庁 / 長官官房 / 放射線防護グループ　監視情報課 / 放射線環境対策室",
+   "purpose": "地方公共団体が自らの責務として、原子力発電施設等の周辺住民の健康と安全を守るため、放射性物質または放射線による影響を調査し、緊急時においては放射線からの防護措置の判断に係る情報を提供できるよう、交付金により支援する。（地方公共団体が実施）",
+   "issues": "令和４年度行政事業レビューが開催され、公開プロセス対象事業として、「放射線監視等交付金」及び関連事業として「環境放射能水準調査等事業」が併せて選定された。外部有識者より点検の結果、特に「放射線監視等交付金」については、「クラウドの活用等のシステムの更新については国が統一的に進め、経費を削減すること」等の指摘を受けて、「事業全体の抜本的改善」との評価を受けた。その評価に対する取組として、放射線モニタリングデータを収集するネットワークシステムの強化・効率化に向けて検討中。",
+   "overview": "上記の目的を達成するため、原子力施設が立地又は隣接する２４道府県に対し、環境放射線の監視を行うために必要な施設等の整備、原子力施設周辺における環境放射線の調査等を実施するための資金を交付する。／【立地道府県（１６）】北海道、青森県、宮城県、福島県、茨城県、新潟県、神奈川県、静岡県、石川県、福井県、大阪府、岡山県、島根県、愛媛県、佐賀県、鹿児島県／【隣接府県（８）】富山県、岐阜県、滋賀県、京都府、鳥取県、山口県、福岡県、長崎県",
+   "overviewUrl": "https://www.nra.go.jp/activity/monitoring/sisetu.html",
+   "category": "前年度事業",
+   "startYear": 1974,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "エネルギー対策費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     3775
+    ]
+   }
+  },
+  "2025": {
+   "name": "放射線監視等交付金",
+   "ministry": "原子力規制委員会",
+   "policyMinistry": "原子力規制委員会",
+   "bureau": "原子力規制庁 / 長官官房 / 放射線防護グループ　監視情報課",
+   "purpose": "地方公共団体が自らの責務として、原子力発電施設等の周辺住民の健康と安全を守るため、放射性物質または放射線による影響を調査し、緊急時においては放射線からの防護措置の判断に係る情報を提供できるよう、交付金により支援する。（地方公共団体が実施）",
+   "issues": "令和４年度行政事業レビューが開催され、公開プロセス対象事業として、「放射線監視等交付金」及び関連事業として「環境放射能水準調査等事業」が併せて選定された。外部有識者より点検の結果、特に「放射線監視等交付金」については、「クラウドの活用等のシステムの更新については国が統一的に進め、経費を削減すること」等の指摘を受けて、「事業全体の抜本的改善」との評価を受けた。その評価に対する取組として、放射線モニタリングデータを収集するネットワークシステムのサーバーのクラウド化を進めている。",
+   "overview": "上記の目的を達成するため、原子力施設が立地又は隣接する２４道府県に対し、環境放射線の監視を行うために必要な施設等の整備、原子力施設周辺における環境放射線の調査等を実施するための資金を交付する。／【立地道府県（１６）】北海道、青森県、宮城県、福島県、茨城県、新潟県、神奈川県、静岡県、石川県、福井県、大阪府、岡山県、島根県、愛媛県、佐賀県、鹿児島県／【隣接府県（８）】富山県、岐阜県、滋賀県、京都府、鳥取県、山口県、福岡県、長崎県",
+   "overviewUrl": "https://www.nra.go.jp/activity/monitoring/sisetu.html",
+   "category": "前年度事業",
+   "startYear": 1974,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "エネルギー対策費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     3571
+    ]
+   }
+  },
+  "2026": {
+   "name": "放射線監視等交付金",
+   "ministry": "原子力規制委員会",
+   "policyMinistry": "原子力規制委員会",
+   "bureau": "原子力規制庁 / 長官官房 / 放射線防護グループ　監視情報課",
+   "purpose": "地方公共団体が自らの責務として、原子力発電施設等の周辺住民の健康と安全を守るため、放射性物質または放射線による影響を調査し、緊急時においては放射線からの防護措置の判断に係る情報を提供できるよう、交付金により支援する。（地方公共団体が実施）",
+   "issues": "令和４年度行政事業レビューが開催され、公開プロセス対象事業として、「放射線監視等交付金」及び関連事業として「環境放射能水準調査等事業」が併せて選定された。外部有識者より点検の結果、特に「放射線監視等交付金」については、「クラウドの活用等のシステムの更新については国が統一的に進め、経費を削減すること」等の指摘を受けて、「事業全体の抜本的改善」との評価を受けた。その評価に対する取組として、放射線モニタリングデータを収集するネットワークシステムのサーバーのクラウド化を進めている。",
+   "overview": "上記の目的を達成するため、原子力施設が立地又は隣接する２４道府県に対し、環境放射線の監視を行うために必要な施設等の整備、原子力施設周辺における環境放射線の調査等を実施するための資金を交付する。\n【立地道府県（１６）】北海道、青森県、宮城県、福島県、茨城県、新潟県、神奈川県、静岡県、石川県、福井県、大阪府、岡山県、島根県、愛媛県、佐賀県、鹿児島県\n【隣接府県（８）】富山県、岐阜県、滋賀県、京都府、鳥取県、山口県、福岡県、長崎県",
+   "overviewUrl": "https://www.nra.go.jp/activity/monitoring/sisetu.html",
+   "category": "前年度事業",
+   "startYear": 1974,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "エネルギー対策費",
+   "methods": [],
+   "note": "更新日：2026年8月28日。更新箇所：2023・2024年度執行額。更新概要・理由：繰越金額分の取り扱いを統一した。返納額等の取り扱いを統一した。",
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     3373
+    ]
+   }
+  }
+ },
+ "financials": {
+  "2024": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 6705000000,
+    "supplementaryBudget": 2510000000,
+    "carryoverFromPrevious": 2401000000,
+    "reserveFunds": null,
+    "totalBudget": 11616000000,
+    "expenditure": 9775642000,
+    "nextYearRequest": 9200000000,
+    "executionRateReported": 84.2,
+    "changeReason": "環境放射線監視を行うための資機材の更新需要に対応するための増。\n「新たな成長推進枠」2,492",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策特別会計電源開発促進勘定"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      15094
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 6092000000,
+    "supplementaryBudget": 2406000000,
+    "carryoverFromPrevious": 2565000000,
+    "reserveFunds": null,
+    "totalBudget": 11063000000,
+    "expenditure": 10404071000,
+    "nextYearRequest": 9524000000,
+    "executionRateReported": 94.0,
+    "changeReason": "環境放射線監視を行うための資機材の更新需要に対応するための増。\n「重要政策推進枠」3,427",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策特別会計電源開発促進勘定"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      15093
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 6019000000,
+    "supplementaryBudget": 1401000000,
+    "carryoverFromPrevious": 2406000000,
+    "reserveFunds": null,
+    "totalBudget": 9826000000,
+    "expenditure": 8250415000,
+    "nextYearRequest": 10734000000,
+    "executionRateReported": 84.0,
+    "changeReason": "環境放射線監視を行うための資機材の更新需要に対応するための増。\n「重要政策推進枠」2,556百万円",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策 電源開発促進勘定",
+     "エネルギー対策特別会計電源開発促進勘定"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      15091,
+      15092
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 6018529000,
+    "supplementaryBudget": 2068804000,
+    "carryoverFromPrevious": 1400646000,
+    "reserveFunds": null,
+    "totalBudget": 9487979000,
+    "expenditure": null,
+    "nextYearRequest": 9940689000,
+    "executionRateReported": null,
+    "changeReason": "福島第一原子力発電所事故（2011年3月）後に新たなモニタリング体制の考え方に基づいて整備した資機材が設置から１０年以上が経過し電子部品等の劣化や故障が生じている施設設備等の更新及び原子力発電施設等緊急時安全対策交付金から移管された資機材の保守費（モニタリングポストの老朽化による更新や緊急時モニタリング情報共有テレメータシステム等の改修費）による増額。",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策 電源開発促進勘定"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      15090
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 6705035000,
+    "supplementaryBudget": 2509685000,
+    "carryoverFromPrevious": 2401322000,
+    "reserveFunds": null,
+    "totalBudget": 11616042000,
+    "expenditure": 7265846000,
+    "nextYearRequest": 9200000000,
+    "executionRateReported": 62.6,
+    "changeReason": "環境放射線監視を行うための資機材の更新需要に対応するための増。\n「新たな成長推進枠」2,492",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策特別会計電源開発促進勘定"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      17769
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 6091941000,
+    "supplementaryBudget": 2405820000,
+    "carryoverFromPrevious": 2568088000,
+    "reserveFunds": null,
+    "totalBudget": 11065849000,
+    "expenditure": 7998250000,
+    "nextYearRequest": 9524000000,
+    "executionRateReported": 72.3,
+    "changeReason": "環境放射線監視を行うための資機材の更新需要に対応するための増。\n「重要政策推進枠」3,427",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策特別会計電源開発促進勘定"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      17768
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 6018529000,
+    "supplementaryBudget": 1400646000,
+    "carryoverFromPrevious": 2405820000,
+    "reserveFunds": null,
+    "totalBudget": 9824995000,
+    "expenditure": 8250415000,
+    "nextYearRequest": 10734000000,
+    "executionRateReported": 84.0,
+    "changeReason": "環境放射線監視を行うための資機材の更新需要に対応するための増。\n「重要政策推進枠」2,556百万円",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策 電源開発促進勘定",
+     "エネルギー対策特別会計電源開発促進勘定"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      17766,
+      17767
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 6018529000,
+    "supplementaryBudget": 2068804000,
+    "carryoverFromPrevious": 1400646000,
+    "reserveFunds": null,
+    "totalBudget": 9487979000,
+    "expenditure": 7352016000,
+    "nextYearRequest": 9940689000,
+    "executionRateReported": 77.5,
+    "changeReason": "福島第一原子力発電所事故（2011年3月）後に新たなモニタリング体制の考え方に基づいて整備した資機材が設置から１０年以上が経過し電子部品等の劣化や故障が生じている施設設備等の更新及び原子力発電施設等緊急時安全対策交付金から移管された資機材の保守費（モニタリングポストの老朽化による更新や緊急時モニタリング情報共有テレメータシステム等の改修費）による増額。",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策 電源開発促進勘定"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      17765
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 5401148000,
+    "supplementaryBudget": 2947683000,
+    "carryoverFromPrevious": 2068804000,
+    "reserveFunds": null,
+    "totalBudget": 10417635000,
+    "expenditure": null,
+    "nextYearRequest": 9935011000,
+    "executionRateReported": null,
+    "changeReason": "福島第一原子力発電所事故（2011年3月）後に新たなモニタリング体制の考え方に基づいて整備した資機材が設置から１０年以上が経過し電子部品等の劣化や故障が生じている施設設備等の更新及び原子力発電施設等緊急時安全対策交付金から移管された資機材の保守費（モニタリングポストの老朽化による更新や緊急時モニタリング情報共有テレメータシステム等の改修費）による増額。",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策 電源開発促進勘定"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      17764
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 6705035000,
+    "supplementaryBudget": 2509685000,
+    "carryoverFromPrevious": 2401322000,
+    "reserveFunds": null,
+    "totalBudget": 11616042000,
+    "expenditure": 7265846000,
+    "nextYearRequest": 9200000000,
+    "executionRateReported": 62.6,
+    "changeReason": "環境放射線監視を行うための資機材の更新需要に対応するための増。\n「新たな成長推進枠」2,492",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策特別会計電源開発促進勘定"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      20012
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 6091941000,
+    "supplementaryBudget": 2405820000,
+    "carryoverFromPrevious": 2568088000,
+    "reserveFunds": null,
+    "totalBudget": 11065849000,
+    "expenditure": 7998250000,
+    "nextYearRequest": 9524000000,
+    "executionRateReported": 72.3,
+    "changeReason": "環境放射線監視を行うための資機材の更新需要に対応するための増。\n「重要政策推進枠」3,427",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策特別会計電源開発促進勘定"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      20011
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 6018529000,
+    "supplementaryBudget": 1400646000,
+    "carryoverFromPrevious": 2405820000,
+    "reserveFunds": null,
+    "totalBudget": 9824995000,
+    "expenditure": 9651061000,
+    "nextYearRequest": 10734000000,
+    "executionRateReported": 98.2,
+    "changeReason": "環境放射線監視を行うための資機材の更新需要に対応するための増。\n「重要政策推進枠」2,556百万円",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策 電源開発促進勘定",
+     "エネルギー対策特別会計電源開発促進勘定"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      20009,
+      20010
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 6018529000,
+    "supplementaryBudget": 2068804000,
+    "carryoverFromPrevious": 1400646000,
+    "reserveFunds": null,
+    "totalBudget": 9487979000,
+    "expenditure": 9420819000,
+    "nextYearRequest": 9940689000,
+    "executionRateReported": 99.3,
+    "changeReason": "福島第一原子力発電所事故（2011年3月）後に新たなモニタリング体制の考え方に基づいて整備した資機材が設置から１０年以上が経過し電子部品等の劣化や故障が生じている施設設備等の更新及び原子力発電施設等緊急時安全対策交付金から移管された資機材の保守費（モニタリングポストの老朽化による更新や緊急時モニタリング情報共有テレメータシステム等の改修費）による増額。",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策 電源開発促進勘定"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      20008
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 5401148000,
+    "supplementaryBudget": 2947683000,
+    "carryoverFromPrevious": 2068804000,
+    "reserveFunds": null,
+    "totalBudget": 10417635000,
+    "expenditure": 10104322000,
+    "nextYearRequest": 9935011000,
+    "executionRateReported": 97.0,
+    "changeReason": "福島第一原子力発電所事故（2011年3月）後に新たなモニタリング体制の考え方に基づいて整備した資機材が設置から１０年以上が経過し電子部品等の劣化や故障が生じている施設設備等の更新及び原子力発電施設等緊急時安全対策交付金から移管された資機材の保守費（モニタリングポストの老朽化による更新や緊急時モニタリング情報共有テレメータシステム等の改修費）による増額。",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策 電源開発促進勘定"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      20007
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2026,
+    "initialBudget": 5598018000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 2947683000,
+    "reserveFunds": null,
+    "totalBudget": 8545701000,
+    "expenditure": null,
+    "nextYearRequest": 12210587000,
+    "executionRateReported": null,
+    "changeReason": "福島第一原子力発電所事故（2011年3月）後に新たなモニタリング体制の考え方に基づいて整備した資機材が設置から10年以上が経過し電子部品等の劣化や故障が生じている施設設備等の更新、及び原子力安全施設等緊急時安全対策交付金から移管された資機材の保守費（モニタリングポストの老朽化による更新や緊急時モニタリング情報共有テレメータシステム等の改修費）による増額。",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策 電源開発促進勘定"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      20006
+     ]
+    }
+   }
+  ]
+ },
+ "kpis": {
+  "2024": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "原子力施設が立地又は隣接する２４道府県に対し、環境放射線の監視を行うために必要な施設等の整備、原子力施設周辺における環境放射線の調査等を実施するための資金を交付し、空間線量率の測定を行う。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      75875,
+      75877,
+      75878,
+      75879,
+      75880,
+      75885,
+      75886,
+      75887,
+      75888,
+      75889,
+      75890,
+      75891,
+      75892
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "原子力施設が立地又は隣接する２４道府県に対し、環境放射線の監視を行うために必要な施設等の整備、原子力施設周辺における環境放射線の調査等を実施するための資金を交付し、環境試料の測定を行う。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      75876,
+      75881,
+      75882,
+      75883,
+      75884
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "原子力施設が立地又は隣接する２４道府県に対し、環境放射線の監視を行うために必要な施設等の整備、原子力施設周辺における環境放射線の調査等を実施するための資金を交付し、空間線量率の測定を行う。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      75693,
+      75695,
+      75696,
+      75697,
+      75698,
+      75703,
+      75704,
+      75705,
+      75706,
+      75707,
+      75708,
+      75709,
+      75710
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "原子力施設が立地又は隣接する２４道府県に対し、環境放射線の監視を行うために必要な施設等の整備、原子力施設周辺における環境放射線の調査等を実施するための資金を交付し、環境試料の測定を行う。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      75694,
+      75699,
+      75700,
+      75701,
+      75702
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "原子力施設が立地又は隣接する２４道府県に対し、環境放射線の監視を行うために必要な施設等の整備、原子力施設周辺における環境放射線の調査等を実施するための資金を交付し、空間線量率の測定を行う。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2025": 1.0
+     },
+     "target": {
+      "2020": 227726.0,
+      "2021": 208517.0,
+      "2022": 208909.0,
+      "2023": 232479.0,
+      "2024": 257356.0,
+      "2025": 256237.0,
+      "2026": 254204.0
+     },
+     "actual": {
+      "2020": 208517.0,
+      "2021": 208909.0,
+      "2022": 232479.0,
+      "2023": 257356.0,
+      "2024": 256237.0,
+      "2025": 254204.0
+     },
+     "achievement": {
+      "2020": 91.6,
+      "2021": 100.2,
+      "2022": 111.3,
+      "2023": 110.7,
+      "2024": 99.6,
+      "2025": 99.2
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      75056,
+      75058,
+      75059,
+      75060,
+      75061,
+      75062,
+      75063,
+      75064,
+      75065,
+      75066,
+      75067,
+      75068,
+      75069
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "原子力施設が立地又は隣接する２４道府県に対し、環境放射線の監視を行うために必要な施設等の整備、原子力施設周辺における環境放射線の調査等を実施するための資金を交付し、環境試料の測定を行う。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2020": 60528.0,
+      "2021": 60192.0,
+      "2022": 54456.0,
+      "2023": 60192.0,
+      "2024": 46352.0,
+      "2025": 47589.0,
+      "2026": 51220.0
+     },
+     "actual": {
+      "2020": 60192.0,
+      "2021": 54456.0,
+      "2022": 60192.0,
+      "2023": 46352.0,
+      "2024": 47589.0,
+      "2025": 51220.0
+     },
+     "achievement": {
+      "2020": 99.4,
+      "2021": 90.5,
+      "2022": 110.5,
+      "2023": 77.0,
+      "2024": 102.7,
+      "2025": 107.6
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      75057,
+      75070,
+      75071,
+      75072,
+      75073
+     ]
+    }
+   }
+  ]
+ },
+ "recipients": {
+  "2024": [
+   {
+    "block": "A",
+    "blockName": "福島県ほか２３道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": 8250415000,
+    "name": "福島県",
+    "corporateNumber": "7000020070009",
+    "isOther": false,
+    "recipientTotal": 1171847000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 1171847000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75318
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか２３道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "青森県",
+    "corporateNumber": "2000020020001",
+    "isOther": false,
+    "recipientTotal": 901525000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 901525000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75319
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか２３道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "福井県",
+    "corporateNumber": "4000020180009",
+    "isOther": false,
+    "recipientTotal": 727004000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 727004000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75320
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか２３道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "北海道",
+    "corporateNumber": "7000020010006",
+    "isOther": false,
+    "recipientTotal": 698674000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 698674000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75321
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか２３道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "島根県",
+    "corporateNumber": "1000020320005",
+    "isOther": false,
+    "recipientTotal": 578666000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 578666000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75322
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか２３道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "茨城県",
+    "corporateNumber": "2000020080004",
+    "isOther": false,
+    "recipientTotal": 434381000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 434381000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75323
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか２３道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "新潟県",
+    "corporateNumber": "5000020150002",
+    "isOther": false,
+    "recipientTotal": 403128000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 403128000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75324
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか２３道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "鹿児島県",
+    "corporateNumber": "8000020460001",
+    "isOther": false,
+    "recipientTotal": 373363000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 373363000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75325
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか２３道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "静岡県",
+    "corporateNumber": "7000020220001",
+    "isOther": false,
+    "recipientTotal": 325604000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 325604000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75326
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか２３道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "石川県",
+    "corporateNumber": "2000020170003",
+    "isOther": false,
+    "recipientTotal": 311747000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 311747000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75327
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか２３道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "宮城県",
+    "corporateNumber": "8000020040002",
+    "isOther": false,
+    "recipientTotal": 286705000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 286705000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75328
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか２３道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "京都府",
+    "corporateNumber": "2000020260002",
+    "isOther": false,
+    "recipientTotal": 284008000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 284008000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75329
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか２３道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "長崎県",
+    "corporateNumber": "4000020420000",
+    "isOther": false,
+    "recipientTotal": 277699000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 277699000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75330
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか２３道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "愛媛県",
+    "corporateNumber": "1000020380008",
+    "isOther": false,
+    "recipientTotal": 239171000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 239171000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75331
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか２３道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "佐賀県",
+    "corporateNumber": "1000020410004",
+    "isOther": false,
+    "recipientTotal": 205075000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 205075000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75332
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか２３道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "大阪府",
+    "corporateNumber": "4000020270008",
+    "isOther": false,
+    "recipientTotal": 191936000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 191936000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75333
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか２３道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "福岡県",
+    "corporateNumber": "6000020400009",
+    "isOther": false,
+    "recipientTotal": 185249000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 185249000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75334
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか２３道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "神奈川県",
+    "corporateNumber": "1000020140007",
+    "isOther": false,
+    "recipientTotal": 142911000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 142911000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75335
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか２３道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "鳥取県",
+    "corporateNumber": "7000020310000",
+    "isOther": false,
+    "recipientTotal": 120565000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 120565000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75336
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか２３道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "岡山県",
+    "corporateNumber": "4000020330001",
+    "isOther": false,
+    "recipientTotal": 106779000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 106779000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75337
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか２３道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "岐阜県",
+    "corporateNumber": "4000020210005",
+    "isOther": false,
+    "recipientTotal": 104508000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 104508000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75338
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか２３道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "滋賀県",
+    "corporateNumber": "7000020250007",
+    "isOther": false,
+    "recipientTotal": 89234000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 89234000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75339
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか２３道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "富山県",
+    "corporateNumber": "7000020160008",
+    "isOther": false,
+    "recipientTotal": 46521000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 46521000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75340
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか２３道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "山口県",
+    "corporateNumber": "2000020350001",
+    "isOther": false,
+    "recipientTotal": 44115000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 44115000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      75341
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "block": "A",
+    "blockName": "福島県ほか23道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県）において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": 7352016000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 2311479000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 2311479000,
+    "contractMethod": "補助金等交付",
+    "bidders": 14,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71589
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか23道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県）において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "福島県",
+    "corporateNumber": "7000020070009",
+    "isOther": false,
+    "recipientTotal": 808761000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 808761000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71590
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか23道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県）において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "宮城県",
+    "corporateNumber": "8000020040002",
+    "isOther": false,
+    "recipientTotal": 748888000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 748888000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71591
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか23道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県）において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "茨城県",
+    "corporateNumber": "2000020080004",
+    "isOther": false,
+    "recipientTotal": 556812000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 556812000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71592
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか23道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県）において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "青森県",
+    "corporateNumber": "2000020020001",
+    "isOther": false,
+    "recipientTotal": 531048000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 531048000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71593
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか23道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県）において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "新潟県",
+    "corporateNumber": "5000020150002",
+    "isOther": false,
+    "recipientTotal": 485214000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 485214000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71594
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか23道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県）において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "福井県",
+    "corporateNumber": "4000020180009",
+    "isOther": false,
+    "recipientTotal": 447973000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 447973000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71595
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか23道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県）において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "島根県",
+    "corporateNumber": "1000020320005",
+    "isOther": false,
+    "recipientTotal": 382336000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 382336000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71596
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか23道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県）において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "北海道",
+    "corporateNumber": "7000020010006",
+    "isOther": false,
+    "recipientTotal": 370698000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 370698000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71597
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか23道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県）において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "滋賀県",
+    "corporateNumber": "7000020250007",
+    "isOther": false,
+    "recipientTotal": 370097000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 370097000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71598
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか23道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県）において原子力施設から放出される放射性物質が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "静岡県",
+    "corporateNumber": "7000020220001",
+    "isOther": false,
+    "recipientTotal": 338710000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 338710000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      71599
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "block": "A",
+    "blockName": "福島県ほか23道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物資が周辺環境に与える影響等を調査",
+    "blockTotal": 7156639000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 2504713000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 2504713000,
+    "contractMethod": "補助金等交付",
+    "bidders": 14,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70176
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか23道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物資が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "福島県",
+    "corporateNumber": "7000020070009",
+    "isOther": false,
+    "recipientTotal": 698436000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 698436000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70177
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか23道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物資が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "佐賀県",
+    "corporateNumber": "1000020410004",
+    "isOther": false,
+    "recipientTotal": 533084000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 533084000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70178
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか23道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物資が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "茨城県",
+    "corporateNumber": "2000020080004",
+    "isOther": false,
+    "recipientTotal": 467741000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 467741000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70179
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか23道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物資が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "福井県",
+    "corporateNumber": "4000020180009",
+    "isOther": false,
+    "recipientTotal": 465309000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 465309000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70180
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか23道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物資が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "青森県",
+    "corporateNumber": "2000020020001",
+    "isOther": false,
+    "recipientTotal": 461081000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 461081000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70181
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか23道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物資が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "静岡県",
+    "corporateNumber": "7000020220001",
+    "isOther": false,
+    "recipientTotal": 452953000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 452953000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70182
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか23道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物資が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "島根県",
+    "corporateNumber": "1000020320005",
+    "isOther": false,
+    "recipientTotal": 444549000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 444549000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70183
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか23道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物資が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "愛媛県",
+    "corporateNumber": "1000020380008",
+    "isOther": false,
+    "recipientTotal": 424517000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 424517000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70184
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか23道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物資が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "新潟県",
+    "corporateNumber": "5000020150002",
+    "isOther": false,
+    "recipientTotal": 355515000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 355515000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70185
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "福島県ほか23道府県",
+    "role": "地方公共団体（原子力施設立地・隣接道府県（24道府県））において原子力施設から放出される放射性物資が周辺環境に与える影響等を調査",
+    "blockTotal": null,
+    "name": "鹿児島県",
+    "corporateNumber": "8000020460001",
+    "isOther": false,
+    "recipientTotal": 348741000,
+    "contractSummary": "放射線監視等交付金",
+    "amount": 348741000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      70186
+     ]
+    }
+   }
+  ]
+ },
+ "inspection": {
+  "2024": {
+   "selfCheck": "各道府県からの交付申請・審査の過程で、コスト削減や効率化に向けた協議を行っている。また、必要な活動内容に絞って交付しており、事業終了後においては、交付申請に基づく支出内容であったか、経済性・効率性が確保されているか等について確定検査時に確認を行っている。また、原子力施設の運転を行うに当たって、住民の安全確保の観点から放射線監視体制を構築・維持する必要がある立地自治体・隣接自治体において整備が行われており、成果目標に見合ったものとなっている。",
+   "improvementDirection": "引き続きコスト削減および効率化に向けた交付自治体との協議および確定検査を実施し、経済的、効率的な事業実施に努める。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "事業全体の抜本的な改善",
+   "teamFindingDetail": "引き続き、令和４年度公開プロセスの外部有識者所見を踏まえ、適切に対応すること。",
+   "reflection": "執行等改善",
+   "reflectionDetail": "令和４年度公開プロセスの外部有識者所見を踏まえ、例えば、システム更新について、国が統一的に進めるとともに経費削減できるようクラウド活用の調査研究費を令和5年度予算より確保し、実現に向け検討を進めている。また、令和5年度予算要求より、各自治体の監視内容に過不足が生じないよう、次年度概算要求に係る申請計画について自治体個別にヒアリングを行い、原子力災害対策指針補足参考資料等に照らして必要な調整を行うよう改善した。その他、モニタリングポストの重複についても、実態を把握した上で対応を進める等、改善を進めている。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2024-4-1",
+    "sha256": "73aa5512b664cb78499c381e6fa3bc786e95500c166bc94f1f3def07f9f388db",
+    "records": [
+     3588
+    ]
+   }
+  },
+  "2025": {
+   "selfCheck": "各道府県からの交付申請・審査の過程で、コスト削減や効率化に向けた協議を行っている。また、必要な活動内容に絞って交付しており、事業終了後においては、交付申請に基づく支出内容であったか、経済性・効率性が確保されているか等について確定検査時に確認を行っている。また、原子力施設の運転を行うに当たって、住民の安全確保の観点から放射線監視体制を構築・維持する必要がある立地自治体・隣接自治体において整備が行われており、成果目標に見合ったものとなっている。",
+   "improvementDirection": "引き続きコスト削減や効率化に向けた交付自治体との協議及び確定検査を実施し、経済的・効率的な事業実施に努める。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "事業内容の一部改善",
+   "teamFindingDetail": "予算額が大きいため、支出の妥当性を検証し、必要額を精査した上での予算要求とすること。",
+   "reflection": "執行等改善",
+   "reflectionDetail": "各道府県の交付申請前に説明会を開催し、廉価の資機材の導入、ランニングコストの削減の検討等、コスト削減や効率化に関する取組を依頼した。また、各自治体の要望の詳細について、個別のヒアリング等を行い、各自治体の実情を把握した上で必要性を精査する等、効率的な執行に向けた取組を進めている。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2025-4-1",
+    "sha256": "93248128997ba9cef4ada8f49c4d012dcb5f6fbb72a9a3148e9c07d1ae98184d",
+    "records": [
+     3400
+    ]
+   }
+  },
+  "2026": {
+   "selfCheck": "各道府県からの交付申請・審査の過程で、コスト削減や効率化に向けた協議を行っている。また、必要な活動内容に絞って交付しており、事業終了後においては、交付申請に基づく支出内容であったか、経済性・効率性が確保されているか等について確定検査時に確認を行っている。\nまた、原子力施設の運転を行うに当たって、住民の安全確保の観点から放射線監視体制を構築・維持する必要がある立地自治体・隣接自治体において整備が行われており、成果目標に見合ったものとなっている。\n\nまた、補助金等に対する「点検の視点」に係る自己点検については以下のとおり。\n①効果検証を強化し、成果に基づく制度運用へ転換すべき\n　年度終了後、各自治体の事業内容や執行内容を提出させ、内容を精査し、必要に応じて現地にも確認に行く等、交付事業の成果を確認した上で次年度の交付を行う取組をしている。\n②政策目的と手段を精査し、公平で目的に即した政策設計・運用を徹底すべき\n　自治体ごとに財政支援に差が生じないよう、交付事業の手引きを配布したり、対象自治体を集め、説明会を開催するなど適切な制度・運用を維持するよう努めている。\n③事業構造や執行面の改善により、透明性・効率性を高め、不正・中抜きを防止すべき\n　年度終了後、各自治体の事業内容や執行内容を提出させ、内容を精査し、必要に応じて現地にも確認に行き、指導する等、適切な事業遂行が可能になるよう取り組んでいる。\n④補助金依存体質を改め、自治体・事業者の自立や成⾧につながる仕組みに改めるべき\n　各自治体の実情を把握し、適切な事業遂行が可能になるように各自治体ごとにヒアリングの場を設け自治体の自立的な活動に繋がる取組を行っている。\n⑤申請・報告等の事務負担を軽減し、現場が本来業務に専念できるようにすべき\n　交付要綱を改正し、年2回の交付申請時期を各自治体の状況に合わせることができるよう申請時期を限定しないように変更した。",
+   "improvementDirection": "引き続きコスト削減や効率化に向けた交付自治体との協議及び確定検査を実施し、経済的・効率的な事業実施に努める。",
+   "externalReviewTarget": "公開プロセス",
+   "externalReviewFinding": null,
+   "teamFinding": "事業内容の一部改善",
+   "teamFindingDetail": "公開プロセスの外部有識者所見を踏まえ、適切に対応すること。",
+   "reflection": "執行等改善",
+   "reflectionDetail": "・御意見を踏まえ、放射線モニタリングプラットフォーム（RAMP）によるコスト削減効果を国全体で示すことができる段階になった時点で、国民に分かりやすい形で説明していく。\n・御意見を踏まえ、RAMPによるコスト削減効果については、定量的に把握をし、今後の交付額算定や予算要求に反映していく。\n・御意見を踏まえ、設備故障率、欠測率、情報公表の迅速性等の質的指標も活用し、成果に基づく制度運用につなげる指標を検討する。\n・御意見のとおり、効率的な業務運営に取り組んでいるところではありますが、モニタリングポストやゲルマニウム半導体検出器等の資機材については、その購入や保守契約にあたり、電源、通信環境、周辺環境等の設置条件についての道府県ごとの違いを踏まえて行わざるを得ないため、国が一括契約することは困難です。それ以外の機器のうち、RAMPのように国が一括して調達を行うことにより効率的な業務運用ができる部分については、積極的に検討する。\n・原子力規制庁としても、道府県ごとの資機材の設置年数や更新の優先度の管理をして計画的に資機材更新を進めていくことで、道府県ごとの監視体制における均一性を確保することが重要であると考えています。現時点においては、毎年道府県からの資機材更新のためのスクリーニングにおいて、道府県が所有している資機材の使用年数や状態の確認等を行い、道府県ごとの監視体制における均一性を確保しています。今後は、いただいた御意見等を踏まえ、資機材の状態等を確認し、できる限り定量的に資機材の更新の優先度を把握していくことで、より計画的に資機材更新を進めていく。\n\nなお、各道府県の資機材の設置年数や故障状況等を確認し、資機材更新の計画等を踏まえた概算要求とした。また、各道府県向けに説明会を開催し、放射線モニタリングプラットフォームへの導入やランニングコストの削減検討など等、コスト削減や効率化に関する取組を依頼した。\nその他、各道府県への個別のヒアリング等を通して、各自治体の実情を把握し必要性を精査する等、効率的な執行に向けた取組を進めている。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2026-4-1",
+    "sha256": "6abc32bdc32f8e658d1c040d4bbb4ac0aaaf7c6589000292090a63b58877e242",
+    "records": [
+     3205
+    ]
+   }
+  }
+ }
+}

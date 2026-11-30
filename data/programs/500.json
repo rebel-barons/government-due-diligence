@@ -1,0 +1,5271 @@
+{
+ "id": "500",
+ "name": "福島再生加速化交付金",
+ "ministry": "復興庁",
+ "policyMinistry": "復興庁",
+ "selection": {
+  "rankInMinistry": 2,
+  "metric": 72155555000
+ },
+ "reviewYears": [
+  2024,
+  2025,
+  2026
+ ],
+ "sheets": {
+  "2024": {
+   "name": "福島再生加速化交付金",
+   "ministry": "復興庁",
+   "policyMinistry": "復興庁",
+   "bureau": null,
+   "purpose": "長期避難者への支援から早期帰還への対応までの施策や、新たな住民の移住・定住の促進、地域の魅力等の情報発信等の施策を一括した、使い勝手がよく、よりきめ細やかなニーズに対応できる交付金を地方公共団体に交付することにより、福島再生の加速化を図る。",
+   "issues": "福島においては、避難指示解除区域における生活環境の整備が進むなど、復興・再生に向けた動きが本格的に始まっているが、一方で、未だ多くの方々が避難生活を余儀なくされているなど、原子力災害被災地域における復興・再生は中長期的な対応が必要であり、復興のステージが進むにつれて生じる新たな課題や多様なニーズにきめ細かく対応していくことが重要であり、引き続き、国が前面に立って、福島の本格的な復興・再生に向け取り組んでいく必要がある。",
+   "overview": "原子力災害被災12市町村等が復興・再生の加速化のために実施する、帰還・移住等環境整備（生活拠点整備、農林水産業・商工業再開に向けた環境の整備、移住・定住の促進等）、長期避難者生活拠点形成（長期避難者向けの災害公営住宅整備等）、福島定住等緊急支援（子育て世帯が早期に帰還し安心して定住できる環境整備、放射性薬剤の研究・開発支援を通じたがん等への健康不安の解消、地域の魅力等の情報発信を持続的に実施できる体制づくり及び福島県産品等への風評払拭の促進）、既存ストック活用まちづくり支援（既存ストック（空き地・空き家等）を活用した被災12市町村のまちづくり支援）、浜通り地域等産業発展環境整備事業（福島浜通り地域等における産業発展に向けた環境整備）及び水産業共同利用施設復興促進整備事業（本格的な水産業の復興に向け、被災した市町村等が所有する水産業共同利用施設等の整備に対して支援）（以上の基幹事業のほか、効果促進事業（基幹事業と一体となって効果を増大させるソフト施策等の事業））について、交付金の交付を行うもの。",
+   "overviewUrl": "https://www.reconstruction.go.jp/topics/main-cat1/sub-cat1-17/",
+   "category": "前年度事業",
+   "startYear": 2013,
+   "startYearUnknown": false,
+   "endYear": 2025,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     344
+    ]
+   }
+  },
+  "2025": {
+   "name": "福島再生加速化交付金",
+   "ministry": "復興庁",
+   "policyMinistry": "復興庁",
+   "bureau": null,
+   "purpose": "長期避難者の生活拠点整備、避難住民の帰還のための生活拠点整備等に加え、移住・定住の促進、交流人口・関係人口の拡大等に資する施策を一括して支援することにより、被災地域の復興・再生の加速化を図る。",
+   "issues": "福島の復興・再生には中長期的な対応が必要であり、第２期復興・創生期間以降も引き続き国が前面に立って取り組む。こうした状況に鑑み、令和３年度からの当面10年間、復興のステージが進むにつれて生じる新たな課題や多様なニーズにきめ細かく対応しつつ、本格的な復興・再生に向けた取組を行う。",
+   "overview": "原子力災害被災12市町村等が復興・再生の加速化のために実施する、帰還・移住等環境整備（生活拠点整備、農林水産業・商工業再開に向けた環境の整備、移住・定住の促進等）、長期避難者生活拠点形成（長期避難者向けの災害公営住宅整備等）、福島定住等緊急支援（子育て世帯が早期に帰還し安心して定住できる環境整備、放射性薬剤の研究・開発支援を通じたがん等への健康不安の解消、地域の魅力等の情報発信を持続的に実施できる体制づくり及び福島県産品等への風評払拭の促進）、既存ストック活用まちづくり支援（既存ストック（空き地・空き家等）を活用した被災12市町村のまちづくり支援）、浜通り地域等産業発展環境整備事業（福島浜通り地域等における産業発展に向けた環境整備）及び水産業共同利用施設復興促進整備事業（本格的な水産業の復興に向け、被災した市町村等が所有する水産業共同利用施設等の整備に対して支援）に係る基幹事業及び効果促進事業（基幹事業と一体となってその効果を増大させるために必要な事業）について、交付金の交付を行うもの。",
+   "overviewUrl": "https://www.reconstruction.go.jp/topics/main-cat1/sub-cat1-17/",
+   "category": "前年度事業",
+   "startYear": 2013,
+   "startYearUnknown": false,
+   "endYear": 2030,
+   "noEndPlanned": false,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": "補正予算成立後（令和７年１２月）に追記",
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     327
+    ]
+   }
+  },
+  "2026": {
+   "name": "福島再生加速化交付金",
+   "ministry": "復興庁",
+   "policyMinistry": "復興庁",
+   "bureau": null,
+   "purpose": "長期避難者の生活拠点整備、避難住民の帰還のための生活拠点整備等に加え、移住・定住の促進、交流人口・関係人口の拡大等に資する施策を一括して支援することにより、被災地域の復興・再生の加速化を図る。",
+   "issues": "福島の復興・再生には中長期的な対応が必要であり、第２期復興・創生期間以降も引き続き国が前面に立って取り組む。こうした状況に鑑み、令和３年度からの当面10年間、復興のステージが進むにつれて生じる新たな課題や多様なニーズにきめ細かく対応しつつ、本格的な復興・再生に向けた取組を行う。",
+   "overview": "原子力災害被災12市町村等が復興・再生の加速化のために実施する、帰還・移住等環境整備（生活拠点整備、農林水産業・商工業再開に向けた環境の整備、移住・定住の促進等）、長期避難者生活拠点形成（長期避難者向けの災害公営住宅整備等）、福島定住等緊急支援（子育て世帯が早期に帰還し安心して定住できる環境整備、放射性薬剤の研究・開発支援を通じたがん等への健康不安の解消、地域の魅力等の情報発信を持続的に実施できる体制づくり及び福島県産品等への風評払拭の促進）、既存ストック活用まちづくり支援（既存ストック（空き地・空き家等）を活用した被災12市町村のまちづくり支援）、浜通り地域等産業発展環境整備事業（福島浜通り地域等における産業発展に向けた環境整備）及び水産業共同利用施設復興促進整備事業（本格的な水産業の復興に向け、被災した市町村等が所有する水産業共同利用施設等の整備に対して支援）に係る基幹事業及び効果促進事業（基幹事業と一体となってその効果を増大させるために必要な事業）について、交付金の交付を行うもの。",
+   "overviewUrl": "https://www.reconstruction.go.jp/topics/main-cat1/sub-cat1-17/",
+   "category": "前年度事業",
+   "startYear": 2013,
+   "startYearUnknown": false,
+   "endYear": 2030,
+   "noEndPlanned": false,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": "補正予算成立後（令和７年１２月）に追記",
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     320
+    ]
+   }
+  }
+ },
+ "financials": {
+  "2024": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 72070000000,
+    "supplementaryBudget": -5952000000,
+    "carryoverFromPrevious": 22393000000,
+    "reserveFunds": null,
+    "totalBudget": 88511000000,
+    "expenditure": 73095000000,
+    "nextYearRequest": 70814000000,
+    "executionRateReported": 82.6,
+    "changeReason": "対象地域の地方公共団体における事業の進捗を踏まえた申請見込みを積み上げたものであり、結果として前年度に比べ減額となったもの。",
+    "remarks": null,
+    "accounts": [
+     "東日本大震災復興特別会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      1368
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 70084000000,
+    "supplementaryBudget": -14483000000,
+    "carryoverFromPrevious": 9292000000,
+    "reserveFunds": -230000000,
+    "totalBudget": 64663000000,
+    "expenditure": 40416000000,
+    "nextYearRequest": 62109000000,
+    "executionRateReported": 62.5,
+    "changeReason": "対象地域の地方公共団体における事業の進捗を踏まえた申請見込みを積み上げたものであり、結果として前年度に比べ減額となったもの。",
+    "remarks": null,
+    "accounts": [
+     "東日本大震災復興特別会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      1367
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 60179000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 19845000000,
+    "reserveFunds": null,
+    "totalBudget": 80024000000,
+    "expenditure": 63230000000,
+    "nextYearRequest": 60710000000,
+    "executionRateReported": 79.0,
+    "changeReason": "対象地域の地方公共団体における事業の進捗等を踏まえた申請見込みを積み上げたものであり、結果として前年度に比べ増額となったもの。",
+    "remarks": null,
+    "accounts": [
+     "東日本大震災復興",
+     "東日本大震災復興特別会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      1365,
+      1366
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 60149719000,
+    "supplementaryBudget": -2247852000,
+    "carryoverFromPrevious": 12056441000,
+    "reserveFunds": null,
+    "totalBudget": 69958308000,
+    "expenditure": null,
+    "nextYearRequest": 60192374000,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "東日本大震災復興"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      1364
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 72070000000,
+    "supplementaryBudget": -5952000000,
+    "carryoverFromPrevious": 22393000000,
+    "reserveFunds": null,
+    "totalBudget": 88511000000,
+    "expenditure": 73095000000,
+    "nextYearRequest": 70814000000,
+    "executionRateReported": 82.6,
+    "changeReason": "対象地域の地方公共団体における事業の進捗を踏まえた申請見込みを積み上げたものであり、結果として前年度に比べ減額となったもの。",
+    "remarks": null,
+    "accounts": [
+     "東日本大震災復興特別会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1633
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 70084000000,
+    "supplementaryBudget": -14483000000,
+    "carryoverFromPrevious": 9292000000,
+    "reserveFunds": -230000000,
+    "totalBudget": 64663000000,
+    "expenditure": 40416000000,
+    "nextYearRequest": 62109000000,
+    "executionRateReported": 62.5,
+    "changeReason": "対象地域の地方公共団体における事業の進捗を踏まえた申請見込みを積み上げたものであり、結果として前年度に比べ減額となったもの。",
+    "remarks": null,
+    "accounts": [
+     "東日本大震災復興特別会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1632
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 60179000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 19845000000,
+    "reserveFunds": null,
+    "totalBudget": 80024000000,
+    "expenditure": 63230000000,
+    "nextYearRequest": 60710000000,
+    "executionRateReported": 79.0,
+    "changeReason": "対象地域の地方公共団体における事業の進捗等を踏まえた申請見込みを積み上げたものであり、結果として前年度に比べ増額となったもの。",
+    "remarks": null,
+    "accounts": [
+     "東日本大震災復興",
+     "東日本大震災復興特別会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1630,
+      1631
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 60149719000,
+    "supplementaryBudget": -2247852000,
+    "carryoverFromPrevious": 14253688000,
+    "reserveFunds": null,
+    "totalBudget": 72155555000,
+    "expenditure": 56899580000,
+    "nextYearRequest": 60192374000,
+    "executionRateReported": 78.9,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "東日本大震災復興"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1629
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 59936895000,
+    "supplementaryBudget": -3612250000,
+    "carryoverFromPrevious": 12491694000,
+    "reserveFunds": null,
+    "totalBudget": 68816339000,
+    "expenditure": null,
+    "nextYearRequest": 60555674000,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "東日本大震災復興"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1628
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 72070000000,
+    "supplementaryBudget": -5952000000,
+    "carryoverFromPrevious": 22393000000,
+    "reserveFunds": null,
+    "totalBudget": 88511000000,
+    "expenditure": 73095000000,
+    "nextYearRequest": 70814000000,
+    "executionRateReported": 82.6,
+    "changeReason": "対象地域の地方公共団体における事業の進捗を踏まえた申請見込みを積み上げたものであり、結果として前年度に比べ減額となったもの。",
+    "remarks": null,
+    "accounts": [
+     "東日本大震災復興特別会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1912
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 70084000000,
+    "supplementaryBudget": -14483000000,
+    "carryoverFromPrevious": 9292000000,
+    "reserveFunds": -230000000,
+    "totalBudget": 64663000000,
+    "expenditure": 40416000000,
+    "nextYearRequest": 62109000000,
+    "executionRateReported": 62.5,
+    "changeReason": "対象地域の地方公共団体における事業の進捗を踏まえた申請見込みを積み上げたものであり、結果として前年度に比べ減額となったもの。",
+    "remarks": null,
+    "accounts": [
+     "東日本大震災復興特別会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1911
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 60179000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 19845000000,
+    "reserveFunds": null,
+    "totalBudget": 80024000000,
+    "expenditure": 63230000000,
+    "nextYearRequest": 60710000000,
+    "executionRateReported": 79.0,
+    "changeReason": "対象地域の地方公共団体における事業の進捗等を踏まえた申請見込みを積み上げたものであり、結果として前年度に比べ増額となったもの。",
+    "remarks": null,
+    "accounts": [
+     "東日本大震災復興",
+     "東日本大震災復興特別会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1909,
+      1910
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 60149719000,
+    "supplementaryBudget": -2247852000,
+    "carryoverFromPrevious": 14253688000,
+    "reserveFunds": null,
+    "totalBudget": 72155555000,
+    "expenditure": 56899580000,
+    "nextYearRequest": 60192374000,
+    "executionRateReported": 78.9,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "東日本大震災復興"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1908
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 59936895000,
+    "supplementaryBudget": -3612250000,
+    "carryoverFromPrevious": 12491694000,
+    "reserveFunds": null,
+    "totalBudget": 68816339000,
+    "expenditure": 52677655000,
+    "nextYearRequest": 60555674000,
+    "executionRateReported": 76.5,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "東日本大震災復興"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1907
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2026,
+    "initialBudget": 59061942000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 12351481276,
+    "reserveFunds": null,
+    "totalBudget": 71413423276,
+    "expenditure": null,
+    "nextYearRequest": 41986533000,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "東日本大震災復興"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1906
+     ]
+    }
+   }
+  ]
+ },
+ "kpis": {
+  "2024": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "地方公共団体（原子力災害被災12市町村等）における、住民の帰還や新たな住民の移住・定住の促進を図るための環境を整備する事業、長期避難者の生活拠点の形成のための事業、地域の魅力等の情報発信等のための事業など、復興・再生の加速化のために実施する事業に対し支援",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      7293
+     ]
+    }
+   },
+   {
+    "number": "11",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "住民の帰還や新たな住民の移住・定住促進のための環境整備、長期避難者の生活拠点形成、地域の魅力等の情報発信など、施設整備等の事業の実施",
+    "indicator": "配分事業数",
+    "unit": "事業",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      7294,
+      7295,
+      7296,
+      7297
+     ]
+    }
+   },
+   {
+    "number": "12",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "住民の帰還や新たな住民の移住・定住促進のための環境整備、長期避難者の生活拠点形成、地域の魅力等の情報発信など、施設整備等の事業の実施",
+    "indicator": "被災12市町村等に対して国が支援した経費",
+    "unit": "百万円",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      7298,
+      7299,
+      7300,
+      7301
+     ]
+    }
+   },
+   {
+    "number": "21",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "交付対象項目毎に参照",
+    "indicator": "交付対象項目毎に参照",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      7302,
+      7303,
+      7304,
+      7305
+     ]
+    }
+   },
+   {
+    "number": "31",
+    "type": "アウトカム",
+    "period": "中期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "交付対象項目毎に参照",
+    "indicator": "交付対象項目毎に参照",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      7306,
+      7307,
+      7308,
+      7309
+     ]
+    }
+   },
+   {
+    "number": "41",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "交付対象項目毎に参照",
+    "indicator": "交付対象項目毎に参照",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      7310,
+      7311,
+      7312,
+      7313
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "地方公共団体（原子力災害被災12市町村等）における、住民の帰還や新たな住民の移住・定住の促進を図るための環境を整備する事業、長期避難者の生活拠点の形成のための事業、地域の魅力等の情報発信等のための事業など、復興・再生の加速化のために実施する事業に対し支援",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      7241
+     ]
+    }
+   },
+   {
+    "number": "11",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "住民の帰還や新たな住民の移住・定住促進のための環境整備、長期避難者の生活拠点形成、地域の魅力等の情報発信など、施設整備等の事業の実施",
+    "indicator": "配分事業数",
+    "unit": "事業",
+    "direction": null,
+    "dataSource": "実績値は、自治体が交付申請した個々の事業数の合計であり、年度内に同一事業に複数回交付があった場合は重複を排除している。当初見込み値は、予算要求時に復興庁が福島県及び対象市町村等に聞き取った翌年度の事業数の見込み値等。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      7242,
+      7243,
+      7244,
+      7245
+     ]
+    }
+   },
+   {
+    "number": "12",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "住民の帰還や新たな住民の移住・定住促進のための環境整備、長期避難者の生活拠点形成、地域の魅力等の情報発信など、施設整備等の事業の実施",
+    "indicator": "被災12市町村等に対して国が支援した経費",
+    "unit": "百万円",
+    "direction": null,
+    "dataSource": "実績値は、福島再生加速化交付金の各年度の決算額。当初見込み値は、当初予算現額（当初予算額及び前年度繰越額の合計）。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      7246,
+      7247,
+      7248,
+      7249
+     ]
+    }
+   },
+   {
+    "number": "21",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "交付対象項目毎に参照",
+    "indicator": "交付対象項目毎に参照",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "交付対象項目毎に参照",
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      7250,
+      7251,
+      7252,
+      7253
+     ]
+    }
+   },
+   {
+    "number": "31",
+    "type": "アウトカム",
+    "period": "中期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "交付対象項目毎に参照",
+    "indicator": "交付対象項目毎に参照",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "交付対象項目毎に参照",
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      7254,
+      7255,
+      7256,
+      7257
+     ]
+    }
+   },
+   {
+    "number": "41",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "交付対象項目毎に参照",
+    "indicator": "交付対象項目毎に参照",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "交付対象項目毎に参照",
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      7258,
+      7259,
+      7260,
+      7261
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "地方公共団体（原子力災害被災12市町村等）における、住民の帰還や新たな住民の移住・定住の促進を図るための環境を整備する事業、長期避難者の生活拠点の形成のための事業、地域の魅力等の情報発信等のための事業など、復興・再生の加速化のために実施する事業に対し支援",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      7449
+     ]
+    }
+   },
+   {
+    "number": "11",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "住民の帰還や新たな住民の移住・定住促進のための環境整備、長期避難者の生活拠点形成、地域の魅力等の情報発信など、施設整備等の事業の実施",
+    "indicator": "配分事業数",
+    "unit": "事業",
+    "direction": null,
+    "dataSource": "実績値は、自治体が交付申請した個々の事業数の合計であり、年度内に同一事業に複数回交付があった場合は重複を排除している。\n当初見込み値は、予算要求時に復興庁が福島県及び対象市町村等に聞き取った翌年度の事業数の見込み値等。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2020": 470.0,
+      "2021": 478.0,
+      "2022": 559.0,
+      "2023": 455.0,
+      "2024": 474.0,
+      "2025": 447.0,
+      "2026": 488.0
+     },
+     "actual": {
+      "2020": 364.0,
+      "2021": 456.0,
+      "2022": 433.0,
+      "2023": 454.0,
+      "2024": 454.0,
+      "2025": 466.0
+     },
+     "achievement": {
+      "2020": 77.4,
+      "2021": 95.4,
+      "2022": 77.5,
+      "2023": 99.8,
+      "2024": 95.8,
+      "2025": 104.3
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      7450,
+      7451,
+      7452,
+      7453
+     ]
+    }
+   },
+   {
+    "number": "12",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "住民の帰還や新たな住民の移住・定住促進のための環境整備、長期避難者の生活拠点形成、地域の魅力等の情報発信など、施設整備等の事業の実施",
+    "indicator": "被災12市町村等に対して国が支援した経費",
+    "unit": "百万円",
+    "direction": null,
+    "dataSource": "実績値は、福島再生加速化交付金の各年度の決算額。\n当初見込み値は、当初予算現額（当初予算額及び前年度繰越額の合計）。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2020": 82474.0,
+      "2021": 88510.0,
+      "2022": 64663.0,
+      "2023": 80024.0,
+      "2024": 72156.0,
+      "2025": 68816.0,
+      "2026": 59062.0
+     },
+     "actual": {
+      "2020": 53088.0,
+      "2021": 73095.0,
+      "2022": 40416.0,
+      "2023": 63230.0,
+      "2024": 56900.0,
+      "2025": 52678.0
+     },
+     "achievement": {
+      "2020": 64.4,
+      "2021": 82.6,
+      "2022": 62.5,
+      "2023": 79.0,
+      "2024": 78.9,
+      "2025": 76.5
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      7454,
+      7455,
+      7456,
+      7457
+     ]
+    }
+   },
+   {
+    "number": "21",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "交付対象項目毎に参照",
+    "indicator": "交付対象項目毎に参照",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "交付対象項目毎に参照",
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      7458,
+      7459,
+      7460,
+      7461
+     ]
+    }
+   },
+   {
+    "number": "31",
+    "type": "アウトカム",
+    "period": "中期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "交付対象項目毎に参照",
+    "indicator": "交付対象項目毎に参照",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "交付対象項目毎に参照",
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2024": 1.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      7462,
+      7463,
+      7464,
+      7465
+     ]
+    }
+   },
+   {
+    "number": "41",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "交付対象項目毎に参照",
+    "indicator": "交付対象項目毎に参照",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "交付対象項目毎に参照",
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2024": 1.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      7466,
+      7467,
+      7468,
+      7469
+     ]
+    }
+   }
+  ]
+ },
+ "recipients": {
+  "2024": [
+   {
+    "block": "A",
+    "blockName": "内閣府",
+    "role": null,
+    "blockTotal": 1014271000,
+    "name": "内閣府",
+    "corporateNumber": "2000012010019",
+    "isOther": false,
+    "recipientTotal": 1014271000,
+    "contractSummary": "移替え",
+    "amount": 1014271000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7799
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "復興庁",
+    "role": null,
+    "blockTotal": 4599501000,
+    "name": "復興庁",
+    "corporateNumber": "4000012010017",
+    "isOther": false,
+    "recipientTotal": 4599501000,
+    "contractSummary": "執行",
+    "amount": 4599501000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7800
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "こども家庭庁",
+    "role": null,
+    "blockTotal": 1284000,
+    "name": "こども家庭庁",
+    "corporateNumber": "7000012010039",
+    "isOther": false,
+    "recipientTotal": 1284000,
+    "contractSummary": "移替え",
+    "amount": 1284000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7801
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "総務省",
+    "role": null,
+    "blockTotal": 1133000,
+    "name": "総務省",
+    "corporateNumber": "2000012020001",
+    "isOther": false,
+    "recipientTotal": 1133000,
+    "contractSummary": "移替え",
+    "amount": 1133000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7802
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "文部科学省",
+    "role": null,
+    "blockTotal": 2224507000,
+    "name": "文部科学省",
+    "corporateNumber": "7000012060001",
+    "isOther": false,
+    "recipientTotal": 2224507000,
+    "contractSummary": "移替え",
+    "amount": 2224507000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7803
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "厚生労働省",
+    "role": null,
+    "blockTotal": 1668445000,
+    "name": "厚生労働省",
+    "corporateNumber": "6000012070001",
+    "isOther": false,
+    "recipientTotal": 1668445000,
+    "contractSummary": "移替え",
+    "amount": 1668445000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7804
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "農林水産省",
+    "role": null,
+    "blockTotal": 30885146000,
+    "name": "農林水産省",
+    "corporateNumber": "5000012080001",
+    "isOther": false,
+    "recipientTotal": 30885146000,
+    "contractSummary": "移替え",
+    "amount": 30885146000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7805
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "経済産業省",
+    "role": null,
+    "blockTotal": 9677171000,
+    "name": "経済産業省",
+    "corporateNumber": "4000012090001",
+    "isOther": false,
+    "recipientTotal": 9677171000,
+    "contractSummary": "移替え",
+    "amount": 9677171000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7806
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "国土交通省",
+    "role": null,
+    "blockTotal": 12695333000,
+    "name": "国土交通省",
+    "corporateNumber": "2000012100001",
+    "isOther": false,
+    "recipientTotal": 12695333000,
+    "contractSummary": "移替え",
+    "amount": 12695333000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7807
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "原子力規制委員会",
+    "role": null,
+    "blockTotal": 151523000,
+    "name": "原子力規制委員会",
+    "corporateNumber": "9000012110002",
+    "isOther": false,
+    "recipientTotal": 151523000,
+    "contractSummary": "移替え",
+    "amount": 151523000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7808
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": 62918314000,
+    "name": "福島県",
+    "corporateNumber": "7000020070009",
+    "isOther": false,
+    "recipientTotal": 31294967000,
+    "contractSummary": "配分",
+    "amount": 31294967000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7809
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "南相馬市",
+    "corporateNumber": "2000020072125",
+    "isOther": false,
+    "recipientTotal": 7496198000,
+    "contractSummary": "配分",
+    "amount": 7496198000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7810
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "大熊町",
+    "corporateNumber": "9000020075451",
+    "isOther": false,
+    "recipientTotal": 7050705000,
+    "contractSummary": "配分",
+    "amount": 7050705000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7811
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "浪江町",
+    "corporateNumber": "8000020075477",
+    "isOther": false,
+    "recipientTotal": 4421316000,
+    "contractSummary": "配分",
+    "amount": 4421316000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7812
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "いわき市",
+    "corporateNumber": "9000020072044",
+    "isOther": false,
+    "recipientTotal": 3741440000,
+    "contractSummary": "配分",
+    "amount": 3741440000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7813
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "飯舘村",
+    "corporateNumber": "3000020075647",
+    "isOther": false,
+    "recipientTotal": 2403482000,
+    "contractSummary": "配分",
+    "amount": 2403482000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7814
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "富岡町",
+    "corporateNumber": "1000020075434",
+    "isOther": false,
+    "recipientTotal": 928420000,
+    "contractSummary": "配分",
+    "amount": 928420000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7815
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "楢葉町",
+    "corporateNumber": "1000020075426",
+    "isOther": false,
+    "recipientTotal": 891021000,
+    "contractSummary": "配分",
+    "amount": 891021000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7816
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "福島市",
+    "corporateNumber": "1000020072010",
+    "isOther": false,
+    "recipientTotal": 686444000,
+    "contractSummary": "配分",
+    "amount": 686444000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7817
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "郡山市",
+    "corporateNumber": "9000020072036",
+    "isOther": false,
+    "recipientTotal": 565980000,
+    "contractSummary": "配分",
+    "amount": 565980000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7818
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "二本松市",
+    "corporateNumber": "2000020072109",
+    "isOther": false,
+    "recipientTotal": 514300000,
+    "contractSummary": "配分",
+    "amount": 514300000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7819
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "川俣町",
+    "corporateNumber": "9000020073083",
+    "isOther": false,
+    "recipientTotal": 502493000,
+    "contractSummary": "配分",
+    "amount": 502493000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7820
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "田村市",
+    "corporateNumber": "2000020072117",
+    "isOther": false,
+    "recipientTotal": 301221000,
+    "contractSummary": "配分",
+    "amount": 301221000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7821
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "川内村",
+    "corporateNumber": "1000020075442",
+    "isOther": false,
+    "recipientTotal": 301125000,
+    "contractSummary": "配分",
+    "amount": 301125000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7822
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "広野町",
+    "corporateNumber": "1000020075418",
+    "isOther": false,
+    "recipientTotal": 291918000,
+    "contractSummary": "配分",
+    "amount": 291918000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7823
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "双葉町",
+    "corporateNumber": "8000020075469",
+    "isOther": false,
+    "recipientTotal": 238036000,
+    "contractSummary": "配分",
+    "amount": 238036000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7824
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "葛尾村",
+    "corporateNumber": "8000020075485",
+    "isOther": false,
+    "recipientTotal": 229268000,
+    "contractSummary": "配分",
+    "amount": 229268000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7825
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "三春町",
+    "corporateNumber": "8000020075213",
+    "isOther": false,
+    "recipientTotal": 202717000,
+    "contractSummary": "配分",
+    "amount": 202717000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7826
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "双葉地方水道企業団",
+    "corporateNumber": "9000020078883",
+    "isOther": false,
+    "recipientTotal": 144316000,
+    "contractSummary": "配分",
+    "amount": 144316000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7827
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "会津若松市",
+    "corporateNumber": "9000020072028",
+    "isOther": false,
+    "recipientTotal": 107237000,
+    "contractSummary": "配分",
+    "amount": 107237000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7828
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "本宮市",
+    "corporateNumber": "2000020072141",
+    "isOther": false,
+    "recipientTotal": 98543000,
+    "contractSummary": "配分",
+    "amount": 98543000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7829
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "桑折町",
+    "corporateNumber": "2000020073016",
+    "isOther": false,
+    "recipientTotal": 74274000,
+    "contractSummary": "配分",
+    "amount": 74274000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7830
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "須賀川市",
+    "corporateNumber": "7000020072079",
+    "isOther": false,
+    "recipientTotal": 72282000,
+    "contractSummary": "配分",
+    "amount": 72282000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7831
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "大玉村",
+    "corporateNumber": "4000020073229",
+    "isOther": false,
+    "recipientTotal": 60912000,
+    "contractSummary": "配分",
+    "amount": 60912000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7832
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "相馬市",
+    "corporateNumber": "7000020072095",
+    "isOther": false,
+    "recipientTotal": 57272000,
+    "contractSummary": "配分",
+    "amount": 57272000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7833
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "伊達市",
+    "corporateNumber": "2000020072133",
+    "isOther": false,
+    "recipientTotal": 42979000,
+    "contractSummary": "配分",
+    "amount": 42979000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7834
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "新地町",
+    "corporateNumber": "5000020075612",
+    "isOther": false,
+    "recipientTotal": 36278000,
+    "contractSummary": "配分",
+    "amount": 36278000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7835
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "白河市",
+    "corporateNumber": "9000020072052",
+    "isOther": false,
+    "recipientTotal": 15946000,
+    "contractSummary": "配分",
+    "amount": 15946000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7836
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "玉川村",
+    "corporateNumber": "4000020075027",
+    "isOther": false,
+    "recipientTotal": 14913000,
+    "contractSummary": "配分",
+    "amount": 14913000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7837
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "棚倉町",
+    "corporateNumber": "6000020074811",
+    "isOther": false,
+    "recipientTotal": 13508000,
+    "contractSummary": "配分",
+    "amount": 13508000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7838
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "石川町",
+    "corporateNumber": "4000020075019",
+    "isOther": false,
+    "recipientTotal": 11858000,
+    "contractSummary": "配分",
+    "amount": 11858000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7839
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "矢祭町",
+    "corporateNumber": "5000020074829",
+    "isOther": false,
+    "recipientTotal": 11710000,
+    "contractSummary": "配分",
+    "amount": 11710000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7840
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "西郷村",
+    "corporateNumber": "3000020074616",
+    "isOther": false,
+    "recipientTotal": 9672000,
+    "contractSummary": "配分",
+    "amount": 9672000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7841
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "矢吹町",
+    "corporateNumber": "1000020074667",
+    "isOther": false,
+    "recipientTotal": 8653000,
+    "contractSummary": "配分",
+    "amount": 8653000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7842
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "只見町",
+    "corporateNumber": "8000020073679",
+    "isOther": false,
+    "recipientTotal": 8177000,
+    "contractSummary": "配分",
+    "amount": 8177000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7843
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "塙町",
+    "corporateNumber": "5000020074837",
+    "isOther": false,
+    "recipientTotal": 7585000,
+    "contractSummary": "配分",
+    "amount": 7585000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7844
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "国見町",
+    "corporateNumber": "2000020073032",
+    "isOther": false,
+    "recipientTotal": 5675000,
+    "contractSummary": "配分",
+    "amount": 5675000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7845
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "小野町",
+    "corporateNumber": "8000020075221",
+    "isOther": false,
+    "recipientTotal": 5371000,
+    "contractSummary": "配分",
+    "amount": 5371000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7846
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "磐梯町",
+    "corporateNumber": "2000020074071",
+    "isOther": false,
+    "recipientTotal": 5140000,
+    "contractSummary": "配分",
+    "amount": 5140000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7847
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "南会津町",
+    "corporateNumber": "8000020073687",
+    "isOther": false,
+    "recipientTotal": 5117000,
+    "contractSummary": "配分",
+    "amount": 5117000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7848
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "鮫川村",
+    "corporateNumber": "5000020074845",
+    "isOther": false,
+    "recipientTotal": 4800000,
+    "contractSummary": "配分",
+    "amount": 4800000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7849
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "福島地方水道用水供給企業団",
+    "corporateNumber": "9000020078859",
+    "isOther": false,
+    "recipientTotal": 4564000,
+    "contractSummary": "配分",
+    "amount": 4564000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7850
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "浅川町",
+    "corporateNumber": "4000020075043",
+    "isOther": false,
+    "recipientTotal": 4372000,
+    "contractSummary": "配分",
+    "amount": 4372000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7851
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "金山町",
+    "corporateNumber": "8000020074454",
+    "isOther": false,
+    "recipientTotal": 4356000,
+    "contractSummary": "配分",
+    "amount": 4356000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7852
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "檜枝岐村",
+    "corporateNumber": "1000020073644",
+    "isOther": false,
+    "recipientTotal": 4345000,
+    "contractSummary": "配分",
+    "amount": 4345000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7853
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "会津美里町",
+    "corporateNumber": "7000020074471",
+    "isOther": false,
+    "recipientTotal": 4201000,
+    "contractSummary": "配分",
+    "amount": 4201000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7854
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "天栄村",
+    "corporateNumber": "7000020073440",
+    "isOther": false,
+    "recipientTotal": 2878000,
+    "contractSummary": "配分",
+    "amount": 2878000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7855
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "平田村",
+    "corporateNumber": "4000020075035",
+    "isOther": false,
+    "recipientTotal": 2681000,
+    "contractSummary": "配分",
+    "amount": 2681000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7856
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "猪苗代町",
+    "corporateNumber": "1000020074080",
+    "isOther": false,
+    "recipientTotal": 2315000,
+    "contractSummary": "配分",
+    "amount": 2315000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7857
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "鏡石町",
+    "corporateNumber": "8000020073423",
+    "isOther": false,
+    "recipientTotal": 1166000,
+    "contractSummary": "配分",
+    "amount": 1166000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7858
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "北塩原村",
+    "corporateNumber": "3000020074021",
+    "isOther": false,
+    "recipientTotal": 1150000,
+    "contractSummary": "配分",
+    "amount": 1150000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7859
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "双葉地方広域市町村圏組合",
+    "corporateNumber": "9000020078735",
+    "isOther": false,
+    "recipientTotal": 825000,
+    "contractSummary": "配分",
+    "amount": 825000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7860
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "古殿町",
+    "corporateNumber": "4000020075051",
+    "isOther": false,
+    "recipientTotal": 716000,
+    "contractSummary": "配分",
+    "amount": 716000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7861
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "泉崎村",
+    "corporateNumber": "2000020074641",
+    "isOther": false,
+    "recipientTotal": 633000,
+    "contractSummary": "配分",
+    "amount": 633000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7862
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "中島村",
+    "corporateNumber": "1000020074659",
+    "isOther": false,
+    "recipientTotal": 484000,
+    "contractSummary": "配分",
+    "amount": 484000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7863
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "地方公共団体（56市町村等）",
+    "role": null,
+    "blockTotal": null,
+    "name": "喜多方市",
+    "corporateNumber": "7000020072087",
+    "isOther": false,
+    "recipientTotal": 359000,
+    "contractSummary": "配分",
+    "amount": 359000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7864
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "block": "A",
+    "blockName": "内閣府",
+    "role": "補助事業の実施",
+    "blockTotal": 818775000,
+    "name": "内閣府",
+    "corporateNumber": "2000012010019",
+    "isOther": false,
+    "recipientTotal": 818775000,
+    "contractSummary": "移替え",
+    "amount": 818775000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7776
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "復興庁",
+    "role": "補助事業の実施",
+    "blockTotal": 4447062000,
+    "name": "復興庁",
+    "corporateNumber": "4000012010017",
+    "isOther": false,
+    "recipientTotal": 4447062000,
+    "contractSummary": "執行",
+    "amount": 4447062000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7777
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "こども家庭庁",
+    "role": "補助事業の実施",
+    "blockTotal": 59929000,
+    "name": "こども家庭庁",
+    "corporateNumber": "7000012010039",
+    "isOther": false,
+    "recipientTotal": 59929000,
+    "contractSummary": "移替え",
+    "amount": 59929000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7778
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "文部科学省",
+    "role": "補助事業の実施",
+    "blockTotal": 1875891000,
+    "name": "文部科学省",
+    "corporateNumber": "7000012060001",
+    "isOther": false,
+    "recipientTotal": 1875891000,
+    "contractSummary": "移替え",
+    "amount": 1875891000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7779
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "厚生労働省",
+    "role": "補助事業の実施",
+    "blockTotal": 217091000,
+    "name": "厚生労働省",
+    "corporateNumber": "6000012070001",
+    "isOther": false,
+    "recipientTotal": 217091000,
+    "contractSummary": "移替え",
+    "amount": 217091000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7780
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "農林水産省",
+    "role": "補助事業の実施",
+    "blockTotal": 22657805000,
+    "name": "農林水産省",
+    "corporateNumber": "5000012080001",
+    "isOther": false,
+    "recipientTotal": 22657805000,
+    "contractSummary": "移替え",
+    "amount": 22657805000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7781
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "経済産業省",
+    "role": "補助事業の実施",
+    "blockTotal": 2830732000,
+    "name": "経済産業省",
+    "corporateNumber": "4000012090001",
+    "isOther": false,
+    "recipientTotal": 2830732000,
+    "contractSummary": "移替え",
+    "amount": 2830732000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7782
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "国土交通省",
+    "role": "補助事業の実施",
+    "blockTotal": 25431473000,
+    "name": "国土交通省",
+    "corporateNumber": "2000012100001",
+    "isOther": false,
+    "recipientTotal": 25431473000,
+    "contractSummary": "移替え",
+    "amount": 25431473000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7783
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "原子力規制委員会",
+    "role": "補助事業の実施",
+    "blockTotal": 132555000,
+    "name": "原子力規制委員会",
+    "corporateNumber": "9000012110002",
+    "isOther": false,
+    "recipientTotal": 132555000,
+    "contractSummary": "移替え",
+    "amount": 132555000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7784
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": 58471313000,
+    "name": "福島県",
+    "corporateNumber": "7000020070009",
+    "isOther": false,
+    "recipientTotal": 24450082000,
+    "contractSummary": "配分",
+    "amount": 24450082000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7785
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "大熊町",
+    "corporateNumber": "9000020075451",
+    "isOther": false,
+    "recipientTotal": 6985589000,
+    "contractSummary": "配分",
+    "amount": 6985589000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7786
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "浪江町",
+    "corporateNumber": "8000020075477",
+    "isOther": false,
+    "recipientTotal": 6022250000,
+    "contractSummary": "配分",
+    "amount": 6022250000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7787
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "双葉町",
+    "corporateNumber": "8000020075469",
+    "isOther": false,
+    "recipientTotal": 5027680000,
+    "contractSummary": "配分",
+    "amount": 5027680000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7788
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "南相馬市",
+    "corporateNumber": "2000020072125",
+    "isOther": false,
+    "recipientTotal": 3188215000,
+    "contractSummary": "配分",
+    "amount": 3188215000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7789
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "飯舘村",
+    "corporateNumber": "3000020075647",
+    "isOther": false,
+    "recipientTotal": 2347846000,
+    "contractSummary": "配分",
+    "amount": 2347846000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7790
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "いわき市",
+    "corporateNumber": "9000020072044",
+    "isOther": false,
+    "recipientTotal": 2096197000,
+    "contractSummary": "配分",
+    "amount": 2096197000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7791
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "富岡町",
+    "corporateNumber": "1000020075434",
+    "isOther": false,
+    "recipientTotal": 1559800000,
+    "contractSummary": "配分",
+    "amount": 1559800000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7792
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "楢葉町",
+    "corporateNumber": "1000020075426",
+    "isOther": false,
+    "recipientTotal": 1091644000,
+    "contractSummary": "配分",
+    "amount": 1091644000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7793
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "川俣町",
+    "corporateNumber": "9000020073083",
+    "isOther": false,
+    "recipientTotal": 887810000,
+    "contractSummary": "配分",
+    "amount": 887810000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7794
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "田村市",
+    "corporateNumber": "2000020072117",
+    "isOther": false,
+    "recipientTotal": 811419000,
+    "contractSummary": "配分",
+    "amount": 811419000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7795
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "二本松市",
+    "corporateNumber": "2000020072109",
+    "isOther": false,
+    "recipientTotal": 759027000,
+    "contractSummary": "配分",
+    "amount": 759027000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7796
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "福島市",
+    "corporateNumber": "1000020072010",
+    "isOther": false,
+    "recipientTotal": 669666000,
+    "contractSummary": "配分",
+    "amount": 669666000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7797
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "郡山市",
+    "corporateNumber": "9000020072036",
+    "isOther": false,
+    "recipientTotal": 593697000,
+    "contractSummary": "配分",
+    "amount": 593697000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7798
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "葛尾村",
+    "corporateNumber": "8000020075485",
+    "isOther": false,
+    "recipientTotal": 556259000,
+    "contractSummary": "配分",
+    "amount": 556259000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7799
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "新地町",
+    "corporateNumber": "5000020075612",
+    "isOther": false,
+    "recipientTotal": 238633000,
+    "contractSummary": "配分",
+    "amount": 238633000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7800
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "三春町",
+    "corporateNumber": "8000020075213",
+    "isOther": false,
+    "recipientTotal": 191581000,
+    "contractSummary": "配分",
+    "amount": 191581000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7801
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "川内村",
+    "corporateNumber": "1000020075442",
+    "isOther": false,
+    "recipientTotal": 171741000,
+    "contractSummary": "配分",
+    "amount": 171741000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7802
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "広野町",
+    "corporateNumber": "1000020075418",
+    "isOther": false,
+    "recipientTotal": 151151000,
+    "contractSummary": "配分",
+    "amount": 151151000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7803
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "会津若松市",
+    "corporateNumber": "9000020072028",
+    "isOther": false,
+    "recipientTotal": 105893000,
+    "contractSummary": "配分",
+    "amount": 105893000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7804
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "本宮市",
+    "corporateNumber": "2000020072141",
+    "isOther": false,
+    "recipientTotal": 96318000,
+    "contractSummary": "配分",
+    "amount": 96318000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7805
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "相馬市",
+    "corporateNumber": "7000020072095",
+    "isOther": false,
+    "recipientTotal": 86536000,
+    "contractSummary": "配分",
+    "amount": 86536000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7806
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "大玉村",
+    "corporateNumber": "4000020073229",
+    "isOther": false,
+    "recipientTotal": 66812000,
+    "contractSummary": "配分",
+    "amount": 66812000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7807
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "桑折町",
+    "corporateNumber": "2000020073016",
+    "isOther": false,
+    "recipientTotal": 66128000,
+    "contractSummary": "配分",
+    "amount": 66128000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7808
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "白河市",
+    "corporateNumber": "9000020072052",
+    "isOther": false,
+    "recipientTotal": 52594000,
+    "contractSummary": "配分",
+    "amount": 52594000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7809
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "双葉地方水道企業団",
+    "corporateNumber": "9000020078883",
+    "isOther": false,
+    "recipientTotal": 31788000,
+    "contractSummary": "配分",
+    "amount": 31788000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7810
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "天栄村",
+    "corporateNumber": "7000020073440",
+    "isOther": false,
+    "recipientTotal": 15654000,
+    "contractSummary": "配分",
+    "amount": 15654000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7811
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "浅川町",
+    "corporateNumber": "4000020075043",
+    "isOther": false,
+    "recipientTotal": 14797000,
+    "contractSummary": "配分",
+    "amount": 14797000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7812
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "棚倉町",
+    "corporateNumber": "6000020074811",
+    "isOther": false,
+    "recipientTotal": 13114000,
+    "contractSummary": "配分",
+    "amount": 13114000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7813
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "矢祭町",
+    "corporateNumber": "5000020074829",
+    "isOther": false,
+    "recipientTotal": 12000000,
+    "contractSummary": "配分",
+    "amount": 12000000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7814
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "西郷村",
+    "corporateNumber": "3000020074616",
+    "isOther": false,
+    "recipientTotal": 10450000,
+    "contractSummary": "配分",
+    "amount": 10450000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7815
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "矢吹町",
+    "corporateNumber": "1000020074667",
+    "isOther": false,
+    "recipientTotal": 9801000,
+    "contractSummary": "配分",
+    "amount": 9801000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7816
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "伊達市",
+    "corporateNumber": "2000020072133",
+    "isOther": false,
+    "recipientTotal": 9582000,
+    "contractSummary": "配分",
+    "amount": 9582000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7817
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "石川町",
+    "corporateNumber": "4000020075019",
+    "isOther": false,
+    "recipientTotal": 9322000,
+    "contractSummary": "配分",
+    "amount": 9322000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7818
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "鏡石町",
+    "corporateNumber": "8000020073423",
+    "isOther": false,
+    "recipientTotal": 8980000,
+    "contractSummary": "配分",
+    "amount": 8980000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7819
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "磐梯町",
+    "corporateNumber": "2000020074071",
+    "isOther": false,
+    "recipientTotal": 8701000,
+    "contractSummary": "配分",
+    "amount": 8701000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7820
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "須賀川市",
+    "corporateNumber": "7000020072079",
+    "isOther": false,
+    "recipientTotal": 7023000,
+    "contractSummary": "配分",
+    "amount": 7023000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7821
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "小野町",
+    "corporateNumber": "8000020075221",
+    "isOther": false,
+    "recipientTotal": 6212000,
+    "contractSummary": "配分",
+    "amount": 6212000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7822
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "玉川村",
+    "corporateNumber": "4000020075027",
+    "isOther": false,
+    "recipientTotal": 5787000,
+    "contractSummary": "配分",
+    "amount": 5787000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7823
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "猪苗代町",
+    "corporateNumber": "1000020074080",
+    "isOther": false,
+    "recipientTotal": 5583000,
+    "contractSummary": "配分",
+    "amount": 5583000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7824
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "鮫川村",
+    "corporateNumber": "5000020074845",
+    "isOther": false,
+    "recipientTotal": 4857000,
+    "contractSummary": "配分",
+    "amount": 4857000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7825
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "平田村",
+    "corporateNumber": "4000020075035",
+    "isOther": false,
+    "recipientTotal": 4726000,
+    "contractSummary": "配分",
+    "amount": 4726000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7826
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "福島地方水道用水供給企業団",
+    "corporateNumber": "9000020078859",
+    "isOther": false,
+    "recipientTotal": 4577000,
+    "contractSummary": "配分",
+    "amount": 4577000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7827
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "柳津町",
+    "corporateNumber": "6000020074233",
+    "isOther": false,
+    "recipientTotal": 4042000,
+    "contractSummary": "配分",
+    "amount": 4042000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7828
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "塙町",
+    "corporateNumber": "5000020074837",
+    "isOther": false,
+    "recipientTotal": 2961000,
+    "contractSummary": "配分",
+    "amount": 2961000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7829
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "金山町",
+    "corporateNumber": "8000020074454",
+    "isOther": false,
+    "recipientTotal": 2723000,
+    "contractSummary": "配分",
+    "amount": 2723000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7830
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "国見町",
+    "corporateNumber": "2000020073032",
+    "isOther": false,
+    "recipientTotal": 1560000,
+    "contractSummary": "配分",
+    "amount": 1560000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7831
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "双葉地方広域市町村圏組合",
+    "corporateNumber": "9000020078735",
+    "isOther": false,
+    "recipientTotal": 853000,
+    "contractSummary": "配分",
+    "amount": 853000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7832
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "泉崎村",
+    "corporateNumber": "2000020074641",
+    "isOther": false,
+    "recipientTotal": 679000,
+    "contractSummary": "配分",
+    "amount": 679000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7833
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "古殿町",
+    "corporateNumber": "4000020075051",
+    "isOther": false,
+    "recipientTotal": 489000,
+    "contractSummary": "配分",
+    "amount": 489000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7834
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "中島村",
+    "corporateNumber": "1000020074659",
+    "isOther": false,
+    "recipientTotal": 484000,
+    "contractSummary": "配分",
+    "amount": 484000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7835
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "block": "A",
+    "blockName": "内閣府",
+    "role": "補助事業の実施",
+    "blockTotal": 807757000,
+    "name": "内閣府",
+    "corporateNumber": "2000012010019",
+    "isOther": false,
+    "recipientTotal": 807757000,
+    "contractSummary": "移替え",
+    "amount": 807757000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7905
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "復興庁",
+    "role": "補助事業の実施",
+    "blockTotal": 3880243000,
+    "name": "復興庁",
+    "corporateNumber": "4000012010017",
+    "isOther": false,
+    "recipientTotal": 3880243000,
+    "contractSummary": "移替え",
+    "amount": 3880243000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7906
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "こども家庭庁",
+    "role": "補助事業の実施",
+    "blockTotal": 1088562000,
+    "name": "こども家庭庁",
+    "corporateNumber": "7000012010039",
+    "isOther": false,
+    "recipientTotal": 1088562000,
+    "contractSummary": "移替え",
+    "amount": 1088562000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7907
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "文部科学省",
+    "role": "補助事業の実施",
+    "blockTotal": 560286000,
+    "name": "文部科学省",
+    "corporateNumber": "7000012060001",
+    "isOther": false,
+    "recipientTotal": 560286000,
+    "contractSummary": "移替え",
+    "amount": 560286000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7908
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "厚生労働省",
+    "role": "補助事業の実施",
+    "blockTotal": 172251000,
+    "name": "厚生労働省",
+    "corporateNumber": "6000012070001",
+    "isOther": false,
+    "recipientTotal": 172251000,
+    "contractSummary": "移替え",
+    "amount": 172251000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7909
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "農林水産省",
+    "role": "補助事業の実施",
+    "blockTotal": 19431068000,
+    "name": "農林水産省",
+    "corporateNumber": "5000012080001",
+    "isOther": false,
+    "recipientTotal": 19431068000,
+    "contractSummary": "移替え",
+    "amount": 19431068000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7910
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "経済産業省",
+    "role": "補助事業の実施",
+    "blockTotal": 5492228000,
+    "name": "経済産業省",
+    "corporateNumber": "4000012090001",
+    "isOther": false,
+    "recipientTotal": 5492228000,
+    "contractSummary": "移替え",
+    "amount": 5492228000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7911
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "国土交通省",
+    "role": "補助事業の実施",
+    "blockTotal": 26883717000,
+    "name": "国土交通省",
+    "corporateNumber": "2000012100001",
+    "isOther": false,
+    "recipientTotal": 26883717000,
+    "contractSummary": "移替え",
+    "amount": 26883717000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7912
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "原子力規制委員会",
+    "role": "補助事業の実施",
+    "blockTotal": 163315000,
+    "name": "原子力規制委員会",
+    "corporateNumber": "9000012110002",
+    "isOther": false,
+    "recipientTotal": 163315000,
+    "contractSummary": "移替え",
+    "amount": 163315000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7913
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": 58479427000,
+    "name": "福島県",
+    "corporateNumber": "7000020070009",
+    "isOther": false,
+    "recipientTotal": 23152341000,
+    "contractSummary": "配分",
+    "amount": 23152341000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7914
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "浪江町",
+    "corporateNumber": "8000020075477",
+    "isOther": false,
+    "recipientTotal": 9304857000,
+    "contractSummary": "配分",
+    "amount": 9304857000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7915
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "双葉町",
+    "corporateNumber": "8000020075469",
+    "isOther": false,
+    "recipientTotal": 5126221000,
+    "contractSummary": "配分",
+    "amount": 5126221000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7916
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "大熊町",
+    "corporateNumber": "9000020075451",
+    "isOther": false,
+    "recipientTotal": 4959697000,
+    "contractSummary": "配分",
+    "amount": 4959697000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7917
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "楢葉町",
+    "corporateNumber": "1000020075426",
+    "isOther": false,
+    "recipientTotal": 2819952000,
+    "contractSummary": "配分",
+    "amount": 2819952000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7918
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "南相馬市",
+    "corporateNumber": "2000020072125",
+    "isOther": false,
+    "recipientTotal": 2320478000,
+    "contractSummary": "配分",
+    "amount": 2320478000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7919
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "いわき市",
+    "corporateNumber": "9000020072044",
+    "isOther": false,
+    "recipientTotal": 2191979000,
+    "contractSummary": "配分",
+    "amount": 2191979000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7920
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "飯舘村",
+    "corporateNumber": "3000020075647",
+    "isOther": false,
+    "recipientTotal": 2085132000,
+    "contractSummary": "配分",
+    "amount": 2085132000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7921
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "田村市",
+    "corporateNumber": "2000020072117",
+    "isOther": false,
+    "recipientTotal": 1372124000,
+    "contractSummary": "配分",
+    "amount": 1372124000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7922
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "川俣町",
+    "corporateNumber": "9000020073083",
+    "isOther": false,
+    "recipientTotal": 1043523000,
+    "contractSummary": "配分",
+    "amount": 1043523000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7923
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "富岡町",
+    "corporateNumber": "1000020075434",
+    "isOther": false,
+    "recipientTotal": 629711000,
+    "contractSummary": "配分",
+    "amount": 629711000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7924
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "福島市",
+    "corporateNumber": "1000020072010",
+    "isOther": false,
+    "recipientTotal": 619706000,
+    "contractSummary": "配分",
+    "amount": 619706000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7925
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "郡山市",
+    "corporateNumber": "9000020072036",
+    "isOther": false,
+    "recipientTotal": 590741000,
+    "contractSummary": "配分",
+    "amount": 590741000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7926
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "二本松市",
+    "corporateNumber": "2000020072109",
+    "isOther": false,
+    "recipientTotal": 430038000,
+    "contractSummary": "配分",
+    "amount": 430038000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7927
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "川内村",
+    "corporateNumber": "1000020075442",
+    "isOther": false,
+    "recipientTotal": 352063000,
+    "contractSummary": "配分",
+    "amount": 352063000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7928
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "広野町",
+    "corporateNumber": "1000020075418",
+    "isOther": false,
+    "recipientTotal": 271962000,
+    "contractSummary": "配分",
+    "amount": 271962000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7929
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "三春町",
+    "corporateNumber": "8000020075213",
+    "isOther": false,
+    "recipientTotal": 203801000,
+    "contractSummary": "配分",
+    "amount": 203801000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7930
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "葛尾村",
+    "corporateNumber": "8000020075485",
+    "isOther": false,
+    "recipientTotal": 162031000,
+    "contractSummary": "配分",
+    "amount": 162031000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7931
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "会津若松市",
+    "corporateNumber": "9000020072028",
+    "isOther": false,
+    "recipientTotal": 105628000,
+    "contractSummary": "配分",
+    "amount": 105628000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7932
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "本宮市",
+    "corporateNumber": "2000020072141",
+    "isOther": false,
+    "recipientTotal": 90109000,
+    "contractSummary": "配分",
+    "amount": 90109000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7933
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "相馬市",
+    "corporateNumber": "7000020072095",
+    "isOther": false,
+    "recipientTotal": 88152000,
+    "contractSummary": "配分",
+    "amount": 88152000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7934
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "桑折町",
+    "corporateNumber": "2000020073016",
+    "isOther": false,
+    "recipientTotal": 78276000,
+    "contractSummary": "配分",
+    "amount": 78276000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7935
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "双葉地方水道企業団",
+    "corporateNumber": "9000020078883",
+    "isOther": false,
+    "recipientTotal": 72744000,
+    "contractSummary": "配分",
+    "amount": 72744000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7936
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "白河市",
+    "corporateNumber": "9000020072052",
+    "isOther": false,
+    "recipientTotal": 63193000,
+    "contractSummary": "配分",
+    "amount": 63193000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7937
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "大玉村",
+    "corporateNumber": "4000020073229",
+    "isOther": false,
+    "recipientTotal": 58367000,
+    "contractSummary": "配分",
+    "amount": 58367000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7938
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "新地町",
+    "corporateNumber": "5000020075612",
+    "isOther": false,
+    "recipientTotal": 25306000,
+    "contractSummary": "配分",
+    "amount": 25306000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7939
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "伊達市",
+    "corporateNumber": "2000020072133",
+    "isOther": false,
+    "recipientTotal": 18707000,
+    "contractSummary": "配分",
+    "amount": 18707000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7940
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "浅川町",
+    "corporateNumber": "4000020075043",
+    "isOther": false,
+    "recipientTotal": 15722000,
+    "contractSummary": "配分",
+    "amount": 15722000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7941
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "玉川村",
+    "corporateNumber": "4000020075027",
+    "isOther": false,
+    "recipientTotal": 15161000,
+    "contractSummary": "配分",
+    "amount": 15161000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7942
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "須賀川市",
+    "corporateNumber": "7000020072079",
+    "isOther": false,
+    "recipientTotal": 12524000,
+    "contractSummary": "配分",
+    "amount": 12524000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7943
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "棚倉町",
+    "corporateNumber": "6000020074811",
+    "isOther": false,
+    "recipientTotal": 12437000,
+    "contractSummary": "配分",
+    "amount": 12437000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7944
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "矢祭町",
+    "corporateNumber": "5000020074829",
+    "isOther": false,
+    "recipientTotal": 11998000,
+    "contractSummary": "配分",
+    "amount": 11998000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7945
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "石川町",
+    "corporateNumber": "4000020075019",
+    "isOther": false,
+    "recipientTotal": 11647000,
+    "contractSummary": "配分",
+    "amount": 11647000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7946
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "矢吹町",
+    "corporateNumber": "1000020074667",
+    "isOther": false,
+    "recipientTotal": 10694000,
+    "contractSummary": "配分",
+    "amount": 10694000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7947
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "西郷村",
+    "corporateNumber": "3000020074616",
+    "isOther": false,
+    "recipientTotal": 10461000,
+    "contractSummary": "配分",
+    "amount": 10461000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7948
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "鏡石町",
+    "corporateNumber": "8000020073423",
+    "isOther": false,
+    "recipientTotal": 10250000,
+    "contractSummary": "配分",
+    "amount": 10250000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7949
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "北塩原村",
+    "corporateNumber": "3000020074021",
+    "isOther": false,
+    "recipientTotal": 10000000,
+    "contractSummary": "配分",
+    "amount": 10000000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7950
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "西会津町",
+    "corporateNumber": "2000020074055",
+    "isOther": false,
+    "recipientTotal": 10000000,
+    "contractSummary": "配分",
+    "amount": 10000000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7951
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "南会津町",
+    "corporateNumber": "8000020073687",
+    "isOther": false,
+    "recipientTotal": 9999000,
+    "contractSummary": "配分",
+    "amount": 9999000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7952
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "只見町",
+    "corporateNumber": "8000020073679",
+    "isOther": false,
+    "recipientTotal": 9897000,
+    "contractSummary": "配分",
+    "amount": 9897000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7953
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "昭和村",
+    "corporateNumber": "8000020074462",
+    "isOther": false,
+    "recipientTotal": 9883000,
+    "contractSummary": "配分",
+    "amount": 9883000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7954
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "喜多方市",
+    "corporateNumber": "7000020072087",
+    "isOther": false,
+    "recipientTotal": 9876000,
+    "contractSummary": "配分",
+    "amount": 9876000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7955
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "檜枝岐村",
+    "corporateNumber": "1000020073644",
+    "isOther": false,
+    "recipientTotal": 8740000,
+    "contractSummary": "配分",
+    "amount": 8740000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7956
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "国見町",
+    "corporateNumber": "2000020073032",
+    "isOther": false,
+    "recipientTotal": 7843000,
+    "contractSummary": "配分",
+    "amount": 7843000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7957
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "天栄村",
+    "corporateNumber": "7000020073440",
+    "isOther": false,
+    "recipientTotal": 7738000,
+    "contractSummary": "配分",
+    "amount": 7738000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7958
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "小野町",
+    "corporateNumber": "8000020075221",
+    "isOther": false,
+    "recipientTotal": 6987000,
+    "contractSummary": "配分",
+    "amount": 6987000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7959
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "塙町",
+    "corporateNumber": "5000020074837",
+    "isOther": false,
+    "recipientTotal": 6472000,
+    "contractSummary": "配分",
+    "amount": 6472000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7960
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "磐梯町",
+    "corporateNumber": "2000020074071",
+    "isOther": false,
+    "recipientTotal": 5574000,
+    "contractSummary": "配分",
+    "amount": 5574000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7961
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "平田村",
+    "corporateNumber": "4000020075035",
+    "isOther": false,
+    "recipientTotal": 5506000,
+    "contractSummary": "配分",
+    "amount": 5506000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7962
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "鮫川村",
+    "corporateNumber": "5000020074845",
+    "isOther": false,
+    "recipientTotal": 4983000,
+    "contractSummary": "配分",
+    "amount": 4983000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7963
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "金山町",
+    "corporateNumber": "8000020074454",
+    "isOther": false,
+    "recipientTotal": 4969000,
+    "contractSummary": "配分",
+    "amount": 4969000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7964
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "福島地方水道用水供給企業団",
+    "corporateNumber": "9000020078859",
+    "isOther": false,
+    "recipientTotal": 4815000,
+    "contractSummary": "配分",
+    "amount": 4815000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7965
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "会津美里町",
+    "corporateNumber": "7000020074471",
+    "isOther": false,
+    "recipientTotal": 3027000,
+    "contractSummary": "配分",
+    "amount": 3027000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7966
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "中島村",
+    "corporateNumber": "1000020074659",
+    "isOther": false,
+    "recipientTotal": 1807000,
+    "contractSummary": "配分",
+    "amount": 1807000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7967
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "猪苗代町",
+    "corporateNumber": "1000020074080",
+    "isOther": false,
+    "recipientTotal": 1731000,
+    "contractSummary": "配分",
+    "amount": 1731000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7968
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "双葉地方広域市町村圏組合",
+    "corporateNumber": "9000020078735",
+    "isOther": false,
+    "recipientTotal": 853000,
+    "contractSummary": "配分",
+    "amount": 853000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7969
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "泉崎村",
+    "corporateNumber": "2000020074641",
+    "isOther": false,
+    "recipientTotal": 514000,
+    "contractSummary": "配分",
+    "amount": 514000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7970
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "地方公共団体（51市町村等）",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "古殿町",
+    "corporateNumber": "4000020075051",
+    "isOther": false,
+    "recipientTotal": 480000,
+    "contractSummary": "配分",
+    "amount": 480000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7971
+     ]
+    }
+   }
+  ]
+ },
+ "inspection": {
+  "2024": {
+   "selfCheck": "「「第２期復興・創生期間」以降における東日本大震災からの復興の基本方針」（令和３年３月９日閣議決定。６年３月１９日改訂）において、「福島の復興・再生には中長期的な対応が必要であり、第２期復興・創生期間以降も引き続き国が前面に立って取り組む。こうした状況に鑑み、当面10年間、復興のステージが進むにつれて生じる新たな課題や多様なニーズにきめ細かく対応しつつ、本格的な復興・再生に向けた取組を行う」等とされており、この復興基本方針等を踏まえ、引き続き、福島再生加速化交付金により、自治体における生活環境の整備や新たな住民の移住・定住の促進、長期避難者への支援、風評の払拭等の取組等を支援する必要がある。　なお、自治体における事業計画の策定に際しては、地域毎に復興の進捗状況や課題・ニーズ等が様々である中で、効率的、有効な事業が実施されるよう、復興庁及び関係省庁で連携して必要な助言を行う等の策定支援を行っている。",
+   "improvementDirection": "引き続き、自治体の事業計画の策定支援等を行うとともに、事業計画の募集を途切れなく行い、予算の着実な執行を図っていく。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "事業内容の一部改善",
+   "teamFindingDetail": "本事業のニーズを的確に把握し、適切な予算規模の適正化を図り、予算の効果的・効率的な執行に努めること。",
+   "reflection": "現状通り",
+   "reflectionDetail": "所見を踏まえ、各自治体と密に連携を取りながら事業の進捗状況やニーズ等を把握し、事業の中の一部のメニューの改廃、事業実施方法や執行方法の一部の改善等を検討しつつ、予算規模の適正化を図り、予算の効果的・効率的な執行に努める。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2024-4-1",
+    "sha256": "73aa5512b664cb78499c381e6fa3bc786e95500c166bc94f1f3def07f9f388db",
+    "records": [
+     337
+    ]
+   }
+  },
+  "2025": {
+   "selfCheck": "「「第２期復興・創生期間」以降における東日本大震災からの復興の基本方針」（令和７年６月20日閣議決定）において、「福島の復興・再生に向けた課題を第３期復興・創生期間で何としても解決していくという強い決意の下、本格的な復興・再生に向けた取組を行う」等とされており、この復興基本方針等を踏まえ、引き続き、福島再生加速化交付金により、自治体における生活環境の整備や新たな住民の移住・定住の促進、長期避難者への支援、風評の払拭等の取組等を支援する必要がある。　なお、自治体における事業計画の策定に際しては、地域毎に復興の進捗状況や課題・ニーズ等が様々である中で、効率的、有効な事業が実施されるよう、復興庁及び関係省庁で連携して必要な助言を行う等の策定支援を行っている。",
+   "improvementDirection": "引き続き、自治体の事業計画の策定支援等を行うとともに、事業計画の募集を年に複数回行い、予算の着実な執行を図っていく。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "本事業のニーズを的確に把握し、適切な予算規模の適正化を図り、効果的・効率的な執行とすること",
+   "reflection": "現状通り",
+   "reflectionDetail": "所見を踏まえ、各自治体と密に連携を取りながら事業の進捗状況やニーズ等を把握し、事業の中の一部のメニューの改廃、事業実施方法や執行方法の一部の改善を始め、過去の指摘事項も受けた必要な検討を行いつつ、予算規模の適正化を図り、予算の効果的・効率的な執行に努める。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2025-4-1",
+    "sha256": "93248128997ba9cef4ada8f49c4d012dcb5f6fbb72a9a3148e9c07d1ae98184d",
+    "records": [
+     321,
+     322
+    ]
+   }
+  },
+  "2026": {
+   "selfCheck": "「「第２期復興・創生期間」以降における東日本大震災からの復興の基本方針」（令和７年６月20日閣議決定）において、「福島の復興・再生に向けた課題を第３期復興・創生期間で何としても解決していくという強い決意の下、本格的な復興・再生に向けた取組を行う」等とされており、この復興基本方針等を踏まえ、引き続き、福島再生加速化交付金により、自治体における生活環境の整備や新たな住民の移住・定住の促進、長期避難者への支援、風評の払拭等の取組等を支援する必要がある。\n　なお、自治体における事業計画の策定に際しては、地域毎に復興の進捗状況や課題・ニーズ等が様々である中で、効率的、有効な事業が実施されるよう、復興庁及び関係省庁で連携して必要な助言を行う等の策定支援を行っている。",
+   "improvementDirection": "引き続き、自治体の事業計画の策定支援等を行うとともに、事業計画の募集を年に複数回行い、予算の着実な執行を図っていく。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "事業内容の一部改善",
+   "teamFindingDetail": "本事業のニーズを的確に把握し、予算規模の適正化を図り、予算の効果的・効率的な執行とすること。",
+   "reflection": "現状通り",
+   "reflectionDetail": "所見を踏まえ、各自治体と密に連携を取りながら事業の進捗状況やニーズ等を把握し、事業の中の一部のメニューの統合・移管を始め、過去の指摘事項も受けた必要な検討を行いつつ、予算規模の適正化を図り、予算の効果的・効率的な執行に努める。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2026-4-1",
+    "sha256": "6abc32bdc32f8e658d1c040d4bbb4ac0aaaf7c6589000292090a63b58877e242",
+    "records": [
+     314
+    ]
+   }
+  }
+ }
+}

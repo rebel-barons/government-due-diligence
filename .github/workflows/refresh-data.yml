@@ -1,0 +1,45 @@
+# Manual data refresh. MVP: run by hand only (no schedule, no auto-publish,
+# no auto-issue). Uncomment `schedule` once the pipeline has been verified.
+name: refresh-data
+
+on:
+  workflow_dispatch:
+  # schedule:
+  #   - cron: "0 21 * * 1"   # Mondays 06:00 JST
+
+permissions:
+  contents: read
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Ingest (new versions are added, originals never overwritten)
+        run: python scripts/ingest.py
+      - name: Normalize / compare / analyze / validate
+        run: |
+          python scripts/normalize.py
+          python scripts/compare.py
+          python scripts/analyze.py
+          python scripts/validate.py
+      - name: Report pending AI reviews (no model is called in CI)
+        run: python scripts/ai_review.py export
+      - name: Show data changes
+        run: git status --short && git diff --stat
+      - name: Upload changed data for manual review
+        uses: actions/upload-artifact@v4
+        with:
+          name: refreshed-data
+          path: |
+            data/manifests
+            data/programs
+            data/normalized
+            data/findings
+            data/work/ai_queue.json

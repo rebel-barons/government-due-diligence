@@ -1,0 +1,539 @@
+{
+ "id": "7629",
+ "financialSeries": [
+  {
+   "initialBudget": null,
+   "supplementaryBudget": 1559225000000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": 1131060000000,
+   "totalBudget": 2690285000000,
+   "expenditure": 1012106761000,
+   "nextYearRequest": null,
+   "fiscalYear": 2023,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 37.6,
+   "executionRateReported": 37.6,
+   "unexecuted": 1678178239000,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     24533
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": null,
+   "supplementaryBudget": 1735142370000,
+   "carryoverFromPrevious": 1676823680993,
+   "reserveFunds": null,
+   "totalBudget": 3411966050993,
+   "expenditure": 2151949970000,
+   "nextYearRequest": null,
+   "fiscalYear": 2024,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 63.1,
+   "executionRateReported": 63.1,
+   "unexecuted": 1260016080993,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     24532
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": null,
+   "supplementaryBudget": 2037657327000,
+   "carryoverFromPrevious": 1230624500380,
+   "reserveFunds": 100000000000,
+   "totalBudget": 3368281827380,
+   "expenditure": 1475287705000,
+   "nextYearRequest": null,
+   "fiscalYear": 2025,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 43.8,
+   "executionRateReported": 43.8,
+   "unexecuted": 1892994122380,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     24531
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": null,
+   "supplementaryBudget": 100000000000,
+   "carryoverFromPrevious": 1837876384000,
+   "reserveFunds": null,
+   "totalBudget": 1937876384000,
+   "expenditure": null,
+   "nextYearRequest": null,
+   "fiscalYear": 2026,
+   "reportedIn": 2026,
+   "completed": false,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     24530
+    ]
+   },
+   "initialBudgetChangePct": null
+  }
+ ],
+ "restatements": [],
+ "textChanges": [
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "物価高に最も切実に苦しんでいる低所得者に迅速に支援を届けるとともに、物価高で困難な状況にある生活者・事業者に対し、地方公共団体が地域の実情に応じたきめ細やかな支援を行うことができるよう、事業に要する費用に対し、国が交付金を交付することにより、エネルギー・食料品価格等の物価高騰の影響を受けた生活者や事業者の支援を通じた地方創生を図ることを目的とする。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     5067
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     4693
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "物価高騰対応重点支援地方創生臨時交付金は、地方公共団体が物価高で困難な状況にある生活者・事業者を地域の実情に応じてきめ細かく支援できるようにするために措置された。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     5067
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     4693
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "エネルギー・食料品価格等の物価高騰の影響を受けた生活者や事業者の支援を通じた地方創生に資する事業を実施するため実施計画を策定した地方公共団体に対し、物価高騰対応重点支援地方創生臨時交付金を交付する。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     5067
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     4693
+    ]
+   }
+  },
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "物価高に最も切実に苦しんでいる低所得者に迅速に支援を届けるとともに、物価高で困難な状況にある生活者・事業者に対し、地方公共団体が地域の実情に応じたきめ細やかな支援を行うことができるよう、事業に要する費用に対し、国が交付金を交付することにより、エネルギー・食料品価格等の物価高騰の影響を受けた生活者や事業者の支援を通じた地方創生を図ることを目的とする。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     4693
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     4349
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "物価高騰対応重点支援地方創生臨時交付金は、地方公共団体が物価高で困難な状況にある生活者・事業者を地域の実情に応じてきめ細かく支援できるようにするために措置された。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     4693
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     4349
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "エネルギー・食料品価格等の物価高騰の影響を受けた生活者や事業者の支援を通じた地方創生に資する事業を実施するため実施計画を策定した地方公共団体に対し、物価高騰対応重点支援地方創生臨時交付金を交付する。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     4693
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     4349
+    ]
+   }
+  }
+ ],
+ "schedule": [
+  {
+   "reviewYear": 2024,
+   "startYear": 2023,
+   "endYear": 2024,
+   "noEndPlanned": false,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     5067
+    ]
+   }
+  },
+  {
+   "reviewYear": 2025,
+   "startYear": 2023,
+   "endYear": 2025,
+   "noEndPlanned": false,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     4693
+    ]
+   }
+  },
+  {
+   "reviewYear": 2026,
+   "startYear": 2023,
+   "endYear": 2026,
+   "noEndPlanned": false,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     4349
+    ]
+   }
+  }
+ ],
+ "kpiChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "removed": [],
+   "added": [],
+   "targetChanges": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "removed": [],
+   "added": [],
+   "targetChanges": []
+  }
+ ],
+ "recipients": {
+  "2024": {
+   "recipientCount": 12,
+   "total": 2024213521126,
+   "hhi": 3094,
+   "top": [
+    {
+     "name": "総務省",
+     "amount": 1012106760563,
+     "share": 50.0
+    },
+    {
+     "name": "その他",
+     "amount": 454431662418,
+     "share": 22.4
+    },
+    {
+     "name": "東京都",
+     "amount": 106116873301,
+     "share": 5.2
+    },
+    {
+     "name": "大阪府",
+     "amount": 92434013606,
+     "share": 4.6
+    },
+    {
+     "name": "北海道",
+     "amount": 62368966799,
+     "share": 3.1
+    },
+    {
+     "name": "神奈川県",
+     "amount": 57413030421,
+     "share": 2.8
+    },
+    {
+     "name": "兵庫県",
+     "amount": 52248381691,
+     "share": 2.6
+    },
+    {
+     "name": "埼玉県",
+     "amount": 46201107615,
+     "share": 2.3
+    },
+    {
+     "name": "福岡県",
+     "amount": 43434945789,
+     "share": 2.1
+    },
+    {
+     "name": "千葉県",
+     "amount": 41085954125,
+     "share": 2.0
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2025": {
+   "recipientCount": 12,
+   "total": 4941242599000,
+   "hhi": 3673,
+   "top": [
+    {
+     "name": "総務省",
+     "amount": 2789292629000,
+     "share": 56.4
+    },
+    {
+     "name": "その他",
+     "amount": 1024273345000,
+     "share": 20.7
+    },
+    {
+     "name": "東京都",
+     "amount": 183728537000,
+     "share": 3.7
+    },
+    {
+     "name": "大阪府",
+     "amount": 149260848000,
+     "share": 3.0
+    },
+    {
+     "name": "愛知県",
+     "amount": 123067677000,
+     "share": 2.5
+    },
+    {
+     "name": "神奈川県",
+     "amount": 116755852000,
+     "share": 2.4
+    },
+    {
+     "name": "北海道",
+     "amount": 109987533000,
+     "share": 2.2
+    },
+    {
+     "name": "埼玉県",
+     "amount": 103891923000,
+     "share": 2.1
+    },
+    {
+     "name": "福岡県",
+     "amount": 101592589000,
+     "share": 2.1
+    },
+    {
+     "name": "千葉県",
+     "amount": 96384836000,
+     "share": 2.0
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2026": {
+   "recipientCount": 12,
+   "total": 4196527537000,
+   "hhi": 4544,
+   "top": [
+    {
+     "name": "総務省",
+     "amount": 2721239832000,
+     "share": 64.8
+    },
+    {
+     "name": "その他",
+     "amount": 733914292000,
+     "share": 17.5
+    },
+    {
+     "name": "東京都",
+     "amount": 108228533000,
+     "share": 2.6
+    },
+    {
+     "name": "大阪府",
+     "amount": 94551977000,
+     "share": 2.3
+    },
+    {
+     "name": "神奈川県",
+     "amount": 81916120000,
+     "share": 2.0
+    },
+    {
+     "name": "愛知県",
+     "amount": 81317013000,
+     "share": 1.9
+    },
+    {
+     "name": "埼玉県",
+     "amount": 70839942000,
+     "share": 1.7
+    },
+    {
+     "name": "北海道",
+     "amount": 70580435000,
+     "share": 1.7
+    },
+    {
+     "name": "兵庫県",
+     "amount": 67068449000,
+     "share": 1.6
+    },
+    {
+     "name": "千葉県",
+     "amount": 62356672000,
+     "share": 1.5
+    }
+   ],
+   "rowsWithoutName": 0
+  }
+ },
+ "recipientChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "enteredTop5": [
+    "愛知県"
+   ],
+   "leftTop5": [
+    "北海道"
+   ]
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "enteredTop5": [
+    "神奈川県"
+   ],
+   "leftTop5": [
+    "愛知県"
+   ]
+  }
+ ]
+}

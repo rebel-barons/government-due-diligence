@@ -1,0 +1,7408 @@
+{
+ "id": "5268",
+ "name": "航空機修理費（空自）",
+ "ministry": "防衛省",
+ "policyMinistry": "防衛省",
+ "selection": {
+  "rankInMinistry": 2,
+  "metric": 665228239455
+ },
+ "reviewYears": [
+  2024,
+  2025,
+  2026
+ ],
+ "sheets": {
+  "2024": {
+   "name": "航空機修理費（空自）",
+   "ministry": "防衛省",
+   "policyMinistry": "防衛省",
+   "bureau": "防衛装備庁 / プロジェクト管理部 / 事業監理官（航空機担当）",
+   "purpose": "航空機部隊が常に任務を遂行可能な状態に維持するため、自衛隊が保有する航空機全機に対して、必要な部品／役務、整備マニュアルの作成などを行うために必要な予算を確保する必要がある。／特に、Ｆ－３５は、配備数の増加に対応するため、一元的管理を行っている米国政府と調整し、パッケージ化された維持整備や改修に必要な部品／役務等の取得に要する経費について、タイムリーに把握・維持するとともに、英語能力を始め必要な素養を備えた整備員を養成することにより、部隊の整備態勢を維持し、任務遂行可能なＦ－３５を確保する必要がある。",
+   "issues": "航空機は、乗用車等と異なり、常に任務遂行可能な状態に維持するためには、整備マニュアルに基づき、専門的な知識及び技能を有する者が日常的に整備作業を行う必要があり、これを行うために必要な部品やサービスを外部から調達する必要がある。また、従来機では整備マニュアルは日本語翻訳されたものを使用していたものの、Ｆ－３５の整備マニュアルは、オンライン化され、頻繁に更新されることから、日本語に翻訳することなく、英語のものを使用せざるを得ず、英語能力を有する整備員の確保も必要となっている。",
+   "overview": "【事業全体】／○　本事業は、任務遂行に必要な航空機及びその部隊を維持することを目的とし、自衛隊が保有する機体、エンジン及び関連部品について、維持整備や改修に必要な役務／部品の取得及び維持管理に必要な技術活動を実施するものである。／　（主な活動内容）／　①　機体、エンジン及び関連部品の維持整備や改修に必要な役務／部品の取得／　②　航空機の維持管理に必要な整備マニュアルの作成等の技術活動／【Ｆ－３５ＡＬＧＳ関連経費】／○　我が国に納入されているＦ－３５Ａは、令和５年度末時点で３８機配備。今後、Ｆ－３５Ａ／Ｂ合わせて１４７機まで増勢する計画であるところ、その整備の所要は配備数増に応じて増加。／　（主な活動内容）／　・　国際的な後方支援システム（ＡＬＧＳ）への参加／　　（部隊におけるＦ－３５Ａ／Ｂの整備態勢の維持（整備員の育成））",
+   "overviewUrl": null,
+   "category": "前年度事業",
+   "startYear": null,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "防衛関係費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     3894
+    ]
+   }
+  },
+  "2025": {
+   "name": "航空機修理費（空自）",
+   "ministry": "防衛省",
+   "policyMinistry": "防衛省",
+   "bureau": "防衛装備庁 / プロジェクト管理部 / 事業監理官（航空機担当）",
+   "purpose": "航空機部隊が常に任務を遂行可能な状態に維持するため、自衛隊が保有する航空機全機に対して、必要な部品／役務、整備マニュアルの作成などを行うために必要な予算を確保する必要がある。／特に、Ｆ－３５は、配備数の増加に対応するため、一元的管理を行っている米国政府と調整し、パッケージ化された維持整備や改修に必要な部品／役務等の取得に要する経費について、タイムリーに把握・維持するとともに、英語能力を始め必要な素養を備えた整備員を養成することにより、部隊の整備態勢を維持し、任務遂行可能なＦ－３５を確保する必要がある。",
+   "issues": "航空機は、乗用車等と異なり、常に任務遂行可能な状態に維持するためには、整備マニュアルに基づき、専門的な知識及び技能を有する者が日常的に整備作業を行う必要があり、これを行うために必要な部品やサービスを外部から調達する必要がある。また、従来機では整備マニュアルは日本語翻訳されたものを使用していたものの、Ｆ－３５の整備マニュアルは、オンライン化され、頻繁に更新されることから、日本語に翻訳することなく、英語のものを使用せざるを得ず、英語能力を有する整備員の確保も必要となっている。",
+   "overview": "【事業全体】／○　本事業は、任務遂行に必要な航空機及びその部隊を維持することを目的とし、自衛隊が保有する機体、エンジン及び関連部品について、維持整備や改修に必要な役務／部品の取得及び維持管理に必要な技術活動を実施するものである。／　（主な活動内容）／　①　機体、エンジン及び関連部品の維持整備や改修に必要な役務／部品の取得／　②　航空機の維持管理に必要な整備マニュアルの作成等の技術活動／【Ｆ－３５ＡＬＧＳ関連経費】／○　我が国が保有しているＦ－３５Ａ／Ｂは、令和７年度末時点で５４機配備。今後、Ｆ－３５Ａ／Ｂ合わせて１４７機まで増勢する計画であるところ、その整備の所要は配備数増に応じて増加。／　（主な活動内容）／　・　国際的な後方支援システム（ＡＬＧＳ）への参加／　　（部隊におけるＦ－３５Ａ／Ｂの整備態勢の維持（整備員の育成））",
+   "overviewUrl": null,
+   "category": "前年度事業",
+   "startYear": null,
+   "startYearUnknown": true,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "防衛関係費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     3688
+    ]
+   }
+  },
+  "2026": {
+   "name": "航空機修理費（空自）",
+   "ministry": "防衛省",
+   "policyMinistry": "防衛省",
+   "bureau": "防衛装備庁 / プロジェクト管理部 / 事業監理官（航空機担当）",
+   "purpose": "航空機部隊が常に任務を遂行可能な状態に維持するため、自衛隊が保有する航空機全機に対して、必要な部品／役務、整備マニュアルの作成などを行うために必要な予算を確保する必要がある。\n特に、Ｆ－３５は、配備数の増加に対応するため、一元的管理を行っている米国政府と調整し、パッケージ化された維持整備や改修に必要な部品／役務等の取得に要する経費について、タイムリーに把握・維持するとともに、英語能力を始め必要な素養を備えた整備員を養成することにより、部隊の整備態勢を維持し、任務遂行可能なＦ－３５を確保する必要がある。",
+   "issues": "航空機は、乗用車等と異なり、常に任務遂行可能な状態に維持するためには、整備マニュアルに基づき、専門的な知識及び技能を有する者が日常的に整備作業を行う必要があり、これを行うために必要な部品やサービスを外部から調達する必要がある。また、従来機では整備マニュアルは日本語翻訳されたものを使用していたものの、Ｆ－３５の整備マニュアルは、オンライン化され、頻繁に更新されることから、日本語に翻訳することなく、英語のものを使用せざるを得ず、英語能力を有する整備員の確保も必要となっている。",
+   "overview": "【事業全体】\n○　本事業は、任務遂行に必要な航空機及びその部隊を維持することを目的とし、自衛隊が保有する機体、エンジン及び関連部品について、維持整備や改修に必要な役務／部品の取得及び維持管理に必要な技術活動を実施するものである。\n　（主な活動内容）\n　①　機体、エンジン及び関連部品の維持整備や改修に必要な役務／部品の取得\n　②　航空機の維持管理に必要な整備マニュアルの作成等の技術活動\n【Ｆ－３５ＡＬＧＳ関連経費】\n○　我が国が保有しているＦ－３５Ａ／Ｂは、令和７年度末時点で５４機配備。今後、Ｆ－３５Ａ／Ｂ合わせて１４７機まで増勢する計画であるところ、その整備の所要は配備数増に応じて増加。\n　（主な活動内容）\n　・　国際的な後方支援システム（ＡＬＧＳ）への参加\n　　（部隊におけるＦ－３５Ａ／Ｂの整備態勢の維持（整備員の育成））",
+   "overviewUrl": null,
+   "category": "前年度事業",
+   "startYear": null,
+   "startYearUnknown": true,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "防衛関係費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     3483
+    ]
+   }
+  }
+ },
+ "financials": {
+  "2024": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 21848000000,
+    "supplementaryBudget": 23300000000,
+    "carryoverFromPrevious": 4188000000,
+    "reserveFunds": null,
+    "totalBudget": 49336000000,
+    "expenditure": 38303000000,
+    "nextYearRequest": 39998000000,
+    "executionRateReported": 77.6,
+    "changeReason": "対象となる機種及び機数等が年度によって変動することによるもの。\nたな成長推進枠：15",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      15581
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 16698000000,
+    "supplementaryBudget": 48140000000,
+    "carryoverFromPrevious": 1377000000,
+    "reserveFunds": null,
+    "totalBudget": 66215000000,
+    "expenditure": 236119000000,
+    "nextYearRequest": 43913000000,
+    "executionRateReported": 356.6,
+    "changeReason": "対象となる機種及び機数等が年度によって変動することによるため。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      15580
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 407078000000,
+    "supplementaryBudget": 77365000000,
+    "carryoverFromPrevious": 18891000000,
+    "reserveFunds": null,
+    "totalBudget": 503334000000,
+    "expenditure": 405974217000,
+    "nextYearRequest": 348249000000,
+    "executionRateReported": 80.7,
+    "changeReason": "・企業の生産能力を踏まえた調整を行う必要があり、現時点において計上すべき予算をあらかじめ確定することが困難な可動数向上に必要な経費について、事項要求としている。\n・防衛産業からの撤退や大幅な事業縮小を表明している企業が製造・修理を担当する部品等を、代替調達先企業による製造・修理を早期に軌道に乗せる必要があり、現時点において計上すべき予算をあらかじめ確定することが困難な企業撤退に起因する維持基盤再構築に必要な経費について、事項要求としている。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      15579
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 612735166000,
+    "supplementaryBudget": 55408211000,
+    "carryoverFromPrevious": 23125910075,
+    "reserveFunds": null,
+    "totalBudget": 691269287075,
+    "expenditure": null,
+    "nextYearRequest": 502545756000,
+    "executionRateReported": null,
+    "changeReason": "令和７年度に計上すべき経費について、企業の生産能力を踏まえた調整を行う必要があり、現時点において計上すべき予算をあらかじめ確定することが困難な装備品の可動確保・向上に必要な経費について、事項要求としている。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      15578
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 21848000000,
+    "supplementaryBudget": 23300000000,
+    "carryoverFromPrevious": 4188000000,
+    "reserveFunds": null,
+    "totalBudget": 49336000000,
+    "expenditure": 38303000000,
+    "nextYearRequest": 39998000000,
+    "executionRateReported": 77.6,
+    "changeReason": "対象となる機種及び機数等が年度によって変動することによるもの。\nたな成長推進枠：15",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      18365
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 16698000000,
+    "supplementaryBudget": 48140000000,
+    "carryoverFromPrevious": 1377000000,
+    "reserveFunds": null,
+    "totalBudget": 66215000000,
+    "expenditure": 236119000000,
+    "nextYearRequest": 43913000000,
+    "executionRateReported": 356.6,
+    "changeReason": "対象となる機種及び機数等が年度によって変動することによるため。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      18364
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 407078000000,
+    "supplementaryBudget": 77365000000,
+    "carryoverFromPrevious": 18891000000,
+    "reserveFunds": null,
+    "totalBudget": 503334000000,
+    "expenditure": 405974217000,
+    "nextYearRequest": 348249000000,
+    "executionRateReported": 80.7,
+    "changeReason": "・企業の生産能力を踏まえた調整を行う必要があり、現時点において計上すべき予算をあらかじめ確定することが困難な可動数向上に必要な経費について、事項要求としている。\n・防衛産業からの撤退や大幅な事業縮小を表明している企業が製造・修理を担当する部品等を、代替調達先企業による製造・修理を早期に軌道に乗せる必要があり、現時点において計上すべき予算をあらかじめ確定することが困難な企業撤退に起因する維持基盤再構築に必要な経費について、事項要求としている。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      18363
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 612735166000,
+    "supplementaryBudget": 55408211000,
+    "carryoverFromPrevious": 23125910075,
+    "reserveFunds": -26041047620,
+    "totalBudget": 665228239455,
+    "expenditure": 566561698956,
+    "nextYearRequest": 502545756000,
+    "executionRateReported": 85.2,
+    "changeReason": "令和７年度に計上すべき経費について、企業の生産能力を踏まえた調整を行う必要があり、現時点において計上すべき予算をあらかじめ確定することが困難な装備品の可動確保・向上に必要な経費について、事項要求としている。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      18362
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 578383091000,
+    "supplementaryBudget": 25335150000,
+    "carryoverFromPrevious": 47879749975,
+    "reserveFunds": null,
+    "totalBudget": 651597990975,
+    "expenditure": null,
+    "nextYearRequest": 474747041000,
+    "executionRateReported": null,
+    "changeReason": "令和８年度に計上すべき経費について、企業の生産能力を踏まえた調整を行う必要があり、現時点において計上すべき予算をあらかじめ確定することが困難な装備品の可動確保・向上に必要な経費について、事項要求としている。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      18361
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 21848000000,
+    "supplementaryBudget": 23300000000,
+    "carryoverFromPrevious": 4188000000,
+    "reserveFunds": null,
+    "totalBudget": 49336000000,
+    "expenditure": 38303000000,
+    "nextYearRequest": 39998000000,
+    "executionRateReported": 77.6,
+    "changeReason": "対象となる機種及び機数等が年度によって変動することによるもの。\nたな成長推進枠：15",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      20681
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 16698000000,
+    "supplementaryBudget": 48140000000,
+    "carryoverFromPrevious": 1377000000,
+    "reserveFunds": null,
+    "totalBudget": 66215000000,
+    "expenditure": 236119000000,
+    "nextYearRequest": 43913000000,
+    "executionRateReported": 356.6,
+    "changeReason": "対象となる機種及び機数等が年度によって変動することによるため。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      20680
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 407078000000,
+    "supplementaryBudget": 77365000000,
+    "carryoverFromPrevious": 18891000000,
+    "reserveFunds": null,
+    "totalBudget": 503334000000,
+    "expenditure": 405974217000,
+    "nextYearRequest": 348249000000,
+    "executionRateReported": 80.7,
+    "changeReason": "・企業の生産能力を踏まえた調整を行う必要があり、現時点において計上すべき予算をあらかじめ確定することが困難な可動数向上に必要な経費について、事項要求としている。\n・防衛産業からの撤退や大幅な事業縮小を表明している企業が製造・修理を担当する部品等を、代替調達先企業による製造・修理を早期に軌道に乗せる必要があり、現時点において計上すべき予算をあらかじめ確定することが困難な企業撤退に起因する維持基盤再構築に必要な経費について、事項要求としている。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      20679
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 612735166000,
+    "supplementaryBudget": 55408211000,
+    "carryoverFromPrevious": 23125910075,
+    "reserveFunds": -26041047620,
+    "totalBudget": 665228239455,
+    "expenditure": 566561698956,
+    "nextYearRequest": 502545756000,
+    "executionRateReported": 85.2,
+    "changeReason": "令和７年度に計上すべき経費について、企業の生産能力を踏まえた調整を行う必要があり、現時点において計上すべき予算をあらかじめ確定することが困難な装備品の可動確保・向上に必要な経費について、事項要求としている。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      20678
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 578383091000,
+    "supplementaryBudget": 25335150000,
+    "carryoverFromPrevious": 47879749975,
+    "reserveFunds": 8202287000,
+    "totalBudget": 659800277975,
+    "expenditure": 539128062000,
+    "nextYearRequest": 474747041000,
+    "executionRateReported": 81.7,
+    "changeReason": "令和８年度に計上すべき経費について、企業の生産能力を踏まえた調整を行う必要があり、現時点において計上すべき予算をあらかじめ確定することが困難な装備品の可動確保・向上に必要な経費について、事項要求としている。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      20677
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2026,
+    "initialBudget": 590889512000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 50416267000,
+    "reserveFunds": null,
+    "totalBudget": 641305779000,
+    "expenditure": null,
+    "nextYearRequest": 363953456000,
+    "executionRateReported": null,
+    "changeReason": "・「経済財政運営と改革の基本方針2026」に基づき、本年中に改定する「国家安全保障戦略」、「国家防衛戦略」、「防衛力整備計画」を踏まえた事業に係る経費については、事項要求としている。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      20676
+     ]
+    }
+   }
+  ]
+ },
+ "kpis": {
+  "2024": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "①Ｆ－３５の維持整備や改修に必要な役務／部品の取得及び維持管理に必要な技術活動を行う。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      77471,
+      77472,
+      77473
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "①飛行時間などの計画を示した上で、米国政府による所要経費の見積りをタイムリーに入手し、必要な予算を確保する。",
+    "indicator": "・ＡＬＧＳ関連経費の予算額",
+    "unit": "千円",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      77474,
+      77475,
+      77476,
+      77477,
+      77478,
+      77479,
+      77480,
+      77481,
+      77482,
+      77483,
+      77484,
+      77485
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "①　米国政府からＡＬＧＳを通じて、Ｆ－３５を任務遂行可能な状態に維持するために必要な質の高いサービスを受けられるようになる。",
+    "indicator": "・整備に起因する非可動率・部品に起因する非可動率",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "整備に起因する非可動率及び部品に起因する非可動率は自衛隊の対処能力が明らかになり、結果として我が国の安全を害することになりかねないことから公表することは困難である。ただし、部隊の任務遂行に支障は生じていない状況である。",
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      77486,
+      77487,
+      77488,
+      77489,
+      77490,
+      77491,
+      77492,
+      77493,
+      77494,
+      77495,
+      77496,
+      77497,
+      77498,
+      77499,
+      77500,
+      77501
+     ]
+    }
+   },
+   {
+    "number": "4",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "①②　任務遂行可能なＦ－３５を確保できる。",
+    "indicator": "・可動機数（可動率）",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "可動機数（可動率）は自衛隊の対処能力が明らかになり、結果として我が国の安全を害することになりかねないことから公表することは困難である。ただし、部隊の任務遂行に支障は生じていない状況である。",
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      77502,
+      77503,
+      77504,
+      77505,
+      77506,
+      77507,
+      77508,
+      77509
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "任務遂行に必要な航空機及びその部隊を維持することを目的とし、自衛隊が保有する機体、エンジン及び関連部品について、維持整備や改修に必要な役務／部品の取得及び維持管理に必要な技術活動を実施する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      77327
+     ]
+    }
+   },
+   {
+    "number": "102",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "①Ｆ－３５の維持整備や改修に必要な役務／部品の取得及び維持管理に必要な技術活動を行う。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      77328
+     ]
+    }
+   },
+   {
+    "number": "103",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "②整備員に対して、Ｆ－３５を整備するために必要な知識及び技能を付与する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      77329
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "定期的な検査等の維持整備を行うことにより、航空機の機能・性能等を確保する。",
+    "indicator": "維持整備の対象とした機数",
+    "unit": "機",
+    "direction": null,
+    "dataSource": "国有財産台帳",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      77330,
+      77331,
+      77332,
+      77333
+     ]
+    }
+   },
+   {
+    "number": "202",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "①飛行時間などの計画を示した上で、米国政府による所要経費の見積りをタイムリーに入手し、必要な予算を確保する。",
+    "indicator": "ＡＬＧＳ関連経費の予算額",
+    "unit": "千円",
+    "direction": null,
+    "dataSource": "根拠となるデータを示すことは他計画等が明らかになり、結果として我が国の安全を害することになりかねないことから出典を示すことは困難である。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      77334,
+      77335,
+      77336,
+      77337
+     ]
+    }
+   },
+   {
+    "number": "203",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "②　整備員に対して、Ｆ－３５を整備するために必要な知識及び技能を付与するために必要な教育を実施する。",
+    "indicator": "・空自英検の取得者数・課程教育への入校者数",
+    "unit": "人",
+    "direction": null,
+    "dataSource": "空自英検の取得者数及び課程教育への入校者数は自衛隊の具体的な戦力構成が明らかとなり、自衛隊の任務遂行に支障を及ぼす恐れがあることから公表は困難である。ただし、部隊の任務遂行に支障は生じていない状況である。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      77338,
+      77339,
+      77340,
+      77341
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "②　整備員が英語の整備マニュアルを使用して、Ｆ－３５の整備を実施できるようになる。",
+    "indicator": "課程教育の卒業者数",
+    "unit": "人",
+    "direction": "上がると良い指標",
+    "dataSource": "課程教育の卒業者数は自衛隊の具体的な戦力構成が明らかとなり、自衛隊の任務遂行に支障を及ぼす恐れがあることから公表は困難である。ただし、部隊の任務遂行に支障は生じていない状況である。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      77342,
+      77343,
+      77344,
+      77345
+     ]
+    }
+   },
+   {
+    "number": "301",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "航空自衛隊において任務可能な航空機を維持する。",
+    "indicator": "維持することができた航空機の機数",
+    "unit": "機",
+    "direction": "上がると良い指標",
+    "dataSource": "国有財産台帳",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      77346,
+      77347,
+      77348,
+      77349
+     ]
+    }
+   },
+   {
+    "number": "302",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "①　米国政府からＡＬＧＳを通じて、Ｆ－３５を任務遂行可能な状態に維持するために必要な質の高いサービスを受けられるようになる。",
+    "indicator": "・整備に起因する非可動率・部品に起因する非可動率",
+    "unit": "％",
+    "direction": "下がると良い指標",
+    "dataSource": "整備に起因する非可動率及び部品に起因する非可動率は自衛隊の対処能力が明らかになり、結果として我が国の安全を害することになりかねないことから公表することは困難である。ただし、部隊の任務遂行に支障は生じていない状況である。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      77350,
+      77351,
+      77352,
+      77353
+     ]
+    }
+   },
+   {
+    "number": "303",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "②　整備員が英語の整備マニュアルを使用して、Ｆ－３５の整備を実施できるようになる。",
+    "indicator": "課程教育の卒業者数",
+    "unit": "人",
+    "direction": "上がると良い指標",
+    "dataSource": "課程教育の卒業者数は自衛隊の具体的な戦力構成が明らかとなり、自衛隊の任務遂行に支障を及ぼす恐れがあることから公表することは困難である。ただし、部隊の任務遂行に支障は生じていない状況である。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      77354,
+      77355,
+      77356,
+      77357
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "任務遂行可能な航空機部隊を確保する。",
+    "indicator": "維持することができた航空機部隊数",
+    "unit": "航空団",
+    "direction": "上がると良い指標",
+    "dataSource": "国家防衛戦略、防衛力整備計画（令和４年１２月１６日　国家安全保障会議決定・閣議決定）",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      77358,
+      77359,
+      77360,
+      77361
+     ]
+    }
+   },
+   {
+    "number": "502",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "①②　任務遂行可能なＦ－３５を確保できる。",
+    "indicator": "可動機数（可動率）",
+    "unit": "機",
+    "direction": "上がると良い指標",
+    "dataSource": "可動機数（可動率）は自衛隊の対処能力が明らかになり、結果として我が国の安全を害することになりかねないことから公表することは困難である。ただし、部隊の任務遂行に支障は生じていない状況である。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      77362,
+      77363,
+      77364,
+      77365
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "任務遂行に必要な航空機及びその部隊を維持することを目的とし、自衛隊が保有する機体、エンジン及び関連部品について、維持整備や改修に必要な役務／部品の取得及び維持管理に必要な技術活動を実施する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      76693
+     ]
+    }
+   },
+   {
+    "number": "102",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "①Ｆ－３５の維持整備や改修に必要な役務／部品の取得及び維持管理に必要な技術活動を行う。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      76694
+     ]
+    }
+   },
+   {
+    "number": "103",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "②整備員に対して、Ｆ－３５を整備するために必要な知識及び技能を付与する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      76695
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "②　整備員が英語の整備マニュアルを使用して、Ｆ－３５の整備を実施できるようになる。",
+    "indicator": "課程教育の卒業者数",
+    "unit": "人",
+    "direction": "上がると良い指標",
+    "dataSource": "課程教育の卒業者数は自衛隊の具体的な戦力構成が明らかとなり、自衛隊の任務遂行に支障を及ぼす恐れがあることから公表は困難である。ただし、部隊の任務遂行に支障は生じていない状況である。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2027": 1.0
+     },
+     "target": {
+      "2027": 0.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      76696,
+      76697,
+      76698,
+      76699
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "定期的な検査等の維持整備を行うことにより、航空機の機能・性能等を確保する。",
+    "indicator": "維持整備の対象とした機数",
+    "unit": "機",
+    "direction": null,
+    "dataSource": "国有財産台帳",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2021": 738.0,
+      "2022": 737.0,
+      "2023": 743.0,
+      "2024": 764.0,
+      "2025": 764.0,
+      "2026": 771.0,
+      "2027": 771.0
+     },
+     "actual": {
+      "2021": 738.0,
+      "2022": 737.0,
+      "2023": 743.0,
+      "2024": 764.0,
+      "2025": 764.0
+     },
+     "achievement": {
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      76700,
+      76701,
+      76702,
+      76703
+     ]
+    }
+   },
+   {
+    "number": "202",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "①飛行時間などの計画を示した上で、米国政府による所要経費の見積りをタイムリーに入手し、必要な予算を確保する。",
+    "indicator": "ＡＬＧＳ関連経費の予算額",
+    "unit": "千円",
+    "direction": null,
+    "dataSource": "根拠となるデータを示すことは他計画等が明らかになり、結果として我が国の安全を害することになりかねないことから出典を示すことは困難である。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2021": 6530019.0,
+      "2022": 24443466.0,
+      "2023": 45344936.0,
+      "2024": 73234397.0,
+      "2025": 23679082.0,
+      "2026": 18836347.0,
+      "2027": 60923371.0
+     },
+     "actual": {
+      "2021": 6530019.0,
+      "2022": 24443466.0,
+      "2023": 45344936.0,
+      "2024": 73234397.0,
+      "2025": 23679082.0
+     },
+     "achievement": {
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      76704,
+      76705,
+      76706,
+      76707
+     ]
+    }
+   },
+   {
+    "number": "203",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "②　整備員に対して、Ｆ－３５を整備するために必要な知識及び技能を付与するために必要な教育を実施する。",
+    "indicator": "・空自英検の取得者数\n・課程教育への入校者数",
+    "unit": "人",
+    "direction": null,
+    "dataSource": "空自英検の取得者数及び課程教育への入校者数は自衛隊の具体的な戦力構成が明らかとなり、自衛隊の任務遂行に支障を及ぼす恐れがあることから公表は困難である。ただし、部隊の任務遂行に支障は生じていない状況である。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2024": 0.0,
+      "2025": 0.0,
+      "2026": 0.0,
+      "2027": 0.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      76708,
+      76709,
+      76710,
+      76711
+     ]
+    }
+   },
+   {
+    "number": "301",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "航空自衛隊において任務可能な航空機を維持する。",
+    "indicator": "維持することができた航空機の機数",
+    "unit": "機",
+    "direction": "上がると良い指標",
+    "dataSource": "国有財産台帳",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2026": 1.0
+     },
+     "target": {
+      "2021": 738.0,
+      "2022": 737.0,
+      "2023": 743.0,
+      "2024": 764.0,
+      "2025": 764.0,
+      "2026": 771.0
+     },
+     "actual": {
+      "2021": 738.0,
+      "2022": 737.0,
+      "2023": 743.0,
+      "2024": 764.0,
+      "2025": 764.0
+     },
+     "achievement": {
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      76712,
+      76713,
+      76714,
+      76715
+     ]
+    }
+   },
+   {
+    "number": "302",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "①　米国政府からＡＬＧＳを通じて、Ｆ－３５を任務遂行可能な状態に維持するために必要な質の高いサービスを受けられるようになる。",
+    "indicator": "・整備に起因する非可動率\n・部品に起因する非可動率",
+    "unit": "％",
+    "direction": "下がると良い指標",
+    "dataSource": "整備に起因する非可動率及び部品に起因する非可動率は自衛隊の対処能力が明らかになり、結果として我が国の安全を害することになりかねないことから公表することは困難である。ただし、部隊の任務遂行に支障は生じていない状況である。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2027": 1.0
+     },
+     "target": {
+      "2027": 0.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      76716,
+      76717,
+      76718,
+      76719
+     ]
+    }
+   },
+   {
+    "number": "303",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "②　整備員が英語の整備マニュアルを使用して、Ｆ－３５の整備を実施できるようになる。",
+    "indicator": "課程教育の卒業者数",
+    "unit": "人",
+    "direction": "上がると良い指標",
+    "dataSource": "課程教育の卒業者数は自衛隊の具体的な戦力構成が明らかとなり、自衛隊の任務遂行に支障を及ぼす恐れがあることから公表することは困難である。ただし、部隊の任務遂行に支障は生じていない状況である。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2027": 1.0
+     },
+     "target": {
+      "2027": 0.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      76720,
+      76721,
+      76722,
+      76723
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "任務遂行可能な航空機部隊を確保する。",
+    "indicator": "維持することができた航空機部隊数",
+    "unit": "航空団",
+    "direction": "上がると良い指標",
+    "dataSource": "国家防衛戦略、防衛力整備計画（令和４年１２月１６日　国家安全保障会議決定・閣議決定）",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2027": 1.0
+     },
+     "target": {
+      "2021": 22.0,
+      "2022": 22.0,
+      "2023": 22.0,
+      "2024": 22.0,
+      "2025": 22.0,
+      "2026": 22.0,
+      "2027": 22.0
+     },
+     "actual": {
+      "2021": 22.0,
+      "2022": 22.0,
+      "2023": 22.0,
+      "2024": 22.0,
+      "2025": 22.0
+     },
+     "achievement": {
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      76724,
+      76725,
+      76726,
+      76727
+     ]
+    }
+   },
+   {
+    "number": "502",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "①②　任務遂行可能なＦ－３５を確保できる。",
+    "indicator": "可動機数（可動率）",
+    "unit": "機",
+    "direction": "上がると良い指標",
+    "dataSource": "可動機数（可動率）は自衛隊の対処能力が明らかになり、結果として我が国の安全を害することになりかねないことから公表することは困難である。ただし、部隊の任務遂行に支障は生じていない状況である。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2027": 1.0
+     },
+     "target": {
+      "2027": 0.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      76728,
+      76729,
+      76730,
+      76731
+     ]
+    }
+   }
+  ]
+ },
+ "recipients": {
+  "2024": [
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": 14054551528,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 8615740718,
+    "contractSummary": "その他",
+    "amount": 8615740718,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79636
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "株式会社ジュピターコーポレーション",
+    "corporateNumber": "3010401014149",
+    "isOther": false,
+    "recipientTotal": 1334967200,
+    "contractSummary": "その他",
+    "amount": 936778200,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79637
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "株式会社ジュピターコーポレーション",
+    "corporateNumber": "3010401014149",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＴＨＲＵＳＴ　ＲＥＶＥＲＳＥＲ（国外修理）外１品目",
+    "amount": 166012000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 99.4,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79638
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "株式会社ジュピターコーポレーション",
+    "corporateNumber": "3010401014149",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＰＲＯＰＥＬＬＥＲ（国外定期修理）",
+    "amount": 119185000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 7,
+    "winRate": 99.9,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79639
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "株式会社ジュピターコーポレーション",
+    "corporateNumber": "3010401014149",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＲＥＳＩＳＴＯＲ",
+    "amount": 112992000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 98.6,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79640
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "株式会社ミクニエアロスペース",
+    "corporateNumber": "7010001225687",
+    "isOther": false,
+    "recipientTotal": 628043900,
+    "contractSummary": "その他",
+    "amount": 250624000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79641
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "株式会社ミクニエアロスペース",
+    "corporateNumber": "7010001225687",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＳＴＲＵＴ　ＡＳＳＹ",
+    "amount": 197989000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 99.6,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79642
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "株式会社ミクニエアロスペース",
+    "corporateNumber": "7010001225687",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＲＩＮＧ外３品目",
+    "amount": 122782000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 99.8,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79643
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "株式会社ミクニエアロスペース",
+    "corporateNumber": "7010001225687",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＳＴＲＵＴ　ＡＳＳＹ　ＭＬＧ",
+    "amount": 56648900,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 98.3,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79644
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "ニチリンインターナショナル株式会社",
+    "corporateNumber": "7200001030390",
+    "isOther": false,
+    "recipientTotal": 553648700,
+    "contractSummary": "その他",
+    "amount": 302569900,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79645
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "ニチリンインターナショナル株式会社",
+    "corporateNumber": "7200001030390",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＰＡＮＥＬ外３６品目",
+    "amount": 108895000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 7,
+    "winRate": 97.7,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79646
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "ニチリンインターナショナル株式会社",
+    "corporateNumber": "7200001030390",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＮＯＺＺＬＥ，ＯＩＬ外２７品目",
+    "amount": 98846000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 97.9,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79647
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "ニチリンインターナショナル株式会社",
+    "corporateNumber": "7200001030390",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＳＨＡＦＴ",
+    "amount": 43337800,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 99.6,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79648
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "株式会社エアロパートナーズ",
+    "corporateNumber": "4010001052390",
+    "isOther": false,
+    "recipientTotal": 550296400,
+    "contractSummary": "その他",
+    "amount": 291541800,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79649
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "株式会社エアロパートナーズ",
+    "corporateNumber": "4010001052390",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＣＯＮＴＲＯＬＬＥＲ（国外定期修理）外１品目",
+    "amount": 129162000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 99.8,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79650
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "株式会社エアロパートナーズ",
+    "corporateNumber": "4010001052390",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＢＬＡＤＥ",
+    "amount": 76522000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 98.6,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79651
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "株式会社エアロパートナーズ",
+    "corporateNumber": "4010001052390",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＲＥＧＵＬＡＴＯＲ（国外修理）",
+    "amount": 53070600,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 99.8,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79652
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "兼松株式会社",
+    "corporateNumber": "7140001005647",
+    "isOther": false,
+    "recipientTotal": 520870200,
+    "contractSummary": "その他",
+    "amount": 241878300,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79653
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "兼松株式会社",
+    "corporateNumber": "7140001005647",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＤＩＳＫ　ＨＩＧＨ　ＴＵＲＢＩＮＥ　ＲＯＴＯＲ",
+    "amount": 111001000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 4,
+    "winRate": 98.4,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79654
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "兼松株式会社",
+    "corporateNumber": "7140001005647",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＤＩＳＫ",
+    "amount": 84180800,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 98.2,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79655
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "兼松株式会社",
+    "corporateNumber": "7140001005647",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＩＭＰＥＬＬＥＲ",
+    "amount": 83810100,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 98.1,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79656
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "株式会社コアコーポレーション",
+    "corporateNumber": "1011001055683",
+    "isOther": false,
+    "recipientTotal": 519675200,
+    "contractSummary": "その他",
+    "amount": 203592400,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79657
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "株式会社コアコーポレーション",
+    "corporateNumber": "1011001055683",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＳＴＵＤ外２品目",
+    "amount": 117293000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 99.8,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79658
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "株式会社コアコーポレーション",
+    "corporateNumber": "1011001055683",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＭＥＴＥＲ",
+    "amount": 114070000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 99.2,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79659
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "株式会社コアコーポレーション",
+    "corporateNumber": "1011001055683",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＤＩＳＫ",
+    "amount": 84719800,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 99.1,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79660
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "新東亜交易株式会社",
+    "corporateNumber": "6010001018290",
+    "isOther": false,
+    "recipientTotal": 426258800,
+    "contractSummary": "その他",
+    "amount": 215996000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79661
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "新東亜交易株式会社",
+    "corporateNumber": "6010001018290",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＢＬＡＤＥ",
+    "amount": 81623300,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 98.7,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79662
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "新東亜交易株式会社",
+    "corporateNumber": "6010001018290",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＦＵＥＬ　ＰＵＭＰ（国外修理）",
+    "amount": 68459600,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 95.6,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79663
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "新東亜交易株式会社",
+    "corporateNumber": "6010001018290",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＦＵＥＬ　ＣＯＮＴＲＯＬ（国外修理）",
+    "amount": 60179900,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 95.7,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79664
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "ジャコムトレーディング株式会社",
+    "corporateNumber": "5010601014145",
+    "isOther": false,
+    "recipientTotal": 335852000,
+    "contractSummary": "ＤＵＣＴ　ＦＡＮ",
+    "amount": 289839000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 99.9,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79665
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "ジャコムトレーディング株式会社",
+    "corporateNumber": "5010601014145",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 18717600,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79666
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "ジャコムトレーディング株式会社",
+    "corporateNumber": "5010601014145",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＶＡＮＥ　ＢＡＮＤ　ＡＳＳＹ，４ＴＨ",
+    "amount": 16853100,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 4,
+    "winRate": 96.7,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79667
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "ジャコムトレーディング株式会社",
+    "corporateNumber": "5010601014145",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＶＡＮＥ　ＢＡＮＤ　ＡＳＳＹ，２ＮＤ",
+    "amount": 10442300,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 4,
+    "winRate": 96.8,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79668
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "ハイ・クリプトン株式会社",
+    "corporateNumber": "6200001007407",
+    "isOther": false,
+    "recipientTotal": 303944300,
+    "contractSummary": "ＲＥＧＵＬＡＴＯＲ",
+    "amount": 187616000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 99.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79669
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "ハイ・クリプトン株式会社",
+    "corporateNumber": "6200001007407",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 72648400,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79670
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "ハイ・クリプトン株式会社",
+    "corporateNumber": "6200001007407",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＢＬＡＤＥ",
+    "amount": 33092400,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 4,
+    "winRate": 98.4,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79671
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "ハイ・クリプトン株式会社",
+    "corporateNumber": "6200001007407",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＰＲＯＸＩＭＩＴＹ－ＳＷＩＴＣＨ",
+    "amount": 10587500,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": 97.7,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79672
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "ミネベアミツミ株式会社",
+    "corporateNumber": "8100001007753",
+    "isOther": false,
+    "recipientTotal": 265254110,
+    "contractSummary": "その他",
+    "amount": 144192070,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79673
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "ミネベアミツミ株式会社",
+    "corporateNumber": "8100001007753",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＨＩ－ＬＯＫ　ＣＯＬＬＡＲ",
+    "amount": 47094300,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79674
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "ミネベアミツミ株式会社",
+    "corporateNumber": "8100001007753",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＢＯＬＴ外１２品目",
+    "amount": 42897800,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79675
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社ジュピターコーポレーションほか",
+    "role": "航空機の維持に必要な役務等",
+    "blockTotal": null,
+    "name": "ミネベアミツミ株式会社",
+    "corporateNumber": "8100001007753",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＢＯＬＴ外５品目",
+    "amount": 31069940,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79676
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": 314602281868,
+    "name": "米空軍省",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 106146877048,
+    "contractSummary": "その他",
+    "amount": 37813019688,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79677
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "米空軍省",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "F-35 ALGSの態勢整備",
+    "amount": 32872876000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79678
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "米空軍省",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "Ｆ－３５　ＡＬＧＳの態勢整備",
+    "amount": 21449165524,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79679
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "米空軍省",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "滞空型無人機の後方支援(CLS)(省統一)",
+    "amount": 14011815836,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79680
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 93159044821,
+    "contractSummary": "その他",
+    "amount": 93159044821,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79681
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "株式会社ＩＨＩ",
+    "corporateNumber": "4010601031604",
+    "isOther": false,
+    "recipientTotal": 51677788340,
+    "contractSummary": "その他",
+    "amount": 33189556528,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79682
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "株式会社ＩＨＩ",
+    "corporateNumber": "4010601031604",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "Ｆ１１０エンジン維持部品包括取得及び整備",
+    "amount": 9688941037,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79683
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "株式会社ＩＨＩ",
+    "corporateNumber": "4010601031604",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＮＵＴ外３２９品目",
+    "amount": 4849177971,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79684
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "株式会社ＩＨＩ",
+    "corporateNumber": "4010601031604",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＳＨＡＦＴ外６４品目",
+    "amount": 3950112804,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79685
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "三菱重工業株式会社",
+    "corporateNumber": "8010401050387",
+    "isOther": false,
+    "recipientTotal": 15441425733,
+    "contractSummary": "その他",
+    "amount": 9759286985,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79686
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "三菱重工業株式会社",
+    "corporateNumber": "8010401050387",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＳＴＡＢＩＬＩＺＥＲ　ＶＥＲＴＩＣＡＬ",
+    "amount": 2598510000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79687
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "三菱重工業株式会社",
+    "corporateNumber": "8010401050387",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＡＳＥ　システム維持",
+    "amount": 2170759648,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79688
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "三菱重工業株式会社",
+    "corporateNumber": "8010401050387",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "Ｔ－４００維持管理（機体）のための会社技術利用（０４国）",
+    "amount": 912869100,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79689
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "米海軍省",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 13097612093,
+    "contractSummary": "Ｅ－２Ｃ／Ｄ統合後方支援（ＩＬＳ）",
+    "amount": 3999542380,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79690
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "米海軍省",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 3572126217,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79691
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "米海軍省",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "Ｅ－２Ｄ搭載無線機の換装",
+    "amount": 3192821716,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79692
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "米海軍省",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "航空機用維持部品",
+    "amount": 2333121780,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79693
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "川崎重工業株式会社",
+    "corporateNumber": "1140001005719",
+    "isOther": false,
+    "recipientTotal": 11377805318,
+    "contractSummary": "その他",
+    "amount": 6457176750,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79694
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "川崎重工業株式会社",
+    "corporateNumber": "1140001005719",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＫＣ－７６７維持管理のための会社技術利用（０４国）",
+    "amount": 2229106000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79695
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "川崎重工業株式会社",
+    "corporateNumber": "1140001005719",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "空中給油・輸送機（ＫＣ－７６７）の後方支援に関する補給処整備",
+    "amount": 1823813401,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79696
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "川崎重工業株式会社",
+    "corporateNumber": "1140001005719",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "Ｅ－２Ｃ／Ｄ維持管理（機体）のための会社技術利用（０４国）",
+    "amount": 867709167,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79697
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "全日本空輸株式会社",
+    "corporateNumber": "1010401099027",
+    "isOther": false,
+    "recipientTotal": 7716394584,
+    "contractSummary": "特別輸送機等の包括補給処整備",
+    "amount": 7415760000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79698
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "全日本空輸株式会社",
+    "corporateNumber": "1010401099027",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＭＡＩＮ　ＬＡＮＤＩＮＧ　ＧＥＡＲ　ＢＵＩＬＤＵＰ　ＡＳＳＹ　ＳＥＴ外１４品目",
+    "amount": 241564019,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79699
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "全日本空輸株式会社",
+    "corporateNumber": "1010401099027",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＴＩＲＥ　ＡＳＳＹ",
+    "amount": 30370551,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79700
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "全日本空輸株式会社",
+    "corporateNumber": "1010401099027",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 28700014,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79701
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "三菱電機ディフェンス＆スペーステクノロジーズ株式会社",
+    "corporateNumber": "7010701017021",
+    "isOther": false,
+    "recipientTotal": 5223392084,
+    "contractSummary": "レーダー・セット　ＡＮ／ＡＰＧ－６３　構成品修理（国外修理）",
+    "amount": 4061403543,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79702
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "三菱電機ディフェンス＆スペーステクノロジーズ株式会社",
+    "corporateNumber": "7010701017021",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "搭載通電機器（ＡＮ／ＡＰＧ－６３等）システム維持",
+    "amount": 777964000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79703
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "三菱電機ディフェンス＆スペーステクノロジーズ株式会社",
+    "corporateNumber": "7010701017021",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "レーダー・セット　ＡＮ／ＡＰＧ－６３　構成品修理",
+    "amount": 317470954,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79704
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "三菱電機ディフェンス＆スペーステクノロジーズ株式会社",
+    "corporateNumber": "7010701017021",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 66553587,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79705
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "三菱電機株式会社",
+    "corporateNumber": "4010001008772",
+    "isOther": false,
+    "recipientTotal": 4771882847,
+    "contractSummary": "ＷＩＲＥＤ　ＣＨＡＳＳＩＳ　ＡＳＳＹ外１品目",
+    "amount": 2197800000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79706
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "三菱電機株式会社",
+    "corporateNumber": "4010001008772",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "搭載通電機器（ＡＮ／ＡＰＧ－６３（Ｖ）１等）システム維持",
+    "amount": 1398760000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79707
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "三菱電機株式会社",
+    "corporateNumber": "4010001008772",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＭＩＣＲＯＷＡＶＥ　ＰＲＯＣＥＳＳＯＲ",
+    "amount": 713778000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79708
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "三菱電機株式会社",
+    "corporateNumber": "4010001008772",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 461544847,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79709
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "伊藤忠アビエーション株式会社",
+    "corporateNumber": "1010401002840",
+    "isOther": false,
+    "recipientTotal": 3055428400,
+    "contractSummary": "その他",
+    "amount": 2158510400,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79710
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "伊藤忠アビエーション株式会社",
+    "corporateNumber": "1010401002840",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＫＣ－７６７航空機用部品の整備作業（国外修理）",
+    "amount": 368500000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79711
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "伊藤忠アビエーション株式会社",
+    "corporateNumber": "1010401002840",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＣＯＵＮＴＥＲ",
+    "amount": 273526000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79712
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "伊藤忠アビエーション株式会社",
+    "corporateNumber": "1010401002840",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＭＡ－４　ＣＯＵＰＬＩＮＧ",
+    "amount": 254892000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79713
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "新東亜交易株式会社",
+    "corporateNumber": "6010001018290",
+    "isOther": false,
+    "recipientTotal": 2934630600,
+    "contractSummary": "その他",
+    "amount": 1164631600,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79714
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "新東亜交易株式会社",
+    "corporateNumber": "6010001018290",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＰＯＷＥＲ　ＵＮＩＴ（国外定期修理）",
+    "amount": 832821000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79715
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "新東亜交易株式会社",
+    "corporateNumber": "6010001018290",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＴＦＥ７３１エンジンの国外修理",
+    "amount": 565378000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79716
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "米空軍省ほか",
+    "role": "航空機の維持に必要な役務、部品等",
+    "blockTotal": null,
+    "name": "新東亜交易株式会社",
+    "corporateNumber": "6010001018290",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＬＩＧＨＴ，ＰＡＲＫＩＮＧ外１品目",
+    "amount": 371800000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79717
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": 75325422946,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 24167897134,
+    "contractSummary": "その他",
+    "amount": 24167897134,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79718
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "川崎重工業株式会社",
+    "corporateNumber": "1140001005719",
+    "isOther": false,
+    "recipientTotal": 14711406112,
+    "contractSummary": "Ｃ－２等における包括補給処整備",
+    "amount": 10684050230,
+    "contractMethod": "随意契約（公募）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79719
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "川崎重工業株式会社",
+    "corporateNumber": "1140001005719",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 2249011182,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79720
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "川崎重工業株式会社",
+    "corporateNumber": "1140001005719",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＳＨＩＭ－ＬＡＭＩＮＡＴＥＤ　ＳＴＡＢＩＬＩＺＥＲ外５５０品目",
+    "amount": 1267682900,
+    "contractMethod": "随意契約（公募）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79721
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "川崎重工業株式会社",
+    "corporateNumber": "1140001005719",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＳＥＧＭＥＮＴ外１８４品目",
+    "amount": 510661800,
+    "contractMethod": "随意契約（公募）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79722
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "伊藤忠アビエーション株式会社",
+    "corporateNumber": "1010401002840",
+    "isOther": false,
+    "recipientTotal": 9111928776,
+    "contractSummary": "その他",
+    "amount": 5316397922,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79723
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "伊藤忠アビエーション株式会社",
+    "corporateNumber": "1010401002840",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＷＨＥＥＬ，ＡＳＳＹ",
+    "amount": 2327123000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79724
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "伊藤忠アビエーション株式会社",
+    "corporateNumber": "1010401002840",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＧＡＩＮ　ＣＯＮＴＲＯＬ　ＡＭＰＬＩＦＩＥＲ外１品目",
+    "amount": 783299213,
+    "contractMethod": "随意契約（公募）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79725
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "伊藤忠アビエーション株式会社",
+    "corporateNumber": "1010401002840",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＭＩＣＲＯＣＩＲＣＵＩＴ，ＬＩＮＥＡＲ　ＶＣＸＯ外１品目",
+    "amount": 685108641,
+    "contractMethod": "随意契約（公募）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79726
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "住商エアロシステム株式会社",
+    "corporateNumber": "1010001020185",
+    "isOther": false,
+    "recipientTotal": 6562271123,
+    "contractSummary": "その他",
+    "amount": 3438451523,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79727
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "住商エアロシステム株式会社",
+    "corporateNumber": "1010001020185",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＭＡＳＳ　ＥＬＥＣＴＲＯＮＩＣ　ＭＯＤＵＬＥ　ＡＳＳＹ",
+    "amount": 2350167600,
+    "contractMethod": "随意契約（公募）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79728
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "住商エアロシステム株式会社",
+    "corporateNumber": "1010001020185",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＡＤＡＰＴＥＲ外２品目",
+    "amount": 484220000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79729
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "住商エアロシステム株式会社",
+    "corporateNumber": "1010001020185",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＴＵＲＢＩＮＥ　ＷＨＥＥＬ",
+    "amount": 289432000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79730
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "株式会社ＩＨＩ",
+    "corporateNumber": "4010601031604",
+    "isOther": false,
+    "recipientTotal": 3652509410,
+    "contractSummary": "その他",
+    "amount": 2001141318,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79731
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "株式会社ＩＨＩ",
+    "corporateNumber": "4010601031604",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "SPINNER外50品目",
+    "amount": 842000000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79732
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "株式会社ＩＨＩ",
+    "corporateNumber": "4010601031604",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＷＥＩＧＨＴ外４１品目",
+    "amount": 463368092,
+    "contractMethod": "随意契約（公募）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79733
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "株式会社ＩＨＩ",
+    "corporateNumber": "4010601031604",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "TUBE外16品目",
+    "amount": 346000000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79734
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "丸紅エアロスペース株式会社",
+    "corporateNumber": "7010001029485",
+    "isOther": false,
+    "recipientTotal": 3413256269,
+    "contractSummary": "その他",
+    "amount": 1664034269,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79735
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "丸紅エアロスペース株式会社",
+    "corporateNumber": "7010001029485",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＧＥＡＲ",
+    "amount": 676335000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79736
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "丸紅エアロスペース株式会社",
+    "corporateNumber": "7010001029485",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＢＥＡＲＩＮＧ外１５品目",
+    "amount": 649968000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79737
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "丸紅エアロスペース株式会社",
+    "corporateNumber": "7010001029485",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＣＯＮＮＥＣＴＯＲ外５品目",
+    "amount": 422919000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79738
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "藤倉航装株式会社",
+    "corporateNumber": "4010701008683",
+    "isOther": false,
+    "recipientTotal": 3334564987,
+    "contractSummary": "ＥＮＨＡＮＣＥＤ　ＤＲＯＧＵＥ　ＰＡＲＡＣＨＵＴＥ",
+    "amount": 1287649550,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 1,
+    "winRate": 99.9,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79739
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "藤倉航装株式会社",
+    "corporateNumber": "4010701008683",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 846641882,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79740
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "藤倉航装株式会社",
+    "corporateNumber": "4010701008683",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "緊急射出装置用火工品の命数延長調査",
+    "amount": 650273555,
+    "contractMethod": "随意契約（公募）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79741
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "藤倉航装株式会社",
+    "corporateNumber": "4010701008683",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "Ｄ－ＲＩＮＧ外５品目",
+    "amount": 550000000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79742
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "Ｂｏｅｉｎｇ　Ｊａｐａｎ株式会社",
+    "corporateNumber": "2010001124596",
+    "isOther": false,
+    "recipientTotal": 3054348000,
+    "contractSummary": "ＫＣ－４６Ａの技術支援",
+    "amount": 3054348000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79743
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "三菱重工業株式会社",
+    "corporateNumber": "8010401050387",
+    "isOther": false,
+    "recipientTotal": 2719048093,
+    "contractSummary": "その他",
+    "amount": 1172435493,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79744
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "三菱重工業株式会社",
+    "corporateNumber": "8010401050387",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＤＩＳＰＬＡＹ　ＨＥＡＤ　ＭＯＤＵＬＥ",
+    "amount": 712916600,
+    "contractMethod": "随意契約（公募）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79745
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "三菱重工業株式会社",
+    "corporateNumber": "8010401050387",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＴＡＮＫ　ＮＯ　２外５品目",
+    "amount": 595643000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79746
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "三菱重工業株式会社",
+    "corporateNumber": "8010401050387",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＴＡＮＫ　ＮＯ　２外４品目",
+    "amount": 238053000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79747
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "ハイ・クリプトン株式会社",
+    "corporateNumber": "6200001007407",
+    "isOther": false,
+    "recipientTotal": 2625712367,
+    "contractSummary": "ＣＡＳＥ　ＡＳＳＹ",
+    "amount": 1101837000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79748
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "ハイ・クリプトン株式会社",
+    "corporateNumber": "6200001007407",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＢＬＡＤＥ",
+    "amount": 665093000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79749
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "ハイ・クリプトン株式会社",
+    "corporateNumber": "6200001007407",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 583155367,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79750
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "ハイ・クリプトン株式会社",
+    "corporateNumber": "6200001007407",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＣＡＢＬＥ　ＡＮＤ　ＢＯＸ　Ａ",
+    "amount": 275627000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79751
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "日本飛行機株式会社",
+    "corporateNumber": "1020001006613",
+    "isOther": false,
+    "recipientTotal": 1972480675,
+    "contractSummary": "芦屋基地におけるＴ－４支援整備の部外委託",
+    "amount": 1091607000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79752
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "日本飛行機株式会社",
+    "corporateNumber": "1020001006613",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 542428422,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79753
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "日本飛行機株式会社",
+    "corporateNumber": "1020001006613",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "浜松基地におけるＴ－４支援整備の部外委託",
+    "amount": 198484000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79754
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "川崎重工業株式会社ほか",
+    "role": "航空機の維持に必要な部品等調達",
+    "blockTotal": null,
+    "name": "日本飛行機株式会社",
+    "corporateNumber": "1020001006613",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＬＡＵＮＣＨＥＲ　ＬＡＵ－１１４Ａ／Ａ　定期修理",
+    "amount": 139961253,
+    "contractMethod": "随意契約（公募）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79755
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": 607712950,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 193954791,
+    "contractSummary": "その他",
+    "amount": 193954791,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79756
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "株式会社アエロサプライ",
+    "corporateNumber": "8200001008824",
+    "isOther": false,
+    "recipientTotal": 94121720,
+    "contractSummary": "その他",
+    "amount": 47496020,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79757
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "株式会社アエロサプライ",
+    "corporateNumber": "8200001008824",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＰＩＮ　ＲＩＶＥＴ外２５品目",
+    "amount": 40933200,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79758
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "株式会社アエロサプライ",
+    "corporateNumber": "8200001008824",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＢＯＬＴ",
+    "amount": 2919400,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79759
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "株式会社アエロサプライ",
+    "corporateNumber": "8200001008824",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＰＩＮ",
+    "amount": 2773100,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79760
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "株式会社ジュピターコーポレーション",
+    "corporateNumber": "3010401014149",
+    "isOther": false,
+    "recipientTotal": 79316176,
+    "contractSummary": "その他",
+    "amount": 71045276,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79761
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "株式会社ジュピターコーポレーション",
+    "corporateNumber": "3010401014149",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＷＡＳＨＥＲ外２品目",
+    "amount": 3990800,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79762
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "株式会社ジュピターコーポレーション",
+    "corporateNumber": "3010401014149",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＡＬＵＭＩ　ＳＨＥＥＴ外１品目",
+    "amount": 2178000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79763
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "株式会社ジュピターコーポレーション",
+    "corporateNumber": "3010401014149",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＢＥＡＲＩＮＧ外１品目",
+    "amount": 2102100,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79764
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "兼松エアロスペース株式会社",
+    "corporateNumber": "8010401007156",
+    "isOther": false,
+    "recipientTotal": 53140063,
+    "contractSummary": "その他",
+    "amount": 44429163,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79765
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "兼松エアロスペース株式会社",
+    "corporateNumber": "8010401007156",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＦＡＩＲＩＮＧ外１品目",
+    "amount": 3527700,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79766
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "兼松エアロスペース株式会社",
+    "corporateNumber": "8010401007156",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＶＡＬＶＥ",
+    "amount": 3297800,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79767
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "兼松エアロスペース株式会社",
+    "corporateNumber": "8010401007156",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＢＯＸ　ＡＳＳＹ",
+    "amount": 1885400,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79768
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "ニチリンインターナショナル株式会社",
+    "corporateNumber": "7200001030390",
+    "isOther": false,
+    "recipientTotal": 39085000,
+    "contractSummary": "その他",
+    "amount": 29486034,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79769
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "ニチリンインターナショナル株式会社",
+    "corporateNumber": "7200001030390",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＴＵＢＥ　ＡＳＳＹ",
+    "amount": 5112066,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79770
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "ニチリンインターナショナル株式会社",
+    "corporateNumber": "7200001030390",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＢＥＡＲＩＮＧ",
+    "amount": 3056900,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79771
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "ニチリンインターナショナル株式会社",
+    "corporateNumber": "7200001030390",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＮＵＴ",
+    "amount": 1430000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79772
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "株式会社ソリッド・ソリューションズ",
+    "corporateNumber": "5010401077813",
+    "isOther": false,
+    "recipientTotal": 35047100,
+    "contractSummary": "その他",
+    "amount": 25637700,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79773
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "株式会社ソリッド・ソリューションズ",
+    "corporateNumber": "5010401077813",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＳＴＩＦＦＥＮＥＲ",
+    "amount": 5163400,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79774
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "株式会社ソリッド・ソリューションズ",
+    "corporateNumber": "5010401077813",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＢＥＡＭ　ＡＳＳＥＭＢＬＹ",
+    "amount": 2161500,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79775
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "株式会社ソリッド・ソリューションズ",
+    "corporateNumber": "5010401077813",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＰＩＮ　ＨＩＮＧＥ外６品目",
+    "amount": 2084500,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79776
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "株式会社ミクニエアロスペース",
+    "corporateNumber": "7010001225687",
+    "isOther": false,
+    "recipientTotal": 26100800,
+    "contractSummary": "その他",
+    "amount": 18835300,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79777
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "株式会社ミクニエアロスペース",
+    "corporateNumber": "7010001225687",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＦＩＴＴＩＮＧ",
+    "amount": 3636600,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79778
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "株式会社ミクニエアロスペース",
+    "corporateNumber": "7010001225687",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＰＬＡＴＥ　ＳＨＩＭ",
+    "amount": 1977800,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79779
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "株式会社ミクニエアロスペース",
+    "corporateNumber": "7010001225687",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＰＩＮ－ＲＩＶＥＴ",
+    "amount": 1651100,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79780
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "株式会社トードインターナショナル",
+    "corporateNumber": "8010101002671",
+    "isOther": false,
+    "recipientTotal": 23802900,
+    "contractSummary": "その他",
+    "amount": 20221300,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79781
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "株式会社トードインターナショナル",
+    "corporateNumber": "8010101002671",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＲＩＶＥＴ外１品目",
+    "amount": 1471800,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79782
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "株式会社トードインターナショナル",
+    "corporateNumber": "8010101002671",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＨＩ－ＬＯＫ　ＰＩＮ外１品目",
+    "amount": 1105500,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79783
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "株式会社トードインターナショナル",
+    "corporateNumber": "8010101002671",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＢＯＬＴ",
+    "amount": 1004300,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79784
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "株式会社海外物産",
+    "corporateNumber": "3010601032941",
+    "isOther": false,
+    "recipientTotal": 23329900,
+    "contractSummary": "その他",
+    "amount": 18173100,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79785
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "株式会社海外物産",
+    "corporateNumber": "3010601032941",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＢＥＡＲＩＮＧ",
+    "amount": 2362800,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79786
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "株式会社海外物産",
+    "corporateNumber": "3010601032941",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＣＵＰ外１品目",
+    "amount": 1524600,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79787
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "株式会社海外物産",
+    "corporateNumber": "3010601032941",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＰＬＵＧ　ＡＳＳＹ，ＥＮＧ　ＥＸＨＡＵ外１品目",
+    "amount": 1269400,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79788
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "株式会社コアコーポレーション",
+    "corporateNumber": "1011001055683",
+    "isOther": false,
+    "recipientTotal": 21555600,
+    "contractSummary": "その他",
+    "amount": 16188700,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79789
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "株式会社コアコーポレーション",
+    "corporateNumber": "1011001055683",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＣＡＢＬＥ　ＡＳＳＹ",
+    "amount": 2049300,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79790
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "株式会社コアコーポレーション",
+    "corporateNumber": "1011001055683",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＡＣＴＵＡＴＯＲ　ＡＳＳＹ",
+    "amount": 1672000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79791
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "株式会社コアコーポレーション",
+    "corporateNumber": "1011001055683",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＴＵＢＥ",
+    "amount": 1645600,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79792
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "ハイ・クリプトン株式会社",
+    "corporateNumber": "6200001007407",
+    "isOther": false,
+    "recipientTotal": 18258900,
+    "contractSummary": "その他",
+    "amount": 14208700,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79793
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "ハイ・クリプトン株式会社",
+    "corporateNumber": "6200001007407",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＳＥＡＬ，ＷＡＶＥＧＵＩＤＥ",
+    "amount": 1474000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79794
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "ハイ・クリプトン株式会社",
+    "corporateNumber": "6200001007407",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＮＵＴ　ＰＬＡＴＥ　ＡＳＳＹ外１品目",
+    "amount": 1320000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79795
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社アエロサプライほか",
+    "role": "航空機の維持に必要な維持子部品等調達",
+    "blockTotal": null,
+    "name": "ハイ・クリプトン株式会社",
+    "corporateNumber": "6200001007407",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＦＩＴＴＩＮＧ，ＷＩＲＥ　ＥＮＤ",
+    "amount": 1256200,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79796
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "三菱重工業株式会社ほか",
+    "role": "航空機の維持に必要な派遣役務等",
+    "blockTotal": 1384247800,
+    "name": "三菱重工業株式会社",
+    "corporateNumber": "8010401050387",
+    "isOther": false,
+    "recipientTotal": 242132880,
+    "contractSummary": "ＳＣＣＭ設置等によるＳＣＭ強化に係る技術支援役務",
+    "amount": 242000000,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79797
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "三菱重工業株式会社ほか",
+    "role": "航空機の維持に必要な派遣役務等",
+    "blockTotal": null,
+    "name": "三菱重工業株式会社",
+    "corporateNumber": "8010401050387",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＴＥＥ，ＴＵＢＥ",
+    "amount": 79970,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79798
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "三菱重工業株式会社ほか",
+    "role": "航空機の維持に必要な派遣役務等",
+    "blockTotal": null,
+    "name": "三菱重工業株式会社",
+    "corporateNumber": "8010401050387",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＳＥＮＳＯＲ",
+    "amount": 52910,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79799
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "三菱重工業株式会社ほか",
+    "role": "航空機の維持に必要な派遣役務等",
+    "blockTotal": null,
+    "name": "株式会社ミクニエアロスペース",
+    "corporateNumber": "7010001225687",
+    "isOther": false,
+    "recipientTotal": 190580500,
+    "contractSummary": "ＡＵＸＩＬＩＡＲＹ",
+    "amount": 134684000,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79800
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "三菱重工業株式会社ほか",
+    "role": "航空機の維持に必要な派遣役務等",
+    "blockTotal": null,
+    "name": "株式会社ミクニエアロスペース",
+    "corporateNumber": "7010001225687",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＡＣＴＵＡＴＯＲ",
+    "amount": 52704300,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79801
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "三菱重工業株式会社ほか",
+    "role": "航空機の維持に必要な派遣役務等",
+    "blockTotal": null,
+    "name": "株式会社ミクニエアロスペース",
+    "corporateNumber": "7010001225687",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＣＹＬＩＮＤＥＲ（国外修理）",
+    "amount": 2357300,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79802
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "三菱重工業株式会社ほか",
+    "role": "航空機の維持に必要な派遣役務等",
+    "blockTotal": null,
+    "name": "株式会社ミクニエアロスペース",
+    "corporateNumber": "7010001225687",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＲＥＧＵＬＡＴＯＲ（国外修理）",
+    "amount": 834900,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79803
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "三菱重工業株式会社ほか",
+    "role": "航空機の維持に必要な派遣役務等",
+    "blockTotal": null,
+    "name": "尾張精機株式会社",
+    "corporateNumber": "6180001016360",
+    "isOther": false,
+    "recipientTotal": 177658099,
+    "contractSummary": "ＮＵＴ外４６品目",
+    "amount": 94254438,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79804
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "三菱重工業株式会社ほか",
+    "role": "航空機の維持に必要な派遣役務等",
+    "blockTotal": null,
+    "name": "尾張精機株式会社",
+    "corporateNumber": "6180001016360",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＮＵＴ",
+    "amount": 68538637,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79805
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "三菱重工業株式会社ほか",
+    "role": "航空機の維持に必要な派遣役務等",
+    "blockTotal": null,
+    "name": "尾張精機株式会社",
+    "corporateNumber": "6180001016360",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＳＣＲＥＷ外４品目",
+    "amount": 9863854,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79806
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "三菱重工業株式会社ほか",
+    "role": "航空機の維持に必要な派遣役務等",
+    "blockTotal": null,
+    "name": "尾張精機株式会社",
+    "corporateNumber": "6180001016360",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 5001170,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79807
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "三菱重工業株式会社ほか",
+    "role": "航空機の維持に必要な派遣役務等",
+    "blockTotal": null,
+    "name": "東京航空計器株式会社",
+    "corporateNumber": "8012301008250",
+    "isOther": false,
+    "recipientTotal": 171718690,
+    "contractSummary": "ＳＹＮＣＨＲＯ外２品目",
+    "amount": 149328960,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79808
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "三菱重工業株式会社ほか",
+    "role": "航空機の維持に必要な派遣役務等",
+    "blockTotal": null,
+    "name": "東京航空計器株式会社",
+    "corporateNumber": "8012301008250",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＳＹＮＣＨＲＯ外２品目",
+    "amount": 21802330,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79809
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "三菱重工業株式会社ほか",
+    "role": "航空機の維持に必要な派遣役務等",
+    "blockTotal": null,
+    "name": "東京航空計器株式会社",
+    "corporateNumber": "8012301008250",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＩＮＤＩＣＡＴＯＲ",
+    "amount": 587400,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79810
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "三菱重工業株式会社ほか",
+    "role": "航空機の維持に必要な派遣役務等",
+    "blockTotal": null,
+    "name": "株式会社ジュピターコーポレーション",
+    "corporateNumber": "3010401014149",
+    "isOther": false,
+    "recipientTotal": 140903400,
+    "contractSummary": "ＡＣＴＵＡＴＯＲ（国外修理）",
+    "amount": 128469000,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79811
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "三菱重工業株式会社ほか",
+    "role": "航空機の維持に必要な派遣役務等",
+    "blockTotal": null,
+    "name": "株式会社ジュピターコーポレーション",
+    "corporateNumber": "3010401014149",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＬＵＢＲＩＣＡＴＯＲ，ＡＵＴＯＭＡＴＩＣ　ＧＵＮ",
+    "amount": 8688900,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79812
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "三菱重工業株式会社ほか",
+    "role": "航空機の維持に必要な派遣役務等",
+    "blockTotal": null,
+    "name": "株式会社ジュピターコーポレーション",
+    "corporateNumber": "3010401014149",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＳＰＲＩＮＧ，ＨＥＬＩＣＡＬ，ＣＯＭＰＲＥＳＳＩＯＮ外３品目",
+    "amount": 3336300,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79813
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "三菱重工業株式会社ほか",
+    "role": "航空機の維持に必要な派遣役務等",
+    "blockTotal": null,
+    "name": "株式会社ジュピターコーポレーション",
+    "corporateNumber": "3010401014149",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＬＩＦＥ　ＰＲＥＳＥＲＶＥＲ，ＶＥＳＴ",
+    "amount": 409200,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79814
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "三菱重工業株式会社ほか",
+    "role": "航空機の維持に必要な派遣役務等",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 133669470,
+    "contractSummary": "その他",
+    "amount": 133669470,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79815
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "三菱重工業株式会社ほか",
+    "role": "航空機の維持に必要な派遣役務等",
+    "blockTotal": null,
+    "name": "株式会社エアロパートナーズ",
+    "corporateNumber": "4010001052390",
+    "isOther": false,
+    "recipientTotal": 96316550,
+    "contractSummary": "ＡＰＵ（国外修理",
+    "amount": 56453100,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79816
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "三菱重工業株式会社ほか",
+    "role": "航空機の維持に必要な派遣役務等",
+    "blockTotal": null,
+    "name": "株式会社エアロパートナーズ",
+    "corporateNumber": "4010001052390",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＳＰＩＮＮＥＲ（国外修理）",
+    "amount": 22270600,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79817
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "三菱重工業株式会社ほか",
+    "role": "航空機の維持に必要な派遣役務等",
+    "blockTotal": null,
+    "name": "株式会社エアロパートナーズ",
+    "corporateNumber": "4010001052390",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 14160850,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79818
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "三菱重工業株式会社ほか",
+    "role": "航空機の維持に必要な派遣役務等",
+    "blockTotal": null,
+    "name": "株式会社エアロパートナーズ",
+    "corporateNumber": "4010001052390",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＷＩＲＩＮＧ　ＨＡＲＮＥＳＳ，ＢＲＡＮＣＨＥＤ",
+    "amount": 3432000,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79819
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "三菱重工業株式会社ほか",
+    "role": "航空機の維持に必要な派遣役務等",
+    "blockTotal": null,
+    "name": "細谷火工株式会社",
+    "corporateNumber": "5013101001167",
+    "isOther": false,
+    "recipientTotal": 76160969,
+    "contractSummary": "自動膨張装置（救命胴衣用），ＥＩＵ－４／Ｐ型",
+    "amount": 76160969,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79820
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "三菱重工業株式会社ほか",
+    "role": "航空機の維持に必要な派遣役務等",
+    "blockTotal": null,
+    "name": "川西航空機器工業株式会社",
+    "corporateNumber": "7140001079253",
+    "isOther": false,
+    "recipientTotal": 71381605,
+    "contractSummary": "その他",
+    "amount": 23311303,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79821
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "三菱重工業株式会社ほか",
+    "role": "航空機の維持に必要な派遣役務等",
+    "blockTotal": null,
+    "name": "川西航空機器工業株式会社",
+    "corporateNumber": "7140001079253",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＣＬＡＭＰ外１１品目",
+    "amount": 20665205,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79822
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "三菱重工業株式会社ほか",
+    "role": "航空機の維持に必要な派遣役務等",
+    "blockTotal": null,
+    "name": "川西航空機器工業株式会社",
+    "corporateNumber": "7140001079253",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＷＡＳＨＥＲ外４品目",
+    "amount": 15774110,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79823
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "三菱重工業株式会社ほか",
+    "role": "航空機の維持に必要な派遣役務等",
+    "blockTotal": null,
+    "name": "川西航空機器工業株式会社",
+    "corporateNumber": "7140001079253",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＷＡＳＨＥＲ，ＦＬＡＴ外５品目",
+    "amount": 11630987,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79824
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "三菱重工業株式会社ほか",
+    "role": "航空機の維持に必要な派遣役務等",
+    "blockTotal": null,
+    "name": "菊水電子工業株式会社",
+    "corporateNumber": "6020001145951",
+    "isOther": false,
+    "recipientTotal": 43214600,
+    "contractSummary": "ＩＦＦ　ＴＥＳＴ　ＳＥＴ",
+    "amount": 43214600,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79825
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "三菱重工業株式会社ほか",
+    "role": "航空機の維持に必要な派遣役務等",
+    "blockTotal": null,
+    "name": "メイラ株式会社",
+    "corporateNumber": "1180001031884",
+    "isOther": false,
+    "recipientTotal": 40511037,
+    "contractSummary": "ＮＵＴ外３品目",
+    "amount": 34694550,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79826
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "三菱重工業株式会社ほか",
+    "role": "航空機の維持に必要な派遣役務等",
+    "blockTotal": null,
+    "name": "メイラ株式会社",
+    "corporateNumber": "1180001031884",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＳＣＲＥＷ外４品目",
+    "amount": 4474487,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79827
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "三菱重工業株式会社ほか",
+    "role": "航空機の維持に必要な派遣役務等",
+    "blockTotal": null,
+    "name": "メイラ株式会社",
+    "corporateNumber": "1180001031884",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＢＯＬＴ外４品目",
+    "amount": 1342000,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      79828
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": 566561698956,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 187207972153,
+    "contractSummary": "その他",
+    "amount": 187207972153,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76371
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "米国（空軍省）",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 105037373174,
+    "contractSummary": "Ｆ－３５ＡＬＧＳの態勢整備",
+    "amount": 73874061233,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76372
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "米国（空軍省）",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 17233267582,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76373
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "米国（空軍省）",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "滞空型無人機の後方支援（ＣＬＳ）（省統一）",
+    "amount": 9525247812,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76374
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "米国（空軍省）",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "Ｆ－１５（能力向上型）訓練用高性能シミュレーターの取得（ＷＳＴ）",
+    "amount": 4404796547,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76375
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "株式会社ＩＨＩ",
+    "corporateNumber": "4010601031604",
+    "isOther": false,
+    "recipientTotal": 69270974335,
+    "contractSummary": "その他",
+    "amount": 43319020320,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76376
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "株式会社ＩＨＩ",
+    "corporateNumber": "4010601031604",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "Ｆ１１０エンジン維持部品包括取得及び整備",
+    "amount": 19010412000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76377
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "株式会社ＩＨＩ",
+    "corporateNumber": "4010601031604",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "Ｔ－４用エンジン・オーバーホール（Ｆ３－ＩＨＩ－３０Ｂ）",
+    "amount": 4043042015,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76378
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "株式会社ＩＨＩ",
+    "corporateNumber": "4010601031604",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "Ｆ－３５の整備拠点設置（その１２）",
+    "amount": 2898500000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76379
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "川崎重工業株式会社",
+    "corporateNumber": "1140001005719",
+    "isOther": false,
+    "recipientTotal": 47487868903,
+    "contractSummary": "その他",
+    "amount": 25408913604,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76380
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "川崎重工業株式会社",
+    "corporateNumber": "1140001005719",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "Ｃ－２等における包括補給処整備",
+    "amount": 11925391000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76381
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "川崎重工業株式会社",
+    "corporateNumber": "1140001005719",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "Ｔ－４機体定期修理",
+    "amount": 6438438703,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76382
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "川崎重工業株式会社",
+    "corporateNumber": "1140001005719",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "Ｅ－７６７のＣ整備等及び維持管理のため会社技術利用に関する補給処整備",
+    "amount": 3715125596,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76383
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "三菱重工業株式会社",
+    "corporateNumber": "8010401050387",
+    "isOther": false,
+    "recipientTotal": 42761362274,
+    "contractSummary": "その他",
+    "amount": 21966052882,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76384
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "三菱重工業株式会社",
+    "corporateNumber": "8010401050387",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "Ｆ－１５機体定期修理",
+    "amount": 10735020413,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76385
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "三菱重工業株式会社",
+    "corporateNumber": "8010401050387",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "Ｆ－２機体定期修理",
+    "amount": 7112280979,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76386
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "三菱重工業株式会社",
+    "corporateNumber": "8010401050387",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＳＴＡＢＩＬＩＺＥＲ　ＶＥＲＴＩＣＡＬ",
+    "amount": 2948008000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76387
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "伊藤忠アビエーション株式会社",
+    "corporateNumber": "1010401002840",
+    "isOther": false,
+    "recipientTotal": 41555713099,
+    "contractSummary": "その他",
+    "amount": 35624385099,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76388
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "伊藤忠アビエーション株式会社",
+    "corporateNumber": "1010401002840",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＢＵＳＨＩＮＧ",
+    "amount": 2338820000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76389
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "伊藤忠アビエーション株式会社",
+    "corporateNumber": "1010401002840",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＷＨＥＥＬ　ＡＳＳＹ",
+    "amount": 1974074000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76390
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "伊藤忠アビエーション株式会社",
+    "corporateNumber": "1010401002840",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＳＣＲＥＷ外６品目",
+    "amount": 1618434000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76391
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "三菱電機株式会社",
+    "corporateNumber": "4010001008772",
+    "isOther": false,
+    "recipientTotal": 17180430637,
+    "contractSummary": "レーダー・セット　ＡＮ／ＡＰＧ－６３（Ｖ）１　構成品修理",
+    "amount": 6916067189,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76392
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "三菱電機株式会社",
+    "corporateNumber": "4010001008772",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 4822993448,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76393
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "三菱電機株式会社",
+    "corporateNumber": "4010001008772",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＷＩＲＥＤ　ＣＨＡＳＳＩＳ　ＡＳＹ外１品目",
+    "amount": 3825690000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76394
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "三菱電機株式会社",
+    "corporateNumber": "4010001008772",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "搭載通電機器（ＡＮ／ＡＰＧ－６３（Ｖ）１等）　システム維持",
+    "amount": 1615680000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76395
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "住商エアロシステム株式会社",
+    "corporateNumber": "1010001020185",
+    "isOther": false,
+    "recipientTotal": 16941383631,
+    "contractSummary": "その他",
+    "amount": 13682259631,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76396
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "住商エアロシステム株式会社",
+    "corporateNumber": "1010001020185",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＰＯＷＥＲ　ＳＵＰＰＬＹ",
+    "amount": 1557270000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76397
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "住商エアロシステム株式会社",
+    "corporateNumber": "1010001020185",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＤＡＲＴ－ＡＳＳＹ　１４２００－１ＴＥＳＴＭＵＳＴＢＥＢＵＩＬ",
+    "amount": 852533000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76398
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "住商エアロシステム株式会社",
+    "corporateNumber": "1010001020185",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＰＩＳＴＯＮ外１８品目",
+    "amount": 849321000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76399
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "米国（海軍省）",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 15072443350,
+    "contractSummary": "航空機用維持部品、搭載通電機器用維持部品",
+    "amount": 5779794304,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76400
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "米国（海軍省）",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "Ｅ－２Ｃ／Ｄ統合後方支援（ＩＬＳ）",
+    "amount": 3976148873,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76401
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "米国（海軍省）",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 3475384001,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76402
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "米国（海軍省）",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "Ｅ－２Ｄ搭載無線機の換装",
+    "amount": 1841116172,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76403
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "新東亜交易株式会社",
+    "corporateNumber": "6010001018290",
+    "isOther": false,
+    "recipientTotal": 12308477170,
+    "contractSummary": "その他",
+    "amount": 6012268170,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76404
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "新東亜交易株式会社",
+    "corporateNumber": "6010001018290",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＥＮＧＩＮＥ（国外定期修理）",
+    "amount": 2722809000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76405
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "新東亜交易株式会社",
+    "corporateNumber": "6010001018290",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＳＥＡＬ外３０品目",
+    "amount": 1990702000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76406
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "新東亜交易株式会社",
+    "corporateNumber": "6010001018290",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＰＯＷＥＲ　ＵＮＩＴ（国外定期修理）外１品目",
+    "amount": 1582698000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76407
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "三菱電機ディフェンス＆スペーステクノロジーズ株式会社",
+    "corporateNumber": "7010701017021",
+    "isOther": false,
+    "recipientTotal": 11737700230,
+    "contractSummary": "レーダー・セット　ＡＮ／ＡＰＧ－６３　構成品修理（国外修理）",
+    "amount": 10641410480,
+    "contractMethod": "随意契約（公募）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76408
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "三菱電機ディフェンス＆スペーステクノロジーズ株式会社",
+    "corporateNumber": "7010701017021",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 856042050,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76409
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "三菱電機ディフェンス＆スペーステクノロジーズ株式会社",
+    "corporateNumber": "7010701017021",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "空中線RW526000-G01",
+    "amount": 123288000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76410
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "三菱電機ディフェンス＆スペーステクノロジーズ株式会社",
+    "corporateNumber": "7010701017021",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＤＦＤ　ＭＯＤＵＬＥ",
+    "amount": 116959700,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      76411
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": 539128062000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 188245317000,
+    "contractSummary": "その他",
+    "amount": 188245317000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      74993
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "米国（空軍省）",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 88296896000,
+    "contractSummary": "Ｆ－３５　ＡＬＧＳ関連経費",
+    "amount": 44617626000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      74994
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "米国（空軍省）",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "滞空型無人機の後方支援（ＣＬＳ）（省統一）",
+    "amount": 19113129000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      74995
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "米国（空軍省）",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 16470143000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      74996
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "米国（空軍省）",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "Ｆ－１５の能力向上（その５）（ＦＭＳ）",
+    "amount": 8095998000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      74997
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "株式会社ＩＨＩ",
+    "corporateNumber": "4010601031604",
+    "isOther": false,
+    "recipientTotal": 59437923000,
+    "contractSummary": "その他",
+    "amount": 33399768000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      74998
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "株式会社ＩＨＩ",
+    "corporateNumber": "4010601031604",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "Ｆ１１０エンジン維持部品包括取得及び整備",
+    "amount": 20085462000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      74999
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "株式会社ＩＨＩ",
+    "corporateNumber": "4010601031604",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "Ｔ－４用エンジン・オーバーホール（Ｆ３－ＩＨＩ－３０Ｂ）",
+    "amount": 3102432000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      75000
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "株式会社ＩＨＩ",
+    "corporateNumber": "4010601031604",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＲＣＶＶ　ＫＩＴ　Ａ",
+    "amount": 2850261000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      75001
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "三菱重工業株式会社",
+    "corporateNumber": "8010401050387",
+    "isOther": false,
+    "recipientTotal": 57115095000,
+    "contractSummary": "その他",
+    "amount": 41550697000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      75002
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "三菱重工業株式会社",
+    "corporateNumber": "8010401050387",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "Ｆ－１５機体定期修理",
+    "amount": 7502957000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      75003
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "三菱重工業株式会社",
+    "corporateNumber": "8010401050387",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "Ｆ－３５の整備拠点設置（その１３）",
+    "amount": 4677695000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      75004
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "三菱重工業株式会社",
+    "corporateNumber": "8010401050387",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "Ｆ－２ミッション・トレーニング・システム（百里基地）（その１）",
+    "amount": 3383746000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      75005
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "川崎重工業株式会社",
+    "corporateNumber": "1140001005719",
+    "isOther": false,
+    "recipientTotal": 39659123000,
+    "contractSummary": "その他",
+    "amount": 21385141000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      75006
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "川崎重工業株式会社",
+    "corporateNumber": "1140001005719",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "Ｃ－２等における包括補給処整備",
+    "amount": 9125856000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      75007
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "川崎重工業株式会社",
+    "corporateNumber": "1140001005719",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "Ｔ－４機体定期修理",
+    "amount": 6043706000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      75008
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "川崎重工業株式会社",
+    "corporateNumber": "1140001005719",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "Ｅ－７６７のＣ整備等及び維持管理のための会社技術利用に関する補給処整備",
+    "amount": 3104420000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      75009
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "伊藤忠アビエーション株式会社",
+    "corporateNumber": "1010401002840",
+    "isOther": false,
+    "recipientTotal": 31238688000,
+    "contractSummary": "その他",
+    "amount": 22313621000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      75010
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "伊藤忠アビエーション株式会社",
+    "corporateNumber": "1010401002840",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "９１４Ｅ　ＲＥＦＵＥＬＩＮＧ　ＳＹＳＴＥＭ　ＭＯＤＩＦＩＣＡＴＩＯＮ　ＫＩＴ",
+    "amount": 4462419000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      75011
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "伊藤忠アビエーション株式会社",
+    "corporateNumber": "1010401002840",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＢＯＯＭ　ＨＯＩＳＴ　ＡＣＴＵＡＴＯＲ",
+    "amount": 2303848000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      75012
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "伊藤忠アビエーション株式会社",
+    "corporateNumber": "1010401002840",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ヘッド・アップ・ディスプレイ・ユニット　ＩＰ－１１０３／ＡＶＱ－２０　改修（国外）",
+    "amount": 2158800000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      75013
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "住商エアロシステム株式会社",
+    "corporateNumber": "1010001020185",
+    "isOther": false,
+    "recipientTotal": 20676100000,
+    "contractSummary": "その他",
+    "amount": 12634514000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      75014
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "住商エアロシステム株式会社",
+    "corporateNumber": "1010001020185",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＭＡＳＳ　ＥＬＥＣＴＲＯＮＩＣ　ＭＯＤＵＬＥ　ＡＳＳＹ",
+    "amount": 5690971000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      75015
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "住商エアロシステム株式会社",
+    "corporateNumber": "1010001020185",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＭＩＣＲＯＣＩＲＣＵＩＴ，ＯＰＥＲＡＴＩＯＮＡＬ－ＡＭＰＬ外１９品目",
+    "amount": 1248005000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      75016
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "住商エアロシステム株式会社",
+    "corporateNumber": "1010001020185",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＳＨＡＦＴ，ＳＨＯＵＬＤＥＲＥＤ外８５品目",
+    "amount": 1102610000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      75017
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "三菱電機株式会社",
+    "corporateNumber": "4010001008772",
+    "isOther": false,
+    "recipientTotal": 17124765000,
+    "contractSummary": "レーダー・セット　ＡＮ／ＡＰＧ－６３（Ｖ）１　構成品修理",
+    "amount": 7051797000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      75018
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "三菱電機株式会社",
+    "corporateNumber": "4010001008772",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 6148742000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      75019
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "三菱電機株式会社",
+    "corporateNumber": "4010001008772",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＭＩＣＲＯＣＩＲＣＵＩＴ",
+    "amount": 2056316000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      75020
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "三菱電機株式会社",
+    "corporateNumber": "4010001008772",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "搭載通電機器（ＡＮ／ＡＰＧ－６３（Ｖ）１等）　システム維持",
+    "amount": 1867910000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      75021
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "全日本空輸株式会社",
+    "corporateNumber": "1010401099027",
+    "isOther": false,
+    "recipientTotal": 14504473000,
+    "contractSummary": "特別輸送機等の包括補給処整備",
+    "amount": 10217060000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      75022
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "全日本空輸株式会社",
+    "corporateNumber": "1010401099027",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＫＣ－４６Ａの包括補給処整備",
+    "amount": 3833668000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      75023
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "全日本空輸株式会社",
+    "corporateNumber": "1010401099027",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＭＡＩＮ　ＬＡＮＤＩＮＧ　ＧＥＡＲ　ＢＵＩＬＤＵＰ　ＡＳＳＹ　ＳＥＴ外９品目",
+    "amount": 244530000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      75024
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "全日本空輸株式会社",
+    "corporateNumber": "1010401099027",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 209215000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      75025
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "日本飛行機株式会社",
+    "corporateNumber": "1020001006613",
+    "isOther": false,
+    "recipientTotal": 12256504000,
+    "contractSummary": "Ｋ／Ｃ－１３０Ｈの部品供給に関する業務",
+    "amount": 9413773000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      75026
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "日本飛行機株式会社",
+    "corporateNumber": "1020001006613",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "Ｔ－４支援整備の部外委託",
+    "amount": 1807357000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      75027
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "日本飛行機株式会社",
+    "corporateNumber": "1020001006613",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 648714000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      75028
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "日本飛行機株式会社",
+    "corporateNumber": "1020001006613",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＹＳ－１１維持管理のための会社技術利用",
+    "amount": 386660000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      75029
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "東芝インフラシステムズ株式会社",
+    "corporateNumber": "2011101014084",
+    "isOther": false,
+    "recipientTotal": 10573178000,
+    "contractSummary": "機上電波測定装置",
+    "amount": 4915504000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      75030
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "東芝インフラシステムズ株式会社",
+    "corporateNumber": "2011101014084",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "機上電波測定装置（初度費）",
+    "amount": 2598707000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      75031
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "東芝インフラシステムズ株式会社",
+    "corporateNumber": "2011101014084",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 1927501000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      75032
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "米国（空軍省）ほか",
+    "role": "航空機の修理等に必要な消耗品等の購入、航空機の維持整備に必要な役務等",
+    "blockTotal": null,
+    "name": "東芝インフラシステムズ株式会社",
+    "corporateNumber": "2011101014084",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "機上電波測定装置構成品",
+    "amount": 1131466000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      75033
+     ]
+    }
+   }
+  ]
+ },
+ "inspection": {
+  "2024": {
+   "selfCheck": "１　必要性　　航空自衛隊が任務を遂行するために必要な航空機を維持するためには、技術資料に基づく維持整備が必要であることから、本事業は必要不可欠である。２　効率性　　部隊が運用可能な機数を確保するため、改修の定期整備と同時実施するとともに、当該同時実施のほか、不要不急の部品調達を避ける等、経費の抑制も実施している。３　有効性　　航空機の機能・性能等を維持し、部隊が所要の任務を遂行できる状態を維持することができている。４　総合評価　　本事業の実施により、任務遂行に可能な状態にある航空機部隊を確保することができており、効率的な航空機の維持を実施しており、防衛体制の強化につながる成果を得ている。",
+   "improvementDirection": "引き続き各機種の特性等に応じ、実績データを基にした維持整備の改善に努め、効率性を追求しつつ、任務遂行に必要な航空機の維持を行う。",
+   "externalReviewTarget": "公開プロセス",
+   "externalReviewFinding": null,
+   "teamFinding": "事業内容の一部改善",
+   "teamFindingDetail": "アクティビティからアウトカムへの流れを（論理的に）適切に記載するよう指導した。",
+   "reflection": "執行等改善",
+   "reflectionDetail": "プログラムオフィスとの直接調整や連絡官の活用等を通じて、米国との交渉に必要な情報収集を充実させるとともに、取得プログラムに関する定例会議において教訓を共有することにより、他機種における改善を促し、現在開発中の次期戦闘機においてもこれらの教訓を反映していく。Ｆ－３５の導入に際しては、機種選定を行いその内容については公表も行ってきたところであり、引き続き丁寧な説明を行う。整備員の確保については、整備員に限らず、防衛力の中核は自衛隊員であり、こうした観点から、全ての隊員が高い士気と誇りを持ちながら、個々の能力を発揮できる環境を整備することが重要と認識しており、国家防衛戦略等に基づき、給与面の処遇の向上、生活・勤務環境の改善等の施策を講じている。整備員全般の英語能力向上のための態勢を整備するため、英語教育の部外委託や英語学習教材の充実について予算要求を実施した。Ｆ－３５は重要対象装備品に指定されており、プロジェクト管理として、装備品の構想段階、研究・開発段階、量産・配備段階、運用・維持段階、廃棄段階に至るまで一貫して装備品のコストスケジュール等の管理を行っている。具体的な取り組みとしては、取得戦略計画を作成し、毎年度、その分析を行いその概要についても公表しており、Ｆ－３５のＡＬＧＳについても、引き続き当該プロジェクト管理の中で分析評価を行い、可能な範囲で公表していく。航空機及び航空部隊の維持について、Ｆ－３５の整備員及びその能力に関する課題は英語能力であるところ、当該能力以外に大きな課題が特定された場合に定量的なアウトカムの新たな設定について検討する。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2024-4-1",
+    "sha256": "73aa5512b664cb78499c381e6fa3bc786e95500c166bc94f1f3def07f9f388db",
+    "records": [
+     3706
+    ]
+   }
+  },
+  "2025": {
+   "selfCheck": "１　必要性　　航空自衛隊が任務を遂行するために必要な航空機を維持するためには、技術資料に基づく維持整備が必要であることから、本事業は必要不可欠である。２　効率化　部隊が運用可能な機数を確保するため、改修と同時実施するとともに、当該同時実施ほか、不要不急の部品調達を避ける等、経費の抑制も実施している。３　有効性　　航空機の機能・性能等を維持し、部隊が所要の任務を遂行できる状態を維持することができている。４　総合評価　　本事業の実施により、任務遂行に可能な状態にある航空機部隊を確保することができ、かつ効率的な航空機の維持を実施しており、防衛体制の強化につながる成果を得ている。",
+   "improvementDirection": "引き続き各機種の特性等に応じ、実績データを基にした維持整備の改善に努め、効率性を追求しつつ、任務遂行に必要な航空機の維持整備を行う。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "事業内容の一部改善",
+   "teamFindingDetail": "事業の概要について、進捗状況に沿った記載にするよう指導した。",
+   "reflection": "現状通り",
+   "reflectionDetail": "事業の概要について、進捗状況に沿った記載に修正した。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2025-4-1",
+    "sha256": "93248128997ba9cef4ada8f49c4d012dcb5f6fbb72a9a3148e9c07d1ae98184d",
+    "records": [
+     3517
+    ]
+   }
+  },
+  "2026": {
+   "selfCheck": "１　必要性\n　　航空自衛隊が任務を遂行するために必要な航空機を維持するためには、技術資料に基づく維持整備が必要であることから、本事業は必要不可欠である。\n２　効率化\n　　部隊が運用可能な機数を確保するため、改修と同時実施するとともに、当該同時実施ほか、不要不急の部品調達を避ける等、経費の抑制も実施している。\n３　有効性\n　　航空機の機能・性能等を維持し、部隊が所要の任務を遂行できる状態を維持することができている。\n４　総合評価\n　　本事業の実施により、任務遂行に可能な状態にある航空機部隊を確保することができ、かつ効率的な航空機の維持を実施しており、防衛体制の強化につながる成果を得ている。",
+   "improvementDirection": "引き続き各機種の特性等に応じ、実績データを基にした維持整備の改善に努め、効率性を追求しつつ、任務遂行に必要な航空機の維持整備を行う。",
+   "externalReviewTarget": "書面点検",
+   "externalReviewFinding": "英語人材の育成は短期間では難しい面もあると思われるため、日進月歩で進化し続けるエージェントAIの活用等による解決等も検討して頂きたい。",
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "外部有識者の所見を踏まえ、適切に対応されたい。",
+   "reflection": "現状通り",
+   "reflectionDetail": "英語人材の育成は引き続き実施するとともに、AIエージェント等についても積極的に活用し、航空機修理業務の円滑な遂行を図る。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2026-4-1",
+    "sha256": "6abc32bdc32f8e658d1c040d4bbb4ac0aaaf7c6589000292090a63b58877e242",
+    "records": [
+     3316
+    ]
+   }
+  }
+ }
+}

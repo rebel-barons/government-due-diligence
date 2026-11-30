@@ -1,0 +1,1860 @@
+{
+ "id": "706",
+ "name": "マイナンバーカードの発行・交付に要する経費",
+ "ministry": "総務省",
+ "policyMinistry": "総務省",
+ "selection": {
+  "rankInMinistry": 1,
+  "metric": 241840066000
+ },
+ "reviewYears": [
+  2024,
+  2025,
+  2026
+ ],
+ "sheets": {
+  "2024": {
+   "name": "マイナンバーカードの発行・交付に要する経費",
+   "ministry": "総務省",
+   "policyMinistry": "総務省",
+   "bureau": "自治行政局 / 住民制度課 / マイナンバー制度支援室",
+   "purpose": "市区町村がマイナンバーカードを住民に対して安定的に交付できる環境を構築する。／都道府県がマイナンバーカードの申請促進に必要な事業を実施できる環境を構築する。",
+   "issues": "令和６年４月30日時点で累計有効申請件数が10,061万件を超え、マイナンバーカードは最も普及した本人確認のためのツールとなった。／今後、障害のある方や介護が必要な高齢者、保護者の同伴が必要となる児童など、マイナンバーカードを円滑に取得するための環境整備を必要とされる方への支援を行っていく必要がある。／併せて、マイナンバーカードの利用シーンの拡大等に取り組み、官民のオンライン・デジタル化を進めていく。",
+   "overview": "上記の目的を達成するため、マイナンバーカードの交付やそれに必要なシステムの改修等を行うための経費に対する補助等を行う。／・マイナンバーカードの申請、発行及び交付を行うために必要となる事業費・事務費の補助／・マイナンバーカードの申請促進事業等に要する経費の補助／・マイナンバーカードに搭載される電子証明書の有効性を確認するために必要なシステムの開発等に要する経費の補助／・マイナンバーカード及びそれに関するシステム等について、住民や市区町村からの問合せに対応するコールセンターの運用経費等の補助",
+   "overviewUrl": null,
+   "category": "前年度事業",
+   "startYear": 2013,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     491
+    ]
+   }
+  },
+  "2025": {
+   "name": "マイナンバーカードの発行・交付に要する経費",
+   "ministry": "総務省",
+   "policyMinistry": "総務省",
+   "bureau": "自治行政局 / 住民制度課 / マイナンバー制度支援室",
+   "purpose": "市区町村がマイナンバーカードを住民に対して安定的に交付できる環境を構築する。／都道府県がマイナンバーカードの申請促進に必要な事業を実施できる環境を構築する。",
+   "issues": "令和７年４月30日時点で累計有効申請件数が11,318万件を超え、マイナンバーカードは最も普及した本人確認のためのツールとなった。／今後、障害のある方や介護が必要な高齢者、保護者の同伴が必要となる児童など、マイナンバーカードを円滑に取得するための環境整備を必要とされる方への支援を行っていく必要がある。／併せて、マイナンバーカードの利用シーンの拡大等に取り組み、官民のオンライン・デジタル化を進めていく。",
+   "overview": "上記の目的を達成するため、マイナンバーカードの交付やそれに必要なシステムの改修等を行うための経費に対する補助等を行う。／・マイナンバーカードの申請、発行及び交付を行うために必要となる事業費・事務費の補助／・マイナンバーカードの申請促進事業等に要する経費の補助／・マイナンバーカードに搭載される電子証明書の有効性を確認するために必要なシステムの開発等に要する経費の補助／・マイナンバーカード及びそれに関するシステム等について、住民や市区町村からの問合せに対応するコールセンターの運用経費等の補助",
+   "overviewUrl": null,
+   "category": "前年度事業",
+   "startYear": 2013,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": "更新概要・更新理由　／令和７年度補正予算措置に伴う予算額の追記　　／更新日　／2025年12月26日",
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     471
+    ]
+   }
+  },
+  "2026": {
+   "name": "マイナンバーカードの発行・交付に要する経費",
+   "ministry": "総務省",
+   "policyMinistry": "総務省",
+   "bureau": "自治行政局 / 住民制度課 / マイナンバー制度支援室",
+   "purpose": "市区町村がマイナンバーカードを住民に対して安定的に交付できる環境を構築する。\n都道府県がマイナンバーカードの申請促進に必要な事業を実施できる環境を構築する。",
+   "issues": "令和8年3月31日時点で人口に対する保有枚数が約82％を超え、マイナンバーカードは最も普及した本人確認のためのツールとなった。\n障害のある方や介護が必要な高齢者、保護者の同伴が必要となる児童等のマイナンバーカード取得に課題がある方への支援のほか、今後のマイナンバーカード及び電子証明書の有効期限切れ対象者の増加を踏まえた交付・申請受付体制構築のための支援等、マイナンバーカードを円滑に取得するための環境整備を行う必要がある。\n併せて、マイナンバーカードの利用シーンの拡大等に取り組み、官民のオンライン・デジタル化を進めていく。",
+   "overview": "上記の目的を達成するため、マイナンバーカードの交付やそれに必要なシステムの改修等を行うための経費に対する補助等を行う。\n・マイナンバーカードの申請、発行及び交付を行うために必要となる事業費・事務費の補助\n・マイナンバーカードの申請促進事業等に要する経費の補助\n・マイナンバーカードに搭載される電子証明書の有効性を確認するために必要なシステムの開発等に要する経費の補助\n・マイナンバーカード及びそれに関するシステム等について、住民や市区町村からの問合せに対応するコールセンターの運用経費等の補助",
+   "overviewUrl": null,
+   "category": "前年度事業",
+   "startYear": 2013,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     458
+    ]
+   }
+  }
+ },
+ "financials": {
+  "2024": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 100113000000,
+    "supplementaryBudget": 11504000000,
+    "carryoverFromPrevious": 167686000000,
+    "reserveFunds": null,
+    "totalBudget": 279303000000,
+    "expenditure": 87333000000,
+    "nextYearRequest": 110793000000,
+    "executionRateReported": 31.3,
+    "changeReason": "マイナンバーカードの交付・発行枚数の伸び率を踏まえた積算を行っているため。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      2052
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 102721000000,
+    "supplementaryBudget": 6470000000,
+    "carryoverFromPrevious": 111617000000,
+    "reserveFunds": null,
+    "totalBudget": 220808000000,
+    "expenditure": 122176000000,
+    "nextYearRequest": 52069000000,
+    "executionRateReported": 55.3,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      2051
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 50713000000,
+    "supplementaryBudget": 60454000000,
+    "carryoverFromPrevious": 89558000000,
+    "reserveFunds": null,
+    "totalBudget": 200725000000,
+    "expenditure": 100049000000,
+    "nextYearRequest": 60901000000,
+    "executionRateReported": 49.8,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      2050
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 45428000000,
+    "supplementaryBudget": 110058066000,
+    "carryoverFromPrevious": 86354000000,
+    "reserveFunds": null,
+    "totalBudget": 241840066000,
+    "expenditure": null,
+    "nextYearRequest": 91973377000,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      2049
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 100113000000,
+    "supplementaryBudget": 11504000000,
+    "carryoverFromPrevious": 167686000000,
+    "reserveFunds": null,
+    "totalBudget": 279303000000,
+    "expenditure": 87333000000,
+    "nextYearRequest": 110793000000,
+    "executionRateReported": 31.3,
+    "changeReason": "マイナンバーカードの交付・発行枚数の伸び率を踏まえた積算を行っているため。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      2444
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 102721000000,
+    "supplementaryBudget": 6470000000,
+    "carryoverFromPrevious": 111617000000,
+    "reserveFunds": null,
+    "totalBudget": 220808000000,
+    "expenditure": 122176000000,
+    "nextYearRequest": 52069000000,
+    "executionRateReported": 55.3,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      2443
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 50713000000,
+    "supplementaryBudget": 60454000000,
+    "carryoverFromPrevious": 89558000000,
+    "reserveFunds": null,
+    "totalBudget": 200725000000,
+    "expenditure": 100049000000,
+    "nextYearRequest": 60901000000,
+    "executionRateReported": 49.8,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      2442
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 45428000000,
+    "supplementaryBudget": 110058066000,
+    "carryoverFromPrevious": 86354000000,
+    "reserveFunds": null,
+    "totalBudget": 241840066000,
+    "expenditure": 91158431000,
+    "nextYearRequest": 91973377000,
+    "executionRateReported": 37.7,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      2441
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 20346304000,
+    "supplementaryBudget": 69662255000,
+    "carryoverFromPrevious": 137111378000,
+    "reserveFunds": null,
+    "totalBudget": 227119937000,
+    "expenditure": null,
+    "nextYearRequest": 82394102000,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      2440
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 100113000000,
+    "supplementaryBudget": 11504000000,
+    "carryoverFromPrevious": 167686000000,
+    "reserveFunds": null,
+    "totalBudget": 279303000000,
+    "expenditure": 87333000000,
+    "nextYearRequest": 110793000000,
+    "executionRateReported": 31.3,
+    "changeReason": "マイナンバーカードの交付・発行枚数の伸び率を踏まえた積算を行っているため。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      2821
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 102721000000,
+    "supplementaryBudget": 6470000000,
+    "carryoverFromPrevious": 111617000000,
+    "reserveFunds": null,
+    "totalBudget": 220808000000,
+    "expenditure": 122176000000,
+    "nextYearRequest": 52069000000,
+    "executionRateReported": 55.3,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      2820
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 50713000000,
+    "supplementaryBudget": 60454000000,
+    "carryoverFromPrevious": 89558000000,
+    "reserveFunds": null,
+    "totalBudget": 200725000000,
+    "expenditure": 100049000000,
+    "nextYearRequest": 60901000000,
+    "executionRateReported": 49.8,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      2819
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 45428000000,
+    "supplementaryBudget": 110058066000,
+    "carryoverFromPrevious": 86354000000,
+    "reserveFunds": null,
+    "totalBudget": 241840066000,
+    "expenditure": 91158431000,
+    "nextYearRequest": 91973377000,
+    "executionRateReported": 37.7,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      2818
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 20346304000,
+    "supplementaryBudget": 69662255000,
+    "carryoverFromPrevious": 137111378000,
+    "reserveFunds": null,
+    "totalBudget": 227119937000,
+    "expenditure": 118458093000,
+    "nextYearRequest": 82394102000,
+    "executionRateReported": 52.2,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      2817
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2026,
+    "initialBudget": 29833769000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 90008559000,
+    "reserveFunds": null,
+    "totalBudget": 119842328000,
+    "expenditure": null,
+    "nextYearRequest": 117664546000,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      2816
+     ]
+    }
+   }
+  ]
+ },
+ "kpis": {
+  "2024": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "市区町村がマイナンバーカードを住民に対して安定的に交付できる環境を構築するために必要な経費に対して補助を行い、マイナンバーカードの普及促進とデジタル社会の実現を目指す。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      9873,
+      9874,
+      9875,
+      9876,
+      9877,
+      9878,
+      9879,
+      9880,
+      9881,
+      9882,
+      9883,
+      9884,
+      9885
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "市区町村がマイナンバーカードを住民に対して安定的に交付できる環境を構築するために必要な経費に対して補助を行い、マイナンバーカードの普及促進とデジタル社会の実現を目指す。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      9958
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "カード交付事務等に要する経費に対する支援の対象団体数の増加",
+    "indicator": "対象団体数",
+    "unit": "団体",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      9959,
+      9960,
+      9961,
+      9962
+     ]
+    }
+   },
+   {
+    "number": "301",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "マイナンバーカードの普及",
+    "indicator": "マイナンバーカード申請件数",
+    "unit": "人",
+    "direction": "上がると良い指標",
+    "dataSource": "住民基本台帳に基づく人口、人口動態及び世帯数（令和２年１月１日現在）住民基本台帳に基づく人口、人口動態及び世帯数（令和３年１月１日現在）住民基本台帳に基づく人口、人口動態及び世帯数（令和４年１月１日現在）住民基本台帳に基づく人口、人口動態及び世帯数（令和５年１月１日現在）住民基本台帳に基づく人口、人口動態及び世帯数（令和６年１月１日現在）住民基本台帳に基づく人口、人口動態及び世帯数（令和７年１月１日現在）",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      9963,
+      9964,
+      9965,
+      9966
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "デジタル社会の実現",
+    "indicator": "--",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "マイナンバーカードの普及を通じてデジタル社会を実現を目指すものであるが、デジタル社会の形成については健康保険証としての利用や行政手続きの簡略化など、複合的な要素によって達成されるものであるところ、定量的にその施策効果を測定することが困難であるため。",
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      9967,
+      9968,
+      9969,
+      9970
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "市区町村がマイナンバーカードを住民に対して安定的に交付できる環境を構築するために必要な経費に対して補助を行い、マイナンバーカードの普及促進とデジタル社会の実現を目指す。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      10198
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "カード交付事務等に要する経費に対する支援の対象団体数の増加",
+    "indicator": "対象団体数",
+    "unit": "団体",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2020": 1741.0,
+      "2021": 1741.0,
+      "2022": 1788.0,
+      "2023": 1788.0,
+      "2024": 1788.0,
+      "2025": 1788.0,
+      "2026": 1788.0
+     },
+     "actual": {
+      "2020": 1507.0,
+      "2021": 1602.0,
+      "2022": 1715.0,
+      "2023": 1700.0,
+      "2024": 1668.0,
+      "2025": 1677.0
+     },
+     "achievement": {
+      "2020": 86.6,
+      "2021": 92.0,
+      "2022": 95.9,
+      "2023": 95.1,
+      "2024": 93.3,
+      "2025": 93.8
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      10199,
+      10200,
+      10201,
+      10202
+     ]
+    }
+   },
+   {
+    "number": "301",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "マイナンバーカードの普及",
+    "indicator": "マイナンバーカード保有枚数",
+    "unit": "人",
+    "direction": "上がると良い指標",
+    "dataSource": "住民基本台帳に基づく人口、人口動態及び世帯数（令和２年１月１日現在）\n住民基本台帳に基づく人口、人口動態及び世帯数（令和３年１月１日現在）\n住民基本台帳に基づく人口、人口動態及び世帯数（令和４年１月１日現在）\n住民基本台帳に基づく人口、人口動態及び世帯数（令和５年１月１日現在）\n住民基本台帳に基づく人口、人口動態及び世帯数（令和６年１月１日現在）\n住民基本台帳に基づく人口、人口動態及び世帯数（令和７年１月１日現在）\n\n【活動指標／成果指標の変更理由】\n本指標は、マイナンバーカードの普及の成果として「マイナンバーカード申請件数」を指標としていた。\nしかし、本件数は、集計上、マイナンバーカードの更新分も含まれており、既にマイナンバーカードを持っている人の申請分も計上されていることから、マイナンバーカードを保有している人の数である「マイナンバーカード保有枚数」に変更する。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2026": 1.0
+     },
+     "target": {
+      "2020": 127138033.0,
+      "2021": 126654244.0,
+      "2022": 125927902.0,
+      "2023": 125416877.0,
+      "2024": 125416877.0,
+      "2025": 124885175.0,
+      "2026": 124330690.0
+     },
+     "actual": {
+      "2020": 45474389.0,
+      "2021": 57451648.0,
+      "2022": 96144806.0,
+      "2023": 100200229.0,
+      "2024": 111817441.0,
+      "2025": 129571374.0
+     },
+     "achievement": {
+      "2020": 35.8,
+      "2021": 45.4,
+      "2022": 76.3,
+      "2023": 79.9,
+      "2024": 89.2,
+      "2025": 103.8
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      10203,
+      10204,
+      10205,
+      10206
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "デジタル社会の実現",
+    "indicator": "--",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "マイナンバーカードの普及を通じてデジタル社会の実現を目指すものであるが、デジタル社会の形成については健康保険証としての利用や行政手続きの簡略化など、複合的な要素によって達成されるものであるところ、定量的にその施策効果を測定することが困難であるため。",
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2024": 1.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      10207,
+      10208,
+      10209,
+      10210
+     ]
+    }
+   }
+  ]
+ },
+ "recipients": {
+  "2024": [
+   {
+    "block": "A",
+    "blockName": "地方公共団体情報システム機構",
+    "role": "マイナンバーカードの申請受付及び発行",
+    "blockTotal": 24697000000,
+    "name": "地方公共団体情報システム機構",
+    "corporateNumber": "3010005022218",
+    "isOther": false,
+    "recipientTotal": 24697000000,
+    "contractSummary": "マイナンバーカード交付事業費補助金",
+    "amount": 24697000000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      10137
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "マイナンバーカードの交付",
+    "blockTotal": 75352000000,
+    "name": "地方公共団体",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 75352000000,
+    "contractSummary": "マイナンバーカード交付事務費補助金",
+    "amount": 75352000000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      10138
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "block": "A",
+    "blockName": "地方公共団体情報システム機構",
+    "role": "マイナンバーカードの申請受付及び発行",
+    "blockTotal": 34140637000,
+    "name": "地方公共団体情報システム機構",
+    "corporateNumber": "3010005022218",
+    "isOther": false,
+    "recipientTotal": 34140637000,
+    "contractSummary": "マイナンバーカード交付事業費補助金",
+    "amount": 34140637000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      10225
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "マイナンバーカードの交付",
+    "blockTotal": 56822434000,
+    "name": "地方公共団体",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 56822434000,
+    "contractSummary": "マイナンバーカード交付事務費補助金",
+    "amount": 56822434000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      10226
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "地方公共団体情報システム機構",
+    "role": "次期マイナンバーカードのシステム整備に関する業務",
+    "blockTotal": 195360000,
+    "name": "地方公共団体情報システム機構",
+    "corporateNumber": "3010005022218",
+    "isOther": false,
+    "recipientTotal": 195360000,
+    "contractSummary": "次期マイナンバーカードのシステム整備に関する業務委託契約",
+    "amount": 195360000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 99.9,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      10227
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌ・ティ・ティ・コミュニケーションズ株式会社",
+    "role": "「プロジェクト管理支援業務等」及び「情報システムの開発及び構築」",
+    "blockTotal": 38610000,
+    "name": "エヌ・ティ・ティ・コミュニケーションズ株式会社",
+    "corporateNumber": "7010001064648",
+    "isOther": false,
+    "recipientTotal": 38610000,
+    "contractSummary": "次期個人番号カード対応システムに係る影響調査及び要件検討業務（住民基本台帳ネットワークシステム及び附票連携システムに係る影響調査及び要件検討業務）",
+    "amount": 38610000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      10228
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "日本電気株式会社",
+    "role": "「プロジェクト管理支援業務等」及び「情報システムの開発及び構築」",
+    "blockTotal": 27236000,
+    "name": "日本電気株式会社",
+    "corporateNumber": "7010401022916",
+    "isOther": false,
+    "recipientTotal": 27236000,
+    "contractSummary": "次期個人番号カード対応システムに係る影響調査及び要件検討業務（住民基本台帳ネットワークシステム及び附票連携システムに係る影響調査及び要件検討業務）",
+    "amount": 27236000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      10229
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "富士通株式会社",
+    "role": "「プロジェクト管理支援業務等」及び「情報システムの開発及び構築」",
+    "blockTotal": 23144000,
+    "name": "富士通株式会社",
+    "corporateNumber": "1020001071491",
+    "isOther": false,
+    "recipientTotal": 23144000,
+    "contractSummary": "次期個人番号カード対応システムに係る影響調査及び要件検討業務（住民基本台帳ネットワークシステム及び附票連携システムに係る影響調査及び要件検討業務）",
+    "amount": 23144000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      10230
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "株式会社ＮＴＴデータ",
+    "role": "「プロジェクト管理支援業務等」及び「情報システムの開発及び構築」",
+    "blockTotal": 96800000,
+    "name": "株式会社ＮＴＴデータ",
+    "corporateNumber": "6010601062093",
+    "isOther": false,
+    "recipientTotal": 96800000,
+    "contractSummary": "次期個人番号カード対応システムに係る影響調査及び要件検討業務（住民基本台帳ネットワークシステム及び附票連携システムに係る影響調査及び要件検討業務）",
+    "amount": 96800000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      10231
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "株式会社ベイカレント・コンサルティング",
+    "role": "次期マイナンバーカードのシステム整備に関する全体管理業務支援、納品に係る支援作業等",
+    "blockTotal": 16082000,
+    "name": "株式会社ベイカレント・コンサルティング",
+    "corporateNumber": "2010401180207",
+    "isOther": false,
+    "recipientTotal": 16082000,
+    "contractSummary": "次期個人番号カード対応システムに係る影響調査及び要件検討業務（住民基本台帳ネットワークシステム及び附票連携システムに係る影響調査及び要件検討業務）に係る再委託",
+    "amount": 16082000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      10232
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "ＮＥＣソリューションイノベータ株式会社",
+    "role": "次期マイナンバーカードのシステム整備に関する全体管理業務支援、納品に係る支援作業等",
+    "blockTotal": 2377000,
+    "name": "ＮＥＣソリューションイノベータ株式会社",
+    "corporateNumber": "7010601022674",
+    "isOther": false,
+    "recipientTotal": 2377000,
+    "contractSummary": "次期個人番号カード対応システムに係る影響調査及び要件検討業務（住民基本台帳ネットワークシステム及び附票連携システムに係る影響調査及び要件検討業務）に係る再委託",
+    "amount": 2377000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      10233
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "富士ソフト株式会社",
+    "role": "次期マイナンバーカードのシステム整備に関する全体管理業務支援、納品に係る支援作業等",
+    "blockTotal": 358000,
+    "name": "富士ソフト株式会社",
+    "corporateNumber": "2020001043507",
+    "isOther": false,
+    "recipientTotal": 358000,
+    "contractSummary": "次期個人番号カード対応システムに係る影響調査及び要件検討業務（住民基本台帳ネットワークシステム及び附票連携システムに係る影響調査及び要件検討業務）に係る再委託",
+    "amount": 358000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      10234
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "株式会社ＮＴＴデータ・アイ",
+    "role": "次期マイナンバーカードのシステム整備に関する全体管理業務支援、納品に係る支援作業等",
+    "blockTotal": 19800000,
+    "name": "株式会社ＮＴＴデータ・アイ",
+    "corporateNumber": "2011101056358",
+    "isOther": false,
+    "recipientTotal": 19800000,
+    "contractSummary": "次期個人番号カード対応システムに係る影響調査及び要件検討業務（住民基本台帳ネットワークシステム及び附票連携システムに係る影響調査及び要件検討業務）に係る再委託",
+    "amount": 19800000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      10235
+     ]
+    }
+   },
+   {
+    "block": "L",
+    "blockName": "株式会社エヌ・ティ・ティ・データ経営研究所",
+    "role": "次期マイナンバーカードのシステム整備に関する全体管理業務支援、納品に係る支援作業等",
+    "blockTotal": 3300000,
+    "name": "株式会社エヌ・ティ・ティ・データ経営研究所",
+    "corporateNumber": "1010001143390",
+    "isOther": false,
+    "recipientTotal": 3300000,
+    "contractSummary": "次期個人番号カード対応システムに係る影響調査及び要件検討業務（住民基本台帳ネットワークシステム及び附票連携システムに係る影響調査及び要件検討業務）に係る再委託",
+    "amount": 3300000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      10236
+     ]
+    }
+   },
+   {
+    "block": "M",
+    "blockName": "株式会社フォーカスシステムズ",
+    "role": "次期マイナンバーカードのシステム整備に関する全体管理業務支援、納品に係る支援作業等",
+    "blockTotal": 3300000,
+    "name": "株式会社フォーカスシステムズ",
+    "corporateNumber": "1010701008901",
+    "isOther": false,
+    "recipientTotal": 3300000,
+    "contractSummary": "次期個人番号カード対応システムに係る影響調査及び要件検討業務（住民基本台帳ネットワークシステム及び附票連携システムに係る影響調査及び要件検討業務）に係る再委託",
+    "amount": 3300000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      10237
+     ]
+    }
+   },
+   {
+    "block": "N",
+    "blockName": "株式会社プロジェクトカンパニー",
+    "role": "次期マイナンバーカードのシステム整備に関する全体管理業務支援、納品に係る支援作業等",
+    "blockTotal": 3300000,
+    "name": "株式会社プロジェクトカンパニー",
+    "corporateNumber": "1010401174457",
+    "isOther": false,
+    "recipientTotal": 3300000,
+    "contractSummary": "次期個人番号カード対応システムに係る影響調査及び要件検討業務（住民基本台帳ネットワークシステム及び附票連携システムに係る影響調査及び要件検討業務）に係る再委託",
+    "amount": 3300000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      10238
+     ]
+    }
+   },
+   {
+    "block": "O",
+    "blockName": "株式会社ユー・エス・イー",
+    "role": "次期マイナンバーカードのシステム整備に関する全体管理業務支援、納品に係る支援作業等",
+    "blockTotal": 1100000,
+    "name": "株式会社ユー・エス・イー",
+    "corporateNumber": "8011001062161",
+    "isOther": false,
+    "recipientTotal": 1100000,
+    "contractSummary": "次期個人番号カード対応システムに係る影響調査及び要件検討業務（住民基本台帳ネットワークシステム及び附票連携システムに係る影響調査及び要件検討業務）に係る再委託",
+    "amount": 1100000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      10239
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "block": "A",
+    "blockName": "地方公共団体情報システム機構",
+    "role": "マイナンバーカードの申請受付及び発行",
+    "blockTotal": 40186079000,
+    "name": "地方公共団体情報システム機構",
+    "corporateNumber": "3010005022218",
+    "isOther": false,
+    "recipientTotal": 40186079000,
+    "contractSummary": "マイナンバーカード交付事業費補助金",
+    "amount": 40186079000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      10305
+     ]
+    }
+   },
+   {
+    "block": "AA",
+    "blockName": "ＮＴＴテクノクロス株式会社",
+    "role": "市町村の業務アプリケーション等（個人番号カード管理業務）に係る設計業務",
+    "blockTotal": 990000,
+    "name": "ＮＴＴテクノクロス株式会社",
+    "corporateNumber": "5010401056882",
+    "isOther": false,
+    "recipientTotal": 990000,
+    "contractSummary": "次期個人番号カード対応に伴うシステム（住基・附票システム）の設計に係る業務",
+    "amount": 990000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      10306
+     ]
+    }
+   },
+   {
+    "block": "AB",
+    "blockName": "株式会社ＮＴＴデータ信越",
+    "role": "市町村の業務アプリケーション等（個人番号カード管理業務）に係る設計業務",
+    "blockTotal": 1980000,
+    "name": "株式会社ＮＴＴデータ信越",
+    "corporateNumber": "5100001000447",
+    "isOther": false,
+    "recipientTotal": 1980000,
+    "contractSummary": "次期個人番号カード対応に伴うシステム（住基・附票システム）の設計に係る業務",
+    "amount": 1980000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      10307
+     ]
+    }
+   },
+   {
+    "block": "AC",
+    "blockName": "株式会社ＮＴＴデータ経営研究所",
+    "role": "市町村の業務アプリケーション等（個人番号カード管理業務）に係る設計業務",
+    "blockTotal": 9900000,
+    "name": "株式会社ＮＴＴデータ経営研究所",
+    "corporateNumber": "1010001143390",
+    "isOther": false,
+    "recipientTotal": 9900000,
+    "contractSummary": "次期個人番号カード対応に伴うシステム（住基・附票システム）の設計に係る業務",
+    "amount": 9900000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      10308
+     ]
+    }
+   },
+   {
+    "block": "AD",
+    "blockName": "株式会社エイ・ティ情報研",
+    "role": "市町村CS及び統合端末の業務アプリケーション等に係る設計業務",
+    "blockTotal": 28270000,
+    "name": "株式会社エイ・ティ情報研",
+    "corporateNumber": "8220001008038",
+    "isOther": false,
+    "recipientTotal": 28270000,
+    "contractSummary": "次期個人番号カード対応に伴うシステム（住基・附票システム）の設計に係る業務",
+    "amount": 28270000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      10309
+     ]
+    }
+   },
+   {
+    "block": "AE",
+    "blockName": "ＮＥＣソリューションイノベータ株式会社",
+    "role": "住民基本台帳ネットワークシステム及び附票連携システムの設計全体に係る管理業務、住基全国サーバ・附票全国サーバ及び住基都道府県サーバ・附票都道府県サーバの業務アプリケーション等に係る設計業務",
+    "blockTotal": 27500000,
+    "name": "ＮＥＣソリューションイノベータ株式会社",
+    "corporateNumber": "7010601022674",
+    "isOther": false,
+    "recipientTotal": 27500000,
+    "contractSummary": "次期個人番号カード対応に伴うシステム（住基・附票システム）の設計に係る業務",
+    "amount": 27500000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      10310
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "マイナンバーカードの交付",
+    "blockTotal": 76775981000,
+    "name": "地方公共団体",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 76775981000,
+    "contractSummary": "マイナンバーカード交付事務費補助金",
+    "amount": 76775981000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      10311
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "地方公共団体情報システム機構",
+    "role": "次期マイナンバーカードのシステム整備に関する業務（要件定義）",
+    "blockTotal": 193358000,
+    "name": "地方公共団体情報システム機構",
+    "corporateNumber": "3010005022218",
+    "isOther": false,
+    "recipientTotal": 193358000,
+    "contractSummary": "次期マイナンバーカードのシステム整備に関する業務委託契約",
+    "amount": 193358000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 99.9,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      10312
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "エヌ・ティ・ティ・コミュニケーション ズ株式会社",
+    "role": "プロジェクト管理支援業務等、情報システムの開発及び構築",
+    "blockTotal": 47344000,
+    "name": "エヌ・ティ・ティ・コミュニケーションズ株式会社",
+    "corporateNumber": "7010001064648",
+    "isOther": false,
+    "recipientTotal": 47344000,
+    "contractSummary": "次期個人番号カード対応システムに係る影響調査及び要件検討業務（住民基本台帳ネットワークシステム及び附票連携システムに係る影響調査及び要件検討業務）",
+    "amount": 47344000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      10313
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "日本電気株式会社",
+    "role": "プロジェクト管理支援業務等、情報システムの開発及び構築",
+    "blockTotal": 12034000,
+    "name": "日本電気株式会社",
+    "corporateNumber": "7010401022916",
+    "isOther": false,
+    "recipientTotal": 12034000,
+    "contractSummary": "次期個人番号カード対応システムに係る影響調査及び要件検討業務（住民基本台帳ネットワークシステム及び附票連携システムに係る影響調査及び要件検討業務）",
+    "amount": 12034000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      10314
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "富士通株式会社",
+    "role": "プロジェクト管理支援業務等、情報システムの開発及び構築",
+    "blockTotal": 51480000,
+    "name": "富士通株式会社",
+    "corporateNumber": "1020001071491",
+    "isOther": false,
+    "recipientTotal": 51480000,
+    "contractSummary": "次期個人番号カード対応システムに係る影響調査及び要件検討業務（住民基本台帳ネットワークシステム及び附票連携システムに係る影響調査及び要件検討業務）",
+    "amount": 51480000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      10315
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "株式会社ＮＴＴデータ",
+    "role": "プロジェクト管理支援業務等、情報システムの開発及び構築",
+    "blockTotal": 74800000,
+    "name": "株式会社ＮＴＴデータ",
+    "corporateNumber": "6010601062093",
+    "isOther": false,
+    "recipientTotal": 74800000,
+    "contractSummary": "次期個人番号カード対応システムに係る影響調査及び要件検討業務（住民基本台帳ネットワークシステム及び附票連携システムに係る影響調査及び要件検討業務）",
+    "amount": 74800000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      10316
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "株式会社ベイカレント・コンサルティング",
+    "role": "次期マイナンバーカードのシステム整備に関するプロジェクト管理業務支援、要件検討、納品に係る支援作業等",
+    "blockTotal": 14410000,
+    "name": "株式会社ベイカレント・コンサルティング",
+    "corporateNumber": "2010401180207",
+    "isOther": false,
+    "recipientTotal": 14410000,
+    "contractSummary": "次期個人番号カード対応システムに係る影響調査及び要件検討業務（住民基本台帳ネットワークシステム及び附票連携システムに係る影響調査及び要件検討業務）に係る再委託",
+    "amount": 14410000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      10317
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "ＮＥＣソリューションイノベータ株式会社",
+    "role": "次期マイナンバーカードのシステム整備に関する全体管理業務支援、要件検討、納品に係る支援作業等",
+    "blockTotal": 3697000,
+    "name": "ＮＥＣソリューションイノベータ株式会社",
+    "corporateNumber": "7010601022674",
+    "isOther": false,
+    "recipientTotal": 3697000,
+    "contractSummary": "次期個人番号カード対応システムに係る影響調査及び要件検討業務（住民基本台帳ネットワークシステム及び附票連携システムに係る影響調査及び要件検討業務）に係る再委託",
+    "amount": 3697000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      10318
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "富士ソフト株式会社",
+    "role": "次期マイナンバーカードのシステム整備に関する全体管理業務支援、要件検討、納品に係る支援作業等",
+    "blockTotal": 501000,
+    "name": "富士ソフト株式会社",
+    "corporateNumber": "2020001043507",
+    "isOther": false,
+    "recipientTotal": 501000,
+    "contractSummary": "次期個人番号カード対応システムに係る影響調査及び要件検討業務（住民基本台帳ネットワークシステム及び附票連携システムに係る影響調査及び要件検討業務）に係る再委託",
+    "amount": 501000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      10319
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "株式会社ＮＴＴデータ・アイ",
+    "role": "次期マイナンバーカードのシステム整備に関する業務事前調整、要件検討、ドキュメント作成・レビュー対応等",
+    "blockTotal": 19800000,
+    "name": "株式会社ＮＴＴデータ・アイ",
+    "corporateNumber": "2011101056358",
+    "isOther": false,
+    "recipientTotal": 19800000,
+    "contractSummary": "次期個人番号カード対応システムに係る影響調査及び要件検討業務（住民基本台帳ネットワークシステム及び附票連携システムに係る影響調査及び要件検討業務）に係る再委託",
+    "amount": 19800000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      10320
+     ]
+    }
+   },
+   {
+    "block": "L",
+    "blockName": "株式会社ＮＴＴデータ経営研究所",
+    "role": "次期マイナンバーカードのシステム整備に関する業務事前調整、要件検討、ドキュメント作成・レビュー対応等",
+    "blockTotal": 3300000,
+    "name": "株式会社ＮＴＴデータ経営研究所",
+    "corporateNumber": "1010001143390",
+    "isOther": false,
+    "recipientTotal": 3300000,
+    "contractSummary": "次期個人番号カード対応システムに係る影響調査及び要件検討業務（住民基本台帳ネットワークシステム及び附票連携システムに係る影響調査及び要件検討業務）に係る再委託",
+    "amount": 3300000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      10321
+     ]
+    }
+   },
+   {
+    "block": "M",
+    "blockName": "株式会社フォーカスシステムズ",
+    "role": "次期マイナンバーカードのシステム整備に関する業務事前調整、要件検討、ドキュメント作成・レビュー対応等",
+    "blockTotal": 3300000,
+    "name": "株式会社フォーカスシステムズ",
+    "corporateNumber": "1010701008901",
+    "isOther": false,
+    "recipientTotal": 3300000,
+    "contractSummary": "次期個人番号カード対応システムに係る影響調査及び要件検討業務（住民基本台帳ネットワークシステム及び附票連携システムに係る影響調査及び要件検討業務）に係る再委託",
+    "amount": 3300000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      10322
+     ]
+    }
+   },
+   {
+    "block": "N",
+    "blockName": "株式会社プロジェクトカンパニー",
+    "role": "次期マイナンバーカードのシステム整備に関する業務事前調整、要件検討、ドキュメント作成・レビュー対応等",
+    "blockTotal": 3300000,
+    "name": "株式会社プロジェクトカンパニー",
+    "corporateNumber": "1010401174457",
+    "isOther": false,
+    "recipientTotal": 3300000,
+    "contractSummary": "次期個人番号カード対応システムに係る影響調査及び要件検討業務（住民基本台帳ネットワークシステム及び附票連携システムに係る影響調査及び要件検討業務）に係る再委託",
+    "amount": 3300000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      10323
+     ]
+    }
+   },
+   {
+    "block": "O",
+    "blockName": "株式会社ユー・エス・イー",
+    "role": "次期マイナンバーカードのシステム整備に関する業務事前調整、要件検討、ドキュメント作成・レビュー対応等",
+    "blockTotal": 1100000,
+    "name": "株式会社ユー・エス・イー",
+    "corporateNumber": "8011001062161",
+    "isOther": false,
+    "recipientTotal": 1100000,
+    "contractSummary": "次期個人番号カード対応システムに係る影響調査及び要件検討業務（住民基本台帳ネットワークシステム及び附票連携システムに係る影響調査及び要件検討業務）に係る再委託",
+    "amount": 1100000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      10324
+     ]
+    }
+   },
+   {
+    "block": "P",
+    "blockName": "地方公共団体情報システム機構",
+    "role": "次期マイナンバーカードのシステム整備に関する業務（設計・開発）",
+    "blockTotal": 1302675000,
+    "name": "地方公共団体情報システム機構",
+    "corporateNumber": "3010005022218",
+    "isOther": false,
+    "recipientTotal": 1302675000,
+    "contractSummary": "次期マイナンバーカードのシステム整備に関する業務委託契約",
+    "amount": 1302675000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 99.9,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      10325
+     ]
+    }
+   },
+   {
+    "block": "Q",
+    "blockName": "ＮＴＴドコモビジネス株式会社",
+    "role": "プロジェクト管理支援業務等、情報システムの開発及び構築",
+    "blockTotal": 1088010000,
+    "name": "ＮＴＴドコモビジネス株式会社",
+    "corporateNumber": "7010001064648",
+    "isOther": false,
+    "recipientTotal": 1088010000,
+    "contractSummary": "次期個人番号カード対応に伴うシステム（住基・附票システム）の設計に係る業務",
+    "amount": 1088010000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      10326
+     ]
+    }
+   },
+   {
+    "block": "R",
+    "blockName": "富士通株式会社",
+    "role": "プロジェクト管理支援業務等、情報システムの開発及び構築",
+    "blockTotal": 65340000,
+    "name": "富士通株式会社",
+    "corporateNumber": "1020001071491",
+    "isOther": false,
+    "recipientTotal": 65340000,
+    "contractSummary": "次期個人番号カード対応に伴うシステム（住基・附票システム）の設計に係る業務",
+    "amount": 65340000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      10327
+     ]
+    }
+   },
+   {
+    "block": "S",
+    "blockName": "株式会社ＮＴＴデータ",
+    "role": "プロジェクト管理支援業務等、情報システムの開発及び構築",
+    "blockTotal": 817740000,
+    "name": "株式会社ＮＴＴデータ",
+    "corporateNumber": "6010601062093",
+    "isOther": false,
+    "recipientTotal": 817740000,
+    "contractSummary": "次期個人番号カード対応に伴うシステム（住基・附票システム）の設計に係る業務",
+    "amount": 817740000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      10328
+     ]
+    }
+   },
+   {
+    "block": "T",
+    "blockName": "日本電気株式会社",
+    "role": "住民基本台帳ネットワークシステム及び附票連携システムの設計全体に係る管理業務、住基全国サーバ・附票全国サーバ及び住基都道府県サーバ・附票都道府県サーバの業務アプリケーション等に係る設計業務",
+    "blockTotal": 92664000,
+    "name": "日本電気株式会社",
+    "corporateNumber": "7010401022916",
+    "isOther": false,
+    "recipientTotal": 92664000,
+    "contractSummary": "次期個人番号カード対応に伴うシステム（住基・附票システム）の設計に係る業務",
+    "amount": 92664000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      10329
+     ]
+    }
+   },
+   {
+    "block": "U",
+    "blockName": "株式会社ベイカレント・コンサルティング",
+    "role": "住民基本台帳ネットワークシステム及び附票連携システムの設計全体に係る管理業務、住基全国サーバ・附票全国サーバ及び住基都道府県サーバ・附票都道府県サーバの業務アプリケーション等に係る設計業務ほか",
+    "blockTotal": 100518000,
+    "name": "株式会社ベイカレント・コンサルティング",
+    "corporateNumber": "2010401180207",
+    "isOther": false,
+    "recipientTotal": 100518000,
+    "contractSummary": "次期個人番号カード対応に伴うシステム（住基・附票システム）の設計に係る業務",
+    "amount": 100518000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      10330
+     ]
+    }
+   },
+   {
+    "block": "V",
+    "blockName": "株式会社リブゲート",
+    "role": "住民基本台帳ネットワークシステム及び附票連携システムの設計全体に係る管理業務、住基全国サーバ・附票全国サーバ及び住基都道府県サーバ・附票都道府県サーバの業務アプリケーション等に係る設計業務",
+    "blockTotal": 1584000,
+    "name": "株式会社リブゲート",
+    "corporateNumber": "5010401090056",
+    "isOther": false,
+    "recipientTotal": 1584000,
+    "contractSummary": "次期個人番号カード対応に伴うシステム（住基・附票システム）の設計に係る業務",
+    "amount": 1584000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      10331
+     ]
+    }
+   },
+   {
+    "block": "W",
+    "blockName": "株式会社プロジェクトカンパニー",
+    "role": "市町村の業務アプリケーション等（個人番号カード管理業務）に係る設計業務",
+    "blockTotal": 11550000,
+    "name": "株式会社プロジェクトカンパニー",
+    "corporateNumber": "1010401174457",
+    "isOther": false,
+    "recipientTotal": 11550000,
+    "contractSummary": "次期個人番号カード対応に伴うシステム（住基・附票システム）の設計に係る業務",
+    "amount": 11550000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      10332
+     ]
+    }
+   },
+   {
+    "block": "X",
+    "blockName": "株式会社ＮＴＴデータ・アイ",
+    "role": "市町村の業務アプリケーション等（個人番号カード管理業務）に係る設計業務",
+    "blockTotal": 33000000,
+    "name": "株式会社ＮＴＴデータ・アイ",
+    "corporateNumber": "2011101056358",
+    "isOther": false,
+    "recipientTotal": 33000000,
+    "contractSummary": "次期個人番号カード対応に伴うシステム（住基・附票システム）の設計に係る業務",
+    "amount": 33000000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      10333
+     ]
+    }
+   },
+   {
+    "block": "Y",
+    "blockName": "株式会社ユー・エス・イー",
+    "role": "市町村の業務アプリケーション等（個人番号カード管理業務）に係る設計業務",
+    "blockTotal": 49500000,
+    "name": "株式会社ユー・エス・イー",
+    "corporateNumber": "8011001062161",
+    "isOther": false,
+    "recipientTotal": 49500000,
+    "contractSummary": "次期個人番号カード対応に伴うシステム（住基・附票システム）の設計に係る業務",
+    "amount": 49500000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      10334
+     ]
+    }
+   },
+   {
+    "block": "Z",
+    "blockName": "株式会社フォーカスシステムズ",
+    "role": "市町村の業務アプリケーション等（個人番号カード管理業務）に係る設計業務",
+    "blockTotal": 49500000,
+    "name": "株式会社フォーカスシステムズ",
+    "corporateNumber": "1010701008901",
+    "isOther": false,
+    "recipientTotal": 49500000,
+    "contractSummary": "次期個人番号カード対応に伴うシステム（住基・附票システム）の設計に係る業務",
+    "amount": 49500000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      10335
+     ]
+    }
+   }
+  ]
+ },
+ "inspection": {
+  "2024": {
+   "selfCheck": "現状円滑なマイナンバーカードの交付が実施できている。",
+   "improvementDirection": "今後も引き続き適正な予算執行に努めつつ、事業目的の達成を図りたい。",
+   "externalReviewTarget": "書面点検",
+   "externalReviewFinding": "（１）毎年多額の補正予算が計上される一方、それ以上の額が翌年度へ繰り越されている。また執行率も毎年30％～50％台と低率。計画的な予算執行が確保されているか検証が必要。（２）短期アウトカム指標とされる「マイナンバーカード申請件数」の増加は、本事業の効果というよりも他の事業の効果が大きいと思われる。本事業の短期アウトカム指標としては、「概要・目的」に記述のあるマイナンバーカードの円滑取得のための「自治体における環境整備の状況」がふさわしいのではないか。（３）長期アウトカム指標も、効果的な「デジタル社会の実現」というだけでなく、「概要・目的」に記述のあるマイナンバーカードの利用シーンの拡大等を指標にする必要があるのではないか。",
+   "teamFinding": "事業内容の一部改善",
+   "teamFindingDetail": "外部有識者の所見を踏まえ、修正や見直しの検討を行い、今年度修正できる部分は修正し、引き続き検討を要する場合は、来年度のシートにて反映できるよう検討を進めること。",
+   "reflection": "現状通り",
+   "reflectionDetail": "（１）今後、カードの更新のための費用について、自治体における需要が高まることが予想されるため、その点も含めて検証していきたい。（２）「自治体における環境整備の状況」を数値等で表現するのが困難であり、環境整備がなされることによってカードの円滑な交付が行えることから、カードの申請件数を短期アウトカム指標とした。（３）本事業の目的としては、交付のための環境整備であり、そのうえで長期アウトカム指標についてはマイナンバーカードの利用シーンの拡大等を含めてデジタル社会の実現としているところである。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2024-4-1",
+    "sha256": "73aa5512b664cb78499c381e6fa3bc786e95500c166bc94f1f3def07f9f388db",
+    "records": [
+     483
+    ]
+   }
+  },
+  "2025": {
+   "selfCheck": "現状円滑なマイナンバーカードの交付が実施できている",
+   "improvementDirection": "今後も引き続き適正な予算執行に努めつつ、事業目的の達成を図りたい",
+   "externalReviewTarget": null,
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "・引き続き、成果指標の目標達成に向け、着実な事業の実施に努めること。・長期アウトカムは抽象的な定性的アウトカムであり、当該事業の効果を計ることができないので、マイナンバーによる健康保険証、行政手続きの簡略化のようなサービスの実装の利用数について、定性的なアウトカムに関する成果実績欄に記載するなど、より適切な指標の設定について引き続き検討すること。",
+   "reflection": "現状通り",
+   "reflectionDetail": "マイナンバーによる健康保険証の利用数は厚生労働省所管ではありますが、ご指摘のとおり、定量的な資料の設定につきましては引き続き検討します。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2025-4-1",
+    "sha256": "93248128997ba9cef4ada8f49c4d012dcb5f6fbb72a9a3148e9c07d1ae98184d",
+    "records": [
+     465
+    ]
+   }
+  },
+  "2026": {
+   "selfCheck": "現状円滑なマイナンバーカードの交付が実施できている",
+   "improvementDirection": "今後も引き続き適正な予算執行に努めつつ、事業目的の達成を図りたい",
+   "externalReviewTarget": null,
+   "externalReviewFinding": null,
+   "teamFinding": "事業内容の一部改善",
+   "teamFindingDetail": "・予算執行調査の調査結果を踏まえ、修正や見直しの検討を行い、今年度修正できる部分は修正し、引き続き検討を要する場合は、来年度のシートにて反映できるよう検討を進めること。\n・長期アウトカムについて、定量的なアウトカムの設定は難しいが、引き続きより適切な指標の設定について検討すること。",
+   "reflection": "縮減",
+   "reflectionDetail": "令和８年度予算執行調査の調査結果を踏まえ、コールセンターの運営について、住民サービスへの影響を考慮しつつ、マイナンバーカードの紛失・盗難による一時利用停止などの早急な対応が求められるもの以外の受付時間を見直すことにより、所要経費の精査を行い、補助金額を縮減した。",
+   "reflectedAmountGeneral": 50000000,
+   "source": {
+    "documentId": "rs-2026-4-1",
+    "sha256": "6abc32bdc32f8e658d1c040d4bbb4ac0aaaf7c6589000292090a63b58877e242",
+    "records": [
+     450
+    ]
+   }
+  }
+ }
+}

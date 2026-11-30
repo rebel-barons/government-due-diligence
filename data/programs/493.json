@@ -1,0 +1,3977 @@
+{
+ "id": "493",
+ "name": "国民生活センターの運営",
+ "ministry": "消費者庁",
+ "policyMinistry": "消費者庁",
+ "selection": {
+  "rankInMinistry": 2,
+  "metric": 3562345000
+ },
+ "reviewYears": [
+  2024,
+  2025,
+  2026
+ ],
+ "sheets": {
+  "2024": {
+   "name": "国民生活センターの運営",
+   "ministry": "消費者庁",
+   "policyMinistry": "消費者庁",
+   "bureau": "地方協力課",
+   "purpose": "本事業は、消費者基本法及び独立行政法人国民生活センター法に規定された事業を実施することによって、国民生活の安定及び向上に寄与するため、総合的見地から国民生活に関する情報の提供及び調査研究を行うこと、消費者紛争を予防するための活動を支援すること並びに重要消費者紛争について法による解決のための手続を適正かつ迅速に実施し、及びその利用を容易にすることを目的とする。",
+   "issues": "本事業は、広報事業、情報収集・分析事業、相談事業、商品テスト事業、教育研修事業、裁判外紛争解決手続事業、特定適格消費者団体立担保支援事業について、中期目標で示した業務が適切に実施されている。／消費者契約法及び独立行政法人国民生活センター法の一部を改正する法律（令和４年法律第99号）が令和５年１月５日に施行され、ＡＤＲの一層の迅速化や適格消費者団体への援助等が求められているところ、改正法の趣旨に基づき、着実に業務を実施している。",
+   "overview": "本事業は、①国民に対して国民生活の改善に関する情報を提供すること、②国民生活に関する国民からの苦情、問合せ等に対して必要な情報を提供すること、③①及び②に掲げる業務に類する業務を行う行政庁、団体等の依頼に応じて国民生活に関する情報を提供すること、④国民生活の実情及び動向に関する総合的な調査研究を行うこと、⑤国民生活に関する情報を収集すること、⑥適格消費者団体が行う差止請求関係業務の円滑な実施のために必要な援助を行うこと、⑦重要消費者紛争の解決を図ること、⑧特定適格消費者団体が行う申立てに係る仮差押命令の担保を立てること等を実施する事業である。",
+   "overviewUrl": null,
+   "category": "前年度事業",
+   "startYear": 2003,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": "政策: ---／施策: ---／URL: ---",
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     340
+    ]
+   }
+  },
+  "2025": {
+   "name": "国民生活センターの運営",
+   "ministry": "消費者庁",
+   "policyMinistry": "消費者庁",
+   "bureau": "地方協力課",
+   "purpose": "本事業は、消費者基本法及び独立行政法人国民生活センター法に規定された事業を実施することによって、国民生活の安定及び向上に寄与するため、総合的見地から国民生活に関する情報の提供及び調査研究を行うこと、消費者紛争を予防するための活動を支援すること並びに重要消費者紛争について法による解決のための手続を適正かつ迅速に実施し、及びその利用を容易にすることを目的とする。",
+   "issues": "本事業は、広報事業、情報収集・分析事業、相談事業、商品テスト事業、教育研修事業、裁判外紛争解決手続事業及び特定適格消費者団体立担保支援事業について、中期目標で示した業務が適切に実施されている。／消費者契約法及び独立行政法人国民生活センター法の一部を改正する法律（令和４年法律第99号）が令和５年１月５日に施行され、ＡＤＲの一層の迅速化や適格消費者団体への援助等が求められているところ、改正法の趣旨に基づき、着実に業務を実施している。",
+   "overview": "本事業は、①国民に対して国民生活の改善に関する情報を提供すること、②国民生活に関する国民からの苦情、問合せ等に対して必要な情報を提供すること、③①及び②に掲げる業務に類する業務を行う行政庁、団体等の依頼に応じて国民生活に関する情報を提供すること、④国民生活の実情及び動向に関する総合的な調査研究を行うこと、⑤国民生活に関する情報を収集すること、⑥適格消費者団体が行う差止請求関係業務の円滑な実施のために必要な援助を行うこと、⑦重要消費者紛争の解決を図ること、⑧特定適格消費者団体が行う申立てに係る仮差押命令の担保を立てること等を実施する事業である。",
+   "overviewUrl": null,
+   "category": "前年度事業",
+   "startYear": 2003,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": "令和７年度補正予算案額を追記（更新日：令和７年12月１日）",
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     323
+    ]
+   }
+  },
+  "2026": {
+   "name": "国民生活センターの運営",
+   "ministry": "消費者庁",
+   "policyMinistry": "消費者庁",
+   "bureau": "地方協力課",
+   "purpose": "本事業は、消費者基本法及び独立行政法人国民生活センター法に規定された事業を実施することによって、国民生活の安定及び向上に寄与するため、総合的見地から国民生活に関する情報の提供及び調査研究を行うこと、消費者紛争を予防するための活動を支援すること並びに重要消費者紛争について法による解決のための手続を適正かつ迅速に実施し、及びその利用を容易にすることを目的とする。",
+   "issues": "本事業は、広報事業、情報収集・分析事業、相談事業、商品テスト事業、教育研修事業、裁判外紛争解決手続事業及び特定適格消費者団体立担保支援事業について、中期目標で示した業務が適切に実施されている。\n消費者契約法及び独立行政法人国民生活センター法の一部を改正する法律（令和４年法律第99号）が令和５年１月５日に施行され、ＡＤＲの一層の迅速化や適格消費者団体への援助等が求められているところ、改正法の趣旨に基づき、着実に業務を実施している。",
+   "overview": "本事業は、①国民に対して国民生活の改善に関する情報を提供すること、②国民生活に関する国民からの苦情、問合せ等に対して必要な情報を提供すること、③①及び②に掲げる業務に類する業務を行う行政庁、団体等の依頼に応じて国民生活に関する情報を提供すること、④国民生活の実情及び動向に関する総合的な調査研究を行うこと、⑤国民生活に関する情報を収集すること、⑥適格消費者団体が行う差止請求関係業務の円滑な実施のために必要な援助を行うこと、⑦重要消費者紛争の解決を図ること、⑧特定適格消費者団体が行う申立てに係る仮差押命令の担保を立てること等を実施する事業である。",
+   "overviewUrl": null,
+   "category": "前年度事業",
+   "startYear": 2003,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     316
+    ]
+   }
+  }
+ },
+ "financials": {
+  "2024": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 3026000000,
+    "supplementaryBudget": 257000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 3283000000,
+    "expenditure": 3283000000,
+    "nextYearRequest": 3305000000,
+    "executionRateReported": 100.0,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      1348
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 3026000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 3026000000,
+    "expenditure": 3026000000,
+    "nextYearRequest": 3936000000,
+    "executionRateReported": 100.0,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      1347
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 3366000000,
+    "supplementaryBudget": 5002000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 8368000000,
+    "expenditure": 8368000000,
+    "nextYearRequest": 4139000000,
+    "executionRateReported": 100.0,
+    "changeReason": "消費生活相談のサービス向上への体制再構築に必要な経費を要求したことによる増加",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      1346
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 3165830000,
+    "supplementaryBudget": 396515000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 3562345000,
+    "expenditure": null,
+    "nextYearRequest": 3502439000,
+    "executionRateReported": null,
+    "changeReason": "デジタル技術を活用した相談業務の高度化・効率化に向けた地方支援のための体制整備に必要な経費を要求したことによる増加",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      1345
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 3026000000,
+    "supplementaryBudget": 257000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 3283000000,
+    "expenditure": 3283000000,
+    "nextYearRequest": 3305000000,
+    "executionRateReported": 100.0,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1609
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 3026000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 3026000000,
+    "expenditure": 3026000000,
+    "nextYearRequest": 3936000000,
+    "executionRateReported": 100.0,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1608
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 3366000000,
+    "supplementaryBudget": 5002000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 8368000000,
+    "expenditure": 8368000000,
+    "nextYearRequest": 4139000000,
+    "executionRateReported": 100.0,
+    "changeReason": "消費生活相談のサービス向上への体制再構築に必要な経費を要求したことによる増加",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1607
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 3165830000,
+    "supplementaryBudget": 396515000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 3562345000,
+    "expenditure": 3562345000,
+    "nextYearRequest": 3502439000,
+    "executionRateReported": 100.0,
+    "changeReason": "デジタル技術を活用した相談業務の高度化・効率化に向けた地方支援のための体制整備に必要な経費を要求したことによる増加",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1606
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 3127878000,
+    "supplementaryBudget": 439774000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 3567652000,
+    "expenditure": null,
+    "nextYearRequest": 3359455000,
+    "executionRateReported": null,
+    "changeReason": "消費生活相談に係る国民及び地方自治体への情報提供強化等に伴う経費を要求したため。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1605
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 3026000000,
+    "supplementaryBudget": 257000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 3283000000,
+    "expenditure": 3283000000,
+    "nextYearRequest": 3305000000,
+    "executionRateReported": 100.0,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1884
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 3026000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 3026000000,
+    "expenditure": 3026000000,
+    "nextYearRequest": 3936000000,
+    "executionRateReported": 100.0,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1883
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 3366000000,
+    "supplementaryBudget": 5002000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 8368000000,
+    "expenditure": 8368000000,
+    "nextYearRequest": 4139000000,
+    "executionRateReported": 100.0,
+    "changeReason": "消費生活相談のサービス向上への体制再構築に必要な経費を要求したことによる増加",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1882
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 3165830000,
+    "supplementaryBudget": 396515000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 3562345000,
+    "expenditure": 3562345000,
+    "nextYearRequest": 3502439000,
+    "executionRateReported": 100.0,
+    "changeReason": "デジタル技術を活用した相談業務の高度化・効率化に向けた地方支援のための体制整備に必要な経費を要求したことによる増加",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1881
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 3127878000,
+    "supplementaryBudget": 439774000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 3567652000,
+    "expenditure": 3567652000,
+    "nextYearRequest": 3359455000,
+    "executionRateReported": 100.0,
+    "changeReason": "消費生活相談に係る国民及び地方自治体への情報提供強化等に伴う経費を要求したため。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1880
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2026,
+    "initialBudget": 3228557000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 3228557000,
+    "expenditure": null,
+    "nextYearRequest": 4992027000,
+    "executionRateReported": null,
+    "changeReason": "令和９年度概算要求においては、新たに悪質商法への対応や相談対応等のデジタル化の推進、商品テスト事業の拡充、研修宿泊施設の維持等に必要な経費を計上しているため。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1879
+     ]
+    }
+   }
+  ]
+ },
+ "kpis": {
+  "2024": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "広報事業、情報収集・分析事業、相談事業、商品テスト事業、教育研修事業、裁判外紛争解決手続事業、特定適格消費者団体立担保支援事業を行う。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      7237,
+      7238,
+      7239,
+      7240,
+      7241,
+      7242,
+      7243,
+      7244,
+      7245,
+      7246,
+      7247,
+      7248,
+      7249
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "広報事業、情報収集・分析事業、相談事業、商品テスト事業、教育研修事業、裁判外紛争解決手続事業及び特定適格消費者団体立担保支援事業を行う。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      7185
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "各事業を適切に実施し、国民生活の安定及び向上に寄与する。",
+    "indicator": "各事業の活動内容（アクティビティ）",
+    "unit": "-",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      7186,
+      7187,
+      7188,
+      7189
+     ]
+    }
+   },
+   {
+    "number": "301",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "各年度における主務大臣による業務の実績に関する評価を維持向上させる。",
+    "indicator": "主務大臣による業務の実績に関する評価（S、A、B、C、Dの５段階評価、標準は「B」）のB評価以上の割合（B以上の項目数/項目数）",
+    "unit": "%",
+    "direction": "上がると良い指標",
+    "dataSource": "消費者庁ウェブサイト及び国民生活センターウェブサイト「令和６年度業務実績項目別評定表」※業務実績項目別評定表は毎年８月末に公表しているため、現在は2023年度の実績値のみ記入している。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      7190,
+      7191,
+      7192,
+      7193
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "中期目標期間における主務大臣による業務の実績に関する評価を維持向上させる。",
+    "indicator": "主務大臣による業務の実績に関する評価（S、A、B、C、Dの５段階評価、標準は「B」）のB評価以上の割合（B以上の項目数/項目数）",
+    "unit": "-",
+    "direction": "上がると良い指標",
+    "dataSource": "国民生活センターウェブサイト及び消費者庁ウェブサイト「第５期中期目標期間業務実績　項目別評定表」",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      7194,
+      7195,
+      7196,
+      7197
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "広報事業、情報収集・分析事業、相談事業、商品テスト事業、教育研修事業、裁判外紛争解決手続事業及び特定適格消費者団体立担保支援事業を行う。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      7393
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "各事業を適切に実施し、国民生活の安定及び向上に寄与する。",
+    "indicator": "各事業の活動・成果実績",
+    "unit": "-",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2024": 1.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      7394,
+      7395,
+      7396,
+      7397
+     ]
+    }
+   },
+   {
+    "number": "301",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "各年度における主務大臣による業務の実績に関する評価を維持向上させる。",
+    "indicator": "主務大臣による業務の実績に関する評価（S、A、B、C、Dの５段階評価、標準は「B」）のB評価以上の割合\n（B以上の項目数／全項目数（46項目）のうち対象項目数）",
+    "unit": "%",
+    "direction": "上がると良い指標",
+    "dataSource": "消費者庁ウェブサイト及び国民生活センターウェブサイト「令和６年度業務実績項目別評定表」※業務実績項目別評定表は毎年８月末に公表しているため、現在は2024年度までの実績値のみ記入している。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2027": 1.0
+     },
+     "target": {
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0,
+      "2026": 100.0,
+      "2027": 100.0
+     },
+     "actual": {
+      "2023": 100.0,
+      "2024": 100.0
+     },
+     "achievement": {
+      "2023": 100.0,
+      "2024": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      7398,
+      7399,
+      7400,
+      7401
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "中期目標期間における主務大臣による業務の実績に関する評価を維持向上させる。",
+    "indicator": "主務大臣による業務の実績に関する評価（S、A、B、C、Dの５段階評価、標準は「B」）のB評価以上の割合\n（B以上の項目数／全項目数（46項目）のうち対象項目数）",
+    "unit": "-",
+    "direction": "上がると良い指標",
+    "dataSource": "国民生活センターウェブサイト及び消費者庁ウェブサイト「第５期中期目標期間業務実績　項目別評定表」",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2027": 1.0
+     },
+     "target": {
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0,
+      "2026": 100.0,
+      "2027": 100.0
+     },
+     "actual": {
+      "2023": 100.0,
+      "2024": 100.0
+     },
+     "achievement": {
+      "2023": 100.0,
+      "2024": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      7402,
+      7403,
+      7404,
+      7405
+     ]
+    }
+   }
+  ]
+ },
+ "recipients": {
+  "2024": [
+   {
+    "block": "A",
+    "blockName": "(独)国民生活センター",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続を実施",
+    "blockTotal": 8368000000,
+    "name": "独立行政法人国民生活センター",
+    "corporateNumber": "4021005002918",
+    "isOther": false,
+    "recipientTotal": 8368000000,
+    "contractSummary": "独立行政法人国民生活センターにおける各事業の運営",
+    "amount": 8368000000,
+    "contractMethod": "運営費交付金交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7714
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": 1255035400,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 772825000,
+    "contractSummary": "独立行政法人国民生活センターの各事業に係る支出",
+    "amount": 772825000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7715
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "ソフトバンク株式会社",
+    "corporateNumber": "2013101000205",
+    "isOther": false,
+    "recipientTotal": 139085900,
+    "contractSummary": "PIO-NET2020に係るネットワーク回線サービス",
+    "amount": 138243900,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7716
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "ソフトバンク株式会社",
+    "corporateNumber": "2013101000205",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他通信代など",
+    "amount": 560000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7717
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "ソフトバンク株式会社",
+    "corporateNumber": "2013101000205",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "政府共通ネットワーク(G-Net)のGSS G-Net移行に係るネットワーク機器確認等作業",
+    "amount": 282000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7718
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "株式会社日立システムズ",
+    "corporateNumber": "6010701025710",
+    "isOther": false,
+    "recipientTotal": 109768000,
+    "contractSummary": "PIO-NET2020に係る運用・保守業務",
+    "amount": 84480000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7719
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "株式会社日立システムズ",
+    "corporateNumber": "6010701025710",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "PIO-NET2020に係るヘルプデスク業務",
+    "amount": 19140000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7720
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "株式会社日立システムズ",
+    "corporateNumber": "6010701025710",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "東京事務所、相模原事務所固定電話代",
+    "amount": 4665000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7721
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "株式会社日立システムズ",
+    "corporateNumber": "6010701025710",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "PIO-NET2020専用端末の増設に伴うネットワーク設備の敷設等作業",
+    "amount": 1034000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7722
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "株式会社日立システムズ",
+    "corporateNumber": "6010701025710",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 449000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7723
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "富士通Ｊａｐａｎ株式会社",
+    "corporateNumber": "5010001006767",
+    "isOther": false,
+    "recipientTotal": 56458700,
+    "contractSummary": "PC-LANシステムに係るサーバ保守、運用支援",
+    "amount": 35443000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7724
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "富士通Ｊａｐａｎ株式会社",
+    "corporateNumber": "5010001006767",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "情報セキュリティ対策機器の運用・保守等",
+    "amount": 19866000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7725
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "富士通Ｊａｐａｎ株式会社",
+    "corporateNumber": "5010001006767",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 1149700,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7726
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "富士ソフト株式会社",
+    "corporateNumber": "2020001043507",
+    "isOther": false,
+    "recipientTotal": 41397800,
+    "contractSummary": "業務支援システムの保守・運用支援等業務",
+    "amount": 24739400,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7727
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "富士ソフト株式会社",
+    "corporateNumber": "2020001043507",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "事故情報DBシステムの運用・保守等業務",
+    "amount": 13723600,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7728
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "富士ソフト株式会社",
+    "corporateNumber": "2020001043507",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "Microsoft Edge 移行に伴う業務支援システムへの影響調査業務",
+    "amount": 2090000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7729
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "富士ソフト株式会社",
+    "corporateNumber": "2020001043507",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "検証・評価用ソフトのライセンスの継続",
+    "amount": 844800,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7730
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "日本年金機構",
+    "corporateNumber": "4011305001653",
+    "isOther": false,
+    "recipientTotal": 35278900,
+    "contractSummary": "非常勤職員厚生年金・子ども子育て拠出金事業主負担",
+    "amount": 34448000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7731
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "日本年金機構",
+    "corporateNumber": "4011305001653",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "事務補助員厚生年金・子ども子育て拠出金事業主負担",
+    "amount": 830900,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7732
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "セコムトラストシステムズ株式会社",
+    "corporateNumber": "4011001040781",
+    "isOther": false,
+    "recipientTotal": 25339200,
+    "contractSummary": "ホームページの運用支援に係る保守",
+    "amount": 11049300,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7733
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "セコムトラストシステムズ株式会社",
+    "corporateNumber": "4011001040781",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ホームページシステムの運用支援業務",
+    "amount": 4734800,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7734
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "セコムトラストシステムズ株式会社",
+    "corporateNumber": "4011001040781",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "事故情報DBシステムに係るデータセンター賃貸借",
+    "amount": 4246400,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7735
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "セコムトラストシステムズ株式会社",
+    "corporateNumber": "4011001040781",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ホームページシステムに係るデータセンター賃貸借",
+    "amount": 2990000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7736
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "セコムトラストシステムズ株式会社",
+    "corporateNumber": "4011001040781",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "消費生活相談DBシステムに係るデータセンター賃貸借",
+    "amount": 2176000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7737
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "セコムトラストシステムズ株式会社",
+    "corporateNumber": "4011001040781",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "PIO-NET2020に係るデータセンター賃貸借",
+    "amount": 142700,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7738
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "株式会社ハーフタイム",
+    "corporateNumber": "9011101059288",
+    "isOther": false,
+    "recipientTotal": 19714800,
+    "contractSummary": "派遣職員",
+    "amount": 19707800,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 8,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7739
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "株式会社ハーフタイム",
+    "corporateNumber": "9011101059288",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "派遣職員交通費",
+    "amount": 7000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 8,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7740
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "株式会社ジーシーシー",
+    "corporateNumber": "8070001001545",
+    "isOther": false,
+    "recipientTotal": 18778800,
+    "contractSummary": "越境消費者ｾﾝﾀｰ(CCJ)ｸﾗｳﾄﾞｻｰﾋﾞｽ",
+    "amount": 9955300,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7741
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "株式会社ジーシーシー",
+    "corporateNumber": "8070001001545",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "越境消費者ｾﾝﾀｰ(CCJ)ｼｽﾃﾑ運用･保守",
+    "amount": 7920000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7742
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "株式会社ジーシーシー",
+    "corporateNumber": "8070001001545",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "越境消費者ｾﾝﾀｰ(CCJ)ｼｽﾃﾑﾈｯﾄﾜｰｸ回線ｻｰﾋﾞｽ",
+    "amount": 879600,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7743
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "株式会社ジーシーシー",
+    "corporateNumber": "8070001001545",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ﾈｯﾄﾜｰｸ回線工事費",
+    "amount": 23900,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7744
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "ＮＥＣフィールディング株式会社",
+    "corporateNumber": "3010401022977",
+    "isOther": false,
+    "recipientTotal": 18342800,
+    "contractSummary": "PC-LANシステム用リモート接続環境に係るネットワーク回線サービス",
+    "amount": 6063500,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7745
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "ＮＥＣフィールディング株式会社",
+    "corporateNumber": "3010401022977",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "PC-LANシステム用リモート接続環境の運用・保守",
+    "amount": 4065800,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7746
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "ＮＥＣフィールディング株式会社",
+    "corporateNumber": "3010401022977",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ネットワーク機器等の運用・保守",
+    "amount": 3362000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7747
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "ＮＥＣフィールディング株式会社",
+    "corporateNumber": "3010401022977",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "SINET接続用ネットワーク機器の運用・保守等業務",
+    "amount": 1872000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7748
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "ＮＥＣフィールディング株式会社",
+    "corporateNumber": "3010401022977",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他(ソフトウェアの購入等)",
+    "amount": 1306000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7749
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "ＮＥＣフィールディング株式会社",
+    "corporateNumber": "3010401022977",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "無線アクセスポイントの置局設計及び電波測定作業",
+    "amount": 998800,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7750
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "ＮＥＣフィールディング株式会社",
+    "corporateNumber": "3010401022977",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "標的型メール攻撃訓練業務",
+    "amount": 674700,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7751
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ソフトバンク株式会社他64社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "経済産業関係法人健康保険組合",
+    "corporateNumber": "3700150004768",
+    "isOther": false,
+    "recipientTotal": 18045500,
+    "contractSummary": "非常勤職員及び事務補助員に係る健康保険料・介護保険料の事業主負担",
+    "amount": 18045500,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7752
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武他２６社",
+    "role": "庁舎の維持管理等事業実施の為に必要な共通的な経費",
+    "blockTotal": 245978000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 92197000,
+    "contractSummary": "独立行政法人国民生活センターの管理運営に係る支出",
+    "amount": 92197000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7753
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武他２６社",
+    "role": "庁舎の維持管理等事業実施の為に必要な共通的な経費",
+    "blockTotal": null,
+    "name": "株式会社クリーン工房",
+    "corporateNumber": "4030001002410",
+    "isOther": false,
+    "recipientTotal": 42194000,
+    "contractSummary": "相模原事務所の建物維持管理業務",
+    "amount": 27014000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7754
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武他２６社",
+    "role": "庁舎の維持管理等事業実施の為に必要な共通的な経費",
+    "blockTotal": null,
+    "name": "株式会社クリーン工房",
+    "corporateNumber": "4030001002410",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "相模原事務所の研修宿泊関係業務",
+    "amount": 15180000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7755
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武他２６社",
+    "role": "庁舎の維持管理等事業実施の為に必要な共通的な経費",
+    "blockTotal": null,
+    "name": "株式会社東武",
+    "corporateNumber": "1370001000969",
+    "isOther": false,
+    "recipientTotal": 37930000,
+    "contractSummary": "東京事務所総合管理業務",
+    "amount": 37930000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7756
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武他２６社",
+    "role": "庁舎の維持管理等事業実施の為に必要な共通的な経費",
+    "blockTotal": null,
+    "name": "国税庁",
+    "corporateNumber": "7000012050002",
+    "isOther": false,
+    "recipientTotal": 25244000,
+    "contractSummary": "東京事務所の令和5年度土地等使用料",
+    "amount": 18184000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7757
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武他２６社",
+    "role": "庁舎の維持管理等事業実施の為に必要な共通的な経費",
+    "blockTotal": null,
+    "name": "国税庁",
+    "corporateNumber": "7000012050002",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和5年度消費税",
+    "amount": 7060000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7758
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武他２６社",
+    "role": "庁舎の維持管理等事業実施の為に必要な共通的な経費",
+    "blockTotal": null,
+    "name": "相模原市",
+    "corporateNumber": "1000020141500",
+    "isOther": false,
+    "recipientTotal": 12227000,
+    "contractSummary": "相模原事務所の固定資産税・都市計画税(土地・家屋)等",
+    "amount": 12227000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7759
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武他２６社",
+    "role": "庁舎の維持管理等事業実施の為に必要な共通的な経費",
+    "blockTotal": null,
+    "name": "東京電力パワーグリッド株式会社",
+    "corporateNumber": "3010001166927",
+    "isOther": false,
+    "recipientTotal": 9258000,
+    "contractSummary": "相模原事務所、東京事務所の電力の供給",
+    "amount": 9258000,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7760
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武他２６社",
+    "role": "庁舎の維持管理等事業実施の為に必要な共通的な経費",
+    "blockTotal": null,
+    "name": "東京都",
+    "corporateNumber": "8000020130001",
+    "isOther": false,
+    "recipientTotal": 8200000,
+    "contractSummary": "R5年度固定資産税、5都市計画税(土地・家屋)",
+    "amount": 8200000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7761
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武他２６社",
+    "role": "庁舎の維持管理等事業実施の為に必要な共通的な経費",
+    "blockTotal": null,
+    "name": "ＥＮＥＯＳ株式会社",
+    "corporateNumber": "4010001133876",
+    "isOther": false,
+    "recipientTotal": 5971000,
+    "contractSummary": "相模原事務所、東京事務所のガスの供給",
+    "amount": 5971000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 91.7,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7762
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武他２６社",
+    "role": "庁舎の維持管理等事業実施の為に必要な共通的な経費",
+    "blockTotal": null,
+    "name": "太陽有限責任監査法人",
+    "corporateNumber": "4010405002470",
+    "isOther": false,
+    "recipientTotal": 5942000,
+    "contractSummary": "会計監査関連業務報酬令和5事業年度分",
+    "amount": 3742000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7763
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武他２６社",
+    "role": "庁舎の維持管理等事業実施の為に必要な共通的な経費",
+    "blockTotal": null,
+    "name": "太陽有限責任監査法人",
+    "corporateNumber": "4010405002470",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "会計監査関連業務報酬(令和4事業年度分)",
+    "amount": 2200000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7764
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武他２６社",
+    "role": "庁舎の維持管理等事業実施の為に必要な共通的な経費",
+    "blockTotal": null,
+    "name": "株式会社ヒット",
+    "corporateNumber": "8010601016535",
+    "isOther": false,
+    "recipientTotal": 3757000,
+    "contractSummary": "庁舎管理関係その他作業",
+    "amount": 2930000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7765
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武他２６社",
+    "role": "庁舎の維持管理等事業実施の為に必要な共通的な経費",
+    "blockTotal": null,
+    "name": "株式会社ヒット",
+    "corporateNumber": "8010601016535",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "冷温水機冷却水系化学洗浄作業",
+    "amount": 827000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7766
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武他２６社",
+    "role": "庁舎の維持管理等事業実施の為に必要な共通的な経費",
+    "blockTotal": null,
+    "name": "ＮＥＣネッツエスアイ株式会社",
+    "corporateNumber": "6010001135680",
+    "isOther": false,
+    "recipientTotal": 3058000,
+    "contractSummary": "電話交換設備保守",
+    "amount": 2577000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7767
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武他２６社",
+    "role": "庁舎の維持管理等事業実施の為に必要な共通的な経費",
+    "blockTotal": null,
+    "name": "ＮＥＣネッツエスアイ株式会社",
+    "corporateNumber": "6010001135680",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他電話交換機関係設定作業",
+    "amount": 481000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7768
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "役職員",
+    "role": "役員及び常勤職員に係る人件費",
+    "blockTotal": 1254301000,
+    "name": "個人",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 1229347000,
+    "contractSummary": "役職員人件費",
+    "amount": 1229347000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7769
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "役職員",
+    "role": "役員及び常勤職員に係る人件費",
+    "blockTotal": null,
+    "name": "個人",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 24954000,
+    "contractSummary": "退職金",
+    "amount": 24954000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7770
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "block": "A",
+    "blockName": "独立行政法人国民生活センター",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続を実施",
+    "blockTotal": 3562345000,
+    "name": "独立行政法人国民生活センター",
+    "corporateNumber": "4021005002918",
+    "isOther": false,
+    "recipientTotal": 3562345000,
+    "contractSummary": "独立行政法人国民生活センターにおける各事業の運営",
+    "amount": 3562345000,
+    "contractMethod": "運営費交付金交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7693
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "デロイトトーマツコンサルティング合同会社他68社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": 1917032000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 835856000,
+    "contractSummary": "独立行政法人国民生活センターの各事業に係る支出",
+    "amount": 835856000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7694
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "デロイトトーマツコンサルティング合同会社他68社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "デロイトトーマツコンサルティング合同会社",
+    "corporateNumber": "7010001088960",
+    "isOther": false,
+    "recipientTotal": 248916000,
+    "contractSummary": "消費生活相談業務デジタル・トランスフォーメーション支援業務",
+    "amount": 248916000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7695
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "デロイトトーマツコンサルティング合同会社他68社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "ソフトバンク株式会社",
+    "corporateNumber": "9010401052465",
+    "isOther": false,
+    "recipientTotal": 186857000,
+    "contractSummary": "PIO-NET2020に係るネットワーク回線サービス",
+    "amount": 180157000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7696
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "デロイトトーマツコンサルティング合同会社他68社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "ソフトバンク株式会社",
+    "corporateNumber": "9010401052465",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "PIO-NET2020に係るネットワーク機器賃借",
+    "amount": 6056000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7697
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "デロイトトーマツコンサルティング合同会社他68社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "ソフトバンク株式会社",
+    "corporateNumber": "9010401052465",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他通信代など",
+    "amount": 644000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7698
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "デロイトトーマツコンサルティング合同会社他68社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "ＮＴＴ・ＴＣリース株式会社",
+    "corporateNumber": "3010401151289",
+    "isOther": false,
+    "recipientTotal": 177273000,
+    "contractSummary": "PIO-NET2020に係るPC・周辺機器の賃貸借",
+    "amount": 177273000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7699
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "デロイトトーマツコンサルティング合同会社他68社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "株式会社日立システムズ",
+    "corporateNumber": "6010701025710",
+    "isOther": false,
+    "recipientTotal": 107510000,
+    "contractSummary": "PIO-NET2020に係る運用・保守業務",
+    "amount": 84480000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7700
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "デロイトトーマツコンサルティング合同会社他68社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "株式会社日立システムズ",
+    "corporateNumber": "6010701025710",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "PIO-NET2020に係るヘルプデスク業務",
+    "amount": 19140000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7701
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "デロイトトーマツコンサルティング合同会社他68社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "株式会社日立システムズ",
+    "corporateNumber": "6010701025710",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "東京事務所、相模原事務所固定電話代",
+    "amount": 3586000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7702
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "デロイトトーマツコンサルティング合同会社他68社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "株式会社日立システムズ",
+    "corporateNumber": "6010701025710",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "PIO-NET2020に係る電磁的記録媒体の遠隔地輸送・保管等",
+    "amount": 304000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7703
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "デロイトトーマツコンサルティング合同会社他68社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "セコムトラストシステムズ株式会社",
+    "corporateNumber": "4011001040781",
+    "isOther": false,
+    "recipientTotal": 85313000,
+    "contractSummary": "PIO-NET2020に係るデータセンター賃貸借等",
+    "amount": 64524000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7704
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "デロイトトーマツコンサルティング合同会社他68社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "セコムトラストシステムズ株式会社",
+    "corporateNumber": "4011001040781",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ホームページの運用支援に係る保守",
+    "amount": 11049000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7705
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "デロイトトーマツコンサルティング合同会社他68社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "セコムトラストシステムズ株式会社",
+    "corporateNumber": "4011001040781",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ホームページシステムの運用支援業務",
+    "amount": 4735000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7706
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "デロイトトーマツコンサルティング合同会社他68社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "セコムトラストシステムズ株式会社",
+    "corporateNumber": "4011001040781",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "国民生活センターLANシステムに係るデータセンターサービスの提供等",
+    "amount": 2805000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7707
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "デロイトトーマツコンサルティング合同会社他68社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "セコムトラストシステムズ株式会社",
+    "corporateNumber": "4011001040781",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "国民生活センターLANシステムに係るデータセンターサービスの環境構築",
+    "amount": 2200000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7708
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "デロイトトーマツコンサルティング合同会社他68社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "富士通Ｊａｐａｎ株式会社",
+    "corporateNumber": "5010001006767",
+    "isOther": false,
+    "recipientTotal": 84521000,
+    "contractSummary": "PC-LANシステムに係るサーバ保守･運用支援等",
+    "amount": 64655000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7709
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "デロイトトーマツコンサルティング合同会社他68社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "富士通Ｊａｐａｎ株式会社",
+    "corporateNumber": "5010001006767",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "情報セキュリティ対策機器の運用・保守等",
+    "amount": 19866000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7710
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "デロイトトーマツコンサルティング合同会社他68社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "三菱ＨＣキャピタル株式会社",
+    "corporateNumber": "4010001049866",
+    "isOther": false,
+    "recipientTotal": 81963000,
+    "contractSummary": "PIO-NET2020に係るサーバ等機器賃貸借",
+    "amount": 81963000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7711
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "デロイトトーマツコンサルティング合同会社他68社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "富士ソフト株式会社",
+    "corporateNumber": "2020001043507",
+    "isOther": false,
+    "recipientTotal": 49243000,
+    "contractSummary": "業務支援システムの保守・運用支援等",
+    "amount": 24739000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7712
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "デロイトトーマツコンサルティング合同会社他68社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "富士ソフト株式会社",
+    "corporateNumber": "2020001043507",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "事故情報DBシステムの運用・保守等",
+    "amount": 13724000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7713
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "デロイトトーマツコンサルティング合同会社他68社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "富士ソフト株式会社",
+    "corporateNumber": "2020001043507",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "LANシステムの刷新による構成変更等に伴う業務支援システムの設定変更",
+    "amount": 10780000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7714
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "デロイトトーマツコンサルティング合同会社他68社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "日本年金機構",
+    "corporateNumber": "4011305001653",
+    "isOther": false,
+    "recipientTotal": 33954000,
+    "contractSummary": "非常勤職員及び事務補助員に係る厚生年金保険料・子ども子育て拠出金の事業主負担",
+    "amount": 33954000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7715
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "デロイトトーマツコンサルティング合同会社他68社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "株式会社ハーフタイム",
+    "corporateNumber": "9011101059288",
+    "isOther": false,
+    "recipientTotal": 25626000,
+    "contractSummary": "派遣職員",
+    "amount": 25622000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7716
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "デロイトトーマツコンサルティング合同会社他68社",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "株式会社ハーフタイム",
+    "corporateNumber": "9011101059288",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "派遣職員交通費",
+    "amount": 4000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7717
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武他23社",
+    "role": "庁舎の維持管理等事業実施の為に必要な共通的な経費",
+    "blockTotal": 239390000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 64158000,
+    "contractSummary": "独立行政法人国民生活センターの管理運営に係る支出",
+    "amount": 64158000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7718
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武他23社",
+    "role": "庁舎の維持管理等事業実施の為に必要な共通的な経費",
+    "blockTotal": null,
+    "name": "株式会社東武",
+    "corporateNumber": "1370001000969",
+    "isOther": false,
+    "recipientTotal": 39448000,
+    "contractSummary": "東京事務所総合管理業務",
+    "amount": 39448000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7719
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武他23社",
+    "role": "庁舎の維持管理等事業実施の為に必要な共通的な経費",
+    "blockTotal": null,
+    "name": "株式会社クリーン工房",
+    "corporateNumber": "4030001002410",
+    "isOther": false,
+    "recipientTotal": 31067000,
+    "contractSummary": "相模原事務所研修宿泊関係業務",
+    "amount": 31067000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7720
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武他23社",
+    "role": "庁舎の維持管理等事業実施の為に必要な共通的な経費",
+    "blockTotal": null,
+    "name": "株式会社新東美装",
+    "corporateNumber": "3010901005416",
+    "isOther": false,
+    "recipientTotal": 30899000,
+    "contractSummary": "相模原事務所建物維持管理業務",
+    "amount": 30899000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7721
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武他23社",
+    "role": "庁舎の維持管理等事業実施の為に必要な共通的な経費",
+    "blockTotal": null,
+    "name": "国税庁",
+    "corporateNumber": "7000012050002",
+    "isOther": false,
+    "recipientTotal": 24521000,
+    "contractSummary": "東京事務所の令和6年度土地等使用料",
+    "amount": 19063000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7722
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武他23社",
+    "role": "庁舎の維持管理等事業実施の為に必要な共通的な経費",
+    "blockTotal": null,
+    "name": "国税庁",
+    "corporateNumber": "7000012050002",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和6年度消費税",
+    "amount": 5458000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7723
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武他23社",
+    "role": "庁舎の維持管理等事業実施の為に必要な共通的な経費",
+    "blockTotal": null,
+    "name": "丸紅新電力株式会社",
+    "corporateNumber": "9010001137740",
+    "isOther": false,
+    "recipientTotal": 13212000,
+    "contractSummary": "相模原事務所、東京事務所の電気の供給",
+    "amount": 13212000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7724
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武他23社",
+    "role": "庁舎の維持管理等事業実施の為に必要な共通的な経費",
+    "blockTotal": null,
+    "name": "相模原市",
+    "corporateNumber": "1000020141500",
+    "isOther": false,
+    "recipientTotal": 12142000,
+    "contractSummary": "相模原事務所の固定資産税・都市計画税",
+    "amount": 12142000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7725
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武他23社",
+    "role": "庁舎の維持管理等事業実施の為に必要な共通的な経費",
+    "blockTotal": null,
+    "name": "太陽有限責任監査法人",
+    "corporateNumber": "4010405002470",
+    "isOther": false,
+    "recipientTotal": 7438000,
+    "contractSummary": "会計監査関連業務報酬令和6事業年度分",
+    "amount": 3742000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7726
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武他23社",
+    "role": "庁舎の維持管理等事業実施の為に必要な共通的な経費",
+    "blockTotal": null,
+    "name": "太陽有限責任監査法人",
+    "corporateNumber": "4010405002470",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "会計監査関連業務報酬令和5事業年度分",
+    "amount": 3696000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7727
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武他23社",
+    "role": "庁舎の維持管理等事業実施の為に必要な共通的な経費",
+    "blockTotal": null,
+    "name": "東京都",
+    "corporateNumber": "8000020130001",
+    "isOther": false,
+    "recipientTotal": 6776000,
+    "contractSummary": "R6年度固定資産税、都市計画税(土地・家屋)",
+    "amount": 6776000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7728
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武他23社",
+    "role": "庁舎の維持管理等事業実施の為に必要な共通的な経費",
+    "blockTotal": null,
+    "name": "日本瓦斯株式会社",
+    "corporateNumber": "9010001061924",
+    "isOther": false,
+    "recipientTotal": 5494000,
+    "contractSummary": "相模原事務所、東京事務所のガスの供給",
+    "amount": 5494000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7729
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武他23社",
+    "role": "庁舎の維持管理等事業実施の為に必要な共通的な経費",
+    "blockTotal": null,
+    "name": "荏原冷熱システム株式会社",
+    "corporateNumber": "1010801013446",
+    "isOther": false,
+    "recipientTotal": 4235000,
+    "contractSummary": "冷温水発生機修繕",
+    "amount": 3245000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7730
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武他23社",
+    "role": "庁舎の維持管理等事業実施の為に必要な共通的な経費",
+    "blockTotal": null,
+    "name": "荏原冷熱システム株式会社",
+    "corporateNumber": "1010801013446",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "冷温水発生機保守",
+    "amount": 990000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7731
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "役職員",
+    "role": "役員及び常勤職員に係る人件費",
+    "blockTotal": 1370964000,
+    "name": "個人",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 1370964000,
+    "contractSummary": "役職員人件費",
+    "amount": 1307572000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7732
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "役職員",
+    "role": "役員及び常勤職員に係る人件費",
+    "blockTotal": null,
+    "name": "個人",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": null,
+    "contractSummary": "退職金",
+    "amount": 63392000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7733
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "block": "A",
+    "blockName": "独立行政法人国民生活センター",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続を実施",
+    "blockTotal": 3567652000,
+    "name": "独立行政法人国民生活センター",
+    "corporateNumber": "4021005002918",
+    "isOther": false,
+    "recipientTotal": 3567652000,
+    "contractSummary": "独立行政法人国民生活センターにおける各事業の運営",
+    "amount": 3567652000,
+    "contractMethod": "運営費交付金交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7816
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ラックほか77件",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": 3051243000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 1036393000,
+    "contractSummary": "独立行政法人国民生活センターにおける管理運営に係る支出",
+    "amount": 1036393000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7817
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ラックほか77件",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "株式会社ラック",
+    "corporateNumber": "7010001134137",
+    "isOther": false,
+    "recipientTotal": 905764000,
+    "contractSummary": "国民生活センターLANシステムの構築及び運用・保守等業務",
+    "amount": 758505000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7818
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ラックほか77件",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "株式会社ラック",
+    "corporateNumber": "7010001134137",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "国民生活センターLANシステム運用・保守業務",
+    "amount": 77895000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7819
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ラックほか77件",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "株式会社ラック",
+    "corporateNumber": "7010001134137",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "国民生活センターLANシステムのクラウドサービス",
+    "amount": 65078000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7820
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ラックほか77件",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "株式会社ラック",
+    "corporateNumber": "7010001134137",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "新文書管理システム及び新財務会計システム導入に伴うLANシステム変更作業",
+    "amount": 990000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7821
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ラックほか77件",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "株式会社ラック",
+    "corporateNumber": "7010001134137",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "スマートフォンでのLANシステム利用に係る検証作業",
+    "amount": 990000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7822
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ラックほか77件",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "株式会社ラック",
+    "corporateNumber": "7010001134137",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "LANシステムへのスマートフォン導入作業",
+    "amount": 990000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7823
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ラックほか77件",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "株式会社ラック",
+    "corporateNumber": "7010001134137",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "次期PIO-NET（テレフォニーシステム）導入に伴うLANシステム変更作業",
+    "amount": 990000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7824
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ラックほか77件",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "株式会社ラック",
+    "corporateNumber": "7010001134137",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "相模原事務所の臨時停電に伴うLANシステム機器等の停復電作業等",
+    "amount": 326000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7825
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ラックほか77件",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "デロイトトーマツコンサルティング合同会社",
+    "corporateNumber": "7010001088960",
+    "isOther": false,
+    "recipientTotal": 301629000,
+    "contractSummary": "消費生活相談業務デジタル・トランスフォーメーション支援業務",
+    "amount": 301629000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7826
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ラックほか77件",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "ソフトバンク株式会社",
+    "corporateNumber": "9010401052465",
+    "isOther": false,
+    "recipientTotal": 182252000,
+    "contractSummary": "PIO-NET2020に係るネットワーク回線サービス",
+    "amount": 177618000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7827
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ラックほか77件",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "ソフトバンク株式会社",
+    "corporateNumber": "9010401052465",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "PIO-NET2020に係るネットワーク機器等の賃貸借",
+    "amount": 4033000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7828
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ラックほか77件",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "ソフトバンク株式会社",
+    "corporateNumber": "9010401052465",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他通信代等",
+    "amount": 601000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7829
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ラックほか77件",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "ＮＴＴ・ＴＣリース株式会社",
+    "corporateNumber": "3010401151289",
+    "isOther": false,
+    "recipientTotal": 177273000,
+    "contractSummary": "PIO-NET2020に係るPC・周辺機器の賃貸借",
+    "amount": 177273000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7830
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ラックほか77件",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "株式会社日立システムズ",
+    "corporateNumber": "6010701025710",
+    "isOther": false,
+    "recipientTotal": 117356000,
+    "contractSummary": "PIO-NET2020に係る運用・保守業務一式",
+    "amount": 47564000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7831
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ラックほか77件",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "株式会社日立システムズ",
+    "corporateNumber": "6010701025710",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "PIO-NET2020に係る運用・保守業務一式",
+    "amount": 35200000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7832
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ラックほか77件",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "株式会社日立システムズ",
+    "corporateNumber": "6010701025710",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "PIO-NET2020に係るヘルプデスク業務一式",
+    "amount": 19140000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7833
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ラックほか77件",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "株式会社日立システムズ",
+    "corporateNumber": "6010701025710",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "国民生活センターLANシステム更改に伴うPIO-NET2020システム設定変更等業務",
+    "amount": 10890000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7834
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ラックほか77件",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "株式会社日立システムズ",
+    "corporateNumber": "6010701025710",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "固定電話代",
+    "amount": 4258000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7835
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ラックほか77件",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "株式会社日立システムズ",
+    "corporateNumber": "6010701025710",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "PIO-NET2020に係る電磁的記録媒体の遠隔地輸送・保管等業務一式",
+    "amount": 304000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7836
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ラックほか77件",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "セコムトラストシステムズ株式会社",
+    "corporateNumber": "4011001040781",
+    "isOther": false,
+    "recipientTotal": 87176000,
+    "contractSummary": "PIO-NET2020に係るデータセンターの賃貸借一式",
+    "amount": 64524000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7837
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ラックほか77件",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "セコムトラストシステムズ株式会社",
+    "corporateNumber": "4011001040781",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ウェブサイト運用支援に係る保守・修繕",
+    "amount": 11049000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7838
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ラックほか77件",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "セコムトラストシステムズ株式会社",
+    "corporateNumber": "4011001040781",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "LANシステムに係るデータセンターサービス業務",
+    "amount": 6732000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7839
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ラックほか77件",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "セコムトラストシステムズ株式会社",
+    "corporateNumber": "4011001040781",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ホームページシステムの運用・保守等業務",
+    "amount": 4735000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7840
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ラックほか77件",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "セコムトラストシステムズ株式会社",
+    "corporateNumber": "4011001040781",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "消費者トラブルFAQにおける独自ドメインの使用に係るSSL証明書の取得",
+    "amount": 62000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7841
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ラックほか77件",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "セコムトラストシステムズ株式会社",
+    "corporateNumber": "4011001040781",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "障害対応支援に係る手順書取り込み",
+    "amount": 49000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7842
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ラックほか77件",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "セコムトラストシステムズ株式会社",
+    "corporateNumber": "4011001040781",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ホームページシステムが提供する各種メールマガジンの一部登録者への不達に対するDNS設定変更作業等",
+    "amount": 25000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7843
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ラックほか77件",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "三菱ＨＣキャピタル株式会社",
+    "corporateNumber": "4010001049866",
+    "isOther": false,
+    "recipientTotal": 81963000,
+    "contractSummary": "PIO-NET2020に係るサーバ等機器賃貸借 一式",
+    "amount": 81963000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7844
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ラックほか77件",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "ＥＹストラテジー・アンド・コンサルティング株式会社",
+    "corporateNumber": "6010001107003",
+    "isOther": false,
+    "recipientTotal": 80300000,
+    "contractSummary": "次期LANシステムの整備に係る工程管理・業務移行支援業務",
+    "amount": 80300000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7845
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ラックほか77件",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "ＮＥＣネクサソリューションズ株式会社",
+    "corporateNumber": "7010401022924",
+    "isOther": false,
+    "recipientTotal": 45496000,
+    "contractSummary": "財務会計システムの構築業務一式",
+    "amount": 45496000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 4,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7846
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ラックほか77件",
+    "role": "国民生活に関する情報の提供及び調査研究を行うとともに、重要消費者紛争について法による解決のための手続の実施に係る経費",
+    "blockTotal": null,
+    "name": "日本年金機構",
+    "corporateNumber": "4011305001653",
+    "isOther": false,
+    "recipientTotal": 35641000,
+    "contractSummary": "非常勤職員及び事務補助員の厚生年金・子ども子育て拠出金",
+    "amount": 35641000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7847
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武ほか28件",
+    "role": "庁舎の維持管理棟事業実施のために必要な共通的な経費",
+    "blockTotal": 246248000,
+    "name": "株式会社東武",
+    "corporateNumber": "1370001000969",
+    "isOther": false,
+    "recipientTotal": 43977000,
+    "contractSummary": "東京事務所総合管理業務",
+    "amount": 43977000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7848
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武ほか28件",
+    "role": "庁舎の維持管理棟事業実施のために必要な共通的な経費",
+    "blockTotal": null,
+    "name": "神奈川県労働局等",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 40301000,
+    "contractSummary": "独立行政法人国民生活センターにおける管理運営に係る支出",
+    "amount": 40301000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7849
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武ほか28件",
+    "role": "庁舎の維持管理棟事業実施のために必要な共通的な経費",
+    "blockTotal": null,
+    "name": "株式会社クリーン工房",
+    "corporateNumber": "4030001002410",
+    "isOther": false,
+    "recipientTotal": 32278000,
+    "contractSummary": "相模原研修施設関係業務",
+    "amount": 32278000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7850
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武ほか28件",
+    "role": "庁舎の維持管理棟事業実施のために必要な共通的な経費",
+    "blockTotal": null,
+    "name": "株式会社新東美装",
+    "corporateNumber": "3010901005416",
+    "isOther": false,
+    "recipientTotal": 30988000,
+    "contractSummary": "相模原事務所建物維持管理業務",
+    "amount": 30988000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7851
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武ほか28件",
+    "role": "庁舎の維持管理棟事業実施のために必要な共通的な経費",
+    "blockTotal": null,
+    "name": "バンプーパワートレーディング合同会社",
+    "corporateNumber": "8010003028170",
+    "isOther": false,
+    "recipientTotal": 29451000,
+    "contractSummary": "東京事務所および相模原事務所で使用する電気供給",
+    "amount": 29451000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7852
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武ほか28件",
+    "role": "庁舎の維持管理棟事業実施のために必要な共通的な経費",
+    "blockTotal": null,
+    "name": "国税庁",
+    "corporateNumber": "7000012050002",
+    "isOther": false,
+    "recipientTotal": 23453000,
+    "contractSummary": "東京事務所の土地等使用料",
+    "amount": 20016000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7853
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武ほか28件",
+    "role": "庁舎の維持管理棟事業実施のために必要な共通的な経費",
+    "blockTotal": null,
+    "name": "国税庁",
+    "corporateNumber": "7000012050002",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "消費税申告額",
+    "amount": 3437000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7854
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武ほか28件",
+    "role": "庁舎の維持管理棟事業実施のために必要な共通的な経費",
+    "blockTotal": null,
+    "name": "ＥＮＥＯＳ　Ｐｏｗｅｒ株式会社",
+    "corporateNumber": "6010001237378",
+    "isOther": false,
+    "recipientTotal": 12434000,
+    "contractSummary": "東京事務所および相模原事務所で使用するガス供給",
+    "amount": 12434000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 4,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7855
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武ほか28件",
+    "role": "庁舎の維持管理棟事業実施のために必要な共通的な経費",
+    "blockTotal": null,
+    "name": "相模原市",
+    "corporateNumber": "1000020141500",
+    "isOther": false,
+    "recipientTotal": 12096000,
+    "contractSummary": "相模原事務所の固定資産税及び都市計画税",
+    "amount": 12096000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7856
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武ほか28件",
+    "role": "庁舎の維持管理棟事業実施のために必要な共通的な経費",
+    "blockTotal": null,
+    "name": "太陽有限責任監査法人",
+    "corporateNumber": "4010405002470",
+    "isOther": false,
+    "recipientTotal": 7392000,
+    "contractSummary": "第22期事業年度　監査業務報酬",
+    "amount": 3696000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7857
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武ほか28件",
+    "role": "庁舎の維持管理棟事業実施のために必要な共通的な経費",
+    "blockTotal": null,
+    "name": "太陽有限責任監査法人",
+    "corporateNumber": "4010405002470",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "第23期事業年度　監査業務報酬",
+    "amount": 3696000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7858
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武ほか28件",
+    "role": "庁舎の維持管理棟事業実施のために必要な共通的な経費",
+    "blockTotal": null,
+    "name": "神奈川県",
+    "corporateNumber": "1000020140007",
+    "isOther": false,
+    "recipientTotal": 7102000,
+    "contractSummary": "相模原事務所の水道料",
+    "amount": 7102000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7859
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社東武ほか28件",
+    "role": "庁舎の維持管理棟事業実施のために必要な共通的な経費",
+    "blockTotal": null,
+    "name": "東京都",
+    "corporateNumber": "8000020130001",
+    "isOther": false,
+    "recipientTotal": 6776000,
+    "contractSummary": "東京事務所の固定資産税及び都市計画税",
+    "amount": 6776000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7860
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "役職員",
+    "role": "役員及び常勤職員に係る人件費",
+    "blockTotal": 1441570000,
+    "name": "個人",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 1382349000,
+    "contractSummary": "役職員人件費",
+    "amount": 1382349000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7861
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "役職員",
+    "role": "役員及び常勤職員に係る人件費",
+    "blockTotal": null,
+    "name": "退職金",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 59221000,
+    "contractSummary": "退職金",
+    "amount": 59221000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7862
+     ]
+    }
+   }
+  ]
+ },
+ "inspection": {
+  "2024": {
+   "selfCheck": "国民生活の安定及び向上に寄与するため、国、地方公共団体及び関係機関等と緊密に連携しつつ、消費者問題に関する中核的実施機関として、その機能の維持・強化が求められていることを踏まえ、効率的かつ効果的に質の高い行政サービスを提供していく必要がある。令和５年度は効率化・合理化を進めながら、その要請に応えるため消費者契約法及び独立行政法人国民生活センター法の一部を改正する法律により追加された業務等を含め、年度計画に即して業務を遂行している。",
+   "improvementDirection": "国民生活の安定及び向上に寄与するため、国、地方公共団体及び関係機関等と緊密に連携しつつ、消費者問題に関する中核的実施機関として、その機能の維持・強化が求められていることを踏まえ、令和６年度も引き続き効率化・合理化を進めながら、その要請に応えるため中期目標・年度計画に即して業務を遂行する。また、調達等合理化計画に沿って、一層の調達の合理化を進める。一者応札となった場合は、要因分析を行うとともに契約監視委員会での検証を行い、改善に努める。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "引き続き事業の効率化や調達の合理化を検討し、適切な予算執行に努めること。",
+   "reflection": "現状通り",
+   "reflectionDetail": "引き続き、事業の効率化や調達の合理化を進めながら、消費者問題に関する中核的実施機関として業務を遂行する。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2024-4-1",
+    "sha256": "73aa5512b664cb78499c381e6fa3bc786e95500c166bc94f1f3def07f9f388db",
+    "records": [
+     333
+    ]
+   }
+  },
+  "2025": {
+   "selfCheck": "国民生活の安定及び向上に寄与するため、国、地方公共団体及び関係機関等と緊密に連携しつつ、消費者問題に関する中核的実施機関として、その機能の維持・強化が求められていることを踏まえ、効率的かつ効果的に質の高い行政サービスと提供していく必要がある。令和６年度は効率化・合理化を進めながら、その要請に応えるため、年度計画に即して業務を遂行している。",
+   "improvementDirection": "国民生活の安定及び向上に寄与するため、国、地方公共団体及び関係機関等と緊密に連携しつつ、消費者問題に関する中核的実施機関としてその機能の維持・強化が求められていることを踏まえ、令和７年度も引き続き効率化・合理化を進めながら、その要請に応えるため中期目標・年度計画に即して業務を遂行する。また、調達等合理化計画に沿って、一層の合理化を進める。一者応札となった場合は、要因分析を行うとともに契約監視委員会での検証を行い、改善に努める。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "調達等合理化計画に沿って一層の合理化を進めていただき、引き続き適切な予算執行及び事業の効率化に努めていただきたい。",
+   "reflection": "現状通り",
+   "reflectionDetail": "引き続き、調達等合理化計画に沿って一層の合理化を進めるとともに、消費者問題に関する中核的実施機関として業務を遂行する。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2025-4-1",
+    "sha256": "93248128997ba9cef4ada8f49c4d012dcb5f6fbb72a9a3148e9c07d1ae98184d",
+    "records": [
+     316
+    ]
+   }
+  },
+  "2026": {
+   "selfCheck": "国民生活の安定及び向上に寄与するため、国、地方公共団体及び関係機関等と緊密に連携しつつ、消費者問題に関する中核的機関として、その機能の維持・強化が求められていることを踏まえ、効率的かつ効果的に質の高い行政サービスを提供していく必要がある。毎年度、国民生活センター評価等のための有識者懇談会において業績の評価等を行っており、令和７年度は、昨年度開催の有識者懇談会で示された改善事項（研修・宿泊施設の活用等）に取り組み改善するとともに、同懇談会で説明を求められた消費生活相談業務の効率化・合理化に資する消費生活相談DXの構築について、計画通りの刷新に向け着実に推進しながら、年度計画に即し、国民生活の安定及び向上に資する業務を遂行している。",
+   "improvementDirection": "今年度も、国民生活センター評価等のための有識者懇談会を開催し業績の評価等を行うことになるところ、当該評価等において示される課題及び改善事項への対応や、引き続きの効率化・合理化の取組を進めながら、中期目標・年度計画に即して業務を遂行し、国、地方公共団体等と密接に連携して国民に近い存在として、国民が安心して生活できるよう、国民生活の安定及び向上に資する業務を遂行していく。",
+   "externalReviewTarget": "書面点検",
+   "externalReviewFinding": "・国民生活センター全体の評価となるため、主務大臣による業務の実績に関する評価結果をアウトカムとすることは理解するが、評価結果について割合だけでなく、B以上の項目数と全項目数も併せて記載した方が分かりやすいのではないか。\n・点検結果欄において、「令和７年度は、昨年度開催の有識者懇談会で示された改善事項（研修・宿泊施設の活用等）に取り組み改善するとともに」等、当該年度の取り組みも記載されているが、より具体的な当該年度の取り組みや取り組みの成果・実績なども記載した方が良い。\n・支出の多くはシステム経費であり、一者応札も含まれることから、仕様書の見直しや引き継ぎ内容の明確化など、継続的に改善に取り組む必要がある。",
+   "teamFinding": null,
+   "teamFindingDetail": "・補助金等の見直しの観点をふまえ、必要性・効率性・有効性を検討し、適切な予算執行に努めること。\n・外部有識者の所見を踏まえ、主務大臣による業務実績評価の結果について分かりやすい表記にて成果実績を適切に把握・整理するとともに、各事業の活動・成果実績の記載の充実に引き続き努めていただきたい。",
+   "reflection": null,
+   "reflectionDetail": "・外部有識者のコメントを踏まえ、短期アウトカム及び長期アウトカムの成果指標欄の表記を修正するとともに、各事業の活動・成果実績の記載内容の検討を図る。\n・引き続き、必要性・効率性・有効性を踏まえた適切な予算執行に努める。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2026-4-1",
+    "sha256": "6abc32bdc32f8e658d1c040d4bbb4ac0aaaf7c6589000292090a63b58877e242",
+    "records": [
+     309
+    ]
+   }
+  }
+ }
+}

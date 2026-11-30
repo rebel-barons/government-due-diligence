@@ -1,0 +1,72 @@
+{
+  "id": "con-text-6433-overview-2025-2026",
+  "programId": "6433",
+  "programName": "中小事業者を取り巻く取引の公正化",
+  "ministry": "公正取引委員会",
+  "rule": "CON-TEXT",
+  "category": "consistency",
+  "subcategory": "事業の概要の変更 (Narrative Change)",
+  "title": "事業の概要で調査方法と下位法令整備の記述が変更",
+  "summary": "「書面調査」が「オンライン調査」に変わり、前年にあった「政令、規則を制定し…ガイドラインを制定する」の記述がなくなった。「取引適正化検査管理官」も担当に加わった。",
+  "fiscalYears": [
+    2025,
+    2026
+  ],
+  "evidence": [
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/1-2_RS_2025_%E5%9F%BA%E6%9C%AC%E6%83%85%E5%A0%B1_%E4%BA%8B%E6%A5%AD%E6%A6%82%E8%A6%81%E7%AD%89.zip",
+      "documentId": "rs-2025-1-2",
+      "documentTitle": "行政事業レビュー 2025年度 1-2 基本情報_事業概要等（CSV）",
+      "documentSha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "1-2_RS_2025_基本情報_事業概要等.csv 第4034行（ヘッダー除くデータ行） 項目「事業の概要」",
+      "records": [
+        4034
+      ],
+      "field": "事業の概要",
+      "excerpt": "【企業取引課、優越的地位濫用未然防止対策調査室】／・事業者に取適法の理解を促進させる観点から、取適法のテキスト、内容解説動画の作成・公表等により周知を行うとともに、実態調査を実施するに当たって、書面調査の対象事業者に対して調査票を送付し、書面調査結果等を踏まえ、より具体的かつ詳細に事業活動を確認すべき事業者に対するヒアリングの実施等を行い、優越的地位の濫用規制等で問題となり得る行為が行われていないか等の観点から取引実態を把握し、違反行為の未然防止等に取り組む（アクティビティ101）。／・加えて、コストに占める労務費の割合が高い業種（例：総合工事業、情報サービス業、道路貨物運送業）を中心に調査を実施する（アクティビティ101）。／【フリーランス取引適正化室】／・特定受託事業者に係る取引の適正化等に関する法律（以下「フリーランス・事業者間取引適正化等法」という。）に関して、実態を踏まえた政令、…",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2026/rs/1-2_RS_2026_%E5%9F%BA%E6%9C%AC%E6%83%85%E5%A0%B1_%E4%BA%8B%E6%A5%AD%E6%A6%82%E8%A6%81%E7%AD%89.zip",
+      "documentId": "rs-2026-1-2",
+      "documentTitle": "行政事業レビュー 2026年度 1-2 基本情報_事業概要等（CSV）",
+      "documentSha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+      "reviewYear": 2026,
+      "fiscalYear": 2026,
+      "location": "1-2_RS_2026_基本情報_事業概要等.csv 第3793行（ヘッダー除くデータ行） 項目「事業の概要」",
+      "records": [
+        3793
+      ],
+      "field": "事業の概要",
+      "excerpt": "【企業取引課、優越的地位濫用未然防止対策調査室】\n・事業者に取適法等の理解を促進させる観点から、取適法等のテキスト、内容解説動画の作成・公表等により周知を行うとともに、実態調査を実施するに当たって、オンライン調査の対象事業者に対して回答を求め、オンライン調査結果等を踏まえ、より具体的かつ詳細に事業活動を確認すべき事業者に対するヒアリングの実施等を行い、優越的地位の濫用規制等で問題となり得る行為が行われていないか等の観点から取引実態を把握し、違反行為の未然防止等に取り組む（アクティビティ101）。\n・加えて、コストに占める労務費の割合が高い業種（例：総合工事業、情報サービス業、道路貨物運送業）を中心に調査を実施する（アクティビティ101）。\n【取引適正化検査管理官、フリーランス取引適正化室】\n・特定受託事業者及び特定受託事業者に業務委託をする事業者（以下「発注事業者」という。）に対して特定受…",
+      "comparison": "文字列類似度 0.8156（difflib.SequenceMatcher）",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    }
+  ],
+  "factStatus": "analysis",
+  "whyItMatters": "調査手法と事業内容が変わっている。",
+  "question": "下位法令等の制定に係る記述を外した理由と、新たな担当の役割は何か。",
+  "possibleExplanations": [
+    "法令整備の完了",
+    "調査方法の電子化"
+  ],
+  "ai": {
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00",
+    "changeType": "method_changed"
+  },
+  "detection": {
+    "method": "deterministic-diff + ai-semantic-review",
+    "script": "scripts/analyze.py"
+  },
+  "status": "unreviewed",
+  "createdAt": "2026-11-30T08:19:54+00:00",
+  "updatedAt": "2026-11-30T08:38:36+00:00",
+  "contentHash": "77632cee2a0c47c6fb336596aee0d68c29579af966a85b300f01a69d9613abdb"
+}

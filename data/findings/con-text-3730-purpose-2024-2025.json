@@ -1,0 +1,72 @@
+{
+  "id": "con-text-3730-purpose-2024-2025",
+  "programId": "3730",
+  "programName": "燃料油価格激変緩和対策事業",
+  "ministry": "経済産業省",
+  "rule": "CON-TEXT",
+  "category": "consistency",
+  "subcategory": "事業の目的の変更 (Narrative Change)",
+  "title": "事業の目的が価格抑制から定額引下げへ置換",
+  "summary": "「真に影響が生じている範囲に限り」卸売価格抑制の手当てを行うとの記述が、「現行の燃料油価格激変緩和対策事業を組み直し、定額の価格引下げ措置を実施する」に置き換わった。",
+  "fiscalYears": [
+    2024,
+    2025
+  ],
+  "evidence": [
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2024/rs/1-2_RS_2024_%E5%9F%BA%E6%9C%AC%E6%83%85%E5%A0%B1_%E4%BA%8B%E6%A5%AD%E6%A6%82%E8%A6%81%E7%AD%89.zip",
+      "documentId": "rs-2024-1-2",
+      "documentTitle": "行政事業レビュー 2024年度 1-2 基本情報_事業概要等（CSV）",
+      "documentSha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+      "reviewYear": 2024,
+      "fiscalYear": 2024,
+      "location": "1-2_RS_2024_基本情報_事業概要等.csv 第2900行（ヘッダー除くデータ行） 項目「事業の目的」",
+      "records": [
+        2900
+      ],
+      "field": "事業の目的",
+      "excerpt": "原油価格高騰が、コロナ下からの経済回復の重荷になる事態を防ぐため及び国際情勢の緊迫化による国民生活や経済活動への影響を最小化するための激変緩和措置として、真に影響が生じている範囲に限り燃料油の卸売価格の抑制のための手当てを行うことで、小売価格の急騰を抑制することにより、消費者の負担を低減することを目的とする。",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/1-2_RS_2025_%E5%9F%BA%E6%9C%AC%E6%83%85%E5%A0%B1_%E4%BA%8B%E6%A5%AD%E6%A6%82%E8%A6%81%E7%AD%89.zip",
+      "documentId": "rs-2025-1-2",
+      "documentTitle": "行政事業レビュー 2025年度 1-2 基本情報_事業概要等（CSV）",
+      "documentSha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "1-2_RS_2025_基本情報_事業概要等.csv 第2777行（ヘッダー除くデータ行） 項目「事業の目的」",
+      "records": [
+        2777
+      ],
+      "field": "事業の目的",
+      "excerpt": "当面、当分の間税率の扱いについて結論を得て実施するまでの間、足元の物価高にも対応する観点から、現行の燃料油価格激変緩和対策事業を組み直し、定額の価格引下げ措置を実施する。",
+      "comparison": "文字列類似度 0.1083（difflib.SequenceMatcher）",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    }
+  ],
+  "factStatus": "analysis",
+  "whyItMatters": "事業の手法と位置づけが変わっている。",
+  "question": "「組み直し」により従来の対象範囲の限定はどう変わったか。",
+  "possibleExplanations": [
+    "制度の組み直し",
+    "当分の間税率の議論への対応"
+  ],
+  "ai": {
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00",
+    "changeType": "content_replaced"
+  },
+  "detection": {
+    "method": "deterministic-diff + ai-semantic-review",
+    "script": "scripts/analyze.py"
+  },
+  "status": "unreviewed",
+  "createdAt": "2026-11-30T08:19:54+00:00",
+  "updatedAt": "2026-11-30T08:38:36+00:00",
+  "contentHash": "394c3dd5dc3b4aacfcdc9cf9772343c005adec5f55ed58e3716055ed537a5b0f"
+}

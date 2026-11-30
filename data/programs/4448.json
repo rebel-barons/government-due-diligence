@@ -1,0 +1,3339 @@
+{
+ "id": "4448",
+ "name": "防災・安全交付金",
+ "ministry": "国土交通省",
+ "policyMinistry": "国土交通省",
+ "selection": {
+  "rankInMinistry": 1,
+  "metric": 1735353560830
+ },
+ "reviewYears": [
+  2024,
+  2025,
+  2026
+ ],
+ "sheets": {
+  "2024": {
+   "name": "防災・安全交付金",
+   "ministry": "国土交通省",
+   "policyMinistry": "国土交通省",
+   "bureau": "大臣官房 / 社会資本整備総合交付金等総合調整室",
+   "purpose": "防災・安全交付金は、地方公共団体等が作成した社会資本総合整備計画（防災・安全交付金）に基づき行う社会資本の整備その他の取組を支援することにより、国民の命と暮らしを守るインフラの再構築及び生活空間の安全確保が図られることを目的とする。",
+   "issues": "本事業は地方公共団体等の社会資本の整備等を通じ、国民の命と暮らしを守るインフラの再構築及び生活空間の安全確保を図るものであり、防災力の強化等の地域における課題の解決のため、国として十分な支援を行うことが重要である。",
+   "overview": "命と暮らしを守るインフラ再構築又は生活空間の安全確保を実現するため、地方公共団体等が作成した社会資本総合整備計画（防災・安全交付金）※に基づく次の取組について、政策目的実現のための基幹的な社会資本整備事業のほか、関連する社会資本整備や効果促進事業等に対する総合的・一体的な支援を行う。／　※　計画期間は３～５年。地方公共団体等が単独で、又は共同して社会資本総合整備計画（防災・安全交付金）を策定／　※　計画策定に当たっては、地域の防災性・安全性の向上等の実現状況等を測るための成果指標（アウトカム指標）を設定／　※　基幹事業ごとの事業概要は子事業参照",
+   "overviewUrl": "https://www.mlit.go.jp/page/kanbo05_hy_000213.html",
+   "category": "前年度事業",
+   "startYear": 2012,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "社会資本総合整備事業費",
+   "methods": [],
+   "note": "＜概算要求額が300億円を超える事業につき１シートにより作成する理由及び国民へのわかりやすさなどを担保するために行った作成上の工夫＞／社会資本整備総合交付金は、地方公共団体等が策定した整備計画に対して国から配分されるものであるが、整備計画に配分された交付金の個別の使途は地方公共団体の裁量に委ねられており、予算段階で事業ごとの予算は明らかにならないため、レビューシートを分割することは困難。このため、事業内容等をよりわかりやすくするため、交付金の交付対象事業ごとに子事業を作成し、事業概要及び関連する社会資本整備重点計画等のＫＰＩ・指標を記載している。／※「関連する社会資本整備重点計画等のＫＰＩ・指標」については、平成28年度より取組を開始している重点配分対象の明確化に際し、地方公共団体等に対し提示している「交付金における配分の考え方」において、基幹事業ごとに重点配分対象方針との関係性を明確化している。／／＜その他＞／・政策評価において北海道・離島振興は別の政策体系となっており、政策評価との連携をとるため、予算額・執行額及び予算内訳に関しては重複を避けるため、内地分のみ計上している。その他成果実績等に関しては、全国ベースでの分析をしている。／・「支出先」は交付決定ベースの金額を記載しているため、合計額は執行額とは一致しない。",
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     3395
+    ]
+   }
+  },
+  "2025": {
+   "name": "防災・安全交付金",
+   "ministry": "国土交通省",
+   "policyMinistry": "国土交通省",
+   "bureau": "大臣官房 / 社会資本整備総合交付金等総合調整室",
+   "purpose": "防災・安全交付金は、地方公共団体等が作成した社会資本総合整備計画（防災・安全交付金）に基づき行う社会資本の整備その他の取組を支援することにより、国民の命と暮らしを守るインフラの再構築及び生活空間の安全確保が図られることを目的とする。",
+   "issues": "本事業は地方公共団体等の社会資本の整備等を通じ、国民の命と暮らしを守るインフラの再構築及び生活空間の安全確保を図るものであり、防災力の強化等の地域における課題の解決のため、国として十分な支援を行うことが重要である。",
+   "overview": "命と暮らしを守るインフラ再構築又は生活空間の安全確保を実現するため、地方公共団体等が作成した社会資本総合整備計画（防災・安全交付金）※に基づく次の取組について、政策目的実現のための基幹的な社会資本整備事業のほか、関連する社会資本整備や効果促進事業等に対する総合的・一体的な支援を行う。／　※　計画期間は３～５年。地方公共団体等が単独で、又は共同して社会資本総合整備計画（防災・安全交付金）を策定／　※　計画策定に当たっては、地域の防災性・安全性の向上等の実現状況等を測るための成果指標（アウトカム指標）を設定／　※　基幹事業ごとの事業概要は子事業参照",
+   "overviewUrl": "https://www.mlit.go.jp/page/kanbo05_hy_000213.html",
+   "category": "前年度事業",
+   "startYear": 2012,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "社会資本総合整備事業費",
+   "methods": [],
+   "note": "＜概算要求額が300億円を超える事業につき１シートにより作成する理由及び国民へのわかりやすさなどを担保するために行った作成上の工夫＞／社会資本整備総合交付金は、地方公共団体等が策定した整備計画に対して国から配分されるものであるが、整備計画に配分された交付金の個別の使途は地方公共団体の裁量に委ねられており、予算段階で事業ごとの予算は明らかにならないため、レビューシートを分割することは困難。このため、事業内容等をよりわかりやすくするため、交付金の交付対象事業ごとに子事業を作成し、事業概要及び関連する社会資本整備重点計画等のＫＰＩ・指標を記載している。／※「関連する社会資本整備重点計画等のＫＰＩ・指標」については、平成28年度より取組を開始している重点配分対象の明確化に際し、地方公共団体等に対し提示している「交付金における配分の考え方」において、基幹事業ごとに重点配分対象方針との関係性を明確化している。／／＜その他＞／・政策評価において北海道・離島振興は別の政策体系となっており、政策評価との連携をとるため、予算額・執行額及び予算内訳に関しては重複を避けるため、内地分のみ計上している。その他成果実績等に関しては、全国ベースでの分析をしている。／・「支出先」は交付決定ベースの金額を記載しているため、合計額は執行額とは一致しない。／／・更新について／【更新概要】R7補正予算額の追加【更新理由】R7補正予算成立のため【更新日】R7年12月26日",
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     3227
+    ]
+   }
+  },
+  "2026": {
+   "name": "防災・安全交付金",
+   "ministry": "国土交通省",
+   "policyMinistry": "国土交通省",
+   "bureau": "大臣官房 / 社会資本整備総合交付金等総合調整室",
+   "purpose": "防災・安全交付金は、地方公共団体等が作成した社会資本総合整備計画（防災・安全交付金）に基づき行う社会資本の整備その他の取組を支援することにより、国民の命と暮らしを守るインフラの再構築及び生活空間の安全確保が図られることを目的とする。",
+   "issues": "本事業は地方公共団体等の社会資本の整備等を通じ、国民の命と暮らしを守るインフラの再構築及び生活空間の安全確保を図るものであり、防災力の強化等の地域における課題の解決のため、国として十分な支援を行うことが重要である。",
+   "overview": "命と暮らしを守るインフラ再構築又は生活空間の安全確保を実現するため、地方公共団体等が作成した社会資本総合整備計画（防災・安全交付金）※に基づく次の取組について、政策目的実現のための基幹的な社会資本整備事業のほか、関連する社会資本整備や効果促進事業等に対する総合的・一体的な支援を行う。\n　※　計画期間は３～５年。地方公共団体等が単独で、又は共同して社会資本総合整備計画（防災・安全交付金）を策定\n　※　計画策定に当たっては、地域の防災性・安全性の向上等の実現状況等を測るための成果指標（アウトカム指標）を設定\n　※　基幹事業ごとの事業概要は子事業参照",
+   "overviewUrl": "https://www.mlit.go.jp/page/kanbo05_hy_000213.html",
+   "category": "前年度事業",
+   "startYear": 2012,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "社会資本総合整備事業費",
+   "methods": [],
+   "note": "＜概算要求額が300億円を超える事業につき１シートにより作成する理由及び国民へのわかりやすさなどを担保するために行った作成上の工夫＞\n社会資本整備総合交付金は、地方公共団体等が策定した整備計画に対して国から配分されるものであるが、整備計画に配分された交付金の個別の使途は地方公共団体の裁量に委ねられており、予算段階で事業ごとの予算は明らかにならないため、レビューシートを分割することは困難。このため、事業内容等をよりわかりやすくするため、交付金の交付対象事業ごとに子事業を作成し、事業概要及び関連する社会資本整備重点計画等のＫＰＩ・指標を記載している。\n※「関連する社会資本整備重点計画等のＫＰＩ・指標」については、平成28年度より取組を開始している重点配分対象の明確化に際し、地方公共団体等に対し提示している「交付金における配分の考え方」において、基幹事業ごとに重点配分対象方針との関係性を明確化している。\n\n＜その他＞\n・政策評価において北海道・離島振興は別の政策体系となっており、政策評価との連携をとるため、予算額・執行額及び予算内訳に関しては重複を避けるため、内地分のみ計上している。その他成果実績等に関しては、全国ベースでの分析をしている。\n・「支出先」は交付決定ベースの金額を記載しているため、合計額は執行額とは一致しない。",
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     3058
+    ]
+   }
+  }
+ },
+ "financials": {
+  "2024": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 803607000000,
+    "supplementaryBudget": 349590000000,
+    "carryoverFromPrevious": 857475554925,
+    "reserveFunds": null,
+    "totalBudget": 2010672554925,
+    "expenditure": 1278179851903,
+    "nextYearRequest": 970715000000,
+    "executionRateReported": 63.6,
+    "changeReason": "新たな成長推進枠：250,054\n頻発する風水害、土砂災害等に対する防災・減災対策、インフラ長寿命化計画を踏まえた老朽化対策等の分野に係る事業への支援に推進枠を充てたことによる増。なお、「防災・減災、国土強靱化のための５か年加速化対策」については、予算編成過程で検討する。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      13620
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 771822000000,
+    "supplementaryBudget": 270459000000,
+    "carryoverFromPrevious": 725811200000,
+    "reserveFunds": null,
+    "totalBudget": 1768092200000,
+    "expenditure": 1159495925167,
+    "nextYearRequest": 914930000000,
+    "executionRateReported": 65.6,
+    "changeReason": "重要政策推進枠：241,192\n防災・減災対策、老朽化対策等の分野に係る事業への支援に推進枠を充てたことによる増。なお、「防災・減災、国土強靱化のための５か年加速化対策」については、予算編成過程で検討する。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      13619
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 786690000000,
+    "supplementaryBudget": 279845000000,
+    "carryoverFromPrevious": 602487203730,
+    "reserveFunds": null,
+    "totalBudget": 1669022203730,
+    "expenditure": 1084696029169,
+    "nextYearRequest": 942050000000,
+    "executionRateReported": 65.0,
+    "changeReason": "重要政策推進枠：246,888\n頻発する風水害、土砂災害等に対する防災・減災対策、インフラ長寿命化計画を踏まえた老朽化対策等の分野に係る事業への支援に推進枠を充てたことによる増。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      13618
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 821694000000,
+    "supplementaryBudget": 333593416000,
+    "carryoverFromPrevious": 580133620988,
+    "reserveFunds": null,
+    "totalBudget": 1735421036988,
+    "expenditure": null,
+    "nextYearRequest": 983177000000,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      13617
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 803607000000,
+    "supplementaryBudget": 349590000000,
+    "carryoverFromPrevious": 857475554925,
+    "reserveFunds": null,
+    "totalBudget": 2010672554925,
+    "expenditure": 1278179851903,
+    "nextYearRequest": 970715000000,
+    "executionRateReported": 63.6,
+    "changeReason": "新たな成長推進枠：250,054\n頻発する風水害、土砂災害等に対する防災・減災対策、インフラ長寿命化計画を踏まえた老朽化対策等の分野に係る事業への支援に推進枠を充てたことによる増。なお、「防災・減災、国土強靱化のための５か年加速化対策」については、予算編成過程で検討する。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      16129
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 771822000000,
+    "supplementaryBudget": 270459000000,
+    "carryoverFromPrevious": 725811200000,
+    "reserveFunds": null,
+    "totalBudget": 1768092200000,
+    "expenditure": 1159495925167,
+    "nextYearRequest": 914930000000,
+    "executionRateReported": 65.6,
+    "changeReason": "重要政策推進枠：241,192\n防災・減災対策、老朽化対策等の分野に係る事業への支援に推進枠を充てたことによる増。なお、「防災・減災、国土強靱化のための５か年加速化対策」については、予算編成過程で検討する。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      16128
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 786690000000,
+    "supplementaryBudget": 279845000000,
+    "carryoverFromPrevious": 602487203730,
+    "reserveFunds": null,
+    "totalBudget": 1669022203730,
+    "expenditure": 1084568057316,
+    "nextYearRequest": 942050000000,
+    "executionRateReported": 65.0,
+    "changeReason": "重要政策推進枠：246,888\n頻発する風水害、土砂災害等に対する防災・減災対策、インフラ長寿命化計画を踏まえた老朽化対策等の分野に係る事業への支援に推進枠を充てたことによる増。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      16127
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 821694000000,
+    "supplementaryBudget": 333593416000,
+    "carryoverFromPrevious": 580066144830,
+    "reserveFunds": null,
+    "totalBudget": 1735353560830,
+    "expenditure": 1099286851000,
+    "nextYearRequest": 983177000000,
+    "executionRateReported": 63.3,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      16126
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 798590000000,
+    "supplementaryBudget": 366164805000,
+    "carryoverFromPrevious": 632128771000,
+    "reserveFunds": null,
+    "totalBudget": 1796883576000,
+    "expenditure": null,
+    "nextYearRequest": 957976000000,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      16125
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 803607000000,
+    "supplementaryBudget": 349590000000,
+    "carryoverFromPrevious": 857475554925,
+    "reserveFunds": null,
+    "totalBudget": 2010672554925,
+    "expenditure": 1278179851903,
+    "nextYearRequest": 970715000000,
+    "executionRateReported": 63.6,
+    "changeReason": "新たな成長推進枠：250,054\n頻発する風水害、土砂災害等に対する防災・減災対策、インフラ長寿命化計画を踏まえた老朽化対策等の分野に係る事業への支援に推進枠を充てたことによる増。なお、「防災・減災、国土強靱化のための５か年加速化対策」については、予算編成過程で検討する。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      18238
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 771822000000,
+    "supplementaryBudget": 270459000000,
+    "carryoverFromPrevious": 725811200000,
+    "reserveFunds": null,
+    "totalBudget": 1768092200000,
+    "expenditure": 1159495925167,
+    "nextYearRequest": 914930000000,
+    "executionRateReported": 65.6,
+    "changeReason": "重要政策推進枠：241,192\n防災・減災対策、老朽化対策等の分野に係る事業への支援に推進枠を充てたことによる増。なお、「防災・減災、国土強靱化のための５か年加速化対策」については、予算編成過程で検討する。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      18237
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 786690000000,
+    "supplementaryBudget": 279845000000,
+    "carryoverFromPrevious": 602487203730,
+    "reserveFunds": null,
+    "totalBudget": 1669022203730,
+    "expenditure": 1084568057316,
+    "nextYearRequest": 942050000000,
+    "executionRateReported": 65.0,
+    "changeReason": "重要政策推進枠：246,888\n頻発する風水害、土砂災害等に対する防災・減災対策、インフラ長寿命化計画を踏まえた老朽化対策等の分野に係る事業への支援に推進枠を充てたことによる増。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      18236
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 821694000000,
+    "supplementaryBudget": 333593416000,
+    "carryoverFromPrevious": 580066144830,
+    "reserveFunds": null,
+    "totalBudget": 1735353560830,
+    "expenditure": 1099286851000,
+    "nextYearRequest": 983177000000,
+    "executionRateReported": 63.3,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      18235
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 798590000000,
+    "supplementaryBudget": 366164805000,
+    "carryoverFromPrevious": 632128771000,
+    "reserveFunds": null,
+    "totalBudget": 1796883576000,
+    "expenditure": 1141853982000,
+    "nextYearRequest": 957976000000,
+    "executionRateReported": 63.5,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      18234
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2026,
+    "initialBudget": 801782000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 650816500000,
+    "reserveFunds": null,
+    "totalBudget": 1452598500000,
+    "expenditure": null,
+    "nextYearRequest": 1066296000000,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      18233
+     ]
+    }
+   }
+  ]
+ },
+ "kpis": {
+  "2024": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "地方公共団体等に対して、社会資本総合整備計画（防災・安全交付金）に基づき行われる社会資本の整備その他の取組を支援する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      67192,
+      67193,
+      67194,
+      67195,
+      67196,
+      67197,
+      67198,
+      67199,
+      67200
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "地方公共団体等に対して、社会資本総合整備計画（防災・安全交付金）に基づき行われる社会資本の整備その他の取組を支援する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      67358,
+      67359,
+      67360,
+      67361,
+      67362,
+      67363,
+      67364,
+      67365,
+      67366
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "地方公共団体等に対して、社会資本総合整備計画（防災・安全交付金）に基づき行われる社会資本の整備その他の取組を支援する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2026": 1.0
+     },
+     "target": {
+      "2021": 2727.0,
+      "2022": 2858.0,
+      "2023": 2846.0,
+      "2024": 2711.0,
+      "2025": 2792.0,
+      "2026": 3020.0
+     },
+     "actual": {
+      "2021": 2727.0,
+      "2022": 2858.0,
+      "2023": 2846.0,
+      "2024": 2711.0,
+      "2025": 2792.0
+     },
+     "achievement": {
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      66892,
+      66893,
+      66894,
+      66895,
+      66896,
+      66897,
+      66898,
+      66899,
+      66900
+     ]
+    }
+   }
+  ]
+ },
+ "recipients": {
+  "2024": [
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": 1118832357000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 836386745000,
+    "contractSummary": "その他",
+    "amount": 836386745000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66945
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "東京都",
+    "corporateNumber": "8000020130001",
+    "isOther": false,
+    "recipientTotal": 67258689000,
+    "contractSummary": "東京都区部公共下水道事業整備計画（防災・安全）",
+    "amount": 26249925000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66946
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "東京都",
+    "corporateNumber": "8000020130001",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 21644891000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66947
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "東京都",
+    "corporateNumber": "8000020130001",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "高度な防災都市を実現し、都民の安心安全を確保する河川整備（防災・安全）",
+    "amount": 9718000000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66948
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "東京都",
+    "corporateNumber": "8000020130001",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "第3期東京都地域住宅防災・安全整備計画",
+    "amount": 9645873000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66949
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "北海道",
+    "corporateNumber": "7000020010006",
+    "isOther": false,
+    "recipientTotal": 34798400000,
+    "contractSummary": "北海道における総合的な治水対策の推進（防災・安全）",
+    "amount": 11050902000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66950
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "北海道",
+    "corporateNumber": "7000020010006",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 8587120000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66951
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "北海道",
+    "corporateNumber": "7000020010006",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "国土強靱化地域計画に基づく道路の防災・減災対策及び災害時にも輸送を支える道路整備推進",
+    "amount": 7641285000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66952
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "北海道",
+    "corporateNumber": "7000020010006",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "防災・安全を支える道路ネットワーク強化",
+    "amount": 7519093000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66953
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "和歌山県",
+    "corporateNumber": "4000020300004",
+    "isOther": false,
+    "recipientTotal": 26979636000,
+    "contractSummary": "14 国土強靭化地域計画に基づく防災・減災対策（防災・安全）（重点）",
+    "amount": 10023842000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66954
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "和歌山県",
+    "corporateNumber": "4000020300004",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 8711340000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66955
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "和歌山県",
+    "corporateNumber": "4000020300004",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "災害予防・減災のための着実な基盤づくりの推進による安全・安心社会の実現（防災・安全）",
+    "amount": 4553520000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66956
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "和歌山県",
+    "corporateNumber": "4000020300004",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "15 国土強靭化地域計画に基づく防災・減災対策（防災・安全）",
+    "amount": 3690934000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66957
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "長野県",
+    "corporateNumber": "1000020200000",
+    "isOther": false,
+    "recipientTotal": 26757737000,
+    "contractSummary": "その他",
+    "amount": 10358055000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66958
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "長野県",
+    "corporateNumber": "1000020200000",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "災害時にも地域の輸送等を支える道路整備による県土強靭化計画",
+    "amount": 8951661000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66959
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "長野県",
+    "corporateNumber": "1000020200000",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ハードとソフトが一体となった総合的な治水対策の推進（防災・安全）",
+    "amount": 3741494000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66960
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "長野県",
+    "corporateNumber": "1000020200000",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ハードとソフトが一体となった総合的な減災対策の推進（防災・安全）",
+    "amount": 3706527000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66961
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "福岡県",
+    "corporateNumber": "6000020400009",
+    "isOther": false,
+    "recipientTotal": 25271995000,
+    "contractSummary": "その他",
+    "amount": 8477443000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66962
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "福岡県",
+    "corporateNumber": "6000020400009",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "福岡県における県域一体となった災害に強い安全安心な県土づくりの推進計画（防災・安全）",
+    "amount": 7810019000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66963
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "福岡県",
+    "corporateNumber": "6000020400009",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "福岡県における県域一体となった災害に強い安全安心な県土づくりの推進計画（防災・安全）緊急対策",
+    "amount": 5581000000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66964
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "福岡県",
+    "corporateNumber": "6000020400009",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "快適な生活環境の整備（防災・安全）",
+    "amount": 3403533000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66965
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "兵庫県",
+    "corporateNumber": "8000020280003",
+    "isOther": false,
+    "recipientTotal": 23468236000,
+    "contractSummary": "その他",
+    "amount": 10917590000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66966
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "兵庫県",
+    "corporateNumber": "8000020280003",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "兵庫県における土砂災害対策の推進（防災・安全）",
+    "amount": 4516158000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66967
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "兵庫県",
+    "corporateNumber": "8000020280003",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "施設の長寿命化と防災・減災対策に向けた下水道の整備（防災・安全）（重点計画）",
+    "amount": 4182300000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66968
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "兵庫県",
+    "corporateNumber": "8000020280003",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "施設の長寿命化と防災・減災対策に向けた下水道の整備（防災・安全）",
+    "amount": 3852188000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66969
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "愛知県",
+    "corporateNumber": "1000020230006",
+    "isOther": false,
+    "recipientTotal": 20627100000,
+    "contractSummary": "その他",
+    "amount": 9746564000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66970
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "愛知県",
+    "corporateNumber": "1000020230006",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ものづくり愛知県における安全・安心な生活基盤の確保（防災・安全）",
+    "amount": 5068000000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66971
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "愛知県",
+    "corporateNumber": "1000020230006",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ものづくり愛知県における安全・安心な生活基盤の確保（防災・安全）緊急対策",
+    "amount": 3304836000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66972
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "愛知県",
+    "corporateNumber": "1000020230006",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "愛知県地域強靱化計画に基づく道路の防災・減災対策の推進（防災・安全）",
+    "amount": 2507700000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66973
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "大阪市",
+    "corporateNumber": "6000020271004",
+    "isOther": false,
+    "recipientTotal": 19784823000,
+    "contractSummary": "大阪市下水道・河川総合整備計画（防災・安全）〔第3期〕",
+    "amount": 5561050000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66974
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "大阪市",
+    "corporateNumber": "6000020271004",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "大阪市下水道・河川重点整備計画（防災・安全）〔第3期〕",
+    "amount": 5471700000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66975
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "大阪市",
+    "corporateNumber": "6000020271004",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "大阪市地域住宅等整備計画（防災・安全）〔第３期〕",
+    "amount": 5096942000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66976
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "大阪市",
+    "corporateNumber": "6000020271004",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 3655131000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66977
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "新潟県",
+    "corporateNumber": "5000020150002",
+    "isOther": false,
+    "recipientTotal": 19072260000,
+    "contractSummary": "雪や災害に強く県民の暮らしと命を守る道路整備（防災・安全）",
+    "amount": 9123040000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66978
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "新潟県",
+    "corporateNumber": "5000020150002",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 6045046000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66979
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "新潟県",
+    "corporateNumber": "5000020150002",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "新潟県国土強靭化地域計画に基づく道路の防災・減災対策の推進（防災・安全）",
+    "amount": 2057843000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66980
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "新潟県",
+    "corporateNumber": "5000020150002",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "災害に強く豊かな環境を育む安全・安心な地域づくり（防災・安全）【河川・海岸】",
+    "amount": 1846331000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66981
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "埼玉県",
+    "corporateNumber": "1000020110001",
+    "isOther": false,
+    "recipientTotal": 18426736000,
+    "contractSummary": "埼玉県流域下水道整備計画（防災・安全）",
+    "amount": 6342988000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66982
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "埼玉県",
+    "corporateNumber": "1000020110001",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 5570664000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66983
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "埼玉県",
+    "corporateNumber": "1000020110001",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "埼玉県における治水対策の推進と豊かな環境の創出（防災・安全）",
+    "amount": 5123200000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66984
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": null,
+    "blockTotal": null,
+    "name": "埼玉県",
+    "corporateNumber": "1000020110001",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "国土強靭化地域計画に資する道路の整備",
+    "amount": 1389884000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      66985
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": 1201623573000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 917329669000,
+    "contractSummary": "その他",
+    "amount": 917329669000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1720,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63879
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "東京都",
+    "corporateNumber": "8000020130001",
+    "isOther": false,
+    "recipientTotal": 66436679000,
+    "contractSummary": "その他",
+    "amount": 26970505000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63880
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "東京都",
+    "corporateNumber": "8000020130001",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "東京都区部公共下水道事業整備計画（防災・安全）（重点計画）",
+    "amount": 20648849000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63881
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "東京都",
+    "corporateNumber": "8000020130001",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "東京都区部公共下水道事業整備計画（防災・安全）",
+    "amount": 9986200000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63882
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "東京都",
+    "corporateNumber": "8000020130001",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "第４期東京都地域住宅防災・安全整備計画",
+    "amount": 8831125000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63883
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "北海道",
+    "corporateNumber": "7000020010006",
+    "isOther": false,
+    "recipientTotal": 35761336000,
+    "contractSummary": "防災・安全を支える道路ネットワーク強化",
+    "amount": 9702572000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63884
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "北海道",
+    "corporateNumber": "7000020010006",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 9521096000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63885
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "北海道",
+    "corporateNumber": "7000020010006",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "北海道における総合的な治水対策の推進（防災・安全）",
+    "amount": 9182875000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63886
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "北海道",
+    "corporateNumber": "7000020010006",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "国土強靱化地域計画に基づく道路の防災・減災対策及び災害時にも輸送を支える道路整備推進",
+    "amount": 7354793000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63887
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "長野県",
+    "corporateNumber": "1000020200000",
+    "isOther": false,
+    "recipientTotal": 27356553000,
+    "contractSummary": "その他",
+    "amount": 12571809000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63888
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "長野県",
+    "corporateNumber": "1000020200000",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "災害時にも地域の輸送等を支える道路整備による県土強靭化計画",
+    "amount": 8442402000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63889
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "長野県",
+    "corporateNumber": "1000020200000",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ハードとソフトが一体となった総合的な減災対策の推進（防災・安全）",
+    "amount": 3178640000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63890
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "長野県",
+    "corporateNumber": "1000020200000",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ハードとソフトが一体となった総合的な治水対策の推進（防災・安全）",
+    "amount": 3163702000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63891
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "福岡県",
+    "corporateNumber": "6000020400009",
+    "isOther": false,
+    "recipientTotal": 25878893000,
+    "contractSummary": "福岡県における県域一体となった災害に強い安全安心な県土づくりの推進計画（防災・安全）",
+    "amount": 9719750000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63892
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "福岡県",
+    "corporateNumber": "6000020400009",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 8771281000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63893
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "福岡県",
+    "corporateNumber": "6000020400009",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "福岡県における県域一体となった災害に強い安全安心な県土づくりの推進計画（防災・安全）緊急対策",
+    "amount": 4519000000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63894
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "福岡県",
+    "corporateNumber": "6000020400009",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "道路施設の適確な維持管理の推進（防災・安全）",
+    "amount": 2868862000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63895
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "兵庫県",
+    "corporateNumber": "8000020280003",
+    "isOther": false,
+    "recipientTotal": 24644189000,
+    "contractSummary": "施設の長寿命化と防災・減災対策に向けた下水道の整備（防災・安全）",
+    "amount": 10159209000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63896
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "兵庫県",
+    "corporateNumber": "8000020280003",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 7283586000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63897
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "兵庫県",
+    "corporateNumber": "8000020280003",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "兵庫県における土砂災害対策の推進（防災・安全）",
+    "amount": 4895394000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63898
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "兵庫県",
+    "corporateNumber": "8000020280003",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "頻発する自然災害に対する安全・安心の確保（防災・安全）",
+    "amount": 2306000000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63899
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "埼玉県",
+    "corporateNumber": "1000020110001",
+    "isOther": false,
+    "recipientTotal": 21982171000,
+    "contractSummary": "その他",
+    "amount": 6933152000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63900
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "埼玉県",
+    "corporateNumber": "1000020110001",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "埼玉県流域下水道整備計画（防災・安全）",
+    "amount": 6697100000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63901
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "埼玉県",
+    "corporateNumber": "1000020110001",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "埼玉県における治水対策の推進と豊かな環境の創出（防災・安全）",
+    "amount": 4275000000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63902
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "埼玉県",
+    "corporateNumber": "1000020110001",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "埼玉県における秩父広域水道圏の水道事業基盤の強化推進及び埼央広域水道圏の水道施設の強靭化推進（防災・安全）",
+    "amount": 4076919000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63903
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "和歌山県",
+    "corporateNumber": "4000020300004",
+    "isOther": false,
+    "recipientTotal": 21334448000,
+    "contractSummary": "その他",
+    "amount": 7168048000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63904
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "和歌山県",
+    "corporateNumber": "4000020300004",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "14 国土強靭化地域計画に基づく防災・減災対策（防災・安全）（重点）",
+    "amount": 6849941000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63905
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "和歌山県",
+    "corporateNumber": "4000020300004",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "災害予防・減災のための着実な基盤づくりの推進による安全・安心社会の実現（防災・安全）",
+    "amount": 4195800000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63906
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "和歌山県",
+    "corporateNumber": "4000020300004",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "15 国土強靭化地域計画に基づく防災・減災対策（防災・安全）",
+    "amount": 3120659000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63907
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "愛知県",
+    "corporateNumber": "1000020230006",
+    "isOther": false,
+    "recipientTotal": 21122558000,
+    "contractSummary": "その他",
+    "amount": 10424837000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63908
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "愛知県",
+    "corporateNumber": "1000020230006",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ものづくり愛知県における安全・安心な生活基盤の確保（防災・安全）",
+    "amount": 4414200000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63909
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "愛知県",
+    "corporateNumber": "1000020230006",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "愛知県地域強靱化計画に基づく道路の防災・減災対策の推進（防災・安全）",
+    "amount": 3144021000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63910
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "愛知県",
+    "corporateNumber": "1000020230006",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "快適な水環境を創造する流域下水道の整備（防災・安全）",
+    "amount": 3139500000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63911
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "新潟県",
+    "corporateNumber": "5000020150002",
+    "isOther": false,
+    "recipientTotal": 20356282000,
+    "contractSummary": "雪や災害に強く県民の暮らしと命を守る道路整備（防災・安全）（第２期）",
+    "amount": 10541792000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63912
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "新潟県",
+    "corporateNumber": "5000020150002",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 6289100000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63913
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "新潟県",
+    "corporateNumber": "5000020150002",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "新潟県国土強靭化地域計画に基づく道路の防災・減災対策の推進（防災・安全）",
+    "amount": 1794918000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63914
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "新潟県",
+    "corporateNumber": "5000020150002",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "災害に強く豊かな環境を育む安全・安心な地域づくり（防災・安全）【河川・海岸】",
+    "amount": 1730472000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63915
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "大阪市",
+    "corporateNumber": "6000020271004",
+    "isOther": false,
+    "recipientTotal": 19420795000,
+    "contractSummary": "大阪市地域住宅等整備計画（防災・安全）〔第３期〕",
+    "amount": 6397721000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63916
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "大阪市",
+    "corporateNumber": "6000020271004",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 5160815000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63917
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "大阪市",
+    "corporateNumber": "6000020271004",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "大阪市下水道・河川重点整備計画（防災・安全）〔第3期〕",
+    "amount": 4799879000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63918
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "大阪市",
+    "corporateNumber": "6000020271004",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "大阪市地域住宅等重点整備計画（防災・安全）〔第２期〕",
+    "amount": 3062380000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      63919
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": 1220025559000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 929062388000,
+    "contractSummary": "その他",
+    "amount": 929062388000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62856
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "東京都",
+    "corporateNumber": "8000020130001",
+    "isOther": false,
+    "recipientTotal": 60159213000,
+    "contractSummary": "その他",
+    "amount": 21732466000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62857
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "東京都",
+    "corporateNumber": "8000020130001",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "東京都区部公共下水道事業整備計画（防災・安全）（重点計画）",
+    "amount": 16482810000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62858
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "東京都",
+    "corporateNumber": "8000020130001",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "第４期東京都地域住宅防災・安全整備計画",
+    "amount": 13649737000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62859
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "東京都",
+    "corporateNumber": "8000020130001",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "高度な防災都市を実現し、都民の安心安全を確保する河川整備（防災・安全）",
+    "amount": 8294200000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62860
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "北海道",
+    "corporateNumber": "7000020010006",
+    "isOther": false,
+    "recipientTotal": 36089532000,
+    "contractSummary": "国土強靱化地域計画に基づく道路の防災・減災対策及び災害時にも輸送を支える道路整備推進",
+    "amount": 10476919000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62861
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "北海道",
+    "corporateNumber": "7000020010006",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "北海道における総合的な治水対策の推進（防災・安全）",
+    "amount": 9292327000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62862
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "北海道",
+    "corporateNumber": "7000020010006",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "防災・安全を支える道路ネットワーク強化",
+    "amount": 8336731000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62863
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "北海道",
+    "corporateNumber": "7000020010006",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 7983555000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62864
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "埼玉県",
+    "corporateNumber": "1000020110001",
+    "isOther": false,
+    "recipientTotal": 30182125000,
+    "contractSummary": "埼玉県流域下水道整備計画（防災・安全）",
+    "amount": 17367085000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62865
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "埼玉県",
+    "corporateNumber": "1000020110001",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 7120070000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62866
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "埼玉県",
+    "corporateNumber": "1000020110001",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "埼玉県における秩父広域水道圏の水道事業基盤の強化推進及び埼央広域水道圏の水道施設の強靭化推進（防災・安全）",
+    "amount": 3098170000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62867
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "埼玉県",
+    "corporateNumber": "1000020110001",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "埼玉県における治水対策の推進と豊かな環境の創出（防災・安全）",
+    "amount": 2596800000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62868
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "兵庫県",
+    "corporateNumber": "8000020280003",
+    "isOther": false,
+    "recipientTotal": 30044371000,
+    "contractSummary": "その他",
+    "amount": 13743478000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62869
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "兵庫県",
+    "corporateNumber": "8000020280003",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "施設の長寿命化と防災・減災対策に向けた下水道の整備（防災・安全）（２）",
+    "amount": 8258300000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62870
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "兵庫県",
+    "corporateNumber": "8000020280003",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "施設の長寿命化と防災・減災対策に向けた下水道の整備（防災・安全）（重点計画）",
+    "amount": 4124906000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62871
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "兵庫県",
+    "corporateNumber": "8000020280003",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "１１　元気で安全・安心な兵庫の道づくり（防災・安全）",
+    "amount": 3917687000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62872
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "長野県",
+    "corporateNumber": "1000020200000",
+    "isOther": false,
+    "recipientTotal": 26450046000,
+    "contractSummary": "その他",
+    "amount": 12727660000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62873
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "長野県",
+    "corporateNumber": "1000020200000",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "災害時にも地域の輸送等を支える道路整備による県土強靭化計画",
+    "amount": 5016703000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62874
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "長野県",
+    "corporateNumber": "1000020200000",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ハードとソフトが一体となった総合的な治水対策の推進（防災・安全）",
+    "amount": 4896135000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62875
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "長野県",
+    "corporateNumber": "1000020200000",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ハードとソフトが一体となった総合的な減災対策の推進（防災・安全）",
+    "amount": 3809548000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62876
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "横浜市",
+    "corporateNumber": "3000020141003",
+    "isOther": false,
+    "recipientTotal": 23101133000,
+    "contractSummary": "その他",
+    "amount": 13318968000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62877
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "横浜市",
+    "corporateNumber": "3000020141003",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "横浜市下水道整備計画（防災・安全）（その２）",
+    "amount": 3891977000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62878
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "横浜市",
+    "corporateNumber": "3000020141003",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "横浜市下水道整備計画（防災・安全）（重点計画）（その２）",
+    "amount": 3367564000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62879
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "横浜市",
+    "corporateNumber": "3000020141003",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "市街地開発事業による安全・安心のまちづくり（第２期）（防災・安全）",
+    "amount": 2522624000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62880
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "福岡県",
+    "corporateNumber": "6000020400009",
+    "isOther": false,
+    "recipientTotal": 22862492000,
+    "contractSummary": "その他",
+    "amount": 9228259000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62881
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "福岡県",
+    "corporateNumber": "6000020400009",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "福岡県における県域一体となった災害に強い安全安心な県土づくりの推進計画（防災・安全）",
+    "amount": 8737042000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62882
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "福岡県",
+    "corporateNumber": "6000020400009",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "道路施設の適確な維持管理の推進（防災・安全）",
+    "amount": 2702191000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62883
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "福岡県",
+    "corporateNumber": "6000020400009",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "福岡県における県域一体となった災害に強い安全安心な県土づくりの推進計画（防災・安全）緊急対策",
+    "amount": 2195000000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62884
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "大阪市",
+    "corporateNumber": "6000020271004",
+    "isOther": false,
+    "recipientTotal": 21507257000,
+    "contractSummary": "大阪市地域住宅等整備計画（防災・安全）〔第4期〕",
+    "amount": 6894732000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62885
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "大阪市",
+    "corporateNumber": "6000020271004",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "大阪市下水道・河川重点整備計画（防災・安全）〔第3期〕",
+    "amount": 5288877000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62886
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "大阪市",
+    "corporateNumber": "6000020271004",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "大阪市下水道・河川総合整備計画（防災・安全）〔第3期〕",
+    "amount": 4719911000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62887
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "大阪市",
+    "corporateNumber": "6000020271004",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 4603737000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62888
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "愛知県",
+    "corporateNumber": "1000020230006",
+    "isOther": false,
+    "recipientTotal": 21346600000,
+    "contractSummary": "その他",
+    "amount": 7683376000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62889
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "愛知県",
+    "corporateNumber": "1000020230006",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ものづくり愛知県における安全・安心な生活基盤の確保（防災・安全）",
+    "amount": 5600000000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62890
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "愛知県",
+    "corporateNumber": "1000020230006",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "愛知県地域強靭化計画に基づく道路の防災・減災対策の推進（防災・安全）",
+    "amount": 4417264000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62891
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "愛知県",
+    "corporateNumber": "1000020230006",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "快適な水環境を創造する流域下水道の整備（防災・安全）",
+    "amount": 3645960000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62892
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "和歌山県",
+    "corporateNumber": "4000020300004",
+    "isOther": false,
+    "recipientTotal": 19220402000,
+    "contractSummary": "その他",
+    "amount": 7173676000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62893
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "和歌山県",
+    "corporateNumber": "4000020300004",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "14 国土強靭化地域計画に基づく防災・減災対策（防災・安全）（重点）",
+    "amount": 5338954000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62894
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "和歌山県",
+    "corporateNumber": "4000020300004",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "災害予防・減災のための着実な基盤づくりの推進による安全・安心社会の実現（防災・安全）",
+    "amount": 3898675000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62895
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方公共団体等",
+    "role": "補助事業の実施",
+    "blockTotal": null,
+    "name": "和歌山県",
+    "corporateNumber": "4000020300004",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "15 国土強靭化地域計画に基づく防災・減災対策（防災・安全）",
+    "amount": 2809097000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      62896
+     ]
+    }
+   }
+  ]
+ },
+ "inspection": {
+  "2024": {
+   "selfCheck": "平成28年度より、経済・財政再生計画等の指摘を踏まえ、費用便益比（Ｂ／Ｃ）の算出の要件化、不用率・未契約繰越率の把握、公表等の制度の見直しを行うとともに、真に必要な計画・事業に十分な交付金が充てられるよう、重点配分対象の明確化を行い、平成29年度から、その取組を本格化させているところ。令和６年度においても、限られた予算を効率的に使用する観点から、優先度の高い計画・事業に対して十分な支援ができるよう、これらの取組を継続するとともに、引き続き、必要な改善策を検討し、講じるべきである。",
+   "improvementDirection": "優先度の高い計画・事業に対して十分な支援ができるよう、予算の重点化に向けた必要な改善策を検討し、予算の重点化を図る。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "事業内容の一部改善",
+   "teamFindingDetail": "優先度の高い事業・計画に対して十分な支援ができるよう、引き続き必要な改善策を検討し、対策を講じられたい。",
+   "reflection": "執行等改善",
+   "reflectionDetail": "地方公共団体の実情を踏まえつつ、真に必要な事業・計画への重点配分を行うとともに、事業の効率性や住民等への説明責任の向上等の諸課題に対応するため、重点配分対象の明確化、一定の線引きを行った上での費用対効果（B/C）の算出の要件化、不用率・未契約繰越率の把握、整備計画の事前評価・事後評価の公表の徹底など、引き続き運用改善の徹底を図る。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2024-4-1",
+    "sha256": "73aa5512b664cb78499c381e6fa3bc786e95500c166bc94f1f3def07f9f388db",
+    "records": [
+     3235
+    ]
+   }
+  },
+  "2025": {
+   "selfCheck": "平成28年度より、経済・財政再生計画等の指摘を踏まえ、費用便益比（Ｂ／Ｃ）の算出の要件化、不用率・未契約繰越率の把握、公表等の制度の見直しを行うとともに、真に必要な計画・事業に十分な交付金が充てられるよう、重点配分対象の明確化を行い、平成29年度から、その取組を本格化させているところ。また、令和７年度以降、立地適正化計画の策定に取り組んでいない市区町村が交付対象である要素事業は、原則として重点配分の対象外とする見直しを行ったところ。限られた予算を効率的に使用する観点から、優先度の高い計画・事業に対して十分な支援ができるよう、これらの取組を継続するとともに、引き続き、必要な改善策を検討し、講じるべきである。",
+   "improvementDirection": "優先度の高い計画・事業に対して十分な支援ができるよう、予算の重点化に向けた必要な改善策を検討し、予算の重点化を図る。",
+   "externalReviewTarget": "書面点検",
+   "externalReviewFinding": "本事業は、頻発する自然災害や社会資本の老朽化という喫緊の課題に対し、地方公共団体の実情に応じた柔軟な支援を可能とする重要な施策である。2025年度予算7,986億円の規模は、国土強靱化の必要性を考慮すれば適切な水準といえる。 　2016年度以降の制度見直し、特に費用便益比（B/C）の算出要件化や重点配分対象の明確化は、限られた予算の効率的配分という観点から高く評価できる。また、立地適正化計画の策定を重点配分の要件とする見直しも、持続可能な都市づくりに資する適切な判断である。検討すべき課題　最も深刻な問題は、成果目標達成度の継続的低下である。2022年度88.7%から2024年度79.0%へと約10ポイント低下しており、目標値100%との乖離が拡大している。この傾向は事業の有効性に対する根本的な疑問を提起している。　地方公共団体が設定する成果指標の適切性についても検証が必要である。現行の指標が真に防災・安全の向上を測定できているか、また、計画策定時の目標設定が過度に楽観的でないかの検証が求められる。改善提案　１　成果目標未達成の要因分析を徹底的に行い、計画策定段階でのより現実的な目標設定を促すべきである。第二に、中間評価制度の導入により、計画期間中の軌道修正を可能とする仕組みを構築すべきではないか。　２　効果促進事業の活用促進により、ハード整備とソフト対策の一体的推進を強化することが重要である。防災教育や訓練実施など、住民の防災意識向上に資する取組への支援拡充を検討すべきである。総合的所見　本事業は社会的意義が高く、制度改善努力も認められるが、成果目標達成率の低下は看過できない。PDCAサイクルの実質化を図り、真に効果的な防災・安全対策の推進に向けた抜本的見直しが必要ではないか",
+   "teamFinding": "事業内容の一部改善",
+   "teamFindingDetail": "有識者の指摘にもあるとおり、成果目標達成度が2022年度88.7%から2024年度79.0%へと約10ポイント低下しており、目標値100%との乖離が拡大しているため、この原因を分析し、改善を図られたい。",
+   "reflection": "執行等改善",
+   "reflectionDetail": "・目標達成度については、低下傾向にある原因について究明してまいりたい。なお、レビューシート記載の数値は、記載時点で提出のあった事後評価を集計した数値であり、特に2024年度終了の計画については、数値の計測や学識経験者等の意見を求めること等に時間を要しているものと思われ、大半が未提出となっていることから、今後大幅に変動する可能性がある。・計画策定支援については、不適切な定量的指標例・望ましい定量的指標例を示した「定量的指標のガイドライン」を作成し、状況に応じて再整理しており、直近では令和６年に更新したところである。計画の目標や定量的指標については、地方公共団体が主体的に定めているところであるが、ガイドラインに照らし、疑義がある場合には問合せ等を行うほか、令和４年度以降は、適切な定量的指標が設定されていない場合には、重点配分の対象外としており、引き続き、地方公共団体に対して適切な定量的指標の設定を周知してまいりたい。・中間評価については、必要に応じて行い、ホームページでの公表と国土交通大臣への報告を行うこととなっているところ、地方公共団体に対し、実施を呼びかけてまいりたい。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2025-4-1",
+    "sha256": "93248128997ba9cef4ada8f49c4d012dcb5f6fbb72a9a3148e9c07d1ae98184d",
+    "records": [
+     3081
+    ]
+   }
+  },
+  "2026": {
+   "selfCheck": "真に必要な計画・事業に十分な交付金が充てられるよう、重点配分対象の明確化を行い、その対象については毎年度検討を行っているところである。\nまた、令和８年度以降、申請者の事務負担軽減ができるようシステム改修等を検討する。\n限られた予算を効率的に使用する観点から、優先度の高い計画・事業に対して十分な支援ができるよう、これらの取組を継続するとともに、引き続き、必要な改善策を検討し、講じるべきである。",
+   "improvementDirection": "優先度の高い計画・事業に対して十分な支援ができるよう、予算の重点化に向けた必要な改善策を検討し、予算の重点化を図る。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "事業内容の一部改善",
+   "teamFindingDetail": "成果目標の達成度が低下しているとともに、達成度が例年目標値と乖離していることについて、この原因を分析し、前年度有識者の御指摘も踏まえ、改善に努めるべき。",
+   "reflection": "年度内に改善を検討",
+   "reflectionDetail": "計画策定支援については、不適切な定量的指標例・望ましい定量的指標例を示した「定量的指標のガイドライン」を作成している。計画の目標や定量的指標については、地方公共団体が主体的に定めているところであるが、ガイドラインに照らし、疑義がある場合には問合せ等を行うほか、指標例について更新等を検討してまいりたい。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2026-4-1",
+    "sha256": "6abc32bdc32f8e658d1c040d4bbb4ac0aaaf7c6589000292090a63b58877e242",
+    "records": [
+     2912
+    ]
+   }
+  }
+ }
+}

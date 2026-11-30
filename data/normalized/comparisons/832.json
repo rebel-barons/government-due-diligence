@@ -1,0 +1,604 @@
+{
+ "id": "832",
+ "financialSeries": [
+  {
+   "initialBudget": 135983000000,
+   "supplementaryBudget": -128000000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 135855000000,
+   "expenditure": 131049000000,
+   "nextYearRequest": 116295000000,
+   "fiscalYear": 2021,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 96.5,
+   "executionRateReported": 96.5,
+   "unexecuted": 4806000000,
+   "changeReason": "恩給受給者等の減少によるもの",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     3213
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": 114086000000,
+   "supplementaryBudget": -141000000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 113945000000,
+   "expenditure": 104966000000,
+   "nextYearRequest": 93652426000,
+   "fiscalYear": 2022,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 92.1,
+   "executionRateReported": 92.1,
+   "unexecuted": 8979000000,
+   "changeReason": "恩給受給者等の減少によるもの",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     3212
+    ]
+   },
+   "initialBudgetChangePct": -16.1
+  },
+  {
+   "initialBudget": 89735032000,
+   "supplementaryBudget": -150671000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 89584361000,
+   "expenditure": 81726513000,
+   "nextYearRequest": 73174756000,
+   "fiscalYear": 2023,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 91.2,
+   "executionRateReported": 91.2,
+   "unexecuted": 7857848000,
+   "changeReason": "恩給受給者等の減少によるもの",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     3211
+    ]
+   },
+   "initialBudgetChangePct": -21.3
+  },
+  {
+   "initialBudget": 70545121000,
+   "supplementaryBudget": -80570000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 70464551000,
+   "expenditure": 64417295624,
+   "nextYearRequest": 57286656000,
+   "fiscalYear": 2024,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 91.4,
+   "executionRateReported": 91.4,
+   "unexecuted": 6047255376,
+   "changeReason": "恩給受給者等の減少によるもの",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     3210
+    ]
+   },
+   "initialBudgetChangePct": -21.4
+  },
+  {
+   "initialBudget": 55719040000,
+   "supplementaryBudget": -109650000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 55609390000,
+   "expenditure": 50385511000,
+   "nextYearRequest": 44668156000,
+   "fiscalYear": 2025,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 90.6,
+   "executionRateReported": 90.6,
+   "unexecuted": 5223879000,
+   "changeReason": "恩給受給者等の減少によるもの。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     3209
+    ]
+   },
+   "initialBudgetChangePct": -21.0
+  },
+  {
+   "initialBudget": 43196840000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 43196840000,
+   "expenditure": null,
+   "nextYearRequest": 34722842000,
+   "fiscalYear": 2026,
+   "reportedIn": 2026,
+   "completed": false,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": "恩給受給者等の減少によるもの",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     3208
+    ]
+   },
+   "initialBudgetChangePct": -22.5
+  }
+ ],
+ "restatements": [],
+ "textChanges": [
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "本事業は、公務員（旧軍人、官史など）が公務のために死亡した場合、公務による傷病のために退職した場合及び相当年限忠実に勤務して退職した場合において、国家に身体、生命を捧げて尽くすべき関係にあった、これらの者及びその御家族の生活の支えとして給付される国家補償を基本とする恩給を確実に支給すること等を目的とする。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     575
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     549
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2024,
+   "to": 2025,
+   "changed": true,
+   "similarity": 0.9722,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "恩給受給者の平均年齢が９５．２歳（令和４年度末）と高齢化が進んでいる現状を踏まえ、恩給受給者の生活の支えとなる恩給等を確実に支給する必要がある。"
+    },
+    {
+     "op": "+",
+     "text": "恩給受給者の平均年齢が９５．６歳（令和５年度末）と高齢化が進んでいる現状を踏まえ、恩給受給者の生活の支えとなる恩給等を確実に支給する必要がある。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     575
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     549
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "恩給を受ける権利の裁定、恩給相談、恩給の支給に関する事務等"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     575
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     549
+    ]
+   }
+  },
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "本事業は、公務員（旧軍人、官史など）が公務のために死亡した場合、公務による傷病のために退職した場合及び相当年限忠実に勤務して退職した場合において、国家に身体、生命を捧げて尽くすべき関係にあった、これらの者及びその御家族の生活の支えとして給付される国家補償を基本とする恩給を確実に支給すること等を目的とする。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     549
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     530
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.9583,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "恩給受給者の平均年齢が９５．６歳（令和５年度末）と高齢化が進んでいる現状を踏まえ、恩給受給者の生活の支えとなる恩給等を確実に支給する必要がある。"
+    },
+    {
+     "op": "+",
+     "text": "恩給受給者の平均年齢が９６．２歳（令和７年度末）と高齢化が進んでいる現状を踏まえ、恩給受給者の生活の支えとなる恩給等を確実に支給する必要がある。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     549
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     530
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "恩給を受ける権利の裁定、恩給相談、恩給の支給に関する事務等"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     549
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     530
+    ]
+   }
+  }
+ ],
+ "schedule": [
+  {
+   "reviewYear": 2024,
+   "startYear": 1926,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     575
+    ]
+   }
+  },
+  {
+   "reviewYear": 2025,
+   "startYear": 1926,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     549
+    ]
+   }
+  },
+  {
+   "reviewYear": 2026,
+   "startYear": 1926,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     530
+    ]
+   }
+  }
+ ],
+ "kpiChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "removed": [],
+   "added": [
+    {
+     "type": "アウトプット",
+     "indicator": "住民基本台帳ネットワークシステムを活用した生存確認件数",
+     "goal": "恩給等の確実な支給",
+     "unit": "千件",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       11398,
+       11399,
+       11400,
+       11401
+      ]
+     }
+    }
+   ],
+   "targetChanges": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "removed": [],
+   "added": [],
+   "targetChanges": []
+  }
+ ],
+ "recipients": {
+  "2024": {
+   "recipientCount": 37,
+   "total": 163927636600,
+   "hhi": 4705,
+   "top": [
+    {
+     "name": "恩給費",
+     "amount": 81251902000,
+     "share": 49.6
+    },
+    {
+     "name": "旧軍人遺族等恩給受給者",
+     "amount": 77678911000,
+     "share": 47.4
+    },
+    {
+     "name": "文官等恩給受給者",
+     "amount": 2041623000,
+     "share": 1.2
+    },
+    {
+     "name": "国会議員互助年金受給者",
+     "amount": 1531368000,
+     "share": 0.9
+    },
+    {
+     "name": "事務費",
+     "amount": 474611000,
+     "share": 0.3
+    },
+    {
+     "name": "人件費",
+     "amount": 378413000,
+     "share": 0.2
+    },
+    {
+     "name": "その他の常勤職員",
+     "amount": 217541000,
+     "share": 0.1
+    },
+    {
+     "name": "物件費",
+     "amount": 96198000,
+     "share": 0.1
+    },
+    {
+     "name": "個人Ａ",
+     "amount": 24301500,
+     "share": 0.0
+    },
+    {
+     "name": "個人Ｂ",
+     "amount": 17863400,
+     "share": 0.0
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2025": {
+   "recipientCount": 37,
+   "total": 129293090000,
+   "hhi": 4664,
+   "top": [
+    {
+     "name": "恩給費",
+     "amount": 63958795000,
+     "share": 49.5
+    },
+    {
+     "name": "旧軍人遺族等恩給受給者",
+     "amount": 60834466000,
+     "share": 47.1
+    },
+    {
+     "name": "文官等恩給受給者",
+     "amount": 1688641000,
+     "share": 1.3
+    },
+    {
+     "name": "国会議員互助年金受給者",
+     "amount": 1435688000,
+     "share": 1.1
+    },
+    {
+     "name": "事務費",
+     "amount": 458500000,
+     "share": 0.4
+    },
+    {
+     "name": "人件費",
+     "amount": 369371000,
+     "share": 0.3
+    },
+    {
+     "name": "その他の常勤職員",
+     "amount": 174675000,
+     "share": 0.1
+    },
+    {
+     "name": "物件費",
+     "amount": 89129000,
+     "share": 0.1
+    },
+    {
+     "name": "総務省共済組合本省支部長",
+     "amount": 49599000,
+     "share": 0.0
+    },
+    {
+     "name": "その他の再任用職員等",
+     "amount": 23705000,
+     "share": 0.0
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2026": {
+   "recipientCount": 34,
+   "total": 101209339000,
+   "hhi": 4614,
+   "top": [
+    {
+     "name": "恩給費",
+     "amount": 49947194000,
+     "share": 49.4
+    },
+    {
+     "name": "旧軍人遺族等恩給受給者",
+     "amount": 47198088000,
+     "share": 46.6
+    },
+    {
+     "name": "国会議員互助年金受給者",
+     "amount": 1374794000,
+     "share": 1.4
+    },
+    {
+     "name": "文官等恩給受給者",
+     "amount": 1374312000,
+     "share": 1.4
+    },
+    {
+     "name": "事務費",
+     "amount": 438317000,
+     "share": 0.4
+    },
+    {
+     "name": "人件費",
+     "amount": 349189000,
+     "share": 0.3
+    },
+    {
+     "name": "その他",
+     "amount": 203922000,
+     "share": 0.2
+    },
+    {
+     "name": "物件費",
+     "amount": 89128000,
+     "share": 0.1
+    },
+    {
+     "name": "総務省共済組合",
+     "amount": 50371000,
+     "share": 0.0
+    },
+    {
+     "name": "個人Ａ",
+     "amount": 18170000,
+     "share": 0.0
+    }
+   ],
+   "rowsWithoutName": 1
+  }
+ },
+ "recipientChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "enteredTop5": [],
+   "leftTop5": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "enteredTop5": [],
+   "leftTop5": []
+  }
+ ]
+}

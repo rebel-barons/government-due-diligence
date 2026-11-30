@@ -1,0 +1,2308 @@
+{
+ "id": "470",
+ "name": "地方消費者行政強化交付金",
+ "ministry": "消費者庁",
+ "policyMinistry": "消費者庁",
+ "selection": {
+  "rankInMinistry": 1,
+  "metric": 4750000000
+ },
+ "reviewYears": [
+  2024,
+  2025,
+  2026
+ ],
+ "sheets": {
+  "2024": {
+   "name": "地方消費者行政強化交付金",
+   "ministry": "消費者庁",
+   "policyMinistry": "消費者庁",
+   "bureau": "地方協力課",
+   "purpose": "地方消費者行政強化交付金等の活用によって、消費生活センターの設置や消費生活相談員の確保等、地方消費者行政強化作戦2020の目標達成に向けた地方公共団体における消費者行政の計画的・安定的な取組を促進することにより、地域の現場における対応力の強化を図り、「消費拡大」に資する「消費者の安全・安心」を幅広く確保する。",
+   "issues": "どこに住んでいても質の高い相談・救済を受けられ、消費者の安全・安心が確保される地域体制を全国的に維持・拡充することが重要な課題である。そのためには地方の自主性・自立性が十分発揮されることに留意しつつ、地方における計画的・安定的な取組を財政面から支援する必要がある。",
+   "overview": "都道府県及び市町村等の消費者行政の強化及び推進のために必要な経費を交付し、国として取り組むべき重要な消費者政策の推進のため、積極的に取り組む地方公共団体を支援する事業及び消費生活相談体制の維持・充実、消費者問題解決力の高い地域社会作り等による消費者行政推進に向けた地方公共団体の取組を支援する。",
+   "overviewUrl": "https://www.caa.go.jp/policies/policy/local_cooperation/local_consumer_administration/grant/",
+   "category": "前年度事業",
+   "startYear": 2008,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     320
+    ]
+   }
+  },
+  "2025": {
+   "name": "地方消費者行政強化交付金",
+   "ministry": "消費者庁",
+   "policyMinistry": "消費者庁",
+   "bureau": "地方協力課",
+   "purpose": "地方消費者行政強化交付金等の活用によって、消費生活センターの設置や消費生活相談員の確保等、地方公共団体における消費者行政の計画的・安定的な取組を促進することにより、地域の現場における対応力の強化を図り、「消費拡大」に資する「消費者の安全・安心」を幅広く確保する。",
+   "issues": "どこに住んでいても質の高い相談・救済を受けられ、消費者の安全・安心が確保される地域体制を全国的に維持・拡充することが重要な課題である。そのためには地方の自主性・自立性が十分発揮されることに留意しつつ、地方における計画的・安定的な取組を財政面から支援する必要がある。",
+   "overview": "都道府県及び市町村等の消費者行政の強化及び推進のために必要な経費を交付し、国として取り組むべき重要な消費者政策の推進のため、積極的に取り組む地方公共団体を支援する事業及び消費生活相談体制の維持・充実、消費者問題解決力の高い地域社会作り等による消費者行政推進に向けた地方公共団体の取組を支援する。",
+   "overviewUrl": "https://www.caa.go.jp/policies/policy/local_cooperation/local_consumer_administration/grant/",
+   "category": "前年度事業",
+   "startYear": 2008,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": "令和７年度補正予算案額及び令和７年度補正予算事業に係る補助率を追記（更新日：令和７年12月22日）",
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     307
+    ]
+   }
+  },
+  "2026": {
+   "name": "地方消費者行政強化交付金",
+   "ministry": "消費者庁",
+   "policyMinistry": "消費者庁",
+   "bureau": "地方協力課",
+   "purpose": "地方消費者行政強化交付金等の活用によって、身近な消費生活相談窓口の機能維持や、消費者を取り巻く環境変化に対応した消費者行政の機能強化を図る都道府県及び市町村等の取組を支援することにより、国の消費者行政の基盤でもある地方消費者行政の充実・強化を図り、もって消費者が安心して安全で豊かな消費生活を営むことができる社会の実現に寄与する。",
+   "issues": "身近な相談窓口の充実など、これまでの地方消費者行政の成果が後退しないための適切な対策を講じるとともに、高齢化の加速、単身世帯増、デジタル化等の環境変化に対応するため、「待ち」の対応から転換し、地域に積極的に出向く出前講座や見守り活動の充実の取組、相談員の担い手確保のための計画的・効果的な取組、SNSにおけるトラブルなど複雑・高度な相談への対応力強化、広域連携による効率的な相談体制の構築等について対応していく必要がある。",
+   "overview": "都道府県及び市町村等の消費者行政の強化及び推進のために必要な経費を交付し、国として取り組むべき重要な消費者政策の推進のため、積極的に取り組む地方公共団体を支援する事業及び消費生活相談体制の維持・充実、消費者問題解決力の高い地域社会作り等による消費者行政推進に向けた地方公共団体の取組を支援する。",
+   "overviewUrl": "https://www.caa.go.jp/policies/policy/local_cooperation/local_consumer_administration/grant/",
+   "category": "前年度事業",
+   "startYear": 2008,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": "更新日　：令和８年10月21日\n更新概要：「その他備考」欄への事業別フルコスト情報のURL追記\n更新理由：記載漏れ",
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     299
+    ]
+   }
+  }
+ },
+ "financials": {
+  "2024": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 1850000000,
+    "supplementaryBudget": 1400000000,
+    "carryoverFromPrevious": 1375000000,
+    "reserveFunds": null,
+    "totalBudget": 4625000000,
+    "expenditure": 2716000000,
+    "nextYearRequest": 2850000000,
+    "executionRateReported": 58.7,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      1266
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 1750000000,
+    "supplementaryBudget": 2000000000,
+    "carryoverFromPrevious": 1400000000,
+    "reserveFunds": null,
+    "totalBudget": 5150000000,
+    "expenditure": 2738000000,
+    "nextYearRequest": 3000000000,
+    "executionRateReported": 53.2,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      1265
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 1750000000,
+    "supplementaryBudget": 1500000000,
+    "carryoverFromPrevious": 1837000000,
+    "reserveFunds": null,
+    "totalBudget": 5087000000,
+    "expenditure": 2749307000,
+    "nextYearRequest": 2800000000,
+    "executionRateReported": 54.0,
+    "changeReason": "消費生活相談のサービス向上への体制再構築に必要な経費を要求したことによる増加",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      1264
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 1650000000,
+    "supplementaryBudget": 1600000000,
+    "carryoverFromPrevious": 1500000000,
+    "reserveFunds": null,
+    "totalBudget": 4750000000,
+    "expenditure": null,
+    "nextYearRequest": 2500000000,
+    "executionRateReported": null,
+    "changeReason": "消費生活相談のサービス向上への体制再構築に必要な経費を要求したことによる増加",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      1263
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 1850000000,
+    "supplementaryBudget": 1400000000,
+    "carryoverFromPrevious": 1375000000,
+    "reserveFunds": null,
+    "totalBudget": 4625000000,
+    "expenditure": 2716000000,
+    "nextYearRequest": 2850000000,
+    "executionRateReported": 58.7,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1524
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 1750000000,
+    "supplementaryBudget": 2000000000,
+    "carryoverFromPrevious": 1400000000,
+    "reserveFunds": null,
+    "totalBudget": 5150000000,
+    "expenditure": 2738000000,
+    "nextYearRequest": 3000000000,
+    "executionRateReported": 53.2,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1523
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 1750000000,
+    "supplementaryBudget": 1500000000,
+    "carryoverFromPrevious": 1837000000,
+    "reserveFunds": null,
+    "totalBudget": 5087000000,
+    "expenditure": 2749307000,
+    "nextYearRequest": 2800000000,
+    "executionRateReported": 54.0,
+    "changeReason": "消費生活相談のサービス向上への体制再構築に必要な経費を要求したことによる増加",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1522
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 1650000000,
+    "supplementaryBudget": 1600000000,
+    "carryoverFromPrevious": 1500000000,
+    "reserveFunds": null,
+    "totalBudget": 4750000000,
+    "expenditure": 2575134000,
+    "nextYearRequest": 2500000000,
+    "executionRateReported": 54.2,
+    "changeReason": "消費生活相談のサービス向上への体制再構築に必要な経費を要求したことによる増加",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1521
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 1550000000,
+    "supplementaryBudget": 1760000000,
+    "carryoverFromPrevious": 1600000000,
+    "reserveFunds": null,
+    "totalBudget": 4910000000,
+    "expenditure": null,
+    "nextYearRequest": 2550000000,
+    "executionRateReported": null,
+    "changeReason": "今後の地方消費者行政を取り巻く環境変化に適切に対応し、地方消費者行政の更なる充実・強化を図るため。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1520
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 1850000000,
+    "supplementaryBudget": 1400000000,
+    "carryoverFromPrevious": 1375000000,
+    "reserveFunds": null,
+    "totalBudget": 4625000000,
+    "expenditure": 2716000000,
+    "nextYearRequest": 2850000000,
+    "executionRateReported": 58.7,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1783
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 1750000000,
+    "supplementaryBudget": 2000000000,
+    "carryoverFromPrevious": 1400000000,
+    "reserveFunds": null,
+    "totalBudget": 5150000000,
+    "expenditure": 2738000000,
+    "nextYearRequest": 3000000000,
+    "executionRateReported": 53.2,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1782
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 1750000000,
+    "supplementaryBudget": 1500000000,
+    "carryoverFromPrevious": 1837000000,
+    "reserveFunds": null,
+    "totalBudget": 5087000000,
+    "expenditure": 2749307000,
+    "nextYearRequest": 2800000000,
+    "executionRateReported": 54.0,
+    "changeReason": "消費生活相談のサービス向上への体制再構築に必要な経費を要求したことによる増加",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1781
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 1650000000,
+    "supplementaryBudget": 1600000000,
+    "carryoverFromPrevious": 1500000000,
+    "reserveFunds": null,
+    "totalBudget": 4750000000,
+    "expenditure": 2575134000,
+    "nextYearRequest": 2500000000,
+    "executionRateReported": 54.2,
+    "changeReason": "消費生活相談のサービス向上への体制再構築に必要な経費を要求したことによる増加",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1780
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 1550000000,
+    "supplementaryBudget": 1760000000,
+    "carryoverFromPrevious": 1600000000,
+    "reserveFunds": null,
+    "totalBudget": 4910000000,
+    "expenditure": 2528003000,
+    "nextYearRequest": 2550000000,
+    "executionRateReported": 51.5,
+    "changeReason": "今後の地方消費者行政を取り巻く環境変化に適切に対応し、地方消費者行政の更なる充実・強化を図るため。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1779
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2026,
+    "initialBudget": 1500000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 1760000000,
+    "reserveFunds": null,
+    "totalBudget": 3260000000,
+    "expenditure": null,
+    "nextYearRequest": 3300000000,
+    "executionRateReported": null,
+    "changeReason": "今後の地方消費者行政を取り巻く環境変化に適切に対応し、地方消費者行政の更なる充実・強化を図るため。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1778
+     ]
+    }
+   }
+  ]
+ },
+ "kpis": {
+  "2024": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "国として取り組むべき重要な消費者施策の推進や消費生活相談体制の維持・充実等の取組を実施する地方公共団体に対し交付金を交付する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      6737,
+      6738,
+      6739,
+      6740,
+      6741,
+      6742,
+      6743,
+      6744,
+      6745,
+      6746,
+      6747,
+      6748,
+      6749,
+      6750,
+      6751,
+      6752,
+      6753
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "国として取り組むべき重要な消費者施策の推進や消費生活相談体制の維持・充実等の取組を実施する地方公共団体に対し交付金を交付する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      6761
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "各地方公共団体において強化事業実施計画書に基づいて事業を実施",
+    "indicator": "強化事業の実施事業数",
+    "unit": "事業",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      6762,
+      6763,
+      6764,
+      6765
+     ]
+    }
+   },
+   {
+    "number": "301",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "消費生活相談の質の向上",
+    "indicator": "消費生活相談員の配置市区町村の都道府県内人口カバー率90％以上",
+    "unit": "都道府県",
+    "direction": "上がると良い指標",
+    "dataSource": "地方消費者行政の現況調査",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      6766,
+      6767,
+      6768,
+      6769
+     ]
+    }
+   },
+   {
+    "number": "401",
+    "type": "アウトカム",
+    "period": "中期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "消費生活相談体制の強化",
+    "indicator": "消費生活センターの設置市区町村の都道府県内人口カバー率90％以上",
+    "unit": "都道府県",
+    "direction": "上がると良い指標",
+    "dataSource": "地方消費者行政の現況調査",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      6770,
+      6771,
+      6772,
+      6773
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "地方消費者行政の充実・強化（第５期消費者基本計画に掲げた事項の達成）",
+    "indicator": "第５期消費者基本計画における施策の実施状況",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "第５期消費者基本計画（令和７年３月18日閣議決定）において、今後の地方消費者行政の大きな方向性が記載され、その具体化に向けた検討を同基本計画に基づいて進めているところ。これまでの全国一律の数値目標の見直しも含め、今後の地方消費者行政の課題解決に資するような支援策の具体化とそれに整合する定量的な目標を定める必要があると考えており、現時点においてはやむを得ず定性的なアウトカムとしている。",
+    "qualitativeResult": "（※第５期消費者基本計画　第３章 多様な主体が連携して推進する消費者政策　１．地方消費者行政の推進）https://www.caa.go.jp/policies/policy/consumer_policy/basic_plan/assets/consumer_policy_cms102_250318_01.pdf",
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      6774,
+      6775,
+      6776,
+      6777
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "国として取り組むべき重要な消費者施策の推進や消費生活相談体制の維持・充実等の取組を実施する地方公共団体に対し交付金を交付する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      6935
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "各地方公共団体において事業実施計画書に基づいて事業を実施",
+    "indicator": "事業の実施事業数",
+    "unit": "事業",
+    "direction": null,
+    "dataSource": "R7年度より指標を「強化事業の実施事業数」→「事業の実施事業数」に修正。\n（修正理由：アウトカムが推進事業も含めた事業全体の成果であるため）",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2023": 3100.0,
+      "2024": 3155.0,
+      "2025": 2305.0,
+      "2026": 2937.0
+     },
+     "actual": {
+      "2023": 3155.0,
+      "2024": 2305.0,
+      "2025": 2937.0
+     },
+     "achievement": {
+      "2023": 101.8,
+      "2024": 73.1,
+      "2025": 127.4
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      6936,
+      6937,
+      6938,
+      6939
+     ]
+    }
+   },
+   {
+    "number": "301",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "消費生活相談の質の向上",
+    "indicator": "消費生活相談員の配置市区町村の都道府県内人口カバー率90％以上",
+    "unit": "都道府県",
+    "direction": "上がると良い指標",
+    "dataSource": "地方消費者行政の現況調査",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2026": 1.0
+     },
+     "target": {
+      "2023": 47.0,
+      "2024": 47.0,
+      "2025": 47.0,
+      "2026": 47.0
+     },
+     "actual": {
+      "2023": 43.0,
+      "2024": 43.0,
+      "2025": 42.0
+     },
+     "achievement": {
+      "2023": 91.5,
+      "2024": 91.5,
+      "2025": 89.4
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      6940,
+      6941,
+      6942,
+      6943
+     ]
+    }
+   },
+   {
+    "number": "401",
+    "type": "アウトカム",
+    "period": "中期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "消費生活相談体制の強化",
+    "indicator": "消費生活センターの設置市区町村の都道府県内人口カバー率90％以上",
+    "unit": "都道府県",
+    "direction": "上がると良い指標",
+    "dataSource": "地方消費者行政の現況調査",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2026": 1.0
+     },
+     "target": {
+      "2023": 47.0,
+      "2024": 47.0,
+      "2025": 47.0,
+      "2026": 47.0
+     },
+     "actual": {
+      "2023": 28.0,
+      "2024": 27.0,
+      "2025": 26.0
+     },
+     "achievement": {
+      "2023": 59.6,
+      "2024": 57.4,
+      "2025": 55.3
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      6944,
+      6945,
+      6946,
+      6947
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "地方消費者行政の充実・強化（第５期消費者基本計画に掲げた事項の達成）",
+    "indicator": "第５期消費者基本計画における施策の実施状況",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "本交付金は、既存の消費者行政機能の維持とともに、持続可能な相談体制の構築及び相談対応力の強化、並びに国が特に必要と考える施策の推進による消費者政策全体の機能強化などを目標に掲げており、全てを網羅した定量的なアウトカム目標設定が困難であるため。",
+    "qualitativeResult": "地方公共団体が今後の本交付金を活用した新事業の企画・立案等に資するよう、各地方公共団体における取組のうち好事例を横展開。",
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      6948,
+      6949,
+      6950,
+      6951
+     ]
+    }
+   }
+  ]
+ },
+ "recipients": {
+  "2024": [
+   {
+    "block": "A",
+    "blockName": "東京都ほか",
+    "role": "強化事業実施計画書を作成し、同計画に基づき事業を実施するとともに、交付金事業を行う市町村等に対し交付金を交付",
+    "blockTotal": 2749307000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 1366970000,
+    "contractSummary": "市区町村等への補助及び事業の実施",
+    "amount": 1366970000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7571
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "東京都ほか",
+    "role": "強化事業実施計画書を作成し、同計画に基づき事業を実施するとともに、交付金事業を行う市町村等に対し交付金を交付",
+    "blockTotal": null,
+    "name": "東京都",
+    "corporateNumber": "8000020130001",
+    "isOther": false,
+    "recipientTotal": 177066000,
+    "contractSummary": "市町村等への補助及び事業の実施",
+    "amount": 177066000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7572
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "東京都ほか",
+    "role": "強化事業実施計画書を作成し、同計画に基づき事業を実施するとともに、交付金事業を行う市町村等に対し交付金を交付",
+    "blockTotal": null,
+    "name": "北海道",
+    "corporateNumber": "7000020010006",
+    "isOther": false,
+    "recipientTotal": 164550000,
+    "contractSummary": "市区町村等への補助及び事業の実施",
+    "amount": 164550000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7573
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "東京都ほか",
+    "role": "強化事業実施計画書を作成し、同計画に基づき事業を実施するとともに、交付金事業を行う市町村等に対し交付金を交付",
+    "blockTotal": null,
+    "name": "神奈川県",
+    "corporateNumber": "1000020140007",
+    "isOther": false,
+    "recipientTotal": 163039000,
+    "contractSummary": "市区町村等への補助及び事業の実施",
+    "amount": 163039000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7574
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "東京都ほか",
+    "role": "強化事業実施計画書を作成し、同計画に基づき事業を実施するとともに、交付金事業を行う市町村等に対し交付金を交付",
+    "blockTotal": null,
+    "name": "愛知県",
+    "corporateNumber": "1000020230006",
+    "isOther": false,
+    "recipientTotal": 160545000,
+    "contractSummary": "市区町村等への補助及び事業の実施",
+    "amount": 160545000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7575
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "東京都ほか",
+    "role": "強化事業実施計画書を作成し、同計画に基づき事業を実施するとともに、交付金事業を行う市町村等に対し交付金を交付",
+    "blockTotal": null,
+    "name": "兵庫県",
+    "corporateNumber": "8000020280003",
+    "isOther": false,
+    "recipientTotal": 160095000,
+    "contractSummary": "市区町村等への補助及び事業の実施",
+    "amount": 160095000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7576
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "東京都ほか",
+    "role": "強化事業実施計画書を作成し、同計画に基づき事業を実施するとともに、交付金事業を行う市町村等に対し交付金を交付",
+    "blockTotal": null,
+    "name": "大阪府",
+    "corporateNumber": "4000020270008",
+    "isOther": false,
+    "recipientTotal": 159513000,
+    "contractSummary": "市区町村等への補助及び事業の実施",
+    "amount": 159513000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7577
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "東京都ほか",
+    "role": "強化事業実施計画書を作成し、同計画に基づき事業を実施するとともに、交付金事業を行う市町村等に対し交付金を交付",
+    "blockTotal": null,
+    "name": "埼玉県",
+    "corporateNumber": "1000020110001",
+    "isOther": false,
+    "recipientTotal": 132587000,
+    "contractSummary": "市区町村等への補助及び事業の実施",
+    "amount": 132587000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7578
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "東京都ほか",
+    "role": "強化事業実施計画書を作成し、同計画に基づき事業を実施するとともに、交付金事業を行う市町村等に対し交付金を交付",
+    "blockTotal": null,
+    "name": "徳島県",
+    "corporateNumber": "4000020360007",
+    "isOther": false,
+    "recipientTotal": 93098000,
+    "contractSummary": "市区町村等への補助及び事業の実施",
+    "amount": 93098000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7579
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "東京都ほか",
+    "role": "強化事業実施計画書を作成し、同計画に基づき事業を実施するとともに、交付金事業を行う市町村等に対し交付金を交付",
+    "blockTotal": null,
+    "name": "福岡県",
+    "corporateNumber": "6000020400009",
+    "isOther": false,
+    "recipientTotal": 88364000,
+    "contractSummary": "市区町村等への補助及び事業の実施",
+    "amount": 88364000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7580
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "東京都ほか",
+    "role": "強化事業実施計画書を作成し、同計画に基づき事業を実施するとともに、交付金事業を行う市町村等に対し交付金を交付",
+    "blockTotal": null,
+    "name": "静岡県",
+    "corporateNumber": "7000020220001",
+    "isOther": false,
+    "recipientTotal": 83480000,
+    "contractSummary": "市区町村等への補助及び事業の実施",
+    "amount": 83480000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7581
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "東三河広域連合ほか",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施",
+    "blockTotal": 1601990000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 1340938000,
+    "contractSummary": "地方消費者行政推進事業及び強化事業の実施",
+    "amount": 1340938000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7582
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "東三河広域連合ほか",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施",
+    "blockTotal": null,
+    "name": "東三河広域連合",
+    "corporateNumber": "7000020239330",
+    "isOther": false,
+    "recipientTotal": 46424000,
+    "contractSummary": "地方消費者行政推進事業及び強化事業の実施",
+    "amount": 46424000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7583
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "東三河広域連合ほか",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施",
+    "blockTotal": null,
+    "name": "札幌市",
+    "corporateNumber": "9000020011002",
+    "isOther": false,
+    "recipientTotal": 45206000,
+    "contractSummary": "地方消費者行政推進事業及び強化事業の実施",
+    "amount": 45206000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7584
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "東三河広域連合ほか",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施",
+    "blockTotal": null,
+    "name": "名古屋市",
+    "corporateNumber": "3000020231002",
+    "isOther": false,
+    "recipientTotal": 32725000,
+    "contractSummary": "地方消費者行政推進事業及び強化事業の実施",
+    "amount": 32725000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7585
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "東三河広域連合ほか",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施",
+    "blockTotal": null,
+    "name": "横浜市",
+    "corporateNumber": "3000020141003",
+    "isOther": false,
+    "recipientTotal": 32018000,
+    "contractSummary": "地方消費者行政推進事業及び強化事業の実施",
+    "amount": 32018000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7586
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "東三河広域連合ほか",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施",
+    "blockTotal": null,
+    "name": "仙台市",
+    "corporateNumber": "8000020041009",
+    "isOther": false,
+    "recipientTotal": 28505000,
+    "contractSummary": "地方消費者行政推進事業及び強化事業の実施",
+    "amount": 28505000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7587
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "東三河広域連合ほか",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施",
+    "blockTotal": null,
+    "name": "川崎市",
+    "corporateNumber": "7000020141305",
+    "isOther": false,
+    "recipientTotal": 19246000,
+    "contractSummary": "地方消費者行政推進事業及び強化事業の実施",
+    "amount": 19246000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7588
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "東三河広域連合ほか",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施",
+    "blockTotal": null,
+    "name": "福生市",
+    "corporateNumber": "8000020132187",
+    "isOther": false,
+    "recipientTotal": 16157000,
+    "contractSummary": "地方消費者行政推進事業の実施",
+    "amount": 16157000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7589
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "東三河広域連合ほか",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施",
+    "blockTotal": null,
+    "name": "福岡市",
+    "corporateNumber": "3000020401307",
+    "isOther": false,
+    "recipientTotal": 13754000,
+    "contractSummary": "地方消費者行政推進事業の実施",
+    "amount": 13754000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7590
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "東三河広域連合ほか",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施",
+    "blockTotal": null,
+    "name": "富士市",
+    "corporateNumber": "2000020222101",
+    "isOther": false,
+    "recipientTotal": 13563000,
+    "contractSummary": "地方消費者行政推進事業及び強化事業の実施",
+    "amount": 13563000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7591
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "東三河広域連合ほか",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施",
+    "blockTotal": null,
+    "name": "伊丹市",
+    "corporateNumber": "8000020282073",
+    "isOther": false,
+    "recipientTotal": 13454000,
+    "contractSummary": "地方消費者行政推進事業及び強化事業の実施",
+    "amount": 13454000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7592
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "block": "A",
+    "blockName": "北海道ほか",
+    "role": "強化事業実施計画書を作成し、同計画に基づき事業を実施するとともに、交付金事業を行う市町村等に対し交付金を交付",
+    "blockTotal": 2575134000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 1256534000,
+    "contractSummary": "市区町村等への補助及び事業の実施",
+    "amount": 1256534000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7549
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "北海道ほか",
+    "role": "強化事業実施計画書を作成し、同計画に基づき事業を実施するとともに、交付金事業を行う市町村等に対し交付金を交付",
+    "blockTotal": null,
+    "name": "北海道",
+    "corporateNumber": "7000020010006",
+    "isOther": false,
+    "recipientTotal": 177614000,
+    "contractSummary": "市区町村等への補助及び事業の実施",
+    "amount": 177614000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7550
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "北海道ほか",
+    "role": "強化事業実施計画書を作成し、同計画に基づき事業を実施するとともに、交付金事業を行う市町村等に対し交付金を交付",
+    "blockTotal": null,
+    "name": "東京都",
+    "corporateNumber": "8000020130001",
+    "isOther": false,
+    "recipientTotal": 172986000,
+    "contractSummary": "市区町村等への補助及び事業の実施",
+    "amount": 172986000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7551
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "北海道ほか",
+    "role": "強化事業実施計画書を作成し、同計画に基づき事業を実施するとともに、交付金事業を行う市町村等に対し交付金を交付",
+    "blockTotal": null,
+    "name": "愛知県",
+    "corporateNumber": "1000020230006",
+    "isOther": false,
+    "recipientTotal": 169343000,
+    "contractSummary": "市区町村等への補助及び事業の実施",
+    "amount": 169343000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7552
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "北海道ほか",
+    "role": "強化事業実施計画書を作成し、同計画に基づき事業を実施するとともに、交付金事業を行う市町村等に対し交付金を交付",
+    "blockTotal": null,
+    "name": "兵庫県",
+    "corporateNumber": "8000020280003",
+    "isOther": false,
+    "recipientTotal": 150026000,
+    "contractSummary": "市区町村等への補助及び事業の実施",
+    "amount": 150026000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7553
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "北海道ほか",
+    "role": "強化事業実施計画書を作成し、同計画に基づき事業を実施するとともに、交付金事業を行う市町村等に対し交付金を交付",
+    "blockTotal": null,
+    "name": "神奈川県",
+    "corporateNumber": "1000020140007",
+    "isOther": false,
+    "recipientTotal": 147752000,
+    "contractSummary": "市区町村等への補助及び事業の実施",
+    "amount": 147752000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7554
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "北海道ほか",
+    "role": "強化事業実施計画書を作成し、同計画に基づき事業を実施するとともに、交付金事業を行う市町村等に対し交付金を交付",
+    "blockTotal": null,
+    "name": "大阪府",
+    "corporateNumber": "4000020270008",
+    "isOther": false,
+    "recipientTotal": 141160000,
+    "contractSummary": "市区町村等への補助及び事業の実施",
+    "amount": 141160000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7555
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "北海道ほか",
+    "role": "強化事業実施計画書を作成し、同計画に基づき事業を実施するとともに、交付金事業を行う市町村等に対し交付金を交付",
+    "blockTotal": null,
+    "name": "埼玉県",
+    "corporateNumber": "1000020110001",
+    "isOther": false,
+    "recipientTotal": 125015000,
+    "contractSummary": "市区町村等への補助及び事業の実施",
+    "amount": 125015000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7556
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "北海道ほか",
+    "role": "強化事業実施計画書を作成し、同計画に基づき事業を実施するとともに、交付金事業を行う市町村等に対し交付金を交付",
+    "blockTotal": null,
+    "name": "徳島県",
+    "corporateNumber": "4000020360007",
+    "isOther": false,
+    "recipientTotal": 85308000,
+    "contractSummary": "市区町村等への補助及び事業の実施",
+    "amount": 85308000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7557
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "北海道ほか",
+    "role": "強化事業実施計画書を作成し、同計画に基づき事業を実施するとともに、交付金事業を行う市町村等に対し交付金を交付",
+    "blockTotal": null,
+    "name": "福岡県",
+    "corporateNumber": "6000020400009",
+    "isOther": false,
+    "recipientTotal": 78254000,
+    "contractSummary": "市区町村等への補助及び事業の実施",
+    "amount": 78254000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7558
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "北海道ほか",
+    "role": "強化事業実施計画書を作成し、同計画に基づき事業を実施するとともに、交付金事業を行う市町村等に対し交付金を交付",
+    "blockTotal": null,
+    "name": "京都府",
+    "corporateNumber": "2000020260002",
+    "isOther": false,
+    "recipientTotal": 71142000,
+    "contractSummary": "市区町村等への補助及び事業の実施",
+    "amount": 71142000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7559
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "札幌市ほか",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施",
+    "blockTotal": 1447851000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 1181587000,
+    "contractSummary": "地方消費者行政推進事業及び強化事業の実施",
+    "amount": 1181587000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7560
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "札幌市ほか",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施",
+    "blockTotal": null,
+    "name": "札幌市",
+    "corporateNumber": "9000020011002",
+    "isOther": false,
+    "recipientTotal": 50892000,
+    "contractSummary": "地方消費者行政推進事業及び強化事業の実施",
+    "amount": 50892000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7561
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "札幌市ほか",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施",
+    "blockTotal": null,
+    "name": "東三河広域連合",
+    "corporateNumber": "7000020239330",
+    "isOther": false,
+    "recipientTotal": 45916000,
+    "contractSummary": "地方消費者行政推進事業及び強化事業の実施",
+    "amount": 45916000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7562
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "札幌市ほか",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施",
+    "blockTotal": null,
+    "name": "名古屋市",
+    "corporateNumber": "3000020231002",
+    "isOther": false,
+    "recipientTotal": 34731000,
+    "contractSummary": "地方消費者行政推進事業及び強化事業の実施",
+    "amount": 34731000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7563
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "札幌市ほか",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施",
+    "blockTotal": null,
+    "name": "横浜市",
+    "corporateNumber": "3000020141003",
+    "isOther": false,
+    "recipientTotal": 33180000,
+    "contractSummary": "地方消費者行政推進事業及び強化事業の実施",
+    "amount": 33180000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7564
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "札幌市ほか",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施",
+    "blockTotal": null,
+    "name": "仙台市",
+    "corporateNumber": "8000020041009",
+    "isOther": false,
+    "recipientTotal": 26298000,
+    "contractSummary": "地方消費者行政推進事業及び強化事業の実施",
+    "amount": 26298000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7565
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "札幌市ほか",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施",
+    "blockTotal": null,
+    "name": "川崎市",
+    "corporateNumber": "7000020141305",
+    "isOther": false,
+    "recipientTotal": 19379000,
+    "contractSummary": "地方消費者行政推進事業及び強化事業の実施",
+    "amount": 19379000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7566
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "札幌市ほか",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施",
+    "blockTotal": null,
+    "name": "福生市",
+    "corporateNumber": "8000020132187",
+    "isOther": false,
+    "recipientTotal": 18741000,
+    "contractSummary": "地方消費者行政推進事業及び強化事業の実施",
+    "amount": 18741000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7567
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "札幌市ほか",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施",
+    "blockTotal": null,
+    "name": "津島市",
+    "corporateNumber": "1000020232084",
+    "isOther": false,
+    "recipientTotal": 13395000,
+    "contractSummary": "地方消費者行政推進事業及び強化事業の実施",
+    "amount": 13395000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7568
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "札幌市ほか",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施",
+    "blockTotal": null,
+    "name": "福岡市",
+    "corporateNumber": "3000020401307",
+    "isOther": false,
+    "recipientTotal": 13017000,
+    "contractSummary": "地方消費者行政推進事業及び強化事業の実施",
+    "amount": 13017000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7569
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "札幌市ほか",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施",
+    "blockTotal": null,
+    "name": "広島市",
+    "corporateNumber": "9000020341002",
+    "isOther": false,
+    "recipientTotal": 10715000,
+    "contractSummary": "地方消費者行政推進事業及び強化事業の実施",
+    "amount": 10715000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7570
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "block": "A",
+    "blockName": "北海道ほか46件",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施するとともに、交付金事業を行う市町村等に対し交付金を交付",
+    "blockTotal": 2528003000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 1253145000,
+    "contractSummary": "市区町村等への補助及び事業の実施",
+    "amount": 1253145000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7665
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "北海道ほか46件",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施するとともに、交付金事業を行う市町村等に対し交付金を交付",
+    "blockTotal": null,
+    "name": "北海道",
+    "corporateNumber": "7000020010006",
+    "isOther": false,
+    "recipientTotal": 201624000,
+    "contractSummary": "市区町村等への補助及び事業の実施",
+    "amount": 201624000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7666
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "北海道ほか46件",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施するとともに、交付金事業を行う市町村等に対し交付金を交付",
+    "blockTotal": null,
+    "name": "東京都",
+    "corporateNumber": "8000020130001",
+    "isOther": false,
+    "recipientTotal": 193609000,
+    "contractSummary": "市区町村等への補助及び事業の実施",
+    "amount": 193609000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7667
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "北海道ほか46件",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施するとともに、交付金事業を行う市町村等に対し交付金を交付",
+    "blockTotal": null,
+    "name": "兵庫県",
+    "corporateNumber": "8000020280003",
+    "isOther": false,
+    "recipientTotal": 156981000,
+    "contractSummary": "市区町村等への補助及び事業の実施",
+    "amount": 156981000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7668
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "北海道ほか46件",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施するとともに、交付金事業を行う市町村等に対し交付金を交付",
+    "blockTotal": null,
+    "name": "大阪府",
+    "corporateNumber": "4000020270008",
+    "isOther": false,
+    "recipientTotal": 140472000,
+    "contractSummary": "市区町村等への補助及び事業の実施",
+    "amount": 140472000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7669
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "北海道ほか46件",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施するとともに、交付金事業を行う市町村等に対し交付金を交付",
+    "blockTotal": null,
+    "name": "神奈川県",
+    "corporateNumber": "1000020140007",
+    "isOther": false,
+    "recipientTotal": 127585000,
+    "contractSummary": "市区町村等への補助及び事業の実施",
+    "amount": 127585000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7670
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "北海道ほか46件",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施するとともに、交付金事業を行う市町村等に対し交付金を交付",
+    "blockTotal": null,
+    "name": "埼玉県",
+    "corporateNumber": "1000020110001",
+    "isOther": false,
+    "recipientTotal": 110893000,
+    "contractSummary": "市区町村等への補助及び事業の実施",
+    "amount": 110893000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7671
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "北海道ほか46件",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施するとともに、交付金事業を行う市町村等に対し交付金を交付",
+    "blockTotal": null,
+    "name": "徳島県",
+    "corporateNumber": "4000020360007",
+    "isOther": false,
+    "recipientTotal": 103060000,
+    "contractSummary": "市区町村等への補助及び事業の実施",
+    "amount": 103060000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7672
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "北海道ほか46件",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施するとともに、交付金事業を行う市町村等に対し交付金を交付",
+    "blockTotal": null,
+    "name": "愛知県",
+    "corporateNumber": "1000020230006",
+    "isOther": false,
+    "recipientTotal": 97679000,
+    "contractSummary": "市区町村等への補助及び事業の実施",
+    "amount": 97679000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7673
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "北海道ほか46件",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施するとともに、交付金事業を行う市町村等に対し交付金を交付",
+    "blockTotal": null,
+    "name": "京都府",
+    "corporateNumber": "2000020260002",
+    "isOther": false,
+    "recipientTotal": 73475000,
+    "contractSummary": "市区町村等への補助及び事業の実施",
+    "amount": 73475000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7674
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "北海道ほか46件",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施するとともに、交付金事業を行う市町村等に対し交付金を交付",
+    "blockTotal": null,
+    "name": "静岡県",
+    "corporateNumber": "7000020220001",
+    "isOther": false,
+    "recipientTotal": 69480000,
+    "contractSummary": "市区町村等への補助及び事業の実施",
+    "amount": 69480000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7675
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "札幌市ほか953件",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施",
+    "blockTotal": 1329526000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 1092828000,
+    "contractSummary": "地方消費者行政推進事業及び強化事業の実施",
+    "amount": 1092828000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7676
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "札幌市ほか953件",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施",
+    "blockTotal": null,
+    "name": "札幌市",
+    "corporateNumber": "9000020011002",
+    "isOther": false,
+    "recipientTotal": 50211000,
+    "contractSummary": "地方消費者行政推進事業及び強化事業の実施",
+    "amount": 50211000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7677
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "札幌市ほか953件",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施",
+    "blockTotal": null,
+    "name": "横浜市",
+    "corporateNumber": "4000020024066",
+    "isOther": false,
+    "recipientTotal": 42328000,
+    "contractSummary": "地方消費者行政推進事業及び強化事業の実施",
+    "amount": 42328000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7678
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "札幌市ほか953件",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施",
+    "blockTotal": null,
+    "name": "仙台市",
+    "corporateNumber": "8000020041009",
+    "isOther": false,
+    "recipientTotal": 28626000,
+    "contractSummary": "地方消費者行政推進事業及び強化事業の実施",
+    "amount": 28626000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7679
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "札幌市ほか953件",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施",
+    "blockTotal": null,
+    "name": "名古屋市",
+    "corporateNumber": "3000020231002",
+    "isOther": false,
+    "recipientTotal": 25836000,
+    "contractSummary": "地方消費者行政推進事業及び強化事業の実施",
+    "amount": 25836000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7680
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "札幌市ほか953件",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施",
+    "blockTotal": null,
+    "name": "福生市",
+    "corporateNumber": "8000020132187",
+    "isOther": false,
+    "recipientTotal": 18474000,
+    "contractSummary": "地方消費者行政推進事業及び強化事業の実施",
+    "amount": 18474000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7681
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "札幌市ほか953件",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施",
+    "blockTotal": null,
+    "name": "川崎市",
+    "corporateNumber": "7000020141305",
+    "isOther": false,
+    "recipientTotal": 17723000,
+    "contractSummary": "地方消費者行政推進事業及び強化事業の実施",
+    "amount": 17723000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7682
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "札幌市ほか953件",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施",
+    "blockTotal": null,
+    "name": "広島市",
+    "corporateNumber": "9000020341002",
+    "isOther": false,
+    "recipientTotal": 14295000,
+    "contractSummary": "地方消費者行政推進事業及び強化事業の実施\n補助金等交付",
+    "amount": 14295000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7683
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "札幌市ほか953件",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施",
+    "blockTotal": null,
+    "name": "津島市",
+    "corporateNumber": "1000020232084",
+    "isOther": false,
+    "recipientTotal": 14255000,
+    "contractSummary": "地方消費者行政推進事業及び強化事業の実施",
+    "amount": 14255000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7684
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "札幌市ほか953件",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施",
+    "blockTotal": null,
+    "name": "奈良市",
+    "corporateNumber": "4000020292010",
+    "isOther": false,
+    "recipientTotal": 14053000,
+    "contractSummary": "地方消費者行政推進事業及び強化事業の実施",
+    "amount": 14053000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7685
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "札幌市ほか953件",
+    "role": "事業実施計画書を作成し、同計画に基づき事業を実施",
+    "blockTotal": null,
+    "name": "新潟市",
+    "corporateNumber": "5000020151009",
+    "isOther": false,
+    "recipientTotal": 10897000,
+    "contractSummary": "地方消費者行政推進事業及び強化事業の実施",
+    "amount": 10897000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7686
+     ]
+    }
+   }
+  ]
+ },
+ "inspection": {
+  "2024": {
+   "selfCheck": "消費者行政の推進のためには地方消費者行政の充実・強化が不可欠であることから、本事業は極めて優先度の高い事業である。また、消費者庁では平成21年度から基金等を通じて、地方公共団体の取組の支援を行ってきた。その結果、14年間で消費生活センターは356箇所増加し、857箇所（令和５年４月時点）となり、「地方消費者行政強化作戦2020」の各指標の向上など着実な成果をあげてきているところであるが、小規模な地方公共団体を中心にいまだに消費者行政の下支えが必要な状況であり、本事業によって引き続き消費者の安全・安心の確保を図る必要がある。",
+   "improvementDirection": "「地方消費者行政強化作戦2020」の都道府県別の達成状況や地方公共団体の自主財源の拡充の状況等を、交付金の交付額に反映することなどを通じて、地方公共団体の自主性・自立性に留意しながら、地方公共団体における消費者行政を一層推進することとしたい。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "事業の必要性、重要性ついては十分に理解するものの、低調な執行率が続いている現状に鑑み、引き続きの予算の必要性、効率性、有効性について精査していただきたい。",
+   "reflection": "現状通り",
+   "reflectionDetail": "引き続き、地方公共団体からの申請内容を精査の上、適切に予算を執行する。また、交付金の更なる活用が図られるよう積極的な周知等を実施する。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2024-4-1",
+    "sha256": "73aa5512b664cb78499c381e6fa3bc786e95500c166bc94f1f3def07f9f388db",
+    "records": [
+     313
+    ]
+   }
+  },
+  "2025": {
+   "selfCheck": "消費者行政の推進のためには地方消費者行政の充実・強化が不可欠であることから、本事業は極めて優先度の高い事業である。また、消費者庁は平成21年度から基金等を通じて、地方公共団体の取組の支援を行ってきた。その結果、15年間で消費生活センターは357箇所増加し、858箇所（令和６年４月時点）となるなど、着実な成果をあげてきているところであるが、小規模な地方公共団体を中心にいまだに消費者行政の下支えが必要な状況であり、本事業によって引き続き消費者の安全・安心の確保を図る必要がある。",
+   "improvementDirection": "第５期消費者基本計画（令和７年３月18日閣議決定）を踏まえ、推進事業の終了によって身近な相談窓口の充実などこれまでの行政サービスの水準が低下することのないよう適切な対策を講じるとともに、人口減少・高齢化の更なる加速、デジタル化等今後の地方消費者行政を取り巻く大きな課題に対し、地域の実情に応じて適切に対応できるよう、支援の在り方についても見直しを行っていく。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "事業の必要性・重要性に鑑み、引き続きの予算の必要性・効率性・有効性について精査していただきたい。",
+   "reflection": "現状通り",
+   "reflectionDetail": "引き続き、地方公共団体からの申請内容について精査の上、適切に予算を執行する。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2025-4-1",
+    "sha256": "93248128997ba9cef4ada8f49c4d012dcb5f6fbb72a9a3148e9c07d1ae98184d",
+    "records": [
+     300
+    ]
+   }
+  },
+  "2026": {
+   "selfCheck": "消費者庁は平成21年度から基金等を通じて、地方公共団体の取組の支援を行ってきた。その結果、15年間で消費生活センターは346箇所増加し、847箇所（令和７年４月時点）となるなど、着実な成果をあげてきているところであるが、令和７年度に推進事業の活用が終了する地方公共団体が多数あったところ、小規模な地方公共団体を中心にいまだに消費者行政の下支えが必要な状況であり、地方消費者行政の推進によるこれまでの成果が後退しないための適切な対策を講じることが必要である。また、人口減少・高齢化の更なる加速、デジタル化等今後の地方消費者行政を取り巻く大きな課題に対し、地域の実情に応じて適切に対応できるよう、支援の在り方についても見直しを行う必要がある。\n地方公共団体における申請・報告等の事務負担に関しては、交付金申請・報告様式の記載方法が複雑であり改善の余地が見受けられた。",
+   "improvementDirection": "令和８年度からの事業において、地方消費者行政の状況や課題を踏まえて仕組みを大きく見直した。具体的には、第５期消費者基本計画（令和７年３月18日閣議決定）を踏まえ、消費者庁創設（2009年）以降、着実に進展してきた身近な相談窓口の充実という成果が後戻りしないよう、地方消費者行政強化交付金の推進事業の活用期限を終えた地方公共団体が、被害の未然防止の取組を強化しつつ、引き続き相談機能を維持する取組を支援することとした。また、「待ち」の対応から転換し、地域に積極的に出向く出前講座や見守り活動の充実の取組、相談員の担い手確保のための計画的・効果的な取組、SNSにおけるトラブルなど複雑・高度な相談への対応力強化、広域連携による効率的な相談体制の構築等を支援することとし、併せて交付金申請・報告様式の記載方法の簡略化も行うため、令和８年度交付金事業に向けて、地方消費者行政強化交付金交付要綱の改正を行った。\nその上で、仕組みの見直し後の事業の運用に注力しつつ、地方公共団体のニーズや、事業の進捗状況や事業を執行する中で生じる課題を把握しつつ、成果の検証を一定の時期に行うことで、今後の事業の運用等に活かし、事業の効率性、効果を高めていく。",
+   "externalReviewTarget": "公開プロセス",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "・補助金等の見直しの観点をふまえ、必要性・効率性・有効性を検討し、適切な予算執行に努めること。\n・公開プロセスにおいて、現行のアウトカム指標の在り方について指摘がなされているところ、令和８年度からの制度見直しの状況を踏まえ、新制度の目的に即した成果指標の在り方について継続的に検討するとともに、見直し後の事業の実施状況及び成果を適切に把握し、事業効果の検証に努めていただきたい。",
+   "reflection": "現状通り",
+   "reflectionDetail": "１．効果検証の強化・成果に基づく制度運用への転換\n新制度の目的に即した成果指標の在り方について検討していくとともに、見直し後の事業の実施状況及び成果を適切に把握し、事業効果の検証に努めていく。現時点では、適切な指標を設定するにあたり、現状の課題と最終的な目標という視点で事業型を四つに分類し、その達成度を測れる指標となるよう検討していく。具体的には以下のとおり。\n(1)課題：小規模自治体等での相談窓口の持続可能性\n　最終目標：消費生活相談の機能維持\n　指標：消費生活相談員配置市町村の人口カバー率\n(2)課題：高齢化の加速、単身世帯増により、これまでの「待ち」の相談対応では救えない消費者が増加\n　最終目標：見守りネットワークの活性化と消費生活センターとの連携による消費者への相談対応の充実\n　指標：見守りＮＷを通じた消費者からの相談件数\n(3)課題：人手不足、消費者トラブル高度化への対応\n　最終目標：担い手の確保／相談機能の高度化\n　指標：ＯＪＴを通じて相談員として採用された者／あっせん率\n(4)課題：時々に直面する政策課題に応じて設定\n　最終目標：時々に直面する政策課題に応じて設定\n　指標：時々に直面する政策課題に応じて設定\n\n２．政策目的と手段の精査・目的に即した運用の徹底\n補助金等の見直しの観点をふまえ、必要性・効率性・有効性を検討し、適切な予算執行に努める。また、今後も新制度の狙いの詳細をプッシュ型で市町村を含め自治体へ周知し、事業メニューごと等、執行状況を丁寧にフォローアップした上で継続的な改善につなげてまいりたい。\n\n３．事務負担の軽減、透明性の向上\n引き続き自治体等の現場の意見を汲み取り、申請・報告等の事務負担の軽減に取り組んでいくとともに、自治体に対し適切な証拠書類の保管等、交付金の適正な執行について要領等を周知し、必要に応じて点検を実施する体制を築くなど透明性の確保に努めて参りたい。\n\n４．自治体の自立や成長につながる仕組みへの転換\n各自治体が広域連携や専門人材、デジタル技術の活用を含め実情に応じた効率化の工夫を図れるよう自立や成長を支援してまいりたい。また、自治体が地方消費者行政強化交付金によって一方的に国へ依存するという関係ではなく、国も自治体の相談対応を通じた情報に依拠して行政を行っている点に特徴があることから、消費者全体の安全・安心の確保にとって重要である地方消費者行政が安定・充実するような交付金の在り方や規模について継続的に検証し、改善につなげてまいりたい。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2026-4-1",
+    "sha256": "6abc32bdc32f8e658d1c040d4bbb4ac0aaaf7c6589000292090a63b58877e242",
+    "records": [
+     293
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,671 @@
+{
+ "id": "157",
+ "financialSeries": [
+  {
+   "initialBudget": 3530000000,
+   "supplementaryBudget": 761805000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 4291805000,
+   "expenditure": 3242880054,
+   "nextYearRequest": 3530000000,
+   "fiscalYear": 2021,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 75.6,
+   "executionRateReported": 75.6,
+   "unexecuted": 1048924946,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     500
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": 3130000000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 3130000000,
+   "expenditure": 2880500000,
+   "nextYearRequest": 3130000000,
+   "fiscalYear": 2022,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 92.0,
+   "executionRateReported": 92.0,
+   "unexecuted": 249500000,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     499
+    ]
+   },
+   "initialBudgetChangePct": -11.3
+  },
+  {
+   "initialBudget": 3130000000,
+   "supplementaryBudget": 1086318000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": 51975728000,
+   "totalBudget": 56192046000,
+   "expenditure": 55010750000,
+   "nextYearRequest": 3130000000,
+   "fiscalYear": 2023,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 97.9,
+   "executionRateReported": 97.9,
+   "unexecuted": 1181296000,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     498
+    ]
+   },
+   "initialBudgetChangePct": 0.0
+  },
+  {
+   "initialBudget": 3130000000,
+   "supplementaryBudget": 24855787000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": 96602935000,
+   "totalBudget": 124588722000,
+   "expenditure": 113949814596,
+   "nextYearRequest": 3130000000,
+   "fiscalYear": 2024,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 91.5,
+   "executionRateReported": 91.5,
+   "unexecuted": 10638907404,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     497
+    ]
+   },
+   "initialBudgetChangePct": 0.0
+  },
+  {
+   "initialBudget": 3130000000,
+   "supplementaryBudget": 579375000,
+   "carryoverFromPrevious": 10181811000,
+   "reserveFunds": 655863000,
+   "totalBudget": 14547049000,
+   "expenditure": 6710647000,
+   "nextYearRequest": 3130000000,
+   "fiscalYear": 2025,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 46.1,
+   "executionRateReported": 46.1,
+   "unexecuted": 7836402000,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     496
+    ]
+   },
+   "initialBudgetChangePct": 0.0
+  },
+  {
+   "initialBudget": 3130000000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": 31665110000,
+   "totalBudget": 34795110000,
+   "expenditure": null,
+   "nextYearRequest": null,
+   "fiscalYear": 2026,
+   "reportedIn": 2026,
+   "completed": false,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     495
+    ]
+   },
+   "initialBudgetChangePct": 0.0
+  }
+ ],
+ "restatements": [],
+ "textChanges": [
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "〔災害救助費負担金〕／・災害に際して、国が地方公共団体等の協力の下に、応急的に必要な救助を行い、被災者の保護と社会の秩序の保全を図ることを目的とする。"
+    },
+    {
+     "op": " ",
+     "text": "／／〔災害弔慰金等負担金〕／・市区町村が、自然災害により死亡した者の遺族に対し弔慰のために災害弔慰金を支給するとともに、自然災害により精神又は身体に重度の障害を受けた者に対し災害障害見舞金の支給を行い、もって住民の福祉及び生活の安定に資することを目的とする。"
+    },
+    {
+     "op": " ",
+     "text": "／／〔災害援護貸付金〕／・自然災害により、世帯主が負傷を負い、又は住居や家財に被害を受けた場合に、市町村が災害援護貸付金の貸付を行うことで、当該世帯の生活の立て直しを図ることを目的とする。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     93
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     88
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "近年、我が国では地震、台風、強風、竜巻、大雨等により多くの家屋の損傷等が度々発生しており、併せて人的被害が発生しているところ。"
+    },
+    {
+     "op": " ",
+     "text": "／このため、人的被害の軽減を図るとともに、被災者のニーズに応じた救助（避難所及び応急仮設住宅の供与、住宅の応急修理等）を実施する必要がある。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     93
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     88
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "災害が発生し、住家への一定規模以上の被害が発生が生じた場合のほか、多数の者が生命又は身体への危害を受け、又は受ける恐れが生じた場合には、都道府県知事等の判断により、災害救助法の適用が可能であり、適用後は、法律による救助を実施する。"
+    },
+    {
+     "op": " ",
+     "text": "／また、災害救助法が適用された市町村において、災害弔慰金の支給に関する法律に基づき、災害弔慰金、災害障害見舞金の支給、災害援助貸付金の貸付を行うもの。"
+    },
+    {
+     "op": " ",
+     "text": "／※平成25年10月１日、厚生労働省より移管されたもの。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     93
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     88
+    ]
+   }
+  },
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.9765,
+   "added": 6,
+   "removed": 3,
+   "lines": [
+    {
+     "op": "-",
+     "text": "〔災害救助費負担金〕／・災害に際して、国が地方公共団体等の協力の下に、応急的に必要な救助を行い、被災者の保護と社会の秩序の保全を図ることを目的とする。"
+    },
+    {
+     "op": "-",
+     "text": "／／〔災害弔慰金等負担金〕／・市区町村が、自然災害により死亡した者の遺族に対し弔慰のために災害弔慰金を支給するとともに、自然災害により精神又は身体に重度の障害を受けた者に対し災害障害見舞金の支給を行い、もって住民の福祉及び生活の安定に資することを目的とする。"
+    },
+    {
+     "op": "-",
+     "text": "／／〔災害援護貸付金〕／・自然災害により、世帯主が負傷を負い、又は住居や家財に被害を受けた場合に、市町村が災害援護貸付金の貸付を行うことで、当該世帯の生活の立て直しを図ることを目的とする。"
+    },
+    {
+     "op": "+",
+     "text": "〔災害救助費負担金〕"
+    },
+    {
+     "op": "+",
+     "text": "・災害に際して、国が地方公共団体等の協力の下に、応急的に必要な救助を行い、被災者の保護と社会の秩序の保全を図ることを目的とする。"
+    },
+    {
+     "op": "+",
+     "text": "〔災害弔慰金等負担金〕"
+    },
+    {
+     "op": "+",
+     "text": "・市区町村が、自然災害により死亡した者の遺族に対し弔慰のために災害弔慰金を支給するとともに、自然災害により精神又は身体に重度の障害を受けた者に対し災害障害見舞金の支給を行い、もって住民の福祉及び生活の安定に資することを目的とする。"
+    },
+    {
+     "op": "+",
+     "text": "〔災害援護貸付金〕"
+    },
+    {
+     "op": "+",
+     "text": "・自然災害により、世帯主が負傷を負い、又は住居や家財に被害を受けた場合に、市町村が災害援護貸付金の貸付を行うことで、当該世帯の生活の立て直しを図ることを目的とする。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     88
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     83
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.9925,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": " ",
+     "text": "近年、我が国では地震、台風、強風、竜巻、大雨等により多くの家屋の損傷等が度々発生しており、併せて人的被害が発生しているところ。"
+    },
+    {
+     "op": "-",
+     "text": "／このため、人的被害の軽減を図るとともに、被災者のニーズに応じた救助（避難所及び応急仮設住宅の供与、住宅の応急修理等）を実施する必要がある。"
+    },
+    {
+     "op": "+",
+     "text": "このため、人的被害の軽減を図るとともに、被災者のニーズに応じた救助（避難所及び応急仮設住宅の供与、住宅の応急修理等）を実施する必要がある。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     88
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     83
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.9908,
+   "added": 2,
+   "removed": 2,
+   "lines": [
+    {
+     "op": " ",
+     "text": "災害が発生し、住家への一定規模以上の被害が発生が生じた場合のほか、多数の者が生命又は身体への危害を受け、又は受ける恐れが生じた場合には、都道府県知事等の判断により、災害救助法の適用が可能であり、適用後は、法律による救助を実施する。"
+    },
+    {
+     "op": "-",
+     "text": "／また、災害救助法が適用された市町村において、災害弔慰金の支給に関する法律に基づき、災害弔慰金、災害障害見舞金の支給、災害援助貸付金の貸付を行うもの。"
+    },
+    {
+     "op": "-",
+     "text": "／※平成25年10月１日、厚生労働省より移管されたもの。"
+    },
+    {
+     "op": "+",
+     "text": "また、災害救助法が適用された市町村において、災害弔慰金の支給に関する法律に基づき、災害弔慰金、災害障害見舞金の支給、災害援助貸付金の貸付を行うもの。"
+    },
+    {
+     "op": "+",
+     "text": "※平成25年10月１日、厚生労働省より移管されたもの。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     88
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     83
+    ]
+   }
+  }
+ ],
+ "schedule": [
+  {
+   "reviewYear": 2024,
+   "startYear": 2013,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     93
+    ]
+   }
+  },
+  {
+   "reviewYear": 2025,
+   "startYear": 2013,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     88
+    ]
+   }
+  },
+  {
+   "reviewYear": 2026,
+   "startYear": 2013,
+   "endYear": 2026,
+   "noEndPlanned": false,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     83
+    ]
+   }
+  }
+ ],
+ "kpiChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "removed": [],
+   "added": [],
+   "targetChanges": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "removed": [],
+   "added": [],
+   "targetChanges": []
+  }
+ ],
+ "recipients": {
+  "2024": {
+   "recipientCount": 18,
+   "total": 55010750000,
+   "hhi": 9085,
+   "top": [
+    {
+     "name": "石川県",
+     "amount": 52424245000,
+     "share": 95.3
+    },
+    {
+     "name": "秋田県",
+     "amount": 603560000,
+     "share": 1.1
+    },
+    {
+     "name": "福島県",
+     "amount": 444067000,
+     "share": 0.8
+    },
+    {
+     "name": "その他",
+     "amount": 342599000,
+     "share": 0.6
+    },
+    {
+     "name": "静岡県",
+     "amount": 315217000,
+     "share": 0.6
+    },
+    {
+     "name": "茨城県",
+     "amount": 173603000,
+     "share": 0.3
+    },
+    {
+     "name": "熊本県",
+     "amount": 168132000,
+     "share": 0.3
+    },
+    {
+     "name": "福岡県",
+     "amount": 160618000,
+     "share": 0.3
+    },
+    {
+     "name": "千葉県",
+     "amount": 112281000,
+     "share": 0.2
+    },
+    {
+     "name": "和歌山県",
+     "amount": 109863000,
+     "share": 0.2
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2025": {
+   "recipientCount": 21,
+   "total": 113949812916,
+   "hhi": 9451,
+   "top": [
+    {
+     "name": "石川県",
+     "amount": 110763563576,
+     "share": 97.2
+    },
+    {
+     "name": "新潟県",
+     "amount": 1581528555,
+     "share": 1.4
+    },
+    {
+     "name": "山形県",
+     "amount": 535547500,
+     "share": 0.5
+    },
+    {
+     "name": "富山県",
+     "amount": 446638601,
+     "share": 0.4
+    },
+    {
+     "name": "秋田県",
+     "amount": 188233003,
+     "share": 0.2
+    },
+    {
+     "name": "新潟市",
+     "amount": 120000000,
+     "share": 0.1
+    },
+    {
+     "name": "熊本県",
+     "amount": 104393983,
+     "share": 0.1
+    },
+    {
+     "name": "福島県",
+     "amount": 70840624,
+     "share": 0.1
+    },
+    {
+     "name": "宮崎県",
+     "amount": 23638431,
+     "share": 0.0
+    },
+    {
+     "name": "鹿児島県",
+     "amount": 22218038,
+     "share": 0.0
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2026": {
+   "recipientCount": 19,
+   "total": 6710647000,
+   "hhi": 3675,
+   "top": [
+    {
+     "name": "石川県",
+     "amount": 3899489000,
+     "share": 58.1
+    },
+    {
+     "name": "熊本県",
+     "amount": 769410000,
+     "share": 11.5
+    },
+    {
+     "name": "新潟県",
+     "amount": 640138000,
+     "share": 9.5
+    },
+    {
+     "name": "岩手県",
+     "amount": 422919000,
+     "share": 6.3
+    },
+    {
+     "name": "鹿児島県",
+     "amount": 254511000,
+     "share": 3.8
+    },
+    {
+     "name": "富山県",
+     "amount": 188980000,
+     "share": 2.8
+    },
+    {
+     "name": "静岡県",
+     "amount": 160125000,
+     "share": 2.4
+    },
+    {
+     "name": "その他",
+     "amount": 143646000,
+     "share": 2.1
+    },
+    {
+     "name": "熊本市",
+     "amount": 111531000,
+     "share": 1.7
+    },
+    {
+     "name": "福島県",
+     "amount": 40620000,
+     "share": 0.6
+    }
+   ],
+   "rowsWithoutName": 0
+  }
+ },
+ "recipientChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "enteredTop5": [
+    "富山県",
+    "山形県",
+    "新潟県"
+   ],
+   "leftTop5": [
+    "その他",
+    "福島県",
+    "静岡県"
+   ]
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "enteredTop5": [
+    "岩手県",
+    "熊本県",
+    "鹿児島県"
+   ],
+   "leftTop5": [
+    "富山県",
+    "山形県",
+    "秋田県"
+   ]
+  }
+ ]
+}

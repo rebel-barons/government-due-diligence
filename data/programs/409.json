@@ -1,0 +1,7221 @@
+{
+ "id": "409",
+ "name": "警察施設（国費施設）の整備等",
+ "ministry": "警察庁",
+ "policyMinistry": "警察庁",
+ "selection": {
+  "rankInMinistry": 2,
+  "metric": 17671056931
+ },
+ "reviewYears": [
+  2024,
+  2025,
+  2026
+ ],
+ "sheets": {
+  "2024": {
+   "name": "警察施設（国費施設）の整備等",
+   "ministry": "警察庁",
+   "policyMinistry": "警察庁",
+   "bureau": "警察庁 / 長官官房 / 会計課",
+   "purpose": "警察法第37条及び警察法施行令第２条に基づく国費支弁経費による建物（機動隊､警察学校）及び警察庁等の施設を計画的に新築・建替・改修など行うことにより、警察活動に資する施設の持続可能な維持管理を進めていくことを目的とする。",
+   "issues": "【現状】／国費施設は、機動隊施設及び警察学校施設が主なものであるが、機動隊施設については、昭和35年の日本国とアメリカ合衆国との間の相互協力及び安全保障条約の締結による警備事象を機に集中的に整備され、また、警察学校施設については、昭和40年代の地方警察官の大幅な増員に伴い集中的に整備されたため、経年による老朽化が著しい状況にある。／【課題】／庁舎の建替や維持管理設備の大規模修繕等を予定している施設等を多く抱えており、当該課題に対する迅速な対応が求められている。",
+   "overview": "本事業は、都道府県警察の現場活動を支援するため、機動隊施設及び警察学校施設等の新築工事等を主な事業として予定しており、その他警察庁等の国有施設の改修等工事を実施する。",
+   "overviewUrl": null,
+   "category": "前年度事業",
+   "startYear": null,
+   "startYearUnknown": true,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     274
+    ]
+   }
+  },
+  "2025": {
+   "name": "警察施設（国費施設）の整備等",
+   "ministry": "警察庁",
+   "policyMinistry": "警察庁",
+   "bureau": "警察庁 / 長官官房 / 会計課",
+   "purpose": "警察法第37条及び警察法施行令第２条に基づく国費支弁経費による建物（機動隊､警察学校）及び警察庁等の施設を計画的に新築・建替・改修など行うことにより、警察活動に資する施設の持続可能な維持管理を進めていくことを目的とする。",
+   "issues": "【現状】／国費施設は、機動隊施設及び警察学校施設が主なものであるが、機動隊施設については、昭和35年の日本国とアメリカ合衆国との間の相互協力及び安全保障条約の締結による警備事象を機に集中的に整備され、また、警察学校施設については、昭和40年代の地方警察官の大幅な増員に伴い集中的に整備されたため、経年による老朽化が著しい状況にある。／【課題】／庁舎の建替や維持管理設備の大規模修繕等を予定している施設等を多く抱えており、当該課題に対する迅速な対応が求められている。",
+   "overview": "本事業は、都道府県警察の現場活動を支援するため、機動隊施設及び警察学校施設等の新築工事等を主な事業として予定しており、その他警察庁等の国有施設の改修等工事を実施する。",
+   "overviewUrl": null,
+   "category": "前年度事業",
+   "startYear": null,
+   "startYearUnknown": true,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": "令和７年12月26日　令和７年度補正予算（第１号）計上に伴うシート内容の更新／【更新内容】予算額執行額表及び予算内訳表について、2025年度補正予算に関する事項を追記",
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     263
+    ]
+   }
+  },
+  "2026": {
+   "name": "警察施設（国費施設）の整備等",
+   "ministry": "警察庁",
+   "policyMinistry": "警察庁",
+   "bureau": "警察庁 / 長官官房 / 会計課",
+   "purpose": "警察法第37条及び警察法施行令第２条に基づく国費支弁経費による建物（機動隊､警察学校）及び警察庁等の施設を計画的に新築・建替・改修など行うことにより、警察活動に資する施設の持続可能な維持管理を進めていくことを目的とする。",
+   "issues": "【現状】\n国費施設は、機動隊施設及び警察学校施設が主なものであるが、機動隊施設については、昭和35年の日本国とアメリカ合衆国との間の相互協力及び安全保障条約の締結による警備事象を機に集中的に整備され、また、警察学校施設については、昭和40年代の地方警察官の大幅な増員に伴い集中的に整備されたため、経年による老朽化が著しい状況にある。\n【課題】\n庁舎の建替や維持管理設備の大規模修繕等を予定している施設等を多く抱えており、当該課題に対する迅速な対応が求められている。",
+   "overview": "本事業は、都道府県警察の現場活動を支援するため、機動隊施設及び警察学校施設等の新築工事等を主な事業として予定しており、その他警察庁等の国有施設の改修等工事を実施する。",
+   "overviewUrl": null,
+   "category": "前年度事業",
+   "startYear": null,
+   "startYearUnknown": true,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     255
+    ]
+   }
+  }
+ },
+ "financials": {
+  "2024": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 9550000000,
+    "supplementaryBudget": 1158000000,
+    "carryoverFromPrevious": 5039000000,
+    "reserveFunds": null,
+    "totalBudget": 15747000000,
+    "expenditure": 10422000000,
+    "nextYearRequest": 14602000000,
+    "executionRateReported": 66.2,
+    "changeReason": "工事量増加に伴う増\n「新たな成長推進枠」11,413百万円",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      1082
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 12416000000,
+    "supplementaryBudget": 713000000,
+    "carryoverFromPrevious": 4180000000,
+    "reserveFunds": null,
+    "totalBudget": 17309000000,
+    "expenditure": 12399000000,
+    "nextYearRequest": 12503000000,
+    "executionRateReported": 71.6,
+    "changeReason": "設計業務費増に伴う増\n「重要政策推進枠」383百万円",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      1081
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 10475000000,
+    "supplementaryBudget": 738000000,
+    "carryoverFromPrevious": 4090000000,
+    "reserveFunds": null,
+    "totalBudget": 15303000000,
+    "expenditure": 10112720412,
+    "nextYearRequest": 10801000000,
+    "executionRateReported": 66.1,
+    "changeReason": "警察学校及び機動隊に係る改修事業費の増\n「重要政策推進枠」7,803百万円",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      1080
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 8927372000,
+    "supplementaryBudget": 4117572000,
+    "carryoverFromPrevious": 4626112931,
+    "reserveFunds": null,
+    "totalBudget": 17671056931,
+    "expenditure": null,
+    "nextYearRequest": 11530213000,
+    "executionRateReported": null,
+    "changeReason": "沖縄県警察施設及び機動隊に係る改修事業費の増",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      1079
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 9550000000,
+    "supplementaryBudget": 1158000000,
+    "carryoverFromPrevious": 5039000000,
+    "reserveFunds": null,
+    "totalBudget": 15747000000,
+    "expenditure": 10422000000,
+    "nextYearRequest": 14602000000,
+    "executionRateReported": 66.2,
+    "changeReason": "工事量増加に伴う増\n「新たな成長推進枠」11,413百万円",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1302
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 12416000000,
+    "supplementaryBudget": 713000000,
+    "carryoverFromPrevious": 4180000000,
+    "reserveFunds": null,
+    "totalBudget": 17309000000,
+    "expenditure": 12399000000,
+    "nextYearRequest": 12503000000,
+    "executionRateReported": 71.6,
+    "changeReason": "設計業務費増に伴う増\n「重要政策推進枠」383百万円",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1301
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 10475000000,
+    "supplementaryBudget": 738000000,
+    "carryoverFromPrevious": 4090000000,
+    "reserveFunds": null,
+    "totalBudget": 15303000000,
+    "expenditure": 10112720412,
+    "nextYearRequest": 10801000000,
+    "executionRateReported": 66.1,
+    "changeReason": "警察学校及び機動隊に係る改修事業費の増\n「重要政策推進枠」7,803百万円",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1300
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 8927372000,
+    "supplementaryBudget": 4117572000,
+    "carryoverFromPrevious": 4626112931,
+    "reserveFunds": null,
+    "totalBudget": 17671056931,
+    "expenditure": 10557021635,
+    "nextYearRequest": 11530213000,
+    "executionRateReported": 59.7,
+    "changeReason": "沖縄県警察施設及び機動隊に係る改修事業費の増",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1299
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 8486902000,
+    "supplementaryBudget": 2440298000,
+    "carryoverFromPrevious": 6396367042,
+    "reserveFunds": null,
+    "totalBudget": 17323567042,
+    "expenditure": null,
+    "nextYearRequest": 10269038000,
+    "executionRateReported": null,
+    "changeReason": "警察庁施設整備に必要な経費のうち、沖縄分の増",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1298
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 9550000000,
+    "supplementaryBudget": 1158000000,
+    "carryoverFromPrevious": 5039000000,
+    "reserveFunds": null,
+    "totalBudget": 15747000000,
+    "expenditure": 10422000000,
+    "nextYearRequest": 14602000000,
+    "executionRateReported": 66.2,
+    "changeReason": "工事量増加に伴う増\n「新たな成長推進枠」11,413百万円",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1517
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 12416000000,
+    "supplementaryBudget": 713000000,
+    "carryoverFromPrevious": 4180000000,
+    "reserveFunds": null,
+    "totalBudget": 17309000000,
+    "expenditure": 12399000000,
+    "nextYearRequest": 12503000000,
+    "executionRateReported": 71.6,
+    "changeReason": "設計業務費増に伴う増\n「重要政策推進枠」383百万円",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1516
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 10475000000,
+    "supplementaryBudget": 738000000,
+    "carryoverFromPrevious": 4090000000,
+    "reserveFunds": null,
+    "totalBudget": 15303000000,
+    "expenditure": 10112720412,
+    "nextYearRequest": 10801000000,
+    "executionRateReported": 66.1,
+    "changeReason": "警察学校及び機動隊に係る改修事業費の増\n「重要政策推進枠」7,803百万円",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1515
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 8927372000,
+    "supplementaryBudget": 4117572000,
+    "carryoverFromPrevious": 4626112931,
+    "reserveFunds": null,
+    "totalBudget": 17671056931,
+    "expenditure": 10557021635,
+    "nextYearRequest": 11530213000,
+    "executionRateReported": 59.7,
+    "changeReason": "沖縄県警察施設及び機動隊に係る改修事業費の増",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1514
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 8486902000,
+    "supplementaryBudget": 2440298000,
+    "carryoverFromPrevious": 6396367042,
+    "reserveFunds": null,
+    "totalBudget": 17323567042,
+    "expenditure": 11019254377,
+    "nextYearRequest": 10269038000,
+    "executionRateReported": 63.6,
+    "changeReason": "警察庁施設整備に必要な経費のうち、沖縄分の増",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1513
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2026,
+    "initialBudget": 9562899000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 5114363000,
+    "reserveFunds": null,
+    "totalBudget": 14677262000,
+    "expenditure": null,
+    "nextYearRequest": 21410531000,
+    "executionRateReported": null,
+    "changeReason": "警察学校施設整備改修事業の増",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1512
+     ]
+    }
+   }
+  ]
+ },
+ "kpis": {
+  "2024": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "都道府県警察における現場活動の支援及び災害発生時における防災拠点としての機能維持のため、老朽化する国有施設の新築・建替・改修等整備を行う（中でも現場活動の拠点となる機動隊施設の整備を活動目標として設定）。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      5526,
+      5527,
+      5528,
+      5529,
+      5530,
+      5531,
+      5532,
+      5533,
+      5534,
+      5535,
+      5536,
+      5537,
+      5538
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "都道府県警察における現場活動の支援及び災害発生時における防災拠点としての機能維持のため、老朽化する国有施設の新築・建替・改修等整備を行う（中でも現場活動の拠点となる機動隊施設の整備を活動目標として設定）。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      5556,
+      5557,
+      5558,
+      5559,
+      5560,
+      5561,
+      5562,
+      5563,
+      5564,
+      5565,
+      5566,
+      5567,
+      5568
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "都道府県警察における現場活動の支援及び災害発生時における防災拠点としての機能維持のため、老朽化する国有施設の新築・建替・改修等整備を行う（中でも現場活動の拠点となる機動隊施設の整備を活動目標として設定）。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2022": 0.0,
+      "2023": 0.0,
+      "2024": 0.0,
+      "2025": 0.0,
+      "2026": 0.0
+     },
+     "actual": {
+      "2022": 0.0,
+      "2023": 0.0,
+      "2024": 0.0,
+      "2025": 0.0
+     },
+     "achievement": {
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 66.7,
+      "2024": 50.0,
+      "2025": 50.0
+     },
+     "targetYear": {
+      "2025": 1.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      5674,
+      5676,
+      5677,
+      5678,
+      5679,
+      5680,
+      5681,
+      5682,
+      5683,
+      5684,
+      5685,
+      5686,
+      5687
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "都道府県警察における現場活動の支援及び災害発生時における防災拠点としての機能維持のため、老朽化する国有施設の新築・建替・改修等整備を行う（中でも管区警察学校等の生活環境の改善を活動目標として設定）。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2029": 1.0
+     },
+     "target": {
+      "2026": 0.0,
+      "2027": 0.0,
+      "2028": 2.0,
+      "2029": 3.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      5675,
+      5688,
+      5689,
+      5690,
+      5691,
+      5692,
+      5693,
+      5694,
+      5695,
+      5696,
+      5697,
+      5698,
+      5699
+     ]
+    }
+   }
+  ]
+ },
+ "recipients": {
+  "2024": [
+   {
+    "block": "A",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": 224581333,
+    "name": "アズビル株式会社",
+    "corporateNumber": "9010001096367",
+    "isOther": false,
+    "recipientTotal": 98909400,
+    "contractSummary": "中央合同庁舎２号館20階ほか照明設備改修工事",
+    "amount": 95480000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7009
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "アズビル株式会社",
+    "corporateNumber": "9010001096367",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "中央合同庁舎２号館19階ほか設備改修工事",
+    "amount": 2193000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7010
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "アズビル株式会社",
+    "corporateNumber": "9010001096367",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "中央合同庁舎２号館20階ほか設備改修工事",
+    "amount": 792000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7011
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "アズビル株式会社",
+    "corporateNumber": "9010001096367",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "中央合同庁舎２号館16階執務室設備改修工事",
+    "amount": 444400,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7012
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "第一設備工業株式会社",
+    "corporateNumber": "8010001048732",
+    "isOther": false,
+    "recipientTotal": 50952000,
+    "contractSummary": "庁舎７階空調設備設置工事",
+    "amount": 50952000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7013
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "大迫工業株式会社",
+    "corporateNumber": "1010601008951",
+    "isOther": false,
+    "recipientTotal": 30030000,
+    "contractSummary": "庁舎空調設備改修工事",
+    "amount": 30030000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7014
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 13365000,
+    "contractSummary": "その他",
+    "amount": 13365000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7015
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "ＳＳＰＣ株式会社",
+    "corporateNumber": "6080002009209",
+    "isOther": false,
+    "recipientTotal": 8626200,
+    "contractSummary": "中央合同庁舎２号館19階ほか間仕切改修等工事",
+    "amount": 6121500,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7016
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "ＳＳＰＣ株式会社",
+    "corporateNumber": "6080002009209",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "中央合同庁舎２号館19階タイルカーペット改修工事",
+    "amount": 2504700,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 4,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7017
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社オリゲン",
+    "corporateNumber": "1010901002588",
+    "isOther": false,
+    "recipientTotal": 6838205,
+    "contractSummary": "中央合同庁舎2号館20階ほか間仕切改修工事",
+    "amount": 2281235,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7018
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社オリゲン",
+    "corporateNumber": "1010901002588",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "中央合同庁舎2号館16階執務室間仕切改修工事",
+    "amount": 2198460,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7019
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社オリゲン",
+    "corporateNumber": "1010901002588",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "庁舎間仕切り設置工事",
+    "amount": 1279850,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7020
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社オリゲン",
+    "corporateNumber": "1010901002588",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "宿舎配水管設置工事",
+    "amount": 748660,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7021
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社オリゲン",
+    "corporateNumber": "1010901002588",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "中央合同庁舎2号館20階タイルカーペット張替工事",
+    "amount": 330000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7022
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社九電工",
+    "corporateNumber": "6290001001120",
+    "isOther": false,
+    "recipientTotal": 6380000,
+    "contractSummary": "庁舎７階分電盤設置工事",
+    "amount": 6380000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7023
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社エム・スタイル",
+    "corporateNumber": "9050001051491",
+    "isOther": false,
+    "recipientTotal": 2648800,
+    "contractSummary": "庁舎空調設備改修工事監理業務",
+    "amount": 1650000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7024
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社エム・スタイル",
+    "corporateNumber": "9050001051491",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "庁舎７階空調設備設置工事監理業務",
+    "amount": 998800,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7025
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社高尾鉄工所",
+    "corporateNumber": "4120901024560",
+    "isOther": false,
+    "recipientTotal": 2520300,
+    "contractSummary": "ボイラー改修工事",
+    "amount": 2520300,
+    "contractMethod": "随意契約（公募）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7026
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "川本サービス株式会社",
+    "corporateNumber": "3180001035322",
+    "isOther": false,
+    "recipientTotal": 2420000,
+    "contractSummary": "宿舎増圧給水ポンプ改修工事",
+    "amount": 2420000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7027
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社安井建築設計事務所",
+    "corporateNumber": "5120001091146",
+    "isOther": false,
+    "recipientTotal": 1891428,
+    "contractSummary": "庁舎中長期建替計画基本構想修正業務",
+    "amount": 1891428,
+    "contractMethod": "随意契約（公募）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7028
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "国土交通省",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": 6072814619,
+    "name": "国土交通省",
+    "corporateNumber": "2000012100001",
+    "isOther": false,
+    "recipientTotal": 6072814619,
+    "contractSummary": "予算配分",
+    "amount": 6072814619,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7029
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "附属機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": 120364450,
+    "name": "皇宮警察本部",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 49613449,
+    "contractSummary": "予算配分",
+    "amount": 49613449,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7030
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "附属機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "科学警察研究所",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 46736612,
+    "contractSummary": "予算配分",
+    "amount": 46736612,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7031
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "附属機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "警察大学校",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 24014389,
+    "contractSummary": "予算配分",
+    "amount": 24014389,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7032
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "地方機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": 746673664,
+    "name": "九州管区警察局",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 173935431,
+    "contractSummary": "予算配分",
+    "amount": 173935431,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7033
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "地方機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "関東管区警察学校",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 150101710,
+    "contractSummary": "予算配分",
+    "amount": 150101710,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7034
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "地方機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "九州管区警察学校",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 99357785,
+    "contractSummary": "予算配分",
+    "amount": 99357785,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7035
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "地方機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "東北管区警察学校",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 76534469,
+    "contractSummary": "予算配分",
+    "amount": 76534469,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7036
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "地方機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "北海道警察情報通信部",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 46147061,
+    "contractSummary": "予算配分",
+    "amount": 46147061,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7037
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "地方機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "近畿管区警察学校",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 45069910,
+    "contractSummary": "予算配分",
+    "amount": 45069910,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7038
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "地方機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "東北管区警察局",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 43522924,
+    "contractSummary": "予算配分",
+    "amount": 43522924,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7039
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "地方機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "近畿管区警察局",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 33494734,
+    "contractSummary": "予算配分",
+    "amount": 33494734,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7040
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "地方機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 31149000,
+    "contractSummary": "予算配分",
+    "amount": 31149000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7041
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "地方機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "中部管区警察学校",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 24079000,
+    "contractSummary": "予算配分",
+    "amount": 24079000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7042
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "地方機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "中国四国管区警察学校",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 23281640,
+    "contractSummary": "予算配分",
+    "amount": 23281640,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7043
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "都道府県警察",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": 2948285708,
+    "name": "沖縄県",
+    "corporateNumber": "1000020470007",
+    "isOther": false,
+    "recipientTotal": 735962955,
+    "contractSummary": "予算配分",
+    "amount": 735962955,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7044
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "都道府県警察",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 680569000,
+    "contractSummary": "予算配分",
+    "amount": 680569000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7045
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "都道府県警察",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "大阪府",
+    "corporateNumber": "4000020270008",
+    "isOther": false,
+    "recipientTotal": 453832756,
+    "contractSummary": "予算配分",
+    "amount": 453832756,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7046
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "都道府県警察",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "神奈川県",
+    "corporateNumber": "1000020140007",
+    "isOther": false,
+    "recipientTotal": 452219498,
+    "contractSummary": "予算配分",
+    "amount": 452219498,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7047
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "都道府県警察",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "千葉県",
+    "corporateNumber": "4000020120006",
+    "isOther": false,
+    "recipientTotal": 166794430,
+    "contractSummary": "予算配分",
+    "amount": 166794430,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7048
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "都道府県警察",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "福岡県",
+    "corporateNumber": "6000020400009",
+    "isOther": false,
+    "recipientTotal": 111899700,
+    "contractSummary": "予算配分",
+    "amount": 111899700,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7049
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "都道府県警察",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "佐賀県",
+    "corporateNumber": "1000020410004",
+    "isOther": false,
+    "recipientTotal": 89034500,
+    "contractSummary": "予算配分",
+    "amount": 89034500,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7050
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "都道府県警察",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "京都府",
+    "corporateNumber": "2000020260002",
+    "isOther": false,
+    "recipientTotal": 81681039,
+    "contractSummary": "予算配分",
+    "amount": 81681039,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7051
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "都道府県警察",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "香川県",
+    "corporateNumber": "8000020370002",
+    "isOther": false,
+    "recipientTotal": 70400000,
+    "contractSummary": "予算配分",
+    "amount": 70400000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7052
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "都道府県警察",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "兵庫県",
+    "corporateNumber": "8000020280003",
+    "isOther": false,
+    "recipientTotal": 53229330,
+    "contractSummary": "予算配分",
+    "amount": 53229330,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7053
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "都道府県警察",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "愛知県",
+    "corporateNumber": "1000020230006",
+    "isOther": false,
+    "recipientTotal": 52662500,
+    "contractSummary": "予算配分",
+    "amount": 52662500,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7054
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": 6072814734,
+    "name": "五洋建設株式会社",
+    "corporateNumber": "1010001000006",
+    "isOther": false,
+    "recipientTotal": 2017078031,
+    "contractSummary": "北海道警察学校新営（４期）２１建築工事",
+    "amount": 2017078031,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 11,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7055
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "大成設備株式会社",
+    "corporateNumber": "5011101011888",
+    "isOther": false,
+    "recipientTotal": 959239507,
+    "contractSummary": "北海道警察学校新営（４期）２１機械設備工事",
+    "amount": 786917107,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 8,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7056
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "大成設備株式会社",
+    "corporateNumber": "5011101011888",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４年度　愛知県警察学校炊食浴棟機械設備工事",
+    "amount": 119200000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 7,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7057
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "大成設備株式会社",
+    "corporateNumber": "5011101011888",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和５年度　岐阜県警察学校空調設備改修工事",
+    "amount": 53122400,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7058
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 797828000,
+    "contractSummary": "その他",
+    "amount": 797828000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7059
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "大阪府警察学校整備ＰＦＩ株式会社",
+    "corporateNumber": "6120001142443",
+    "isOther": false,
+    "recipientTotal": 745274851,
+    "contractSummary": "大阪府警察学校整備等事業",
+    "amount": 745274851,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7060
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "三共電気工業株式会社",
+    "corporateNumber": "5430001019198",
+    "isOther": false,
+    "recipientTotal": 524226029,
+    "contractSummary": "北海道警察学校新営（４期）２１電気設備工事",
+    "amount": 524226029,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 8,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7061
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社錢高組",
+    "corporateNumber": "5120001049004",
+    "isOther": false,
+    "recipientTotal": 289444000,
+    "contractSummary": "令和５年度中国四国管区警察学校本館建築その他工事",
+    "amount": 289444000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 8,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7062
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "名工建設株式会社",
+    "corporateNumber": "1180001027354",
+    "isOther": false,
+    "recipientTotal": 189651000,
+    "contractSummary": "警視庁第二機動隊（２２）建築改修その他工事",
+    "amount": 189651000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 9,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7063
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社奥村組",
+    "corporateNumber": "7120001004931",
+    "isOther": false,
+    "recipientTotal": 168842000,
+    "contractSummary": "九州管区警察学校（Ｒ５）体育館・道場建築その他工事",
+    "amount": 168842000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7064
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社ヤマト",
+    "corporateNumber": "5070001001977",
+    "isOther": false,
+    "recipientTotal": 137720000,
+    "contractSummary": "警視庁第八機動隊本館（２３）機械設備改修その他工事",
+    "amount": 137720000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7065
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "日本電設工業株式会社",
+    "corporateNumber": "6010501016240",
+    "isOther": false,
+    "recipientTotal": 126401000,
+    "contractSummary": "さいたま新都心合同庁舎２号館（２２）電気設備改修工事",
+    "amount": 126401000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7066
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社松田平田設計",
+    "corporateNumber": "8010401028152",
+    "isOther": false,
+    "recipientTotal": 117110316,
+    "contractSummary": "警察総合庁舎新築（２１）設計業務",
+    "amount": 84803316,
+    "contractMethod": "随意契約（公募）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7067
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社松田平田設計",
+    "corporateNumber": "8010401028152",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "皇宮警察学校（２２）設計業務",
+    "amount": 32307000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7068
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": 49612951,
+    "name": "株式会社日本防災技術センター",
+    "corporateNumber": "4430001022392",
+    "isOther": false,
+    "recipientTotal": 18700000,
+    "contractSummary": "皇宮警察本部宿舎（千代田区Ｓ）泡消火設備更新工事",
+    "amount": 18700000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7069
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "東京ダイヤエアコン株式会社",
+    "corporateNumber": "8011101015069",
+    "isOther": false,
+    "recipientTotal": 6028000,
+    "contractSummary": "皇宮警察本部宿舎（千代田区３）給水加圧ポンプ更新工事",
+    "amount": 6028000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7070
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 4001000,
+    "contractSummary": "その他",
+    "amount": 4001000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7071
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "ムサシノアロー株式会社",
+    "corporateNumber": "8012401003399",
+    "isOther": false,
+    "recipientTotal": 3795000,
+    "contractSummary": "本部別館吸収式冷温水機用冷却塔補修工事",
+    "amount": 3795000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7072
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社エアコンサービス",
+    "corporateNumber": "6010401004007",
+    "isOther": false,
+    "recipientTotal": 3603600,
+    "contractSummary": "皇宮警察本部庁舎別館通信指令室空調機更新",
+    "amount": 3603600,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7073
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "有限会社鶉建築事務所",
+    "corporateNumber": "6011102001524",
+    "isOther": false,
+    "recipientTotal": 2750000,
+    "contractSummary": "吹上護衛署第四警備待機所改修工事設計業務",
+    "amount": 2750000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7074
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社マルゼン",
+    "corporateNumber": "3010501014528",
+    "isOther": false,
+    "recipientTotal": 2461800,
+    "contractSummary": "厚生棟厨房機器更新工事",
+    "amount": 2461800,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7075
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "水澤工業株式会社",
+    "corporateNumber": "6011401006109",
+    "isOther": false,
+    "recipientTotal": 2332000,
+    "contractSummary": "皇宮警察本部厚生棟厨房床改修工事",
+    "amount": 2332000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7076
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社吉藤商店",
+    "corporateNumber": "8010401030653",
+    "isOther": false,
+    "recipientTotal": 2197800,
+    "contractSummary": "皇宮警察本部宿舎（千代田区１）１０３号室ほか内装改修工事",
+    "amount": 2197800,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7077
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社武村工務店",
+    "corporateNumber": "5130001021531",
+    "isOther": false,
+    "recipientTotal": 1980000,
+    "contractSummary": "皇宮警察本部京都宿舎改修工事",
+    "amount": 1980000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7078
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社横浜オペレーション",
+    "corporateNumber": "9020001039052",
+    "isOther": false,
+    "recipientTotal": 1763751,
+    "contractSummary": "赤坂護衛署鮫が橋門警備派出所改修工事",
+    "amount": 1763751,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7079
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": 173935000,
+    "name": "民間会社ＡＲ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 97870000,
+    "contractSummary": "通信局舎等建築工事",
+    "amount": 97870000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7080
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "民間会社Ｈ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 25519000,
+    "contractSummary": "通信施設整備工事",
+    "amount": 25519000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7081
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "民間会社ＡＬ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 19930000,
+    "contractSummary": "通信施設整備等工事",
+    "amount": 19930000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7082
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "民間会社Ｓ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 8428000,
+    "contractSummary": "通信局舎等建築工事監理委託",
+    "amount": 8428000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7083
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 5012000,
+    "contractSummary": "その他",
+    "amount": 5012000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7084
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "民間会社Ｗ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 4354000,
+    "contractSummary": "梅津連絡所改修工事",
+    "amount": 4354000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7085
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "民間会社Ｕ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 4070000,
+    "contractSummary": "通信装置搭載柱整備工事設計委託",
+    "amount": 4070000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 4,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7086
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "民間会社Ｄ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 3266000,
+    "contractSummary": "通信設備搭載柱等構造設計業務委託",
+    "amount": 3266000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7087
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "九昭電設工業株式会社",
+    "corporateNumber": "9290801001119",
+    "isOther": false,
+    "recipientTotal": 2134000,
+    "contractSummary": "監視カメラ装置改修工事（糸満）",
+    "amount": 2134000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7088
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "民間会社Ｖ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 1966000,
+    "contractSummary": "通信機器設置等工事",
+    "amount": 1966000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 4,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7089
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社九州山光社",
+    "corporateNumber": "2290001006949",
+    "isOther": false,
+    "recipientTotal": 1386000,
+    "contractSummary": "空気調和機設置工事",
+    "amount": 1386000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7090
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": 735962500,
+    "name": "株式会社丸政工務店",
+    "corporateNumber": "9360001012231",
+    "isOther": false,
+    "recipientTotal": 397607800,
+    "contractSummary": "警察施設建設用地造成工事",
+    "amount": 397607800,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 12,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7091
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "上門工業株式会社",
+    "corporateNumber": "4360001007236",
+    "isOther": false,
+    "recipientTotal": 104995000,
+    "contractSummary": "警察施設建設用地造成工事その２",
+    "amount": 104995000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 6,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7092
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "共和産業株式会社",
+    "corporateNumber": "6360001000759",
+    "isOther": false,
+    "recipientTotal": 78716000,
+    "contractSummary": "警察施設建設用地造成工事その３",
+    "amount": 78716000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 11,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7093
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "有限会社一心土木設計事務所",
+    "corporateNumber": "8360002013171",
+    "isOther": false,
+    "recipientTotal": 66155700,
+    "contractSummary": "警察施設上水道布設工事(再)",
+    "amount": 66155700,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7094
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社シビルエンジニアリング",
+    "corporateNumber": "9360001001069",
+    "isOther": false,
+    "recipientTotal": 28515000,
+    "contractSummary": "警察施設建設用地造成工事\n監督支援業務",
+    "amount": 21790000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7095
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社シビルエンジニアリング",
+    "corporateNumber": "9360001001069",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "警察施設建設用地造成工事\n修正設計業務",
+    "amount": 6230000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7096
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社シビルエンジニアリング",
+    "corporateNumber": "9360001001069",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "流量断面計算委託業務",
+    "amount": 495000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7097
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社アトリエ・Ｋ",
+    "corporateNumber": "6010001087518",
+    "isOther": false,
+    "recipientTotal": 18700000,
+    "contractSummary": "警察施設実施設計業務(追加)",
+    "amount": 18700000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7098
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "第一工業株式会社",
+    "corporateNumber": "5360001007334",
+    "isOther": false,
+    "recipientTotal": 11594000,
+    "contractSummary": "沖縄県警察学校射撃場換気装置改修工事",
+    "amount": 11594000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7099
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 10088000,
+    "contractSummary": "その他",
+    "amount": 10088000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7100
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "有限会社新垣設備",
+    "corporateNumber": "7360002013156",
+    "isOther": false,
+    "recipientTotal": 9284000,
+    "contractSummary": "警察施設上水道布設工事\n現場技術業務",
+    "amount": 9284000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7101
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社海邦",
+    "corporateNumber": "7360001011821",
+    "isOther": false,
+    "recipientTotal": 6710000,
+    "contractSummary": "沖縄県警察学校生徒寮改修工事",
+    "amount": 6710000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7102
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "民間会社等",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社京三製作所",
+    "corporateNumber": "6020001017093",
+    "isOther": false,
+    "recipientTotal": 3597000,
+    "contractSummary": "沖縄県警察学校射撃場標的設備等改修工事",
+    "amount": 3597000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      7103
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "block": "A",
+    "blockName": "東邦通信工業株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": 63983721,
+    "name": "東邦通信工業株式会社",
+    "corporateNumber": "1011101037937",
+    "isOther": false,
+    "recipientTotal": 20130000,
+    "contractSummary": "中央合同庁舎第２号館監視カメラ設備更新工事",
+    "amount": 20130000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 51.2,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6936
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "東邦通信工業株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "東京北研株式会社",
+    "corporateNumber": "8011601004579",
+    "isOther": false,
+    "recipientTotal": 9750018,
+    "contractSummary": "庁舎給水設備改修工事",
+    "amount": 7150000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 42.8,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6937
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "東邦通信工業株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "東京北研株式会社",
+    "corporateNumber": "8011601004579",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "庁舎埋設給水配管改修工事",
+    "amount": 1050500,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6938
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "東邦通信工業株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "東京北研株式会社",
+    "corporateNumber": "8011601004579",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "庁舎埋設給水配管改修工事",
+    "amount": 999790,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6939
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "東邦通信工業株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "東京北研株式会社",
+    "corporateNumber": "8011601004579",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "庁舎４階トイレほか交換工事",
+    "amount": 549728,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6940
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "東邦通信工業株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 9271533,
+    "contractSummary": "その他",
+    "amount": 9271533,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6941
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "東邦通信工業株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社フォーサイト",
+    "corporateNumber": "7011301006050",
+    "isOther": false,
+    "recipientTotal": 5975200,
+    "contractSummary": "中央合同庁舎第２号館１９階カーテン設置等改修工事",
+    "amount": 5975200,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 76.7,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6942
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "東邦通信工業株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社翔榮建設",
+    "corporateNumber": "3020001082173",
+    "isOther": false,
+    "recipientTotal": 4235000,
+    "contractSummary": "庁舎内装改修工事",
+    "amount": 4235000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 87.5,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6943
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "東邦通信工業株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "アズビル株式会社",
+    "corporateNumber": "9010001096367",
+    "isOther": false,
+    "recipientTotal": 4059000,
+    "contractSummary": "中央合同庁舎第２号館１６階ほか電気設備改修工事",
+    "amount": 4059000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 90.3,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6944
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "東邦通信工業株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社信和",
+    "corporateNumber": "4012701003573",
+    "isOther": false,
+    "recipientTotal": 2987600,
+    "contractSummary": "宿舎インターホン設備更新工事",
+    "amount": 2987600,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 6,
+    "winRate": 91.6,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6945
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "東邦通信工業株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "民間会社ＣＥ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 2497000,
+    "contractSummary": "基本計画策定業務",
+    "amount": 2497000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 94.7,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6946
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "東邦通信工業株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "セコム株式会社",
+    "corporateNumber": "6011001035920",
+    "isOther": false,
+    "recipientTotal": 1987370,
+    "contractSummary": "宿舎監視カメラ設備更新工事",
+    "amount": 1987370,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6947
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "東邦通信工業株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "大迫工業株式会社",
+    "corporateNumber": "1010601008951",
+    "isOther": false,
+    "recipientTotal": 1584000,
+    "contractSummary": "庁舎空調冷水管修繕工事",
+    "amount": 1584000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 47.4,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6948
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "東邦通信工業株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "ＳＳＰＣ株式会社",
+    "corporateNumber": "6080002009209",
+    "isOther": false,
+    "recipientTotal": 1507000,
+    "contractSummary": "庁舎建具等改修工事",
+    "amount": 1507000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6949
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "国土交通省",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": 7179157605,
+    "name": "国土交通省",
+    "corporateNumber": "2000012100001",
+    "isOther": false,
+    "recipientTotal": 7179157605,
+    "contractSummary": "国土交通省",
+    "amount": 7179157605,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6950
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "附属機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": 363963523,
+    "name": "皇宮警察本部",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 235700030,
+    "contractSummary": "皇宮警察本部",
+    "amount": 235700030,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6951
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "附属機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "警察大学校",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 67002265,
+    "contractSummary": "警察大学校",
+    "amount": 67002265,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6952
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "附属機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "科学警察研究所",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 61261228,
+    "contractSummary": "科学警察研究所",
+    "amount": 61261228,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6953
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "地方機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": 408565497,
+    "name": "関東管区警察学校",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 91187580,
+    "contractSummary": "関東管区警察学校",
+    "amount": 91187580,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6954
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "地方機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "東京都警察情報通信部",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 65018450,
+    "contractSummary": "東京都警察情報通信部",
+    "amount": 65018450,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6955
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "地方機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "近畿管区警察局",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 49537315,
+    "contractSummary": "近畿管区警察局",
+    "amount": 49537315,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6956
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "地方機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "中国四国管区警察学校",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 39927010,
+    "contractSummary": "中国四国管区警察学校",
+    "amount": 39927010,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6957
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "地方機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 37411604,
+    "contractSummary": "その他",
+    "amount": 37411604,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6958
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "地方機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "九州管区警察局",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 26206891,
+    "contractSummary": "九州管区警察局",
+    "amount": 26206891,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6959
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "地方機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "中部管区警察学校",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 24604253,
+    "contractSummary": "中部管区警察学校",
+    "amount": 24604253,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6960
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "地方機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "関東管区警察局",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 21768309,
+    "contractSummary": "関東管区警察局",
+    "amount": 21768309,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6961
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "地方機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "東北管区警察学校",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 17696745,
+    "contractSummary": "東北管区警察学校",
+    "amount": 17696745,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6962
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "地方機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "東北管区警察局",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 17677025,
+    "contractSummary": "東北管区警察局",
+    "amount": 17677025,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6963
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "地方機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "九州管区警察学校",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 17530315,
+    "contractSummary": "九州管区警察学校",
+    "amount": 17530315,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6964
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "都道府県警察",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": 2541351289,
+    "name": "沖縄県",
+    "corporateNumber": "1000020470007",
+    "isOther": false,
+    "recipientTotal": 872194468,
+    "contractSummary": "沖縄県",
+    "amount": 872194468,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6965
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "都道府県警察",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 550824148,
+    "contractSummary": "その他",
+    "amount": 550824148,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6966
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "都道府県警察",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "大阪府",
+    "corporateNumber": "4000020270008",
+    "isOther": false,
+    "recipientTotal": 283848874,
+    "contractSummary": "大阪府",
+    "amount": 283848874,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6967
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "都道府県警察",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "神奈川県",
+    "corporateNumber": "1000020140007",
+    "isOther": false,
+    "recipientTotal": 196455729,
+    "contractSummary": "神奈川県",
+    "amount": 196455729,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6968
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "都道府県警察",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "東京都",
+    "corporateNumber": "8000020130001",
+    "isOther": false,
+    "recipientTotal": 154234190,
+    "contractSummary": "東京都",
+    "amount": 154234190,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6969
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "都道府県警察",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "福井県",
+    "corporateNumber": "4000020180009",
+    "isOther": false,
+    "recipientTotal": 110366520,
+    "contractSummary": "福井県",
+    "amount": 110366520,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6970
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "都道府県警察",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "埼玉県",
+    "corporateNumber": "1000020110001",
+    "isOther": false,
+    "recipientTotal": 93174842,
+    "contractSummary": "埼玉県",
+    "amount": 93174842,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6971
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "都道府県警察",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "宮城県",
+    "corporateNumber": "8000020040002",
+    "isOther": false,
+    "recipientTotal": 83127000,
+    "contractSummary": "宮城県",
+    "amount": 83127000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6972
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "都道府県警察",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "静岡県",
+    "corporateNumber": "7000020220001",
+    "isOther": false,
+    "recipientTotal": 72574718,
+    "contractSummary": "静岡県",
+    "amount": 72574718,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6973
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "都道府県警察",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "栃木県",
+    "corporateNumber": "5000020090000",
+    "isOther": false,
+    "recipientTotal": 68396900,
+    "contractSummary": "栃木県",
+    "amount": 68396900,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6974
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "都道府県警察",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "千葉県",
+    "corporateNumber": "4000020120006",
+    "isOther": false,
+    "recipientTotal": 56153900,
+    "contractSummary": "千葉県",
+    "amount": 56153900,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6975
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社奥村組ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": 7179157605,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 1595882253,
+    "contractSummary": "その他",
+    "amount": 1595882253,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6976
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社奥村組ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社奥村組",
+    "corporateNumber": "7120001004931",
+    "isOther": false,
+    "recipientTotal": 949825000,
+    "contractSummary": "九州管区警察学校（R５）体育館・道場建築その他工事",
+    "amount": 949825000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 5,
+    "winRate": 99.5,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6977
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社奥村組ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "徳倉建設株式会社",
+    "corporateNumber": "5180001038835",
+    "isOther": false,
+    "recipientTotal": 904776000,
+    "contractSummary": "令和４年度　愛知県警察学校炊食浴棟建築工事",
+    "amount": 851976000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 6,
+    "winRate": 92.4,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6978
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社奥村組ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "徳倉建設株式会社",
+    "corporateNumber": "5180001038835",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和６年度　愛知県警察学校生徒寮改修工事",
+    "amount": 52800000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 4,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6979
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社奥村組ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "五洋建設株式会社",
+    "corporateNumber": "1010001000006",
+    "isOther": false,
+    "recipientTotal": 876490003,
+    "contractSummary": "北海道警察学校新営（４期）２１建築工事",
+    "amount": 876490003,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 11,
+    "winRate": 97.5,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6980
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社奥村組ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "大成設備株式会社",
+    "corporateNumber": "5011101011888",
+    "isOther": false,
+    "recipientTotal": 851493413,
+    "contractSummary": "令和５年度　岐阜県警察学校空調設備改修工事",
+    "amount": 437247600,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 96.3,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6981
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社奥村組ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "大成設備株式会社",
+    "corporateNumber": "5011101011888",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４年度　愛知県警察学校炊食浴棟機械設備工事",
+    "amount": 267769000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 7,
+    "winRate": 98.8,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6982
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社奥村組ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "大成設備株式会社",
+    "corporateNumber": "5011101011888",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "北海道警察学校新営（４期）２１機械設備工事",
+    "amount": 113919893,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 8,
+    "winRate": 93.9,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6983
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社奥村組ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "大成設備株式会社",
+    "corporateNumber": "5011101011888",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "宮城県警察学校（２４）機械設備改修その他工事",
+    "amount": 32556920,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 7,
+    "winRate": 97.7,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6984
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社奥村組ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "大阪府警察学校整備ＰＦＩ株式会社",
+    "corporateNumber": "6120001142443",
+    "isOther": false,
+    "recipientTotal": 757190236,
+    "contractSummary": "大阪府警察学校整備等事業",
+    "amount": 757190236,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 72.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6985
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社奥村組ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社錢高組",
+    "corporateNumber": "5120001049004",
+    "isOther": false,
+    "recipientTotal": 462176400,
+    "contractSummary": "令和５年度　中国四国管区警察学校本館建築その他工事",
+    "amount": 462176400,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 8,
+    "winRate": 96.9,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6986
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社奥村組ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社松田平田設計",
+    "corporateNumber": "8010401028152",
+    "isOther": false,
+    "recipientTotal": 215043500,
+    "contractSummary": "警察総合庁舎新築（２１）設計業務",
+    "amount": 105803500,
+    "contractMethod": "随意契約（公募）",
+    "bidders": 5,
+    "winRate": 99.9,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6987
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社奥村組ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社松田平田設計",
+    "corporateNumber": "8010401028152",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "皇宮警察学校（２２）設計業務",
+    "amount": 97411000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": 1,
+    "winRate": 99.8,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6988
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社奥村組ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社松田平田設計",
+    "corporateNumber": "8010401028152",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "九州管区警察学校（R5）体育館・道場設計その２業務",
+    "amount": 11829000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 99.6,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6989
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社奥村組ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社ヤマト",
+    "corporateNumber": "5070001001977",
+    "isOther": false,
+    "recipientTotal": 212960000,
+    "contractSummary": "警視庁第八機動隊本館（２３）機械設備改修その他工事",
+    "amount": 212960000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 4,
+    "winRate": 98.8,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6990
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社奥村組ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "東鉄工業株式会社",
+    "corporateNumber": "6011101014147",
+    "isOther": false,
+    "recipientTotal": 178090000,
+    "contractSummary": "皇宮警察本部（２３）建築改修その他工事",
+    "amount": 178090000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 97.1,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6991
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社奥村組ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "中央電設株式会社",
+    "corporateNumber": "9120001035727",
+    "isOther": false,
+    "recipientTotal": 175230800,
+    "contractSummary": "令和４年度　愛知県警察学校炊食浴棟電気設備工事",
+    "amount": 175230800,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 4,
+    "winRate": 94.5,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6992
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "三菱電機ビルソリューションズ株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": 235700030,
+    "name": "三菱電機ビルソリューションズ株式会社",
+    "corporateNumber": "5010001030412",
+    "isOther": false,
+    "recipientTotal": 45980000,
+    "contractSummary": "皇宮警察本部（千代田区３）昇降機改修工事",
+    "amount": 45980000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 92.5,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6993
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "三菱電機ビルソリューションズ株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "水澤工業株式会社",
+    "corporateNumber": "6011401006109",
+    "isOther": false,
+    "recipientTotal": 41910000,
+    "contractSummary": "吹上護衛署第四警備待機所改修工事",
+    "amount": 41910000,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": 1,
+    "winRate": 86.6,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6994
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "三菱電機ビルソリューションズ株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社システム・ネオ",
+    "corporateNumber": "8240001026748",
+    "isOther": false,
+    "recipientTotal": 37076600,
+    "contractSummary": "皇宮警察本部基本射撃場バックストップ改修",
+    "amount": 37076600,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 82.5,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6995
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "三菱電機ビルソリューションズ株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "産栄空調株式会社",
+    "corporateNumber": "5011801007888",
+    "isOther": false,
+    "recipientTotal": 31790000,
+    "contractSummary": "皇宮警察本部吸収式冷温水機更新工事",
+    "amount": 31790000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 98.3,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6996
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "三菱電機ビルソリューションズ株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "ヨコオペ株式会社",
+    "corporateNumber": "9020001039052",
+    "isOther": false,
+    "recipientTotal": 17893474,
+    "contractSummary": "護衛第二課庁舎模様替工事",
+    "amount": 17893474,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 90.9,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6997
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "三菱電機ビルソリューションズ株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 16790356,
+    "contractSummary": "その他",
+    "amount": 16790356,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6998
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "三菱電機ビルソリューションズ株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社テクノ三和",
+    "corporateNumber": "1060001011915",
+    "isOther": false,
+    "recipientTotal": 14850000,
+    "contractSummary": "御料牧場庁舎電気設備改修工事",
+    "amount": 14850000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 6,
+    "winRate": 76.6,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      6999
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "三菱電機ビルソリューションズ株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "阿佐建築工務株式会社",
+    "corporateNumber": "3120901010264",
+    "isOther": false,
+    "recipientTotal": 14039300,
+    "contractSummary": "皇宮警察本部京都宿舎改修工事",
+    "amount": 14039300,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 7,
+    "winRate": 73.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7000
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "三菱電機ビルソリューションズ株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社エム・スタイル",
+    "corporateNumber": "9050001051491",
+    "isOther": false,
+    "recipientTotal": 5607800,
+    "contractSummary": "赤坂護衛署第三警備待機所改修工事設計業務",
+    "amount": 2858900,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 4,
+    "winRate": 73.2,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7001
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "三菱電機ビルソリューションズ株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社エム・スタイル",
+    "corporateNumber": "9050001051491",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "護衛第二課庁舎模様替工事設計業務",
+    "amount": 2748900,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": 3,
+    "winRate": 99.4,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7002
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "三菱電機ビルソリューションズ株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "ミカタ株式会社",
+    "corporateNumber": "2120001201062",
+    "isOther": false,
+    "recipientTotal": 5467000,
+    "contractSummary": "皇宮警察本部車庫棟空調機改修工事",
+    "amount": 2871000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 6,
+    "winRate": 66.9,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7003
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "三菱電機ビルソリューションズ株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "ミカタ株式会社",
+    "corporateNumber": "2120001201062",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "正倉院庁舎空調設備改修工事",
+    "amount": 2596000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": 85.7,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7004
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "三菱電機ビルソリューションズ株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "日本ビルコ株式会社",
+    "corporateNumber": "2430001037962",
+    "isOther": false,
+    "recipientTotal": 4295500,
+    "contractSummary": "皇宮警察本部庁舎別館消火用補給水槽取替工事",
+    "amount": 2277000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7005
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "三菱電機ビルソリューションズ株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "日本ビルコ株式会社",
+    "corporateNumber": "2430001037962",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "皇宮警察本部庁舎別館機械予備室アスベスト除去工事",
+    "amount": 1144000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7006
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "三菱電機ビルソリューションズ株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "日本ビルコ株式会社",
+    "corporateNumber": "2430001037962",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "清和寮火災報知設備修繕工事",
+    "amount": 874500,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7007
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "有限会社原島管工ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": 91187580,
+    "name": "有限会社原島管工",
+    "corporateNumber": "3012802001907",
+    "isOther": false,
+    "recipientTotal": 85826400,
+    "contractSummary": "学生寮（第３寮）及び学生寮（第６寮）空調設備更新工事",
+    "amount": 85540400,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": 2,
+    "winRate": 92.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7008
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "有限会社原島管工ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "有限会社原島管工",
+    "corporateNumber": "3012802001907",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "宿舎A棟（２０２号室）ガス給湯器交換工事",
+    "amount": 286000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7009
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "有限会社原島管工ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社パイプ技研",
+    "corporateNumber": "3013301010036",
+    "isOther": false,
+    "recipientTotal": 1309000,
+    "contractSummary": "水道メーター交換工事",
+    "amount": 1309000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7010
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "有限会社原島管工ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "日本調理機株式会社",
+    "corporateNumber": "8010801009041",
+    "isOther": false,
+    "recipientTotal": 698060,
+    "contractSummary": "蒸気回転釜部品交換工事",
+    "amount": 698060,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7011
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "有限会社原島管工ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社笹間設備",
+    "corporateNumber": "3012701000373",
+    "isOther": false,
+    "recipientTotal": 642400,
+    "contractSummary": "井水用滅菌装置交換工事",
+    "amount": 642400,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7012
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "有限会社原島管工ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社協栄建装",
+    "corporateNumber": "6030001066032",
+    "isOther": false,
+    "recipientTotal": 543070,
+    "contractSummary": "第２食堂棟雨水排水管改修他工事",
+    "amount": 543070,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7013
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "有限会社原島管工ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "昭和工業株式会社",
+    "corporateNumber": "7012401011270",
+    "isOther": false,
+    "recipientTotal": 536800,
+    "contractSummary": "ガス焚き遠赤外線衣類乾燥部品交換工事",
+    "amount": 536800,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7014
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "有限会社原島管工ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "有限会社石川建設",
+    "corporateNumber": "6012402000249",
+    "isOther": false,
+    "recipientTotal": 533500,
+    "contractSummary": "講堂外部手摺塗装改修他工事",
+    "amount": 533500,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7015
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "有限会社原島管工ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "合同会社森春樹事務所",
+    "corporateNumber": "6021003009368",
+    "isOther": false,
+    "recipientTotal": 519750,
+    "contractSummary": "消防用設備交換工事",
+    "amount": 519750,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7016
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "有限会社原島管工ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社イノベート",
+    "corporateNumber": "1011801028376",
+    "isOther": false,
+    "recipientTotal": 330000,
+    "contractSummary": "非常用照明器具交換工事",
+    "amount": 330000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7017
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "有限会社原島管工ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社信和",
+    "corporateNumber": "4012701003573",
+    "isOther": false,
+    "recipientTotal": 248600,
+    "contractSummary": "本館・教場棟監視モニター交換工事",
+    "amount": 248600,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7018
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": 872194468,
+    "name": "株式会社屋部土建",
+    "corporateNumber": "3360001012162",
+    "isOther": false,
+    "recipientTotal": 549543000,
+    "contractSummary": "警察施設（Ｒ６）建築工事",
+    "amount": 549543000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 4,
+    "winRate": 89.3,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7019
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "共和産業株式会社",
+    "corporateNumber": "6360001000759",
+    "isOther": false,
+    "recipientTotal": 171464000,
+    "contractSummary": "警察施設建設用地造成工事その３",
+    "amount": 171464000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 11,
+    "winRate": 83.9,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7020
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "日進電気土木株式会社・株式会社沖創工　建設工事共同企業体",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 28172000,
+    "contractSummary": "警察施設（R6）電気設備工事",
+    "amount": 28172000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 4,
+    "winRate": 80.2,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7021
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "有限会社新垣設備・株式会社大川工業・有限会社協進　建設工事共同企業体",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 26601000,
+    "contractSummary": "警察施設（R6）機械設備工事",
+    "amount": 26601000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 92.1,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7022
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社海邦",
+    "corporateNumber": "7360001011821",
+    "isOther": false,
+    "recipientTotal": 21821910,
+    "contractSummary": "沖縄県警察学校非常用発電機更新工事",
+    "amount": 21340000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 7,
+    "winRate": 61.7,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7023
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社海邦",
+    "corporateNumber": "7360001011821",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "沖縄県警察学校生徒寮空調設備改修",
+    "amount": 481910,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7024
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社シビルエンジニアリング",
+    "corporateNumber": "9360001001069",
+    "isOther": false,
+    "recipientTotal": 20351169,
+    "contractSummary": "警察施設建設用地造成工事監督支援業務",
+    "amount": 17660000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 92.9,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7025
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社シビルエンジニアリング",
+    "corporateNumber": "9360001001069",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "警察施設建設用地造成工事修正設計業務",
+    "amount": 2691169,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7026
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "有限会社Ｓ・Ｕ・Ｃ",
+    "corporateNumber": "2012302008214",
+    "isOther": false,
+    "recipientTotal": 15879914,
+    "contractSummary": "沖縄県警察航空隊油脂庫設置工事",
+    "amount": 15879914,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 94.5,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7027
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社アトリエ・Ｋ",
+    "corporateNumber": "6010001087518",
+    "isOther": false,
+    "recipientTotal": 13888000,
+    "contractSummary": "警察施設新築工事監理業務",
+    "amount": 13888000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": 1,
+    "winRate": 98.4,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7028
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社都市建築設計",
+    "corporateNumber": "1360001001539",
+    "isOther": false,
+    "recipientTotal": 10866198,
+    "contractSummary": "沖縄県警察機動隊施設等整備基本計画策定業務（再）",
+    "amount": 10866198,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 4,
+    "winRate": 75.6,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7029
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 8729035,
+    "contractSummary": "その他",
+    "amount": 8729035,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7030
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "合同会社さかえ塗装",
+    "corporateNumber": "3360003010404",
+    "isOther": false,
+    "recipientTotal": 4878242,
+    "contractSummary": "沖縄県警察鑑識管理棟（警察犬舎）外壁及び屋根塗装工事",
+    "amount": 2494129,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7031
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "合同会社さかえ塗装",
+    "corporateNumber": "3360003010404",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "沖縄県警察機動隊本館屋上遮熱塗装工事",
+    "amount": 2311513,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7032
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "合同会社さかえ塗装",
+    "corporateNumber": "3360003010404",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "沖縄県警察学校機械室窓（ガラリ）改修",
+    "amount": 72600,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      7033
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "block": "A",
+    "blockName": "民間業者Ａほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": 952081592,
+    "name": "民間業者Ａ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 755215780,
+    "contractSummary": "執務室防護改修等工事",
+    "amount": 755215780,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 72.6,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7119
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "民間業者Ａほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "ＡＬＳＯＫファシリティーズ株式会社",
+    "corporateNumber": "2010001062433",
+    "isOther": false,
+    "recipientTotal": 77000000,
+    "contractSummary": "中央合同庁舎第２号館20階ほか照明設備改修（ＬＥＤ化）工事",
+    "amount": 77000000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 89.9,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7120
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "民間業者Ａほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "東邦通信工業株式会社",
+    "corporateNumber": "1011101037937",
+    "isOther": false,
+    "recipientTotal": 41800000,
+    "contractSummary": "庁舎照明設備改修（ＬＥＤ化）工事",
+    "amount": 41800000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 82.1,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7121
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "民間業者Ａほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 21711063,
+    "contractSummary": "その他",
+    "amount": 21711063,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7122
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "民間業者Ａほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "有限会社成川電設商会",
+    "corporateNumber": "5011702014505",
+    "isOther": false,
+    "recipientTotal": 13420000,
+    "contractSummary": "庁舎受変電設備更新工事",
+    "amount": 13420000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 80.3,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7123
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "民間業者Ａほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "アズビル株式会社",
+    "corporateNumber": "9010001096367",
+    "isOther": false,
+    "recipientTotal": 10984600,
+    "contractSummary": "中央合同庁舎第２号館機械室空調機更新工事",
+    "amount": 9911000,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": 2,
+    "winRate": 99.9,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7124
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "民間業者Ａほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "アズビル株式会社",
+    "corporateNumber": "9010001096367",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "中央合同庁舎第２号館16階給湯設備改修工事",
+    "amount": 1073600,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7125
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "民間業者Ａほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "日本管財株式会社",
+    "corporateNumber": "9140001069797",
+    "isOther": false,
+    "recipientTotal": 10037500,
+    "contractSummary": "機械室連絡管増設工事",
+    "amount": 9322500,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 98.8,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7126
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "民間業者Ａほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "日本管財株式会社",
+    "corporateNumber": "9140001069797",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "庁舎空調設備改修工事",
+    "amount": 715000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7127
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "民間業者Ａほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社アルファネット",
+    "corporateNumber": "3010001000499",
+    "isOther": false,
+    "recipientTotal": 6732649,
+    "contractSummary": "中央合同庁舎第２号館カーペット張替等改修工事",
+    "amount": 4250180,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 47.3,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7128
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "民間業者Ａほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社アルファネット",
+    "corporateNumber": "3010001000499",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "中央合同庁舎第２号館執務室等入口扉改修工事",
+    "amount": 2482469,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7129
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "民間業者Ａほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "民間業者Ｂ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 6380000,
+    "contractSummary": "庁舎空調設備改修工事",
+    "amount": 6380000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": 1,
+    "winRate": 97.8,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7130
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "民間業者Ａほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社フォーサイト",
+    "corporateNumber": "7011301006050",
+    "isOther": false,
+    "recipientTotal": 5500000,
+    "contractSummary": "中央合同庁舎第２号館20階カーペット張替等工事",
+    "amount": 5500000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 59.3,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7131
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "民間業者Ａほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "民間業者Ｃ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 3300000,
+    "contractSummary": "庁舎ボイラー改修工事",
+    "amount": 1980000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7132
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "民間業者Ａほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "民間業者Ｃ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "蒸気ヘッダー及びボイラー検査口改修工事",
+    "amount": 1320000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7133
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "国土交通省",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": 3858924449,
+    "name": "国土交通省",
+    "corporateNumber": "2000012100001",
+    "isOther": false,
+    "recipientTotal": 3858924449,
+    "contractSummary": "国土交通省",
+    "amount": 3858924449,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7134
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "附属機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": 425451996,
+    "name": "皇宮警察本部",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 270445738,
+    "contractSummary": "皇宮警察本部",
+    "amount": 270445738,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7135
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "附属機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "科学警察研究所",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 105191790,
+    "contractSummary": "科学警察研究所",
+    "amount": 105191790,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7136
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "附属機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "警察大学校",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 49814468,
+    "contractSummary": "警察大学校",
+    "amount": 49814468,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7137
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "地方機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": 517679088,
+    "name": "関東管区警察学校",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 106897081,
+    "contractSummary": "関東管区警察学校",
+    "amount": 106897081,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7138
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "地方機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "中国四国管区警察学校",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 77370100,
+    "contractSummary": "中国四国管区警察学校",
+    "amount": 77370100,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7139
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "地方機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "関東管区警察局",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 69149343,
+    "contractSummary": "関東管区警察局",
+    "amount": 69149343,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7140
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "地方機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "中部管区警察局",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 43102805,
+    "contractSummary": "中部管区警察局",
+    "amount": 43102805,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7141
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "地方機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 42792598,
+    "contractSummary": "その他",
+    "amount": 42792598,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7142
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "地方機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "九州管区警察学校",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 35746104,
+    "contractSummary": "九州管区警察学校",
+    "amount": 35746104,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7143
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "地方機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "中部管区警察学校",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 35524668,
+    "contractSummary": "中部管区警察学校",
+    "amount": 35524668,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7144
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "地方機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "北海道警察情報通信部",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 30961700,
+    "contractSummary": "北海道警察情報通信部",
+    "amount": 30961700,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7145
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "地方機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "近畿管区警察局",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 28456380,
+    "contractSummary": "近畿管区警察局",
+    "amount": 28456380,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7146
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "地方機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "中国四国管区警察局",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 24394989,
+    "contractSummary": "中国四国管区警察局",
+    "amount": 24394989,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7147
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "地方機関",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "四国警察支局",
+    "corporateNumber": "8000012130001",
+    "isOther": false,
+    "recipientTotal": 23283320,
+    "contractSummary": "四国警察支局",
+    "amount": 23283320,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7148
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "都道府県警察",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": 5265117252,
+    "name": "沖縄県",
+    "corporateNumber": "1000020470007",
+    "isOther": false,
+    "recipientTotal": 2886188943,
+    "contractSummary": "沖縄県",
+    "amount": 2886188943,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7149
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "都道府県警察",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 1223092206,
+    "contractSummary": "その他",
+    "amount": 1223092206,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7150
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "都道府県警察",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "東京都",
+    "corporateNumber": "8000020130001",
+    "isOther": false,
+    "recipientTotal": 177627253,
+    "contractSummary": "東京都",
+    "amount": 177627253,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7151
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "都道府県警察",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "福井県",
+    "corporateNumber": "4000020180009",
+    "isOther": false,
+    "recipientTotal": 141322500,
+    "contractSummary": "福井県",
+    "amount": 141322500,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7152
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "都道府県警察",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "青森県",
+    "corporateNumber": "2000020020001",
+    "isOther": false,
+    "recipientTotal": 139766000,
+    "contractSummary": "青森県",
+    "amount": 139766000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7153
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "都道府県警察",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "宮城県",
+    "corporateNumber": "8000020040002",
+    "isOther": false,
+    "recipientTotal": 137973000,
+    "contractSummary": "宮城県",
+    "amount": 137973000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7154
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "都道府県警察",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "千葉県",
+    "corporateNumber": "4000020120006",
+    "isOther": false,
+    "recipientTotal": 134572100,
+    "contractSummary": "千葉県",
+    "amount": 134572100,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7155
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "都道府県警察",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "鹿児島県",
+    "corporateNumber": "8000020460001",
+    "isOther": false,
+    "recipientTotal": 120586290,
+    "contractSummary": "鹿児島県",
+    "amount": 120586290,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7156
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "都道府県警察",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "香川県",
+    "corporateNumber": "8000020370002",
+    "isOther": false,
+    "recipientTotal": 114537500,
+    "contractSummary": "香川県",
+    "amount": 114537500,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7157
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "都道府県警察",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "新潟県",
+    "corporateNumber": "5000020150002",
+    "isOther": false,
+    "recipientTotal": 98600700,
+    "contractSummary": "新潟県",
+    "amount": 98600700,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7158
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "都道府県警察",
+    "role": "（警察施設の整備を実施）",
+    "blockTotal": null,
+    "name": "神奈川県",
+    "corporateNumber": "1000020140007",
+    "isOther": false,
+    "recipientTotal": 90850760,
+    "contractSummary": "神奈川県",
+    "amount": 90850760,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7159
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "第一電機工業株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": 3858924369,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 978332301,
+    "contractSummary": "その他",
+    "amount": 978332301,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7160
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "第一電機工業株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "第一電機工業株式会社",
+    "corporateNumber": "7220001003808",
+    "isOther": false,
+    "recipientTotal": 519384800,
+    "contractSummary": "警察大学校（24）電気設備改修その他工事",
+    "amount": 519384800,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7161
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "第一電機工業株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "サン工業株式会社",
+    "corporateNumber": "6370001000700",
+    "isOther": false,
+    "recipientTotal": 452461680,
+    "contractSummary": "東北管区警察学校丸山宿舎（24）建築改修その他工事",
+    "amount": 452461680,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7162
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "第一電機工業株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社錢高組",
+    "corporateNumber": "5120001049004",
+    "isOther": false,
+    "recipientTotal": 420598600,
+    "contractSummary": "令和５年度中国四国管区警察学校本館建築その他工事",
+    "amount": 420598600,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7163
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "第一電機工業株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "大成設備株式会社",
+    "corporateNumber": "5011101011888",
+    "isOther": false,
+    "recipientTotal": 358044000,
+    "contractSummary": "宮城県警察学校（24）機械設備改修その他工事",
+    "amount": 336823000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7164
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "第一電機工業株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "大成設備株式会社",
+    "corporateNumber": "5011101011888",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和５年度中国四国管区警察学校機械設備工事",
+    "amount": 21221000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7165
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "第一電機工業株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社松田平田設計",
+    "corporateNumber": "8010401028152",
+    "isOther": false,
+    "recipientTotal": 320161988,
+    "contractSummary": "警察総合庁舎新築（21）設計業務",
+    "amount": 320161988,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7166
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "第一電機工業株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "日本設備工業株式会社",
+    "corporateNumber": "6010001065457",
+    "isOther": false,
+    "recipientTotal": 215930000,
+    "contractSummary": "警視庁第八機動隊本館（25）機械設備改修その他工事",
+    "amount": 121550000,
+    "contractMethod": "指名競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 99.7,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7167
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "第一電機工業株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "日本設備工業株式会社",
+    "corporateNumber": "6010001065457",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "科学警察研究所本館棟（24）機械設備改修その他工事",
+    "amount": 94380000,
+    "contractMethod": "指名競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 99.7,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7168
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "第一電機工業株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "岩崎建設株式会社",
+    "corporateNumber": "8290001006316",
+    "isOther": false,
+    "recipientTotal": 156750000,
+    "contractSummary": "九州管区警察学校（Ｒ７）校内整備工事",
+    "amount": 156750000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 96.6,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7169
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "第一電機工業株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "有限会社タナカ設備",
+    "corporateNumber": "6090002008432",
+    "isOther": false,
+    "recipientTotal": 151800000,
+    "contractSummary": "山梨県警察学校南寮他（25）機械設備改修その他工事",
+    "amount": 151800000,
+    "contractMethod": "指名競争契約（総合評価）",
+    "bidders": 3,
+    "winRate": 97.3,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7170
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "第一電機工業株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社千葉工務店",
+    "corporateNumber": "2370302001608",
+    "isOther": false,
+    "recipientTotal": 146036000,
+    "contractSummary": "東北管区警察学校（24）本館建築改修その他工事",
+    "amount": 146036000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 99.6,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7171
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "第一電機工業株式会社ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "ＡＮＡＩ株式会社",
+    "corporateNumber": "3320001001994",
+    "isOther": false,
+    "recipientTotal": 139425000,
+    "contractSummary": "大分県警察学校（Ｒ７）建築改修その他工事",
+    "amount": 139425000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 94.2,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7172
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "株式会社シーエスピーほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": 270445738,
+    "name": "株式会社シーエスピー",
+    "corporateNumber": "6040001079421",
+    "isOther": false,
+    "recipientTotal": 76326291,
+    "contractSummary": "赤坂護衛署第三警備待機所改修工事",
+    "amount": 73964591,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 4,
+    "winRate": 85.1,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7173
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "株式会社シーエスピーほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社シーエスピー",
+    "corporateNumber": "6040001079421",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "赤坂護衛署仙洞御所正門警備派出所改修工事",
+    "amount": 2361700,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7174
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "株式会社シーエスピーほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "水澤工業株式会社",
+    "corporateNumber": "6011401006109",
+    "isOther": false,
+    "recipientTotal": 72622000,
+    "contractSummary": "吹上護衛署第四警備待機所改修工事",
+    "amount": 71225000,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": 0,
+    "winRate": 86.6,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7175
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "株式会社シーエスピーほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "水澤工業株式会社",
+    "corporateNumber": "6011401006109",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "赤坂護衛署庁舎東側雨水枡漏水補修工事",
+    "amount": 1397000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7176
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "株式会社シーエスピーほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社匠工房",
+    "corporateNumber": "3160001015986",
+    "isOther": false,
+    "recipientTotal": 49013580,
+    "contractSummary": "京都護衛署他４件屋根改修工事",
+    "amount": 49013580,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 6,
+    "winRate": 96.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7177
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "株式会社シーエスピーほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "東京ガスライフバルＥ－Ｄｏ株式会社",
+    "corporateNumber": "2010001116528",
+    "isOther": false,
+    "recipientTotal": 28030486,
+    "contractSummary": "皇宮警察本部宿舎（千代田区３）下層階給湯設備更新工事",
+    "amount": 21254486,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 99.4,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7178
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "株式会社シーエスピーほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "東京ガスライフバルＥ－Ｄｏ株式会社",
+    "corporateNumber": "2010001116528",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "皇宮警察本部宿舎（港区１ほか）貫通型給湯器及びガス管関連設備更新工事",
+    "amount": 5995000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 98.7,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7179
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "株式会社シーエスピーほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "東京ガスライフバルＥ－Ｄｏ株式会社",
+    "corporateNumber": "2010001116528",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "大手待機所給湯器取替工事",
+    "amount": 781000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7180
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "株式会社シーエスピーほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 19145181,
+    "contractSummary": "その他",
+    "amount": 19145181,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7181
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "株式会社シーエスピーほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社日本防災技術センター",
+    "corporateNumber": "4430001022392",
+    "isOther": false,
+    "recipientTotal": 9317000,
+    "contractSummary": "皇宮警察本部宿舎（千代田区３）自動火災報知設備等更新工事",
+    "amount": 9317000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 7,
+    "winRate": 87.8,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7182
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "株式会社シーエスピーほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "ムサシノアロー株式会社",
+    "corporateNumber": "8012401003399",
+    "isOther": false,
+    "recipientTotal": 4340000,
+    "contractSummary": "皇宮警察本部別館空調機修繕",
+    "amount": 2800000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 97.7,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7183
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "株式会社シーエスピーほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "ムサシノアロー株式会社",
+    "corporateNumber": "8012401003399",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "皇宮警察本部厩舎事務室他空調機修繕",
+    "amount": 1540000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7184
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "株式会社シーエスピーほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社三輝設計事務所",
+    "corporateNumber": "3210001014388",
+    "isOther": false,
+    "recipientTotal": 3757600,
+    "contractSummary": "吹上護衛署第四警備待機所改修工事監理業務",
+    "amount": 3757600,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 58.7,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7185
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "株式会社シーエスピーほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社アクアフレンド",
+    "corporateNumber": "1030001110281",
+    "isOther": false,
+    "recipientTotal": 3080000,
+    "contractSummary": "皇宮警察本部宿舎（千代田区１、２）給水ユニット等更新工事",
+    "amount": 3080000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7186
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "株式会社シーエスピーほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社エム・スタイル",
+    "corporateNumber": "9050001051491",
+    "isOther": false,
+    "recipientTotal": 2541000,
+    "contractSummary": "赤坂護衛署第三警備待機所改修工事監理業務",
+    "amount": 2541000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7187
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "株式会社シーエスピーほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社田畑製作所",
+    "corporateNumber": "3010601004585",
+    "isOther": false,
+    "recipientTotal": 2272600,
+    "contractSummary": "吹上護衛署庁舎１階通信機械室空調設備ほか更新工事",
+    "amount": 2272600,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7188
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "株式会社日さくほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": 106897081,
+    "name": "株式会社日さく",
+    "corporateNumber": "6030001009800",
+    "isOther": false,
+    "recipientTotal": 55266200,
+    "contractSummary": "井戸二重ケーシング等改修工事",
+    "amount": 55266200,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 98.1,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7189
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "株式会社日さくほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "日本オーチス・エレベータ株式会社",
+    "corporateNumber": "9010001075825",
+    "isOther": false,
+    "recipientTotal": 16335000,
+    "contractSummary": "洗心寮（第１寮）及び洗心寮（第２寮）昇降機改修工事",
+    "amount": 15345000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 99.9,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7190
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "株式会社日さくほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "日本オーチス・エレベータ株式会社",
+    "corporateNumber": "9010001075825",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "洗心寮（第１寮）及び洗心寮（第２寮）昇降機改修工事",
+    "amount": 990000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7191
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "株式会社日さくほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "有限会社原島管工",
+    "corporateNumber": "3012802001907",
+    "isOther": false,
+    "recipientTotal": 11000000,
+    "contractSummary": "炊食浴棟プレハブ冷凍冷蔵庫改修工事",
+    "amount": 11000000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 96.3,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7192
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "株式会社日さくほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "古河電池販売株式会社",
+    "corporateNumber": "7010701025908",
+    "isOther": false,
+    "recipientTotal": 7590000,
+    "contractSummary": "直流電源装置用蓄電池交換工事",
+    "amount": 7590000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 4,
+    "winRate": 29.7,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7193
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "株式会社日さくほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社千代田防災",
+    "corporateNumber": "8012701001573",
+    "isOther": false,
+    "recipientTotal": 5038000,
+    "contractSummary": "非常用発電機部品交換工事",
+    "amount": 5038000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 93.1,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7194
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "株式会社日さくほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社ケー・エヌプランニング",
+    "corporateNumber": "1120001134453",
+    "isOther": false,
+    "recipientTotal": 3916000,
+    "contractSummary": "学生寮（第３寮）及び学生寮（第６寮）網戸改修工事",
+    "amount": 3916000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": 94.3,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7195
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "株式会社日さくほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 2774750,
+    "contractSummary": "その他",
+    "amount": 2774750,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7196
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "株式会社日さくほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "東芝インフラテクノサービス株式会社",
+    "corporateNumber": "3012401001151",
+    "isOther": false,
+    "recipientTotal": 2090000,
+    "contractSummary": "電力監視制御装置改修工事",
+    "amount": 2090000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7197
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "株式会社日さくほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "エコア株式会社",
+    "corporateNumber": "2012801000126",
+    "isOther": false,
+    "recipientTotal": 1026960,
+    "contractSummary": "第２食堂棟屋外排水設備改修工事",
+    "amount": 927960,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7198
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "株式会社日さくほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "エコア株式会社",
+    "corporateNumber": "2012801000126",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "洗心寮（第１寮）小便器他改修工事",
+    "amount": 99000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7199
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "株式会社日さくほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社弓義エージェンシー",
+    "corporateNumber": "5020001153170",
+    "isOther": false,
+    "recipientTotal": 982371,
+    "contractSummary": "本館・教場棟他電気温水器交換工事",
+    "amount": 696371,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7200
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "株式会社日さくほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社弓義エージェンシー",
+    "corporateNumber": "5020001153170",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "炊食浴棟給水配管改修工事",
+    "amount": 286000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7201
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "株式会社日さくほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "三浦工業株式会社",
+    "corporateNumber": "7500001003977",
+    "isOther": false,
+    "recipientTotal": 877800,
+    "contractSummary": "管理棟Ⅰ蒸気配管バイパス工事",
+    "amount": 877800,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7202
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": 2886188943,
+    "name": "株式会社屋部土建",
+    "corporateNumber": "3360001012162",
+    "isOther": false,
+    "recipientTotal": 2407522000,
+    "contractSummary": "警察施設（Ｒ６）建築工事",
+    "amount": 2407522000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7203
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "有限会社新垣設備・株式会社大川工業・有限会社協進　建設工事共同企業体",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 190277000,
+    "contractSummary": "警察施設（Ｒ６）機械設備工事",
+    "amount": 190277000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7204
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "日進電気土木株式会社・株式会社沖創工　建設工事共同企業体",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 169086800,
+    "contractSummary": "警察施設（Ｒ６）電気設備工事",
+    "amount": 169086800,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7205
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社アトリエ・Ｋ",
+    "corporateNumber": "6010001087518",
+    "isOther": false,
+    "recipientTotal": 57319000,
+    "contractSummary": "警察施設新築工事監理業務",
+    "amount": 57319000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7206
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "合同会社さかえ塗装",
+    "corporateNumber": "3360003010404",
+    "isOther": false,
+    "recipientTotal": 42049953,
+    "contractSummary": "沖縄県警察機動隊隊舎外壁及び内部改修工事",
+    "amount": 25676464,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 10,
+    "winRate": 89.3,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7207
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "合同会社さかえ塗装",
+    "corporateNumber": "3360003010404",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "沖縄県警察機動隊隊舎部屋内部改修工事",
+    "amount": 13750000,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": 1,
+    "winRate": 97.5,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7208
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "合同会社さかえ塗装",
+    "corporateNumber": "3360003010404",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "沖縄県警察機動隊武道場天井修繕",
+    "amount": 702141,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7209
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "合同会社さかえ塗装",
+    "corporateNumber": "3360003010404",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "沖縄県警察学校厨房トイレ改修",
+    "amount": 686730,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7210
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "合同会社さかえ塗装",
+    "corporateNumber": "3360003010404",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "沖縄県警察機動隊本館トイレ及び独身寮トイレ修繕",
+    "amount": 482988,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7211
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "合同会社さかえ塗装",
+    "corporateNumber": "3360003010404",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "沖縄県警察機動隊本館及び機械室外壁コンクリート修繕",
+    "amount": 398200,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7212
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "合同会社さかえ塗装",
+    "corporateNumber": "3360003010404",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "沖縄県警察学校南寮水栓取替及び本館手すり修繕",
+    "amount": 339130,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7213
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "合同会社さかえ塗装",
+    "corporateNumber": "3360003010404",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "沖縄県警察機動隊武道場天井材アスベスト調査業務",
+    "amount": 14300,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7214
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "沖縄ガス株式会社",
+    "corporateNumber": "6360001000288",
+    "isOther": false,
+    "recipientTotal": 6500000,
+    "contractSummary": "沖縄県警察学校男子学生寮・重油ボイラーガス給湯器取替工事",
+    "amount": 6500000,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": 1,
+    "winRate": 94.9,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7215
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "三栄工業株式会社",
+    "corporateNumber": "5360001001007",
+    "isOther": false,
+    "recipientTotal": 4174500,
+    "contractSummary": "沖縄県警察学校厨房空調機新設工事",
+    "amount": 2486000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7216
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "三栄工業株式会社",
+    "corporateNumber": "5360001001007",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "沖縄県警察学校本館・射撃場・女子寮等空調機修繕工事",
+    "amount": 1375000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7217
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "三栄工業株式会社",
+    "corporateNumber": "5360001001007",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "沖縄県警察機動隊印刷室及び独身寮（３０６・３０８号室）空調機修繕取替工事",
+    "amount": 313500,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7218
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "有限会社近代防災工業",
+    "corporateNumber": "2360002015512",
+    "isOther": false,
+    "recipientTotal": 3110800,
+    "contractSummary": "沖縄県警察学校自動火災報知設備取替工事",
+    "amount": 3110800,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7219
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社ｍ３那覇建築事務所",
+    "corporateNumber": "6360001019279",
+    "isOther": false,
+    "recipientTotal": 2970000,
+    "contractSummary": "沖縄県警察学校生徒寮・女子寮屋上防水及び外壁改修設計業務",
+    "amount": 2970000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 99.2,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7220
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "株式会社マルゼン",
+    "corporateNumber": "3010501014528",
+    "isOther": false,
+    "recipientTotal": 1936000,
+    "contractSummary": "沖縄県警察学校厨房内スチームコンベクションオーブン設置工事",
+    "amount": 1936000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7221
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "株式会社屋部土建ほか",
+    "role": "（警察施設の整備に必要な工事を実施）",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 1242890,
+    "contractSummary": "その他",
+    "amount": 1242890,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      7222
+     ]
+    }
+   }
+  ]
+ },
+ "inspection": {
+  "2024": {
+   "selfCheck": "アクティビティ①について、アウトプットについては、計画的に進めていく方針であり、令和６年度以降の短期アウトカムの実現についても順調に推移している。",
+   "improvementDirection": "警察活動の基盤であることに加え、大規模災害発生時には防災拠点として機能すべき施設であることから、老朽化した施設の建替等、引き続き計画的な整備を図る必要があり、整備に係る予算要求に当たっては、引き続き事業規模の抑制を図るため、施設を構成する建築物の統合、更新計画の見直しなどを継続的に行っていく。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "引き続き、事業の実施に当たっては、執行における競争性・透明性を確保し、コストの縮減に努めること。",
+   "reflection": "現状通り",
+   "reflectionDetail": "引き続き、事業実施時は、競争性を確保し、コストの削減に努めること。また、令和７年度概算要求については、事業の内容を精査したうえで要求を行っている。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2024-4-1",
+    "sha256": "73aa5512b664cb78499c381e6fa3bc786e95500c166bc94f1f3def07f9f388db",
+    "records": [
+     267
+    ]
+   }
+  },
+  "2025": {
+   "selfCheck": "アクティビティ①について、アウトプットについては、計画的に進めていく方針であるが、令和６年度に入札不調による整備計画遅延が発生した。",
+   "improvementDirection": "警察活動の基盤であることに加え、大規模災害発生時には防災拠点として機能すべき施設であることから、老朽化した施設の建替等、引き続き計画的な整備を図る必要があり、整備に係る予算要求に当たっては、物価及び人件費の高騰等を踏まえて整備計画を策定していく。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "引き続き、事業の実施に当たっては、執行における競争性・透明性を確保し、コストの縮減に努めること。",
+   "reflection": "現状通り",
+   "reflectionDetail": "引き続き、事業実施時は、競争性を確保し、コストの削減に努めること。また、令和８年度概算要求については、事業の内容を精査したうえで要求を行っている。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2025-4-1",
+    "sha256": "93248128997ba9cef4ada8f49c4d012dcb5f6fbb72a9a3148e9c07d1ae98184d",
+    "records": [
+     256
+    ]
+   }
+  },
+  "2026": {
+   "selfCheck": "アクティビティ①について、アウトプットについては、計画的に進めていく方針である。",
+   "improvementDirection": "警察活動の基盤であることに加え、大規模災害発生時には防災拠点として機能すべき施設であることから、老朽化した施設の建替等、引き続き計画的な整備を図る必要があり、整備に係る予算要求に当たっては、物価及び人件費の高騰等を踏まえて整備計画を策定していく。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "引き続き、事業の実施に当たっては、執行における競争性・透明性を確保し、コスト縮減に努めること。",
+   "reflection": "現状通り",
+   "reflectionDetail": "引き続き、事業実施時は、競争性を確保し、コスト削減に努めること。また、令和９年度概算要求については、事業の内容を精査したうえで要求を行っている。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2026-4-1",
+    "sha256": "6abc32bdc32f8e658d1c040d4bbb4ac0aaaf7c6589000292090a63b58877e242",
+    "records": [
+     249
+    ]
+   }
+  }
+ }
+}

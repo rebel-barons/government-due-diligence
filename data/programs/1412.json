@@ -1,0 +1,2623 @@
+{
+ "id": "1412",
+ "name": "国家公務員共済組合連合会等助成費",
+ "ministry": "財務省",
+ "policyMinistry": "財務省",
+ "selection": {
+  "rankInMinistry": 2,
+  "metric": 84565069000
+ },
+ "reviewYears": [
+  2024,
+  2025,
+  2026
+ ],
+ "sheets": {
+  "2024": {
+   "name": "国家公務員共済組合連合会等助成費",
+   "ministry": "財務省",
+   "policyMinistry": "財務省",
+   "bureau": "主計局 / 給与共済課",
+   "purpose": "国家公務員及びその遺族の生活の安定と福祉の向上に寄与するとともに国家公務員の職務の能率的運営に資することを目的とする。／旧陸海軍共済組合等の年金受給者に年金を支給するなどの措置を講ずることを目的とする。",
+   "issues": "事業の大宗を占める基礎年金拠出金等の国庫負担分の交付について、毎年度、請求に対して速やかに審査を行い、着実に交付を行っている。／その他、「旧令による共済組合等からの年金受給者のための特別措置法」に基づく年金等の支給、国家公務員共済組合連合会が実施する事業に要する費用の一部補助等の規模の小さな事業について補助金等の返納が生じているため、引き続き、真に必要な予算額を見積もった上で、請求内容・執行状況等について確認を行う必要がある。",
+   "overview": "１.「国家公務員共済組合法」等に基づく基礎年金拠出金等の一部国庫負担分の日本郵政共済組合等及び国家公務員共済組合連合会職員共済組合への交付。／２.「旧令による共済組合等からの年金受給者のための特別措置法」に基づく年金の支給、厚生労働省の方針に基づき各共済組合が実施する特定健康診査及び特定保健指導に要する費用の一部補助その他の国家公務員共済組合連合会が実施する事業に要する費用の一部の国家公務員共済組合連合会への交付等を実施している。",
+   "overviewUrl": null,
+   "category": "前年度事業",
+   "startYear": 1950,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     1046,
+     1047,
+     1048
+    ]
+   }
+  },
+  "2025": {
+   "name": "国家公務員共済組合連合会等助成費",
+   "ministry": "財務省",
+   "policyMinistry": "財務省",
+   "bureau": "主計局 / 給与共済課",
+   "purpose": "国家公務員及びその遺族の生活の安定と福祉の向上に寄与するとともに国家公務員の職務の能率的運営に資することを目的とする。／旧陸海軍共済組合等の年金受給者に年金を支給するなどの措置を講ずることを目的とする。",
+   "issues": "事業の大宗を占める基礎年金拠出金等の国庫負担分の交付について、毎年度、請求に対して速やかに審査を行い、着実に交付を行っている。／その他、「旧令による共済組合等からの年金受給者のための特別措置法」に基づく年金等の支給、国家公務員共済組合連合会が実施する事業に要する費用の一部補助等の規模の小さな事業について補助金等の返納が生じているため、引き続き、真に必要な予算額を見積もった上で、請求内容・執行状況等について確認を行う必要がある。",
+   "overview": "１.「国家公務員共済組合法」等に基づく基礎年金拠出金等の一部国庫負担分の日本郵政共済組合等及び国家公務員共済組合連合会職員共済組合への交付。／２.「旧令による共済組合等からの年金受給者のための特別措置法」に基づく年金の支給、厚生労働省の方針に基づき各共済組合が実施する特定健康診査及び特定保健指導に要する費用の一部補助その他の国家公務員共済組合連合会が実施する事業に要する費用の一部の国家公務員共済組合連合会への交付等を実施している。",
+   "overviewUrl": null,
+   "category": "前年度事業",
+   "startYear": 1950,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": "令和７年１２月２６日　令和７年度補正予算計上に伴うシート内容の更新／【更新箇所】「予算額執行額表」及び「予算内訳表」について、2025年度補正予算額等を追記",
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     1003,
+     1004,
+     1005
+    ]
+   }
+  },
+  "2026": {
+   "name": "国家公務員共済組合連合会等助成費",
+   "ministry": "財務省",
+   "policyMinistry": "財務省",
+   "bureau": "主計局 / 給与共済課",
+   "purpose": "国家公務員及びその遺族の生活の安定と福祉の向上に寄与するとともに国家公務員の職務の能率的運営に資することを目的とする。\n旧陸海軍共済組合等の年金受給者に年金を支給するなどの措置を講ずることを目的とする。",
+   "issues": "事業の大宗を占める基礎年金拠出金等の国庫負担分の交付について、毎年度、請求に対して速やかに審査を行い、着実に交付を行っている。\nその他、「旧令による共済組合等からの年金受給者のための特別措置法」に基づく年金等の支給、国家公務員共済組合連合会が実施する事業に要する費用の一部補助等の規模の小さな事業について補助金等の返納が生じているため、引き続き、真に必要な予算額を見積もった上で、請求内容・執行状況等について確認を行う必要がある。",
+   "overview": "１.「国家公務員共済組合法」等に基づく基礎年金拠出金等の一部国庫負担分の日本郵政共済組合等及び国家公務員共済組合連合会職員共済組合への交付。\n２.「旧令による共済組合等からの年金受給者のための特別措置法」に基づく年金の支給、厚生労働省の方針に基づき各共済組合が実施する特定健康診査及び特定保健指導に要する費用の一部補助その他の国家公務員共済組合連合会が実施する事業に要する費用の一部の国家公務員共済組合連合会への交付等を実施している。",
+   "overviewUrl": null,
+   "category": "前年度事業",
+   "startYear": 1950,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "年金給付費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     967,
+     968,
+     969
+    ]
+   }
+  }
+ },
+ "financials": {
+  "2024": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 85810000000,
+    "supplementaryBudget": -82000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 85728000000,
+    "expenditure": 85559000000,
+    "nextYearRequest": 85368000000,
+    "executionRateReported": 99.8,
+    "changeReason": "年金給付費等の減",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      4239
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 84997000000,
+    "supplementaryBudget": -45000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 84952000000,
+    "expenditure": 84796000000,
+    "nextYearRequest": 83706000000,
+    "executionRateReported": 99.8,
+    "changeReason": "年金給付費等の減",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      4238
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 84373495000,
+    "supplementaryBudget": -88198000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 84285297000,
+    "expenditure": 74624905000,
+    "nextYearRequest": 83752000000,
+    "executionRateReported": 88.5,
+    "changeReason": "年金給付費等の減",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      4237
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 84599850000,
+    "supplementaryBudget": -34781000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 84565069000,
+    "expenditure": null,
+    "nextYearRequest": 85422705000,
+    "executionRateReported": null,
+    "changeReason": "基礎年金等日本郵政共済組合等負担金において、日本郵政共済組合等の基礎年金拠出金の額の増加。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      4236
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 85810000000,
+    "supplementaryBudget": -82000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 85728000000,
+    "expenditure": 85559000000,
+    "nextYearRequest": 85368000000,
+    "executionRateReported": 99.8,
+    "changeReason": "年金給付費等の減",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      5082
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 84997000000,
+    "supplementaryBudget": -45000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 84952000000,
+    "expenditure": 84796000000,
+    "nextYearRequest": 83706000000,
+    "executionRateReported": 99.8,
+    "changeReason": "年金給付費等の減",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      5081
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 84373495000,
+    "supplementaryBudget": -88198000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 84285297000,
+    "expenditure": 74624905000,
+    "nextYearRequest": 83752000000,
+    "executionRateReported": 88.5,
+    "changeReason": "年金給付費等の減",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      5080
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 84599850000,
+    "supplementaryBudget": -34781000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 84565069000,
+    "expenditure": 72534124000,
+    "nextYearRequest": 85422705000,
+    "executionRateReported": 85.8,
+    "changeReason": "基礎年金等日本郵政共済組合等負担金において、日本郵政共済組合等の基礎年金拠出金の額の増加。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      5079
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 85092980000,
+    "supplementaryBudget": -45564000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 85047416000,
+    "expenditure": null,
+    "nextYearRequest": 83645628000,
+    "executionRateReported": null,
+    "changeReason": "基礎年金等日本郵政共済組合等負担金において、日本郵政共済組合等の基礎年金拠出金の額の減少。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      5078
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 85810000000,
+    "supplementaryBudget": -82000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 85728000000,
+    "expenditure": 85559000000,
+    "nextYearRequest": 85368000000,
+    "executionRateReported": 99.8,
+    "changeReason": "年金給付費等の減",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      5848
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 84997000000,
+    "supplementaryBudget": -45000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 84952000000,
+    "expenditure": 84796000000,
+    "nextYearRequest": 83706000000,
+    "executionRateReported": 99.8,
+    "changeReason": "年金給付費等の減",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      5847
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 84373495000,
+    "supplementaryBudget": -88198000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 84285297000,
+    "expenditure": 74624905000,
+    "nextYearRequest": 83752000000,
+    "executionRateReported": 88.5,
+    "changeReason": "年金給付費等の減",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      5846
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 84599850000,
+    "supplementaryBudget": -34781000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 84565069000,
+    "expenditure": 72534124000,
+    "nextYearRequest": 85422705000,
+    "executionRateReported": 85.8,
+    "changeReason": "基礎年金等日本郵政共済組合等負担金において、日本郵政共済組合等の基礎年金拠出金の額の増加。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      5845
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 85092980000,
+    "supplementaryBudget": -45564000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 85047416000,
+    "expenditure": 85018575000,
+    "nextYearRequest": 83645628000,
+    "executionRateReported": 100.0,
+    "changeReason": "基礎年金等日本郵政共済組合等負担金において、日本郵政共済組合等の基礎年金拠出金の額の減少。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      5844
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2026,
+    "initialBudget": 84498074000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 84498074000,
+    "expenditure": null,
+    "nextYearRequest": 82686463000,
+    "executionRateReported": null,
+    "changeReason": "基礎年金等日本郵政共済組合等負担金において、日本郵政共済組合等の基礎年金拠出金の額の減少。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      5843
+     ]
+    }
+   }
+  ]
+ },
+ "kpis": {
+  "2024": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "国家公務員共済組合連合会等を対象に、補助金等の交付を行う。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      20913,
+      20914,
+      20915,
+      20916,
+      20917
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "真に必要な予算額を見積もり、その範囲内で毎年度、国家公務員共済組合連合会等からの補助金等に関する申請・請求の審査を行い、適切な額を交付する。",
+    "indicator": "額の確定額／概算交付額",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      20918,
+      20919,
+      20920,
+      20921
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "国家公務員共済組合連合会等を対象に、補助金等の交付を行う。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      21260
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "予算の範囲内で、事業に必要な補助金等の請求審査・交付を着実に行う。",
+    "indicator": "国家公務員共済組合連合会等への補助金等の交付件数。",
+    "unit": "件",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      21261,
+      21262,
+      21263,
+      21264
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "真に必要な予算額を見積もり、その範囲内で毎年度、国家公務員共済組合連合会等からの補助金等に関する申請・請求の審査を行い、適切な額を交付する。",
+    "indicator": "額の確定額／概算交付額",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": "実績報告書",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      21265,
+      21266,
+      21267,
+      21268
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "国家公務員共済組合連合会等を対象に、補助金等の交付を行う。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      21659
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "予算の範囲内で、事業に必要な補助金等の請求審査・交付を着実に行う。",
+    "indicator": "国家公務員共済組合連合会等への補助金等の交付件数。",
+    "unit": "件",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2020": 51.0,
+      "2021": 63.0,
+      "2022": 63.0,
+      "2023": 63.0,
+      "2024": 63.0,
+      "2025": 63.0,
+      "2026": 65.0
+     },
+     "actual": {
+      "2020": 51.0,
+      "2021": 63.0,
+      "2022": 63.0,
+      "2023": 63.0,
+      "2024": 63.0,
+      "2025": 63.0
+     },
+     "achievement": {
+      "2020": 100.0,
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      21660,
+      21661,
+      21662,
+      21663
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "真に必要な予算額を見積もり、その範囲内で毎年度、国家公務員共済組合連合会等からの補助金等に関する申請・請求の審査を行い、適切な額を交付する。",
+    "indicator": "額の確定額／概算交付額",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": "実績報告書",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2024": 1.0,
+      "2025": 1.0,
+      "2026": 1.0
+     },
+     "target": {
+      "2020": 100.0,
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0,
+      "2026": 100.0
+     },
+     "actual": {
+      "2020": 99.6,
+      "2021": 99.6,
+      "2022": 99.7,
+      "2023": 99.7,
+      "2024": 99.8,
+      "2025": 99.9
+     },
+     "achievement": {
+      "2020": 99.6,
+      "2021": 99.6,
+      "2022": 99.7,
+      "2023": 99.7,
+      "2024": 99.8,
+      "2025": 99.9
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      21664,
+      21665,
+      21666,
+      21667
+     ]
+    }
+   }
+  ]
+ },
+ "recipients": {
+  "2024": [
+   {
+    "block": "A",
+    "blockName": "国家公務員共済組合連合会",
+    "role": "旧令共済組合の年金受給者に係る年金給付、共済組合に対する特定健康診査及び特定保健指導に要する費用の一部補助等を実施",
+    "blockTotal": 2618339000,
+    "name": "国家公務員共済組合連合会",
+    "corporateNumber": "2010005002559",
+    "isOther": false,
+    "recipientTotal": 2618339000,
+    "contractSummary": "国家公務員共済組合連合会本部の事務に要する費用の補助",
+    "amount": 2618339000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      19789
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "国家公務員共済組合連合会職員共済組合",
+    "role": "国民年金法に基づく基礎年金拠出金の納付等を実施",
+    "blockTotal": 3163371000,
+    "name": "国家公務員共済組合連合会職員共済組合",
+    "corporateNumber": "3700150002912",
+    "isOther": false,
+    "recipientTotal": 3163371000,
+    "contractSummary": "基礎年金拠出金等の一部負担",
+    "amount": 3163371000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      19790
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "日本郵政共済組合",
+    "role": "国民年金法に基づく基礎年金拠出金の納付等を実施",
+    "blockTotal": 52940940000,
+    "name": "日本郵政共済組合",
+    "corporateNumber": "2010005012211",
+    "isOther": false,
+    "recipientTotal": 52940940000,
+    "contractSummary": "基礎年金拠出金等の一部負担",
+    "amount": 52940940000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      19791
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "厚生労働省第二共済組合",
+    "role": "国民年金法に基づく基礎年金拠出金の納付等を実施",
+    "blockTotal": 14350462000,
+    "name": "厚生労働省第二共済組合",
+    "corporateNumber": "3700150000668",
+    "isOther": false,
+    "recipientTotal": 14350462000,
+    "contractSummary": "基礎年金拠出金等の一部負担",
+    "amount": 14350462000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      19792
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "財務省共済組合",
+    "role": "国民年金法に基づく基礎年金拠出金の納付等を実施",
+    "blockTotal": 1262908000,
+    "name": "財務省共済組合",
+    "corporateNumber": "3700150000313",
+    "isOther": false,
+    "recipientTotal": 1262908000,
+    "contractSummary": "基礎年金拠出金等の一部負担",
+    "amount": 1262908000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      19793
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "日本鉄道共済組合",
+    "role": "公的年金である共済年金の昭和36年3月以前の期間を有する者に係る年金給付等を実施",
+    "blockTotal": 70931000,
+    "name": "日本鉄道共済組合",
+    "corporateNumber": "4020005006788",
+    "isOther": false,
+    "recipientTotal": 70931000,
+    "contractSummary": "長期給付に要する費用の一部負担等",
+    "amount": 70931000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      19794
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "エヌ・ティ・ティ企業年金基金",
+    "role": "公的年金である共済年金の昭和36年3月以前の期間を有する者に係る年金給付等を実施",
+    "blockTotal": 207175000,
+    "name": "エヌ・ティ・ティ企業年金基金",
+    "corporateNumber": "9700150003112",
+    "isOther": false,
+    "recipientTotal": 207175000,
+    "contractSummary": "長期給付に要する費用の一部負担等",
+    "amount": 207175000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      19795
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "日本たばこ産業共済組合",
+    "role": "公的年金である共済年金の昭和36年3月以前の期間を有する者に係る年金給付を実施",
+    "blockTotal": 10779000,
+    "name": "日本たばこ産業共済組合",
+    "corporateNumber": "3010405002447",
+    "isOther": false,
+    "recipientTotal": 10779000,
+    "contractSummary": "長期給付に要する費用の一部負担",
+    "amount": 10779000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      19796
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": 364760000,
+    "name": "日本郵政共済組合",
+    "corporateNumber": "2010005012211",
+    "isOther": false,
+    "recipientTotal": 128826000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 128826000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      19797
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "防衛省共済組合",
+    "corporateNumber": "9700150005819",
+    "isOther": false,
+    "recipientTotal": 62126000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 62126000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      19798
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "文部科学省共済組合",
+    "corporateNumber": "6700150002728",
+    "isOther": false,
+    "recipientTotal": 44607000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 44607000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      19799
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "財務省共済組合",
+    "corporateNumber": "3700150000313",
+    "isOther": false,
+    "recipientTotal": 22614000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 22614000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      19800
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "厚生労働省第二共済組合",
+    "corporateNumber": "3700150000668",
+    "isOther": false,
+    "recipientTotal": 20752000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 20752000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      19801
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "国土交通省共済組合",
+    "corporateNumber": "6700150000707",
+    "isOther": false,
+    "recipientTotal": 19769000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 19769000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      19802
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "刑務共済組合",
+    "corporateNumber": "8700150000614",
+    "isOther": false,
+    "recipientTotal": 17286000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 17286000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      19803
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "厚生労働省共済組合",
+    "corporateNumber": "7700150000706",
+    "isOther": false,
+    "recipientTotal": 13232000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 13232000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      19804
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "裁判所共済組合",
+    "corporateNumber": "5700150000724",
+    "isOther": false,
+    "recipientTotal": 7112000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 7112000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      19805
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "法務省共済組合",
+    "corporateNumber": "1700150002591",
+    "isOther": false,
+    "recipientTotal": 6256000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 6256000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      19806
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "農林水産省共済組合",
+    "corporateNumber": "2700150001857",
+    "isOther": false,
+    "recipientTotal": 6226000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 6226000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      19807
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "内閣共済組合",
+    "corporateNumber": "7700150001332",
+    "isOther": false,
+    "recipientTotal": 4803000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 4803000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      19808
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "経済産業省共済組合",
+    "corporateNumber": "8700150003063",
+    "isOther": false,
+    "recipientTotal": 3789000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 3789000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      19809
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "総務省共済組合",
+    "corporateNumber": "9700150001066",
+    "isOther": false,
+    "recipientTotal": 1762000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 1762000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      19810
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "国家公務員共済組合連合会職員共済組合",
+    "corporateNumber": "3700150002912",
+    "isOther": false,
+    "recipientTotal": 1639000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 1639000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      19811
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "外務省共済組合",
+    "corporateNumber": "6700150000401",
+    "isOther": false,
+    "recipientTotal": 1435000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 1435000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      19812
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "林野庁共済組合",
+    "corporateNumber": "1700150002781",
+    "isOther": false,
+    "recipientTotal": 1189000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 1189000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      19813
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "衆議院共済組合",
+    "corporateNumber": "6700150000806",
+    "isOther": false,
+    "recipientTotal": 712000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 712000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      19814
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "会計検査院共済組合",
+    "corporateNumber": "9700150000472",
+    "isOther": false,
+    "recipientTotal": 345000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 345000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      19815
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "参議院共済組合",
+    "corporateNumber": "8700150000746",
+    "isOther": false,
+    "recipientTotal": 280000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 280000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      19816
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "block": "A",
+    "blockName": "国家公務員共済組合連合会",
+    "role": "旧令共済組合の年金受給者に係る年金給付、共済組合に対する特定健康診査及び特定保健指導に要する費用の一部補助等を実施",
+    "blockTotal": 2503459000,
+    "name": "国家公務員共済組合連合会",
+    "corporateNumber": "2010005002559",
+    "isOther": false,
+    "recipientTotal": 2503459000,
+    "contractSummary": "国家公務員共済組合連合会本部の事務に要する費用の補助",
+    "amount": 2503459000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      19669
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "国家公務員共済組合連合会職員共済組合",
+    "role": "国民年金法に基づく基礎年金拠出金の納付等を実施",
+    "blockTotal": 3114024000,
+    "name": "国家公務員共済組合連合会職員共済組合",
+    "corporateNumber": "3700150002912",
+    "isOther": false,
+    "recipientTotal": 3114024000,
+    "contractSummary": "基礎年金拠出金等の一部負担",
+    "amount": 3114024000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      19670
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "日本郵政共済組合",
+    "role": "国民年金保険法に基づく基礎年金拠出金の納付等を実施",
+    "blockTotal": 51180240000,
+    "name": "日本郵政共済組合",
+    "corporateNumber": "2010005012211",
+    "isOther": false,
+    "recipientTotal": 51180240000,
+    "contractSummary": "基礎年金拠出金等の一部負担",
+    "amount": 51180240000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      19671
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "厚生労働省第二共済組合",
+    "role": "国民年金保険法に基づく基礎年金拠出金の納付等を実施",
+    "blockTotal": 14230975000,
+    "name": "厚生労働省第二共済組合",
+    "corporateNumber": "3700150000668",
+    "isOther": false,
+    "recipientTotal": 14230975000,
+    "contractSummary": "基礎年金拠出金等の一部負担",
+    "amount": 14230975000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      19672
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "財務省共済組合",
+    "role": "国民年金保険法に基づく基礎年金拠出金の納付等を実施",
+    "blockTotal": 1232298000,
+    "name": "財務省共済組合",
+    "corporateNumber": "3700150000313",
+    "isOther": false,
+    "recipientTotal": 1232298000,
+    "contractSummary": "基礎年金拠出金等の一部負担",
+    "amount": 1232298000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      19673
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "日本鉄道共済組合",
+    "role": "公的年金である共済年金の昭和36年3月以前の期間を有する者に係る年金給付等を実施",
+    "blockTotal": 63888000,
+    "name": "日本鉄道共済組合",
+    "corporateNumber": "4020005006788",
+    "isOther": false,
+    "recipientTotal": 63888000,
+    "contractSummary": "長期給付に要する費用の一部負担等",
+    "amount": 63888000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      19674
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "エヌ・ティ・ティ企業年金基金",
+    "role": "公的年金である共済年金の昭和36年3月以前の期間を有する者に係る年金給付等を実施",
+    "blockTotal": 200430000,
+    "name": "エヌ・ティ・ティ企業年金基金",
+    "corporateNumber": "9700150003112",
+    "isOther": false,
+    "recipientTotal": 200430000,
+    "contractSummary": "長期給付に要する費用の一部負担等",
+    "amount": 200430000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      19675
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "日本たばこ産業共済組合",
+    "role": "公的年金である共済年金の昭和36年3月以前の期間を有する者に係る年金給付等を実施",
+    "blockTotal": 8810000,
+    "name": "日本たばこ産業共済組合",
+    "corporateNumber": "3010405002447",
+    "isOther": false,
+    "recipientTotal": 8810000,
+    "contractSummary": "長期給付に要する費用の一部負担",
+    "amount": 8810000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      19676
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": 297587000,
+    "name": "日本郵政共済組合",
+    "corporateNumber": "2010005012211",
+    "isOther": false,
+    "recipientTotal": 101396236,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 101396236,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      19677
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "防衛省共済組合",
+    "corporateNumber": "9700150005819",
+    "isOther": false,
+    "recipientTotal": 55923632,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 55923632,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      19678
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "文部科学省共済組合",
+    "corporateNumber": "6700150002728",
+    "isOther": false,
+    "recipientTotal": 45759000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 45759000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      19679
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "厚生労働省第二共済組合",
+    "corporateNumber": "3700150000668",
+    "isOther": false,
+    "recipientTotal": 17059513,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 17059513,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      19680
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "財務省共済組合",
+    "corporateNumber": "3700150000313",
+    "isOther": false,
+    "recipientTotal": 14939000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 14939000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      19681
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "厚生労働省共済組合",
+    "corporateNumber": "7700150000706",
+    "isOther": false,
+    "recipientTotal": 13456000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 13456000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      19682
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "刑務共済組合",
+    "corporateNumber": "8700150000614",
+    "isOther": false,
+    "recipientTotal": 8710841,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 8710841,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      19683
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "法務省共済組合",
+    "corporateNumber": "1700150002591",
+    "isOther": false,
+    "recipientTotal": 7673000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 7673000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      19684
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "国土交通省共済組合",
+    "corporateNumber": "6700150000707",
+    "isOther": false,
+    "recipientTotal": 7458000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 7458000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      19685
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "農林水産省共済組合",
+    "corporateNumber": "2700150001857",
+    "isOther": false,
+    "recipientTotal": 6487000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 6487000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      19686
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "内閣共済組合",
+    "corporateNumber": "7700150001332",
+    "isOther": false,
+    "recipientTotal": 4801000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 4801000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      19687
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "裁判所共済組合",
+    "corporateNumber": "5700150000724",
+    "isOther": false,
+    "recipientTotal": 3451000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 3451000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      19688
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "経済産業省共済組合",
+    "corporateNumber": "8700150003063",
+    "isOther": false,
+    "recipientTotal": 3086269,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 3086269,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      19689
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "国家公務員共済組合連合会職員共済組合",
+    "corporateNumber": "3700150002912",
+    "isOther": false,
+    "recipientTotal": 1975000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 1975000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      19690
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "総務省共済組合",
+    "corporateNumber": "9700150001066",
+    "isOther": false,
+    "recipientTotal": 1696000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 1696000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      19691
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "林野庁共済組合",
+    "corporateNumber": "1700150002781",
+    "isOther": false,
+    "recipientTotal": 1343000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 1343000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      19692
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "外務省共済組合",
+    "corporateNumber": "6700150000401",
+    "isOther": false,
+    "recipientTotal": 1159000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 1159000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      19693
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "衆議院共済組合",
+    "corporateNumber": "6700150000806",
+    "isOther": false,
+    "recipientTotal": 604479,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 604479,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      19694
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "参議院共済組合",
+    "corporateNumber": "8700150000746",
+    "isOther": false,
+    "recipientTotal": 305000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 305000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      19695
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "会計検査院共済組合",
+    "corporateNumber": "9700150000472",
+    "isOther": false,
+    "recipientTotal": 304030,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 304030,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      19696
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "block": "A",
+    "blockName": "国家公務員共済組合連合会",
+    "role": "旧令共済組合の年金受給者に係る年金給付、共済組合に対する特定健康診査及び特定保健指導に要する費用の一部補助等を実施",
+    "blockTotal": 2432369000,
+    "name": "国家公務員共済組合連合会",
+    "corporateNumber": "2010005002559",
+    "isOther": false,
+    "recipientTotal": 2432369000,
+    "contractSummary": "国家公務員共済組合連合会本部の事務に要する費用の補助",
+    "amount": 2432369000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      19820
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "国家公務員共済組合連合会職員共済組合",
+    "role": "国民年金法に基づく基礎年金拠出金の納付等を実施",
+    "blockTotal": 3718677000,
+    "name": "国家公務員共済組合連合会職員共済組合",
+    "corporateNumber": "3700150002912",
+    "isOther": false,
+    "recipientTotal": 3718677000,
+    "contractSummary": "基礎年金拠出金等の一部負担",
+    "amount": 3718677000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      19821
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "日本郵政共済組合",
+    "role": "国民年金法に基づく基礎年金拠出金の納付等を実施",
+    "blockTotal": 60812557000,
+    "name": "日本郵政共済組合",
+    "corporateNumber": "2010005012211",
+    "isOther": false,
+    "recipientTotal": 60812557000,
+    "contractSummary": "基礎年金拠出金等の一部負担",
+    "amount": 60812557000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      19822
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "厚生労働省第二共済組合",
+    "role": "国民年金法に基づく基礎年金拠出金の納付等を実施",
+    "blockTotal": 16330867000,
+    "name": "厚生労働省第二共済組合",
+    "corporateNumber": "3700150000668",
+    "isOther": false,
+    "recipientTotal": 16330867000,
+    "contractSummary": "基礎年金拠出金等の一部負担",
+    "amount": 16330867000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      19823
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "財務省共済組合",
+    "role": "国民年金法に基づく基礎年金拠出金の納付等を実施",
+    "blockTotal": 1472078000,
+    "name": "財務省共済組合",
+    "corporateNumber": "3700150000313",
+    "isOther": false,
+    "recipientTotal": 1472078000,
+    "contractSummary": "基礎年金拠出金等の一部負担",
+    "amount": 1472078000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      19824
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "日本鉄道共済組合",
+    "role": "公的年金である共済年金の昭和36年3月以前の期間を有する者に係る年金給付等を実施",
+    "blockTotal": 59477000,
+    "name": "日本鉄道共済組合",
+    "corporateNumber": "4020005006788",
+    "isOther": false,
+    "recipientTotal": 59477000,
+    "contractSummary": "長期給付に要する費用の一部負担等",
+    "amount": 59477000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      19825
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "NTT企業年金基金",
+    "role": "公的年金である共済年金の昭和36年3月以前の期間を有する者に係る年金給付等を実施",
+    "blockTotal": 185606000,
+    "name": "NTT企業年金基金",
+    "corporateNumber": "9700150003112",
+    "isOther": false,
+    "recipientTotal": 185606000,
+    "contractSummary": "長期給付に要する費用の一部負担等",
+    "amount": 185606000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      19826
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "日本たばこ産業共済組合",
+    "role": "公的年金である共済年金の昭和36年3月以前の期間を有する者に係る年金給付等を実施",
+    "blockTotal": 6944000,
+    "name": "日本たばこ産業共済組合",
+    "corporateNumber": "3010405002447",
+    "isOther": false,
+    "recipientTotal": 6944000,
+    "contractSummary": "長期給付に要する費用の一部負担",
+    "amount": 6944000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      19827
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": 293743000,
+    "name": "日本郵政共済組合",
+    "corporateNumber": "2010005012211",
+    "isOther": false,
+    "recipientTotal": 91255000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 91255000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      19828
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "防衛省共済組合",
+    "corporateNumber": "9700150005819",
+    "isOther": false,
+    "recipientTotal": 58441000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 58441000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      19829
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "文部科学省共済組合",
+    "corporateNumber": "6700150002728",
+    "isOther": false,
+    "recipientTotal": 48048000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 48048000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      19830
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "厚生労働省第二共済組合",
+    "corporateNumber": "3700150000668",
+    "isOther": false,
+    "recipientTotal": 17892000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 17892000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      19831
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "財務省共済組合",
+    "corporateNumber": "3700150000313",
+    "isOther": false,
+    "recipientTotal": 14480000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 14480000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      19832
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "厚生労働省共済組合",
+    "corporateNumber": "7700150000706",
+    "isOther": false,
+    "recipientTotal": 13369000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 13369000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      19833
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "刑務共済組合",
+    "corporateNumber": "8700150000614",
+    "isOther": false,
+    "recipientTotal": 9378000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 9378000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      19834
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "法務省共済組合",
+    "corporateNumber": "1700150002591",
+    "isOther": false,
+    "recipientTotal": 8889000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 8889000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      19835
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "国土交通省共済組合",
+    "corporateNumber": "6700150000707",
+    "isOther": false,
+    "recipientTotal": 6728000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 6728000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      19836
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "農林水産省共済組合",
+    "corporateNumber": "2700150001857",
+    "isOther": false,
+    "recipientTotal": 5951000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 5951000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      19837
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "内閣共済組合",
+    "corporateNumber": "7700150001332",
+    "isOther": false,
+    "recipientTotal": 4894000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 4894000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      19838
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "裁判所共済組合",
+    "corporateNumber": "5700150000724",
+    "isOther": false,
+    "recipientTotal": 4131000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 4131000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      19839
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "経済産業省共済組合",
+    "corporateNumber": "8700150003063",
+    "isOther": false,
+    "recipientTotal": 3402000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 3402000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      19840
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "国家公務員共済組合連合会職員共済組合",
+    "corporateNumber": "3700150002912",
+    "isOther": false,
+    "recipientTotal": 1844000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 1844000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      19841
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "総務省共済組合",
+    "corporateNumber": "9700150001066",
+    "isOther": false,
+    "recipientTotal": 1641000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 1641000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      19842
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "林野庁共済組合",
+    "corporateNumber": "1700150002781",
+    "isOther": false,
+    "recipientTotal": 1252000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 1252000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      19843
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "外務省共済組合",
+    "corporateNumber": "6700150000401",
+    "isOther": false,
+    "recipientTotal": 912000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 912000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      19844
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "衆議院共済組合",
+    "corporateNumber": "6700150000806",
+    "isOther": false,
+    "recipientTotal": 667000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 667000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      19845
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "会計検査院共済組合",
+    "corporateNumber": "9700150000472",
+    "isOther": false,
+    "recipientTotal": 293000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 293000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      19846
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "２０共済組合",
+    "role": "特定健康診査及び特定保健指導を実施",
+    "blockTotal": null,
+    "name": "参議院共済組合",
+    "corporateNumber": "8700150000746",
+    "isOther": false,
+    "recipientTotal": 276000,
+    "contractSummary": "特定健康診査及び特定保健指導に要する費用の一部補助",
+    "amount": 276000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      19847
+     ]
+    }
+   }
+  ]
+ },
+ "inspection": {
+  "2024": {
+   "selfCheck": "国家公務員共済組合連合会等からの申請・請求の審査を行い、執行状況に応じた概算交付を行うことにより返納額の減少に努めており、成果実績は順調に推移している。",
+   "improvementDirection": "引き続き、真に必要な予算額の見積もり及び補助金等の請求内容の厳格な審査・執行状況の確認に取り組む。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "事業内容の一部改善",
+   "teamFindingDetail": "概算交付については、引き続き、実態に合致した効率化の推進に努める。また、特定健康診査等交付事業については、受診率が向上した取組を共済組合間で共有することにより、更なる受診率の向上に努める。",
+   "reflection": "執行等改善",
+   "reflectionDetail": "概算交付については、引き続き、実態に合致した効率化の推進に努めた。また、特定健康診査等交付事業については、受診率が向上した取組を共済組合間で共有することにより、更なる受診率の向上につながった。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2024-4-1",
+    "sha256": "73aa5512b664cb78499c381e6fa3bc786e95500c166bc94f1f3def07f9f388db",
+    "records": [
+     1027
+    ]
+   }
+  },
+  "2025": {
+   "selfCheck": "国家公務員共済組合連合会等からの申請・請求の審査を行い、執行状況に応じた概算交付を行うことにより返納額の減少に努めており、成果実績は順調に推移している。",
+   "improvementDirection": "引き続き、真に必要な予算額の見積もり及び補助金等の請求内容の厳格な審査・執行状況の確認に取り組む。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "事業内容の一部改善",
+   "teamFindingDetail": "概算交付については、引き続き、実態に合致した効率化の推進に努める。また、特定健康診査等交付事業については、受診率が向上した取組を共済組合間で共有することにより、更なる受診率の向上に努める。",
+   "reflection": "執行等改善",
+   "reflectionDetail": "概算交付については、引き続き、実態に合致した効率化の推進に努めた。また、特定健康診査等交付事業については、受診率が向上した取組を共済組合間で共有することにより、更なる受診率の向上につながった。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2025-4-1",
+    "sha256": "93248128997ba9cef4ada8f49c4d012dcb5f6fbb72a9a3148e9c07d1ae98184d",
+    "records": [
+     988
+    ]
+   }
+  },
+  "2026": {
+   "selfCheck": "国家公務員共済組合連合会等からの申請・請求の審査を行い、執行状況に応じた概算交付を行うことにより返納額の減少に努めており、成果実績は順調に推移している。",
+   "improvementDirection": "引き続き、真に必要な予算額の見積もり及び補助金等の請求内容の厳格な審査・執行状況の確認に取り組む。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "事業内容の一部改善",
+   "teamFindingDetail": "概算交付については、引き続き、実態に合致した効率化の推進に努める。\nまた、特定健康診査等交付事業については、受診率が向上した取組を共済組合間で共有することにより、更なる受診率の向上に努める。",
+   "reflection": "執行等改善",
+   "reflectionDetail": "概算交付については、引き続き、実態に合致した効率化の推進に努めた。\nまた、特定健康診査等交付事業については、受診率が向上した取組を共済組合間で共有することにより、更なる受診率の向上につながった。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2026-4-1",
+    "sha256": "6abc32bdc32f8e658d1c040d4bbb4ac0aaaf7c6589000292090a63b58877e242",
+    "records": [
+     949
+    ]
+   }
+  }
+ }
+}

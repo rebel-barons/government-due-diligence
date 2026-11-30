@@ -1,0 +1,662 @@
+{
+ "id": "1412",
+ "financialSeries": [
+  {
+   "initialBudget": 85810000000,
+   "supplementaryBudget": -82000000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 85728000000,
+   "expenditure": 85559000000,
+   "nextYearRequest": 85368000000,
+   "fiscalYear": 2021,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 99.8,
+   "executionRateReported": 99.8,
+   "unexecuted": 169000000,
+   "changeReason": "年金給付費等の減",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     5848
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": 84997000000,
+   "supplementaryBudget": -45000000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 84952000000,
+   "expenditure": 84796000000,
+   "nextYearRequest": 83706000000,
+   "fiscalYear": 2022,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 99.8,
+   "executionRateReported": 99.8,
+   "unexecuted": 156000000,
+   "changeReason": "年金給付費等の減",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     5847
+    ]
+   },
+   "initialBudgetChangePct": -0.9
+  },
+  {
+   "initialBudget": 84373495000,
+   "supplementaryBudget": -88198000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 84285297000,
+   "expenditure": 74624905000,
+   "nextYearRequest": 83752000000,
+   "fiscalYear": 2023,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 88.5,
+   "executionRateReported": 88.5,
+   "unexecuted": 9660392000,
+   "changeReason": "年金給付費等の減",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     5846
+    ]
+   },
+   "initialBudgetChangePct": -0.7
+  },
+  {
+   "initialBudget": 84599850000,
+   "supplementaryBudget": -34781000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 84565069000,
+   "expenditure": 72534124000,
+   "nextYearRequest": 85422705000,
+   "fiscalYear": 2024,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 85.8,
+   "executionRateReported": 85.8,
+   "unexecuted": 12030945000,
+   "changeReason": "基礎年金等日本郵政共済組合等負担金において、日本郵政共済組合等の基礎年金拠出金の額の増加。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     5845
+    ]
+   },
+   "initialBudgetChangePct": 0.3
+  },
+  {
+   "initialBudget": 85092980000,
+   "supplementaryBudget": -45564000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 85047416000,
+   "expenditure": 85018575000,
+   "nextYearRequest": 83645628000,
+   "fiscalYear": 2025,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 100.0,
+   "executionRateReported": 100.0,
+   "unexecuted": 28841000,
+   "changeReason": "基礎年金等日本郵政共済組合等負担金において、日本郵政共済組合等の基礎年金拠出金の額の減少。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     5844
+    ]
+   },
+   "initialBudgetChangePct": 0.6
+  },
+  {
+   "initialBudget": 84498074000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 84498074000,
+   "expenditure": null,
+   "nextYearRequest": 82686463000,
+   "fiscalYear": 2026,
+   "reportedIn": 2026,
+   "completed": false,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": "基礎年金等日本郵政共済組合等負担金において、日本郵政共済組合等の基礎年金拠出金の額の減少。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     5843
+    ]
+   },
+   "initialBudgetChangePct": -0.7
+  }
+ ],
+ "restatements": [],
+ "textChanges": [
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "国家公務員及びその遺族の生活の安定と福祉の向上に寄与するとともに国家公務員の職務の能率的運営に資することを目的とする。"
+    },
+    {
+     "op": " ",
+     "text": "／旧陸海軍共済組合等の年金受給者に年金を支給するなどの措置を講ずることを目的とする。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     1046,
+     1047,
+     1048
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     1003,
+     1004,
+     1005
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "事業の大宗を占める基礎年金拠出金等の国庫負担分の交付について、毎年度、請求に対して速やかに審査を行い、着実に交付を行っている。"
+    },
+    {
+     "op": " ",
+     "text": "／その他、「旧令による共済組合等からの年金受給者のための特別措置法」に基づく年金等の支給、国家公務員共済組合連合会が実施する事業に要する費用の一部補助等の規模の小さな事業について補助金等の返納が生じているため、引き続き、真に必要な予算額を見積もった上で、請求内容・執行状況等について確認を行う必要がある。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     1046,
+     1047,
+     1048
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     1003,
+     1004,
+     1005
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "１.「国家公務員共済組合法」等に基づく基礎年金拠出金等の一部国庫負担分の日本郵政共済組合等及び国家公務員共済組合連合会職員共済組合への交付。"
+    },
+    {
+     "op": " ",
+     "text": "／２.「旧令による共済組合等からの年金受給者のための特別措置法」に基づく年金の支給、厚生労働省の方針に基づき各共済組合が実施する特定健康診査及び特定保健指導に要する費用の一部補助その他の国家公務員共済組合連合会が実施する事業に要する費用の一部の国家公務員共済組合連合会への交付等を実施している。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     1046,
+     1047,
+     1048
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     1003,
+     1004,
+     1005
+    ]
+   }
+  },
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.9901,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": " ",
+     "text": "国家公務員及びその遺族の生活の安定と福祉の向上に寄与するとともに国家公務員の職務の能率的運営に資することを目的とする。"
+    },
+    {
+     "op": "-",
+     "text": "／旧陸海軍共済組合等の年金受給者に年金を支給するなどの措置を講ずることを目的とする。"
+    },
+    {
+     "op": "+",
+     "text": "旧陸海軍共済組合等の年金受給者に年金を支給するなどの措置を講ずることを目的とする。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     1003,
+     1004,
+     1005
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     967,
+     968,
+     969
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.9953,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": " ",
+     "text": "事業の大宗を占める基礎年金拠出金等の国庫負担分の交付について、毎年度、請求に対して速やかに審査を行い、着実に交付を行っている。"
+    },
+    {
+     "op": "-",
+     "text": "／その他、「旧令による共済組合等からの年金受給者のための特別措置法」に基づく年金等の支給、国家公務員共済組合連合会が実施する事業に要する費用の一部補助等の規模の小さな事業について補助金等の返納が生じているため、引き続き、真に必要な予算額を見積もった上で、請求内容・執行状況等について確認を行う必要がある。"
+    },
+    {
+     "op": "+",
+     "text": "その他、「旧令による共済組合等からの年金受給者のための特別措置法」に基づく年金等の支給、国家公務員共済組合連合会が実施する事業に要する費用の一部補助等の規模の小さな事業について補助金等の返納が生じているため、引き続き、真に必要な予算額を見積もった上で、請求内容・執行状況等について確認を行う必要がある。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     1003,
+     1004,
+     1005
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     967,
+     968,
+     969
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.9954,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": " ",
+     "text": "１.「国家公務員共済組合法」等に基づく基礎年金拠出金等の一部国庫負担分の日本郵政共済組合等及び国家公務員共済組合連合会職員共済組合への交付。"
+    },
+    {
+     "op": "-",
+     "text": "／２.「旧令による共済組合等からの年金受給者のための特別措置法」に基づく年金の支給、厚生労働省の方針に基づき各共済組合が実施する特定健康診査及び特定保健指導に要する費用の一部補助その他の国家公務員共済組合連合会が実施する事業に要する費用の一部の国家公務員共済組合連合会への交付等を実施している。"
+    },
+    {
+     "op": "+",
+     "text": "２.「旧令による共済組合等からの年金受給者のための特別措置法」に基づく年金の支給、厚生労働省の方針に基づき各共済組合が実施する特定健康診査及び特定保健指導に要する費用の一部補助その他の国家公務員共済組合連合会が実施する事業に要する費用の一部の国家公務員共済組合連合会への交付等を実施している。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     1003,
+     1004,
+     1005
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     967,
+     968,
+     969
+    ]
+   }
+  }
+ ],
+ "schedule": [
+  {
+   "reviewYear": 2024,
+   "startYear": 1950,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     1046,
+     1047,
+     1048
+    ]
+   }
+  },
+  {
+   "reviewYear": 2025,
+   "startYear": 1950,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     1003,
+     1004,
+     1005
+    ]
+   }
+  },
+  {
+   "reviewYear": 2026,
+   "startYear": 1950,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     967,
+     968,
+     969
+    ]
+   }
+  }
+ ],
+ "kpiChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "removed": [],
+   "added": [
+    {
+     "type": "アウトプット",
+     "indicator": "国家公務員共済組合連合会等への補助金等の交付件数。",
+     "goal": "予算の範囲内で、事業に必要な補助金等の請求審査・交付を着実に行う。",
+     "unit": "件",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       21261,
+       21262,
+       21263,
+       21264
+      ]
+     }
+    }
+   ],
+   "targetChanges": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "removed": [],
+   "added": [],
+   "targetChanges": []
+  }
+ ],
+ "recipients": {
+  "2024": {
+   "recipientCount": 24,
+   "total": 74989665000,
+   "hhi": 5409,
+   "top": [
+    {
+     "name": "日本郵政共済組合",
+     "amount": 53069766000,
+     "share": 70.8
+    },
+    {
+     "name": "厚生労働省第二共済組合",
+     "amount": 14371214000,
+     "share": 19.2
+    },
+    {
+     "name": "国家公務員共済組合連合会職員共済組合",
+     "amount": 3165010000,
+     "share": 4.2
+    },
+    {
+     "name": "国家公務員共済組合連合会",
+     "amount": 2618339000,
+     "share": 3.5
+    },
+    {
+     "name": "財務省共済組合",
+     "amount": 1285522000,
+     "share": 1.7
+    },
+    {
+     "name": "エヌ・ティ・ティ企業年金基金",
+     "amount": 207175000,
+     "share": 0.3
+    },
+    {
+     "name": "日本鉄道共済組合",
+     "amount": 70931000,
+     "share": 0.1
+    },
+    {
+     "name": "防衛省共済組合",
+     "amount": 62126000,
+     "share": 0.1
+    },
+    {
+     "name": "文部科学省共済組合",
+     "amount": 44607000,
+     "share": 0.1
+    },
+    {
+     "name": "国土交通省共済組合",
+     "amount": 19769000,
+     "share": 0.0
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2025": {
+   "recipientCount": 24,
+   "total": 72831711000,
+   "hhi": 5374,
+   "top": [
+    {
+     "name": "日本郵政共済組合",
+     "amount": 51281636236,
+     "share": 70.4
+    },
+    {
+     "name": "厚生労働省第二共済組合",
+     "amount": 14248034513,
+     "share": 19.6
+    },
+    {
+     "name": "国家公務員共済組合連合会職員共済組合",
+     "amount": 3115999000,
+     "share": 4.3
+    },
+    {
+     "name": "国家公務員共済組合連合会",
+     "amount": 2503459000,
+     "share": 3.4
+    },
+    {
+     "name": "財務省共済組合",
+     "amount": 1247237000,
+     "share": 1.7
+    },
+    {
+     "name": "エヌ・ティ・ティ企業年金基金",
+     "amount": 200430000,
+     "share": 0.3
+    },
+    {
+     "name": "日本鉄道共済組合",
+     "amount": 63888000,
+     "share": 0.1
+    },
+    {
+     "name": "防衛省共済組合",
+     "amount": 55923632,
+     "share": 0.1
+    },
+    {
+     "name": "文部科学省共済組合",
+     "amount": 45759000,
+     "share": 0.1
+    },
+    {
+     "name": "厚生労働省共済組合",
+     "amount": 13456000,
+     "share": 0.0
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2026": {
+   "recipientCount": 24,
+   "total": 85312318000,
+   "hhi": 5494,
+   "top": [
+    {
+     "name": "日本郵政共済組合",
+     "amount": 60903812000,
+     "share": 71.4
+    },
+    {
+     "name": "厚生労働省第二共済組合",
+     "amount": 16348759000,
+     "share": 19.2
+    },
+    {
+     "name": "国家公務員共済組合連合会職員共済組合",
+     "amount": 3720521000,
+     "share": 4.4
+    },
+    {
+     "name": "国家公務員共済組合連合会",
+     "amount": 2432369000,
+     "share": 2.9
+    },
+    {
+     "name": "財務省共済組合",
+     "amount": 1486558000,
+     "share": 1.7
+    },
+    {
+     "name": "NTT企業年金基金",
+     "amount": 185606000,
+     "share": 0.2
+    },
+    {
+     "name": "日本鉄道共済組合",
+     "amount": 59477000,
+     "share": 0.1
+    },
+    {
+     "name": "防衛省共済組合",
+     "amount": 58441000,
+     "share": 0.1
+    },
+    {
+     "name": "文部科学省共済組合",
+     "amount": 48048000,
+     "share": 0.1
+    },
+    {
+     "name": "厚生労働省共済組合",
+     "amount": 13369000,
+     "share": 0.0
+    }
+   ],
+   "rowsWithoutName": 0
+  }
+ },
+ "recipientChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "enteredTop5": [],
+   "leftTop5": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "enteredTop5": [],
+   "leftTop5": []
+  }
+ ]
+}

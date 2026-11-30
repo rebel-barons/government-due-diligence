@@ -1,0 +1,4425 @@
+{
+ "id": "650",
+ "name": "中間貯蔵関連事業",
+ "ministry": "復興庁",
+ "policyMinistry": "復興庁",
+ "selection": {
+  "rankInMinistry": 1,
+  "metric": 93259924000
+ },
+ "reviewYears": [
+  2024,
+  2025,
+  2026
+ ],
+ "sheets": {
+  "2024": {
+   "name": "中間貯蔵関連事業",
+   "ministry": "復興庁",
+   "policyMinistry": "復興庁",
+   "bureau": null,
+   "purpose": "福島県内の除染に伴って大量に発生した除去土壌等を、県外最終処分するまでの間、安全かつ集中的に管理・保管するため、中間貯蔵施設を国の責任で福島県内に整備するとともに、中間貯蔵後30年以内の県外最終処分に向けた技術開発や国民の理解醸成等の必要な措置を通じて、事故由来放射性物質による環境の汚染が人の健康又は生活環境に及ぼす影響を速やかに低減させる。",
+   "issues": "令和3年度末をもって、福島県内に仮置きされている除去土壌等（帰還困難区域内分を除く）について、中間貯蔵施設区域に概ね搬入が完了するなど、事業が着実に進捗している。特定復興再生拠点区域の除去土壌等についても速やかな中間貯蔵施設区域への搬入、処分、保管を行っており、新たに追加された特定帰還居住区域についても同様に対応を進める。／なお、中間貯蔵施設における除去土壌等の保管は最長で30年間（2044年度まで）継続して実施することから、適切に施設の維持・管理を行うほか、除去土壌等の県外最終処分に向けて、処分量の低減を図るため、再生利用に向けた取組を継続して実施する必要がある。",
+   "overview": "中間貯蔵施設の整備及び管理運営等を進めるため、下記事業を行う。／・中間貯蔵施設の整備等に必要な調査、用地の取得等／・中間貯蔵施設の整備、管理運営、除去土壌等の輸送等／・県外最終処分に向けた除去土壌等の減容・再生利用に関する技術開発等／・関係住民等の不安の払拭と理解の醸成を目的とした丁寧な情報提供",
+   "overviewUrl": "http://josen.env.go.jp/chukanchozou/about/",
+   "category": "前年度事業",
+   "startYear": 2012,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     449
+    ]
+   }
+  },
+  "2025": {
+   "name": "中間貯蔵関連事業",
+   "ministry": "復興庁",
+   "policyMinistry": "復興庁",
+   "bureau": null,
+   "purpose": "福島県内の除染に伴って大量に発生した除去土壌等を、県外最終処分するまでの間、安全かつ集中的に管理・保管するため、中間貯蔵施設を国の責任で福島県内に整備するとともに、中間貯蔵後30年以内の県外最終処分に向けた技術開発や国民の理解醸成等の必要な措置を通じて、事故由来放射性物質による環境の汚染が人の健康又は生活環境に及ぼす影響を速やかに低減させる。",
+   "issues": "令和3年度末をもって、福島県内に仮置きされている除去土壌等（帰還困難区域内分を除く）について、中間貯蔵施設区域に概ね搬入が完了するなど、事業が着実に進捗している。特定復興再生拠点区域の除去土壌等についても速やかな中間貯蔵施設区域への搬入、処分、保管を行っており、新たに追加された特定帰還居住区域についても同様に対応を進める。／なお、中間貯蔵施設における除去土壌等の保管は最長で30年間（2044年度まで）継続して実施することから、適切に施設の維持・管理を行うほか、除去土壌等の県外最終処分に向けて、処分量の低減を図るため、復興再生利用に向けた取組を継続して実施する必要がある。",
+   "overview": "中間貯蔵施設の整備及び管理運営等を進めるため、下記事業を行う。／・中間貯蔵施設の整備等に必要な調査、用地の取得等／・中間貯蔵施設の整備、管理運営、除去土壌等の輸送等／・県外最終処分に向けた除去土壌の再生利用（復興再生利用）の推進等／・関係住民等の不安の払拭と理解の醸成を目的とした丁寧な情報提供",
+   "overviewUrl": "http://josen.env.go.jp/chukanchozou/about/",
+   "category": "前年度事業",
+   "startYear": 2012,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     430
+    ]
+   }
+  },
+  "2026": {
+   "name": "中間貯蔵関連事業",
+   "ministry": "復興庁",
+   "policyMinistry": "復興庁",
+   "bureau": null,
+   "purpose": "福島県内で発生した除去土壌や廃棄物を中間貯蔵施設において適切に管理するとともに、帰還困難区域のうち、2020年代の帰還に向けて避難指示解除を目指す特定帰還居住区域の除染等により生じた除去土壌等の受入・分別処理や貯蔵を進めるなど、事故由来放射性物質による影響を速やかに低減し、福島の復興・再生の加速化に寄与することを目的とする。\nまた、中間貯蔵開始後30年以内（2045年３月まで）に福島県内で発生した除去土壌等の県外最終処分を完了する。",
+   "issues": "令和3年度末をもって、福島県内に仮置きされている除去土壌等（帰還困難区域を除く）について、中間貯蔵施設区域に概ね搬入が完了するなど、事業が着実に進捗している。帰還困難区域においても、特定復興再生拠点区域の除去土壌等について速やかな中間貯蔵施設区域への搬入、処分、保管を行っており、特定帰還居住区域についても同様に対応を進めている。なお、中間貯蔵施設における除去土壌等の保管は最長で30年間（2044年度まで）継続して実施することから、適切に施設の維持・管理を行うほか、除去土壌等の県外最終処分に向けて、処分量の低減を図るため、復興再生土の利用（復興再生利用）等の取組を推進する必要がある。",
+   "overview": "中間貯蔵施設の整備及び管理運営等を進めるため、下記事業を行う。\n・中間貯蔵施設の整備等に必要な調査、用地の取得等\n・中間貯蔵施設の整備、管理運営、除去土壌等の輸送等\n・県外最終処分に向けた除去土壌等の減容技術開発・復興再生利用の推進等\n・関係住民等の不安の払拭と理解の醸成を目的とした丁寧な情報提供",
+   "overviewUrl": "http://josen.env.go.jp/chukanchozou/about/",
+   "category": "前年度事業",
+   "startYear": 2012,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     417
+    ]
+   }
+  }
+ },
+ "financials": {
+  "2024": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 187240793000,
+    "supplementaryBudget": -10065247000,
+    "carryoverFromPrevious": 3185550000,
+    "reserveFunds": null,
+    "totalBudget": 180361096000,
+    "expenditure": 145654774000,
+    "nextYearRequest": 198105611000,
+    "executionRateReported": 80.8,
+    "changeReason": "仮置場から中間貯蔵施設への輸送や主要な施設整備、土壌の受入分別・貯蔵などの処理について、順調に進んでいることを踏まえ、引き続き事業を着実に進めるための必要額を計上したもの。",
+    "remarks": null,
+    "accounts": [
+     "東日本大震災復興特別会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      1877
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 198105611000,
+    "supplementaryBudget": -4165812000,
+    "carryoverFromPrevious": 22925927000,
+    "reserveFunds": null,
+    "totalBudget": 216865726000,
+    "expenditure": 198818231000,
+    "nextYearRequest": 178645598000,
+    "executionRateReported": 91.7,
+    "changeReason": "仮置場から中間貯蔵施設への輸送や主要な施設整備、土壌の受入分別・貯蔵などの処理について、順調に進んでいることを踏まえ、引き続き事業を着実に進めるための必要額を計上したもの。",
+    "remarks": null,
+    "accounts": [
+     "東日本大震災復興特別会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      1876
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 178645598000,
+    "supplementaryBudget": -15030215000,
+    "carryoverFromPrevious": 2470540000,
+    "reserveFunds": null,
+    "totalBudget": 166085923000,
+    "expenditure": 150018580000,
+    "nextYearRequest": 100806199000,
+    "executionRateReported": 90.3,
+    "changeReason": "将来にわたる中間貯蔵事業にかかる費用を削減するため、施設が老朽化し、また処理量が落ち着いた現状では過大となる土壌等の受入・分別施設を停止、解体し、施設規模が小さく、経済的な処理施設とすることとしており、令和6年度に土壌等の受入分別処理及び土壌貯蔵にかかる費用が一時的にかからなくなる等のため。",
+    "remarks": null,
+    "accounts": [
+     "東日本大震災復興",
+     "東日本大震災復興特別会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      1874,
+      1875
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 100806199000,
+    "supplementaryBudget": -13029993000,
+    "carryoverFromPrevious": 5483718000,
+    "reserveFunds": null,
+    "totalBudget": 93259924000,
+    "expenditure": null,
+    "nextYearRequest": 104493996000,
+    "executionRateReported": null,
+    "changeReason": "特定帰還居住区域等からの除去土壌等の処理に必要な受入分別施設の新設や、減容炉の安全な運用に必要となる点検整備に伴う費用の増加等",
+    "remarks": null,
+    "accounts": [
+     "東日本大震災復興"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      1873
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 187240793000,
+    "supplementaryBudget": -10065247000,
+    "carryoverFromPrevious": 3185550000,
+    "reserveFunds": null,
+    "totalBudget": 180361096000,
+    "expenditure": 145654774000,
+    "nextYearRequest": 198105611000,
+    "executionRateReported": 80.8,
+    "changeReason": "仮置場から中間貯蔵施設への輸送や主要な施設整備、土壌の受入分別・貯蔵などの処理について、順調に進んでいることを踏まえ、引き続き事業を着実に進めるための必要額を計上したもの。",
+    "remarks": null,
+    "accounts": [
+     "東日本大震災復興特別会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      2232
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 198105611000,
+    "supplementaryBudget": -4165812000,
+    "carryoverFromPrevious": 22925927000,
+    "reserveFunds": null,
+    "totalBudget": 216865726000,
+    "expenditure": 198818231000,
+    "nextYearRequest": 178645598000,
+    "executionRateReported": 91.7,
+    "changeReason": "仮置場から中間貯蔵施設への輸送や主要な施設整備、土壌の受入分別・貯蔵などの処理について、順調に進んでいることを踏まえ、引き続き事業を着実に進めるための必要額を計上したもの。",
+    "remarks": null,
+    "accounts": [
+     "東日本大震災復興特別会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      2231
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 178645598000,
+    "supplementaryBudget": -15030215000,
+    "carryoverFromPrevious": 2470540000,
+    "reserveFunds": null,
+    "totalBudget": 166085923000,
+    "expenditure": 150018580000,
+    "nextYearRequest": 100806199000,
+    "executionRateReported": 90.3,
+    "changeReason": "将来にわたる中間貯蔵事業にかかる費用を削減するため、施設が老朽化し、また処理量が落ち着いた現状では過大となる土壌等の受入・分別施設を停止、解体し、施設規模が小さく、経済的な処理施設とすることとしており、令和6年度に土壌等の受入分別処理及び土壌貯蔵にかかる費用が一時的にかからなくなる等のため。",
+    "remarks": null,
+    "accounts": [
+     "東日本大震災復興",
+     "東日本大震災復興特別会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      2229,
+      2230
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 100806199000,
+    "supplementaryBudget": -13029993000,
+    "carryoverFromPrevious": 5483718000,
+    "reserveFunds": null,
+    "totalBudget": 93259924000,
+    "expenditure": 69814029000,
+    "nextYearRequest": 104493996000,
+    "executionRateReported": 74.9,
+    "changeReason": "特定帰還居住区域等からの除去土壌等の処理に必要な受入分別施設の新設や、減容炉の安全な運用に必要となる点検整備に伴う費用の増加等",
+    "remarks": null,
+    "accounts": [
+     "東日本大震災復興"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      2228
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 104493996000,
+    "supplementaryBudget": -11997933000,
+    "carryoverFromPrevious": 5878025000,
+    "reserveFunds": null,
+    "totalBudget": 98374088000,
+    "expenditure": null,
+    "nextYearRequest": 99145276000,
+    "executionRateReported": null,
+    "changeReason": "特定帰還居住区域等からの除去土壌等の処理に必要な受入分別施設の新設に伴う費用の増加等の一方、事業進捗に伴う減容炉の点検整備の終了や中間貯蔵区域内の家屋等解体等の費用の減少により、全体額は減少。",
+    "remarks": null,
+    "accounts": [
+     "東日本大震災復興"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      2227
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 187240793000,
+    "supplementaryBudget": -10065247000,
+    "carryoverFromPrevious": 3185550000,
+    "reserveFunds": null,
+    "totalBudget": 180361096000,
+    "expenditure": 145654774000,
+    "nextYearRequest": 198105611000,
+    "executionRateReported": 80.8,
+    "changeReason": "仮置場から中間貯蔵施設への輸送や主要な施設整備、土壌の受入分別・貯蔵などの処理について、順調に進んでいることを踏まえ、引き続き事業を着実に進めるための必要額を計上したもの。",
+    "remarks": null,
+    "accounts": [
+     "東日本大震災復興特別会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      2569
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 198105611000,
+    "supplementaryBudget": -4165812000,
+    "carryoverFromPrevious": 22925927000,
+    "reserveFunds": null,
+    "totalBudget": 216865726000,
+    "expenditure": 198818231000,
+    "nextYearRequest": 178645598000,
+    "executionRateReported": 91.7,
+    "changeReason": "仮置場から中間貯蔵施設への輸送や主要な施設整備、土壌の受入分別・貯蔵などの処理について、順調に進んでいることを踏まえ、引き続き事業を着実に進めるための必要額を計上したもの。",
+    "remarks": null,
+    "accounts": [
+     "東日本大震災復興特別会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      2568
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 178645598000,
+    "supplementaryBudget": -15030215000,
+    "carryoverFromPrevious": 2470540000,
+    "reserveFunds": null,
+    "totalBudget": 166085923000,
+    "expenditure": 150018580000,
+    "nextYearRequest": 100806199000,
+    "executionRateReported": 90.3,
+    "changeReason": "将来にわたる中間貯蔵事業にかかる費用を削減するため、施設が老朽化し、また処理量が落ち着いた現状では過大となる土壌等の受入・分別施設を停止、解体し、施設規模が小さく、経済的な処理施設とすることとしており、令和6年度に土壌等の受入分別処理及び土壌貯蔵にかかる費用が一時的にかからなくなる等のため。",
+    "remarks": null,
+    "accounts": [
+     "東日本大震災復興",
+     "東日本大震災復興特別会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      2566,
+      2567
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 100806199000,
+    "supplementaryBudget": -13029993000,
+    "carryoverFromPrevious": 5483718000,
+    "reserveFunds": null,
+    "totalBudget": 93259924000,
+    "expenditure": 69814029000,
+    "nextYearRequest": 104493996000,
+    "executionRateReported": 74.9,
+    "changeReason": "特定帰還居住区域等からの除去土壌等の処理に必要な受入分別施設の新設や、減容炉の安全な運用に必要となる点検整備に伴う費用の増加等",
+    "remarks": null,
+    "accounts": [
+     "東日本大震災復興"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      2565
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 104493996000,
+    "supplementaryBudget": -11997933000,
+    "carryoverFromPrevious": 5878025000,
+    "reserveFunds": null,
+    "totalBudget": 98374088000,
+    "expenditure": 77560985483,
+    "nextYearRequest": 99145276000,
+    "executionRateReported": 78.8,
+    "changeReason": "特定帰還居住区域等からの除去土壌等の処理に必要な受入分別施設の新設に伴う費用の増加等の一方、事業進捗に伴う減容炉の点検整備の終了や中間貯蔵区域内の家屋等解体等の費用の減少により、全体額は減少。",
+    "remarks": null,
+    "accounts": [
+     "東日本大震災復興"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      2564
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2026,
+    "initialBudget": 99145276000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 5887852834,
+    "reserveFunds": null,
+    "totalBudget": 105033128834,
+    "expenditure": null,
+    "nextYearRequest": 105169918000,
+    "executionRateReported": null,
+    "changeReason": "事業進捗に伴う減容炉の処理費用が減少する一方で、 特定帰還居住区域等からの除去土壌等の輸送量の増や、処理に必要な受入分別施設の新設に伴う費用の増加等により、全体額は増加。",
+    "remarks": null,
+    "accounts": [
+     "東日本大震災復興"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      2563
+     ]
+    }
+   }
+  ]
+ },
+ "kpis": {
+  "2024": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "・中間貯蔵施設の整備等のための調査・用地の取得・除去土壌等の輸送・中間貯蔵施設の整備・中間貯蔵施設の管理運営・関係住民等の理解醸成を目的とした丁寧な情報提供　など",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      9104,
+      9105,
+      9106,
+      9107,
+      9108
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "福島県内市町村の復興",
+    "indicator": "除染により発生した除去土壌等が中間貯蔵施設区域への搬入完了した市町村数",
+    "unit": "市町村数",
+    "direction": "上がると良い指標",
+    "dataSource": "「中間貯蔵施設への搬入量の推移（帰還困難区域を含む）」環境省中間貯蔵施設情報サイト（http://josen.env.go.jp/chukanchozou/transportation/）なお、輸送が終了した市町村についても、今後輸送が必要となるものが生じた場合には輸送することとしています。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      9109,
+      9110,
+      9111,
+      9112
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "・中間貯蔵施設の整備等のための調査・用地の取得・除去土壌等の輸送・中間貯蔵施設の整備・中間貯蔵施設の管理運営・関係住民等の理解醸成を目的とした丁寧な情報提供　など",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      9127,
+      9128,
+      9129,
+      9130,
+      9131
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "福島県内市町村の復興",
+    "indicator": "除染により発生した除去土壌等が中間貯蔵施設区域への搬入完了した市町村数",
+    "unit": "市町村数",
+    "direction": "上がると良い指標",
+    "dataSource": "「中間貯蔵施設への搬入量の推移（帰還困難区域を含む）」環境省中間貯蔵施設情報サイト（http://josen.env.go.jp/chukanchozou/transportation/）なお、輸送が終了した市町村についても、今後輸送が必要となるものが生じた場合には輸送することとしています。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      9132,
+      9133,
+      9134,
+      9135
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "・中間貯蔵施設の整備等のための調査\n・用地の取得\n・除去土壌等の輸送\n・中間貯蔵施設の整備\n・中間貯蔵施設の管理運営\n・関係住民等の理解醸成を目的とした丁寧な情報提供　など",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2020": 4000000.0,
+      "2021": 2536000.0,
+      "2022": 812000.0,
+      "2023": 289000.0,
+      "2024": 295000.0,
+      "2025": 264000.0,
+      "2026": 448000.0
+     },
+     "actual": {
+      "2020": 3869199.0,
+      "2021": 2339280.0,
+      "2022": 567416.0,
+      "2023": 302499.0,
+      "2024": 323203.0,
+      "2025": 215294.0
+     },
+     "achievement": {
+      "2020": 96.7,
+      "2021": 92.2,
+      "2022": 69.9,
+      "2023": 104.7,
+      "2024": 109.6,
+      "2025": 81.6
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      9372,
+      9373,
+      9374,
+      9375,
+      9376
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "福島県内市町村の復興",
+    "indicator": "除染により発生した除去土壌等が中間貯蔵施設区域への搬入完了した市町村数",
+    "unit": "市町村数",
+    "direction": "上がると良い指標",
+    "dataSource": "「中間貯蔵施設への搬入量の推移（帰還困難区域を含む）」\n環境省中間貯蔵施設情報サイト（http://josen.env.go.jp/chukanchozou/transportation/）\nなお、輸送が終了した市町村についても、今後輸送が必要となるものが生じた場合には輸送することとしています。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2044": 1.0
+     },
+     "target": {
+      "2020": 47.0,
+      "2021": 47.0,
+      "2022": 47.0,
+      "2023": 47.0,
+      "2024": 47.0,
+      "2025": 47.0,
+      "2026": 47.0,
+      "2027": 47.0,
+      "2028": 47.0,
+      "2029": 47.0,
+      "2030": 47.0,
+      "2031": 47.0,
+      "2032": 47.0,
+      "2033": 47.0,
+      "2034": 47.0,
+      "2035": 47.0,
+      "2036": 47.0,
+      "2037": 47.0,
+      "2038": 47.0,
+      "2039": 47.0,
+      "2040": 47.0,
+      "2041": 47.0,
+      "2042": 47.0,
+      "2043": 47.0,
+      "2044": 47.0
+     },
+     "actual": {
+      "2020": 22.0,
+      "2021": 36.0,
+      "2022": 41.0,
+      "2023": 41.0,
+      "2024": 41.0,
+      "2025": 41.0
+     },
+     "achievement": {
+      "2020": 46.8,
+      "2021": 76.6,
+      "2022": 87.2,
+      "2023": 87.2,
+      "2024": 87.2,
+      "2025": 87.2
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      9377,
+      9378,
+      9379,
+      9380
+     ]
+    }
+   }
+  ]
+ },
+ "recipients": {
+  "2024": [
+   {
+    "block": "A",
+    "blockName": "環境本省",
+    "role": "中間貯蔵施設の整備等に係る政策決定等",
+    "blockTotal": 150018580000,
+    "name": "示達",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 140253311000,
+    "contractSummary": "示達",
+    "amount": 140253311000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9326
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "環境本省",
+    "role": "中間貯蔵施設の整備等に係る政策決定等",
+    "blockTotal": null,
+    "name": "中間貯蔵・環境安全事業株式会社",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 9338245000,
+    "contractSummary": "中間貯蔵施設の整備等に関する業務",
+    "amount": 9338245000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9327
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "環境本省",
+    "role": "中間貯蔵施設の整備等に係る政策決定等",
+    "blockTotal": null,
+    "name": "民間事業者等",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 402528000,
+    "contractSummary": "中間貯蔵施設の整備に必要な調査業務等",
+    "amount": 402528000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9328
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "環境本省",
+    "role": "中間貯蔵施設の整備等に係る政策決定等",
+    "blockTotal": null,
+    "name": "事務費",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 24496000,
+    "contractSummary": "賃金",
+    "amount": 17008000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9329
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "環境本省",
+    "role": "中間貯蔵施設の整備等に係る政策決定等",
+    "blockTotal": null,
+    "name": "事務費",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "職員旅費",
+    "amount": 6955000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9330
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "環境本省",
+    "role": "中間貯蔵施設の整備等に係る政策決定等",
+    "blockTotal": null,
+    "name": "事務費",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "委員謝金・旅費",
+    "amount": 318000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9331
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "環境本省",
+    "role": "中間貯蔵施設の整備等に係る政策決定等",
+    "blockTotal": null,
+    "name": "事務費",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "雑役務費",
+    "amount": 215000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9332
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の整備に必要な調査業務等",
+    "blockTotal": 402528000,
+    "name": "株式会社エックス都市研究所",
+    "corporateNumber": "4013301013616",
+    "isOther": false,
+    "recipientTotal": 200926000,
+    "contractSummary": "令和５年度除去土壌等の減容・再生利用技術開発戦略の具体化等に係る調査業務",
+    "amount": 200926000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 99.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9333
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の整備に必要な調査業務等",
+    "blockTotal": null,
+    "name": "株式会社電通アドギア",
+    "corporateNumber": "1010001139760",
+    "isOther": false,
+    "recipientTotal": 197208000,
+    "contractSummary": "令和５年度環境再生事業等の理解醸成等に関する効果検証業務",
+    "amount": 197208000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9334
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の整備に必要な調査業務等",
+    "blockTotal": null,
+    "name": "株式会社エレクトロニック・ライブラリー",
+    "corporateNumber": "3010701001805",
+    "isOther": false,
+    "recipientTotal": 2680000,
+    "contractSummary": "令和５年度環境再生事業等に関する基礎情報収集整理業務",
+    "amount": 2680000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": 1,
+    "winRate": 98.2,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9335
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の整備に必要な調査業務等",
+    "blockTotal": null,
+    "name": "エイジス九州株式会社",
+    "corporateNumber": "1290001100091",
+    "isOther": false,
+    "recipientTotal": 1714000,
+    "contractSummary": "令和５年度原子力災害からの環境の再生に関するコールセンター運営業務",
+    "amount": 1714000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 13,
+    "winRate": 37.9,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9336
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "中間貯蔵・環境安全事業株式会社",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": 9338245000,
+    "name": "中間貯蔵・環境安全事業株式会社",
+    "corporateNumber": "2010401053420",
+    "isOther": false,
+    "recipientTotal": 9338245000,
+    "contractSummary": "令和５年度中間貯蔵施設の管理等に関する委託業務",
+    "amount": 9338245000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9337
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の整備に必要な調査業務等",
+    "blockTotal": 93485000,
+    "name": "公益財団法人原子力安全研究協会",
+    "corporateNumber": "1010405009411",
+    "isOther": false,
+    "recipientTotal": 63910000,
+    "contractSummary": "放射線の被ばく線量評価等",
+    "amount": 63910000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9338
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の整備に必要な調査業務等",
+    "blockTotal": null,
+    "name": "株式会社電通ＰＲコンサルティング",
+    "corporateNumber": "2010001050792",
+    "isOther": false,
+    "recipientTotal": 29575000,
+    "contractSummary": "専門知見提供・アドバイザリー",
+    "amount": 29575000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9339
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": 5238938000,
+    "name": "株式会社三菱総合研究所",
+    "corporateNumber": "6010001030403",
+    "isOther": false,
+    "recipientTotal": 1241900000,
+    "contractSummary": "仮設灰処理施設で発生する飛灰を対象とした灰洗浄実証試験業務",
+    "amount": 1241900000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9340
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "株式会社アイ・ディー・エー",
+    "corporateNumber": "8070001006008",
+    "isOther": false,
+    "recipientTotal": 782980000,
+    "contractSummary": "大熊地区中間貯蔵施設工事監督支援補助業務",
+    "amount": 782980000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 98.9,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9341
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 760669000,
+    "contractSummary": "中間貯蔵施設の整備等",
+    "amount": 760669000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9342
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "パシフィックコンサルタンツ株式会社",
+    "corporateNumber": "8013401001509",
+    "isOther": false,
+    "recipientTotal": 572330000,
+    "contractSummary": "双葉地区中間貯蔵施設工事監督支援補助業務",
+    "amount": 572330000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 99.5,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9343
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "株式会社野村総合研究所",
+    "corporateNumber": "4010001054032",
+    "isOther": false,
+    "recipientTotal": 415250000,
+    "contractSummary": "中間貯蔵施設の管理等のための技術的課題解決支援補助業務",
+    "amount": 313500000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 99.1,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9344
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "株式会社野村総合研究所",
+    "corporateNumber": "4010001054032",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "中間貯蔵施設事業の情報の一元化管理の利用推進等支援業務",
+    "amount": 101750000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 99.4,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9345
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "東京パワーテクノロジー株式会社",
+    "corporateNumber": "6010401019392",
+    "isOther": false,
+    "recipientTotal": 409541000,
+    "contractSummary": "中間貯蔵施設区域内における分析業務",
+    "amount": 303380000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 94.4,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9346
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "東京パワーテクノロジー株式会社",
+    "corporateNumber": "6010401019392",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "中間貯蔵に係る放射線管理支援業務",
+    "amount": 59048000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": 62.8,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9347
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "東京パワーテクノロジー株式会社",
+    "corporateNumber": "6010401019392",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "緑地等維持管理業務",
+    "amount": 38830000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 92.4,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9348
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "東京パワーテクノロジー株式会社",
+    "corporateNumber": "6010401019392",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "中間貯蔵施設区域内における大気中放射能濃度等測定試料採取等業務",
+    "amount": 4290000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 56.7,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9349
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "東京パワーテクノロジー株式会社",
+    "corporateNumber": "6010401019392",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "土壌等保管場等における地下水等の採取業務",
+    "amount": 3993000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 4,
+    "winRate": 42.7,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9350
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "いであ株式会社",
+    "corporateNumber": "7010901005494",
+    "isOther": false,
+    "recipientTotal": 388960000,
+    "contractSummary": "中間貯蔵施設区域内家屋等解体工事監督支援補助業務",
+    "amount": 388960000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 97.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9351
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "日本電気株式会社",
+    "corporateNumber": "7010401022916",
+    "isOther": false,
+    "recipientTotal": 229290000,
+    "contractSummary": "総合管理システムの保守・運用業務",
+    "amount": 229290000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": 99.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9352
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "株式会社アスム",
+    "corporateNumber": "8380001024003",
+    "isOther": false,
+    "recipientTotal": 163391000,
+    "contractSummary": "中間貯蔵施設区域におけるスクリーニング業務",
+    "amount": 163391000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 4,
+    "winRate": 60.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9353
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "株式会社ＪＥＭＳ",
+    "corporateNumber": "9050001016544",
+    "isOther": false,
+    "recipientTotal": 143162000,
+    "contractSummary": "施設実績管理システムの保守・運用業務",
+    "amount": 143162000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": 93.6,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9354
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "鹿島環境エンジニアリング株式会社",
+    "corporateNumber": "4010401039186",
+    "isOther": false,
+    "recipientTotal": 131465000,
+    "contractSummary": "土壌貯蔵施設(大熊①)浸出水処理運転維持管理業務",
+    "amount": 71744000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 95.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9355
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "鹿島環境エンジニアリング株式会社",
+    "corporateNumber": "4010401039186",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "土壌貯蔵施設(双葉②)浸出水処理運転維持管理業務",
+    "amount": 59721000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 80.2,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9356
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "福島地方環境事務所",
+    "role": "中間貯蔵施設の整備等に係る業務",
+    "blockTotal": 140253311000,
+    "name": "民間事業者等",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 139735940000,
+    "contractSummary": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "amount": 139735940000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9357
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "福島地方環境事務所",
+    "role": "中間貯蔵施設の整備等に係る業務",
+    "blockTotal": null,
+    "name": "土地所有者等",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 422431000,
+    "contractSummary": "中間貯蔵施設の整備に係る用地確保等",
+    "amount": 422431000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9358
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "福島地方環境事務所",
+    "role": "中間貯蔵施設の整備等に係る業務",
+    "blockTotal": null,
+    "name": "事務費",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 94940000,
+    "contractSummary": "賃金",
+    "amount": 94691000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9359
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "福島地方環境事務所",
+    "role": "中間貯蔵施設の整備等に係る業務",
+    "blockTotal": null,
+    "name": "事務費",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "備品・消耗品費",
+    "amount": 198000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9360
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "福島地方環境事務所",
+    "role": "中間貯蔵施設の整備等に係る業務",
+    "blockTotal": null,
+    "name": "事務費",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "委員謝金・旅費",
+    "amount": 51000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9361
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": 139735940000,
+    "name": "ＪＦＥ・前田特定業務共同企業体",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 26173696000,
+    "contractSummary": "令和５年度の双葉町減容化施設（中間貯蔵施設）における廃棄物処理その２業務",
+    "amount": 26173696000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9362
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "清水・竹中土木・東洋特定建設工事共同企業体",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 25367300000,
+    "contractSummary": "令和２年度中間貯蔵施設(大熊４工区)の受入分別処理･貯蔵工事",
+    "amount": 13205000000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9363
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "清水・竹中土木・東洋特定建設工事共同企業体",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和２年度中間貯蔵施設(大熊２工区)の受入分別処理･貯蔵工事",
+    "amount": 12162300000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9364
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "大林・東亜・鉄建特定建設工事共同企業体",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 24472800000,
+    "contractSummary": "令和２年度中間貯蔵施設(大熊５工区)の受入分別処理･貯蔵工事",
+    "amount": 13525100000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9365
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "大林・東亜・鉄建特定建設工事共同企業体",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和２・３・４・５年度飯舘村長泥地区環境再生利用事業盛土等工事",
+    "amount": 10947700000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9366
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "新日鉄・クボタ・大林・ＴＰＴ特定共同企業体",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 23211555000,
+    "contractSummary": "令和５年度の双葉町減容化施設（中間貯蔵施設）における廃棄物処理その１業務",
+    "amount": 23211555000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9367
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 11122531000,
+    "contractSummary": "中間貯蔵施設の整備等",
+    "amount": 11122531000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9368
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "前田・奥村・鴻池特定建設工事共同企業体",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 10417000000,
+    "contractSummary": "令和２年度中間貯蔵施設(双葉１工区)の受入分別処理･貯蔵工事",
+    "amount": 10417000000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9369
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "大林・熊谷・大本特定建設工事共同企業体",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 8235000000,
+    "contractSummary": "令和２年度中間貯蔵施設(大熊３工区)の受入分別処理･貯蔵工事",
+    "amount": 8235000000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9370
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "三菱・鹿島共同企業体",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 4427645000,
+    "contractSummary": "令和５年度から令和６年度までの大熊町における廃棄物処理業務（減容化処理）",
+    "amount": 4427645000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9371
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "西松建設株式会社",
+    "corporateNumber": "8010401021454",
+    "isOther": false,
+    "recipientTotal": 4405413000,
+    "contractSummary": "令和４年度相双地区除去土壌等輸送工事",
+    "amount": 1218098000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9372
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "西松建設株式会社",
+    "corporateNumber": "8010401021454",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和５年度中間貯蔵飯舘長泥地区除去土壌等輸送工事",
+    "amount": 1190200000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 4,
+    "winRate": 92.1,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9373
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "西松建設株式会社",
+    "corporateNumber": "8010401021454",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４年度中間貯蔵施設区域内家屋等解体工事（その２）",
+    "amount": 1000050000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9374
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "西松建設株式会社",
+    "corporateNumber": "8010401021454",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４年度焼却灰・除去土壌等輸送工事",
+    "amount": 547110000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9375
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "西松建設株式会社",
+    "corporateNumber": "8010401021454",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和５年度中間貯蔵飯舘小宮中屋敷地区除去土壌等輸送工事（その2）",
+    "amount": 449955000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 5,
+    "winRate": 91.2,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9376
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "民間事業者等",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "安藤ハザマ・淺沼・岩田地崎特定建設工事共同企業体",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 1903000000,
+    "contractSummary": "令和２年度中間貯蔵(双葉３工区)土壌貯蔵施設工事",
+    "amount": 1903000000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9377
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "土地所有者等",
+    "role": "中間貯蔵施設の整備に係る用地確保等",
+    "blockTotal": 422431000,
+    "name": "土地所有者等",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 422431000,
+    "contractSummary": "中間貯蔵施設の整備に係る用地確保等",
+    "amount": 422431000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      9378
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "block": "A",
+    "blockName": "環境省",
+    "role": "復興庁からの移替予算の執行",
+    "blockTotal": 9542757000,
+    "name": "環境省",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 9542757000,
+    "contractSummary": "移替",
+    "amount": 9542757000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9342
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "間接経費",
+    "role": "間接経費",
+    "blockTotal": 27618000,
+    "name": "間接経費",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 27618000,
+    "contractSummary": "間接経費",
+    "amount": 27618000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9343
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社エックス都市研究所ほか",
+    "role": "中間貯蔵施設の整備に必要な調査業務等",
+    "blockTotal": 511863000,
+    "name": "株式会社エックス都市研究所",
+    "corporateNumber": "4013301013616",
+    "isOther": false,
+    "recipientTotal": 299618000,
+    "contractSummary": "令和6 年度除去土壌等の減容・再生利用技術開発戦略の具体化等に係る調査業務",
+    "amount": 299618000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 99.4,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9344
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社エックス都市研究所ほか",
+    "role": "中間貯蔵施設の整備に必要な調査業務等",
+    "blockTotal": null,
+    "name": "株式会社電通アドギア",
+    "corporateNumber": "1010001139760",
+    "isOther": false,
+    "recipientTotal": 185598000,
+    "contractSummary": "令和６年度環境再生事業等の理解醸成等に関するイベント企画運営業務",
+    "amount": 93968000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 3,
+    "winRate": 99.2,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9345
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社エックス都市研究所ほか",
+    "role": "中間貯蔵施設の整備に必要な調査業務等",
+    "blockTotal": null,
+    "name": "株式会社電通アドギア",
+    "corporateNumber": "1010001139760",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和６年度環境再生事業等の理解醸成等に関する情報発信業務",
+    "amount": 67272000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 95.1,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9346
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社エックス都市研究所ほか",
+    "role": "中間貯蔵施設の整備に必要な調査業務等",
+    "blockTotal": null,
+    "name": "株式会社電通アドギア",
+    "corporateNumber": "1010001139760",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和６年度環境再生事業等の理解醸成等に関するＷｅｂサイト運営業務",
+    "amount": 22078000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 82.3,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9347
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社エックス都市研究所ほか",
+    "role": "中間貯蔵施設の整備に必要な調査業務等",
+    "blockTotal": null,
+    "name": "株式会社電通アドギア",
+    "corporateNumber": "1010001139760",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和６年度環境再生事業等の理解醸成等に関するＷｅｂサイト基盤移行業務",
+    "amount": 1284000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 4,
+    "winRate": 89.6,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9348
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社エックス都市研究所ほか",
+    "role": "中間貯蔵施設の整備に必要な調査業務等",
+    "blockTotal": null,
+    "name": "株式会社電通アドギア",
+    "corporateNumber": "1010001139760",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和６年度環境再生事業等に係る意見募集の結果の調査・整理業務",
+    "amount": 996000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": 99.9,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9349
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社エックス都市研究所ほか",
+    "role": "中間貯蔵施設の整備に必要な調査業務等",
+    "blockTotal": null,
+    "name": "株式会社ＪＴＢ",
+    "corporateNumber": "8010701012863",
+    "isOther": false,
+    "recipientTotal": 22719000,
+    "contractSummary": "令和６年度環境再生事業等の理解醸成等に関する現地見学会運営業務",
+    "amount": 22719000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 54.3,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9350
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社エックス都市研究所ほか",
+    "role": "中間貯蔵施設の整備に必要な調査業務等",
+    "blockTotal": null,
+    "name": "株式会社エレクトロニック・ライブラリー",
+    "corporateNumber": "3010701001805",
+    "isOther": false,
+    "recipientTotal": 3293000,
+    "contractSummary": "令和６年度環境再生事業等に関する基礎情報収集整理業務",
+    "amount": 3293000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": 1,
+    "winRate": 98.1,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9351
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社エックス都市研究所ほか",
+    "role": "中間貯蔵施設の整備に必要な調査業務等",
+    "blockTotal": null,
+    "name": "ＮＵＷＯＲＫＳ株式会社",
+    "corporateNumber": "4013301044132",
+    "isOther": false,
+    "recipientTotal": 635000,
+    "contractSummary": "令和６年度原子力災害からの環境の再生に関するコールセンター運営業務",
+    "amount": 635000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 17,
+    "winRate": 23.1,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9352
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "中間貯蔵・環境安全事業株式会社",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": 9003276000,
+    "name": "中間貯蔵・環境安全事業株式会社",
+    "corporateNumber": "2010401053420",
+    "isOther": false,
+    "recipientTotal": 9003276000,
+    "contractSummary": "令和６年度中間貯蔵施設の管理等に関する委託業務",
+    "amount": 9003276000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 99.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9353
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "公益財団法人原子力安全研究協会ほか",
+    "role": "中間貯蔵施設の整備に必要な調査業務等",
+    "blockTotal": 83836000,
+    "name": "公益財団法人原子力安全研究協会",
+    "corporateNumber": "1010405009411",
+    "isOther": false,
+    "recipientTotal": 73150000,
+    "contractSummary": "放射線の被ばく線量評価等",
+    "amount": 73150000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9354
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "公益財団法人原子力安全研究協会ほか",
+    "role": "中間貯蔵施設の整備に必要な調査業務等",
+    "blockTotal": null,
+    "name": "コクーンラボ株式会社",
+    "corporateNumber": "8010401126006",
+    "isOther": false,
+    "recipientTotal": 10686000,
+    "contractSummary": "現地見学会の実施に係る集客及び当日の運営サポート等",
+    "amount": 10686000,
+    "contractMethod": "その他",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9355
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社アイ・ディー・エーほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": 4251497000,
+    "name": "株式会社アイ・ディー・エー",
+    "corporateNumber": "8070001006008",
+    "isOther": false,
+    "recipientTotal": 688754000,
+    "contractSummary": "中間貯蔵施設区域内家屋等解体工事監督支援補助業務",
+    "amount": 419232000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 79.1,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9356
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社アイ・ディー・エーほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "株式会社アイ・ディー・エー",
+    "corporateNumber": "8070001006008",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "中間貯蔵施設区域内大熊地区入退ゲート管理業務",
+    "amount": 269522000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 95.3,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9357
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社アイ・ディー・エーほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "東京パワーテクノロジー株式会社",
+    "corporateNumber": "6010401019392",
+    "isOther": false,
+    "recipientTotal": 650243000,
+    "contractSummary": "中間貯蔵施設区域内における分析業務",
+    "amount": 326700000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 98.4,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9358
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社アイ・ディー・エーほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "東京パワーテクノロジー株式会社",
+    "corporateNumber": "6010401019392",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "中間貯蔵施設区域内（大熊）緑地維持管理・除草・伐採業務",
+    "amount": 141790000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 99.6,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9359
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社アイ・ディー・エーほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "東京パワーテクノロジー株式会社",
+    "corporateNumber": "6010401019392",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "土壌貯蔵施設（双葉①西、双葉②、双葉③）浸出水処理運転維持管理業務",
+    "amount": 96888000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 95.2,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9360
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社アイ・ディー・エーほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "東京パワーテクノロジー株式会社",
+    "corporateNumber": "6010401019392",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "中間貯蔵施設区域内（双葉）緑地維持管理・除草・伐採業務",
+    "amount": 83600000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 77.9,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9361
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社アイ・ディー・エーほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "東京パワーテクノロジー株式会社",
+    "corporateNumber": "6010401019392",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "中間貯蔵施設区域内における大気中放射能濃度等測定試料採取等業務",
+    "amount": 1265000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 53.7,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9362
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社アイ・ディー・エーほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "株式会社三菱総合研究所",
+    "corporateNumber": "6010001030403",
+    "isOther": false,
+    "recipientTotal": 618860000,
+    "contractSummary": "仮設灰処理施設で発生する飛灰を対象とした灰洗浄実証試験業務",
+    "amount": 618860000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9363
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社アイ・ディー・エーほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 462938000,
+    "contractSummary": "その他",
+    "amount": 462938000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9364
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社アイ・ディー・エーほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "株式会社野村総合研究所",
+    "corporateNumber": "4010001054032",
+    "isOther": false,
+    "recipientTotal": 414260000,
+    "contractSummary": "工事収束に伴う諸課題への対応支援補助業務",
+    "amount": 300960000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 99.8,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9365
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社アイ・ディー・エーほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "株式会社野村総合研究所",
+    "corporateNumber": "4010001054032",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "中間貯蔵施設事業の情報の一元化管理の利用推進等支援業務",
+    "amount": 113300000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 99.8,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9366
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社アイ・ディー・エーほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "パシフィックコンサルタンツ株式会社",
+    "corporateNumber": "8013401001509",
+    "isOther": false,
+    "recipientTotal": 400730000,
+    "contractSummary": "中間貯蔵施設区域内双葉地区入退ゲート管理業務",
+    "amount": 248270000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 97.5,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9367
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社アイ・ディー・エーほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "パシフィックコンサルタンツ株式会社",
+    "corporateNumber": "8013401001509",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "中間貯蔵施設区域内道路盛土実証事業支援補助業務",
+    "amount": 152460000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 99.7,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9368
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社アイ・ディー・エーほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "株式会社アスム",
+    "corporateNumber": "8380001024003",
+    "isOther": false,
+    "recipientTotal": 306532000,
+    "contractSummary": "中間貯蔵施設区域におけるスクリーニング業務",
+    "amount": 202140000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 75.7,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9369
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社アイ・ディー・エーほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "株式会社アスム",
+    "corporateNumber": "8380001024003",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "中間貯蔵に係る放射線管理支援業務",
+    "amount": 66966000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 67.2,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9370
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社アイ・ディー・エーほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "株式会社アスム",
+    "corporateNumber": "8380001024003",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "中間貯蔵施設区域内向畑入退ゲート管理業務(その2)",
+    "amount": 15081000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 59.5,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9371
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社アイ・ディー・エーほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "株式会社アスム",
+    "corporateNumber": "8380001024003",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "中間貯蔵施設区域内双葉町拠点№６入退ゲート管理業務",
+    "amount": 8973000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 63.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9372
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社アイ・ディー・エーほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "株式会社アスム",
+    "corporateNumber": "8380001024003",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "中間貯蔵施設区域内向畑入退ゲート管理業務",
+    "amount": 8543000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 63.1,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9373
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社アイ・ディー・エーほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "株式会社アスム",
+    "corporateNumber": "8380001024003",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "土壌等保管場等における地下水等の採取業務",
+    "amount": 4829000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 43.7,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9374
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社アイ・ディー・エーほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "日本電気株式会社",
+    "corporateNumber": "7010401022916",
+    "isOther": false,
+    "recipientTotal": 297346000,
+    "contractSummary": "総合管理システムの保守・運用業務",
+    "amount": 297346000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 99.8,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9375
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社アイ・ディー・エーほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "株式会社ＪＥＭＳ",
+    "corporateNumber": "9050001016544",
+    "isOther": false,
+    "recipientTotal": 167854000,
+    "contractSummary": "施設実績管理システムの保守・運用業務",
+    "amount": 167854000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 93.1,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9376
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社アイ・ディー・エーほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "清水建設株式会社",
+    "corporateNumber": "1010401013565",
+    "isOther": false,
+    "recipientTotal": 156860000,
+    "contractSummary": "土壌貯蔵施設（大熊①、大熊②、大熊④）浸出水処理運転維持管理業務",
+    "amount": 156860000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 98.3,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9377
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社アイ・ディー・エーほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "鹿島環境エンジニアリング株式会社",
+    "corporateNumber": "4010401039186",
+    "isOther": false,
+    "recipientTotal": 87120000,
+    "contractSummary": "土壌貯蔵施設（大熊③、大熊⑤）浸出水処理運転維持管理業務",
+    "amount": 87120000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 89.3,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9378
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "福島地方環境事務所",
+    "role": "復興庁からの移替予算の執行",
+    "blockTotal": 60271272000,
+    "name": "福島",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 60271272000,
+    "contractSummary": "福島地方環境事務所への示達",
+    "amount": 60271272000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9379
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "間接経費",
+    "role": "間接経費",
+    "blockTotal": 50004000,
+    "name": "間接経費",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 50004000,
+    "contractSummary": "間接経費",
+    "amount": 50004000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9380
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "新日鉄・クボタ・大林・ＴＰＴ特定共同企業体ほか",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": 59767449000,
+    "name": "新日鉄・クボタ・大林・ＴＰＴ特定共同企業体",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 20652461000,
+    "contractSummary": "令和６年度から令和７年度までの双葉町減容化施設（中間貯蔵施設）における廃棄物処理その１業務",
+    "amount": 20652461000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9381
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "新日鉄・クボタ・大林・ＴＰＴ特定共同企業体ほか",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "ＪＦＥ・前田特定業務共同企業体",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 17775188000,
+    "contractSummary": "令和６年度から令和７年度までの双葉町減容化施設（中間貯蔵施設）における廃棄物処理その２業務",
+    "amount": 17775188000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9382
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "新日鉄・クボタ・大林・ＴＰＴ特定共同企業体ほか",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 6335478000,
+    "contractSummary": "その他",
+    "amount": 6335478000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9383
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "新日鉄・クボタ・大林・ＴＰＴ特定共同企業体ほか",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "三菱・鹿島共同企業体",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 4903428000,
+    "contractSummary": "令和５年度から令和６年度までの大熊町における廃棄物処理業務（減容化処理）",
+    "amount": 4903428000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9384
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "新日鉄・クボタ・大林・ＴＰＴ特定共同企業体ほか",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "西松建設株式会社",
+    "corporateNumber": "8010401021454",
+    "isOther": false,
+    "recipientTotal": 2287240000,
+    "contractSummary": "令和４年度中間貯蔵施設区域内家屋等解体工事(その２)",
+    "amount": 1569545000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9385
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "新日鉄・クボタ・大林・ＴＰＴ特定共同企業体ほか",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "西松建設株式会社",
+    "corporateNumber": "8010401021454",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和５年度中間貯蔵飯舘小宮中屋敷地区除去土壌等輸送工事（その２）",
+    "amount": 717695000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9386
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "新日鉄・クボタ・大林・ＴＰＴ特定共同企業体ほか",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "前田建設工業株式会社",
+    "corporateNumber": "4010001008789",
+    "isOther": false,
+    "recipientTotal": 2070499000,
+    "contractSummary": "令和４年度中間貯蔵施設区域内特殊施設等解体工事",
+    "amount": 2070499000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9387
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "新日鉄・クボタ・大林・ＴＰＴ特定共同企業体ほか",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "安藤ハザマ・岩田地崎・不動テトラ特定建設工事共同企業体",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1715655000,
+    "contractSummary": "令和４年度中間貯蔵施設区域内家屋等解体工事（その１）",
+    "amount": 1715655000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9388
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "新日鉄・クボタ・大林・ＴＰＴ特定共同企業体ほか",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "戸田建設株式会社",
+    "corporateNumber": "6010001034874",
+    "isOther": false,
+    "recipientTotal": 1160500000,
+    "contractSummary": "令和６年度中間貯蔵飯舘小宮中屋敷地区除去土壌等輸送工事",
+    "amount": 1160500000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 6,
+    "winRate": 92.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9389
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "新日鉄・クボタ・大林・ＴＰＴ特定共同企業体ほか",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "株式会社日新土建",
+    "corporateNumber": "3380001001130",
+    "isOther": false,
+    "recipientTotal": 1067000000,
+    "contractSummary": "令和６年度中間貯蔵浪江地区除去土壌等輸送工事",
+    "amount": 539000000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 4,
+    "winRate": 95.9,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9390
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "新日鉄・クボタ・大林・ＴＰＴ特定共同企業体ほか",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "株式会社日新土建",
+    "corporateNumber": "3380001001130",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和５年度中間貯蔵飯舘曲田地区除去土壌等輸送工事",
+    "amount": 302940000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9391
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "新日鉄・クボタ・大林・ＴＰＴ特定共同企業体ほか",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "株式会社日新土建",
+    "corporateNumber": "3380001001130",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和６年度中間貯蔵大熊地区除去土壌等輸送工事（その２）",
+    "amount": 225060000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 3,
+    "winRate": 92.3,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9392
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "新日鉄・クボタ・大林・ＴＰＴ特定共同企業体ほか",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "株式会社フジタ",
+    "corporateNumber": "8011001039242",
+    "isOther": false,
+    "recipientTotal": 967500000,
+    "contractSummary": "令和５年度中間貯蔵家屋等解体工事（その１）",
+    "amount": 967500000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9393
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "新日鉄・クボタ・大林・ＴＰＴ特定共同企業体ほか",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "鹿島・東急特定建設工事共同企業体",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 832500000,
+    "contractSummary": "令和５年度中間貯蔵家屋等解体工事（その２）",
+    "amount": 832500000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9394
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "土地所有者等",
+    "role": "中間貯蔵施設の整備に係る用地確保等",
+    "blockTotal": 453819000,
+    "name": "土地所有者等",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 453819000,
+    "contractSummary": "中間貯蔵施設の整備に係る用地確保等",
+    "amount": 453819000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      9395
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "block": "A",
+    "blockName": "環境省",
+    "role": "復興庁からの移替予算の執行",
+    "blockTotal": 8560954000,
+    "name": "環境省",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 8560954000,
+    "contractSummary": "移替",
+    "amount": 8560954000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9481
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "間接経費",
+    "role": "間接経費",
+    "blockTotal": 28937456,
+    "name": "間接経費",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 28937456,
+    "contractSummary": "間接経費",
+    "amount": 28937456,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9482
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社産業経済新聞社ほか",
+    "role": "中間貯蔵施設の整備に必要な調査業務等",
+    "blockTotal": 566947949,
+    "name": "株式会社産業経済新聞社",
+    "corporateNumber": "4010001017427",
+    "isOther": false,
+    "recipientTotal": 117852153,
+    "contractSummary": "令和７年度環境再生事業等の理解醸成等に向けたイベント企画運営業務",
+    "amount": 117852153,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 97.3,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9483
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社産業経済新聞社ほか",
+    "role": "中間貯蔵施設の整備に必要な調査業務等",
+    "blockTotal": null,
+    "name": "株式会社エックス都市研究所",
+    "corporateNumber": "4013301013616",
+    "isOther": false,
+    "recipientTotal": 103292087,
+    "contractSummary": "令和７年度除去土壌等の復興再生利用・最終処分等に向けた検討に係る調査業務",
+    "amount": 103292087,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 93.3,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9484
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社産業経済新聞社ほか",
+    "role": "中間貯蔵施設の整備に必要な調査業務等",
+    "blockTotal": null,
+    "name": "株式会社電通アドギア",
+    "corporateNumber": "1010001139760",
+    "isOther": false,
+    "recipientTotal": 94517799,
+    "contractSummary": "令和７年度除去土壌等の福島県外最終処分等に向けた取組に関する全国的な理解醸成及び社会的受容性の段階的な拡大・深化に向けた現地見学会運営業務",
+    "amount": 35488722,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 97.6,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9485
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社産業経済新聞社ほか",
+    "role": "中間貯蔵施設の整備に必要な調査業務等",
+    "blockTotal": null,
+    "name": "株式会社電通アドギア",
+    "corporateNumber": "1010001139760",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和７年度環境再生事業等の理解醸成等に関するＷｅｂサイト運営業務",
+    "amount": 23999914,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 91.2,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9486
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社産業経済新聞社ほか",
+    "role": "中間貯蔵施設の整備に必要な調査業務等",
+    "blockTotal": null,
+    "name": "株式会社電通アドギア",
+    "corporateNumber": "1010001139760",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和７年度環境再生事業等の理解醸成等に向けた現地見学会運営業務",
+    "amount": 18553346,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 99.6,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9487
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社産業経済新聞社ほか",
+    "role": "中間貯蔵施設の整備に必要な調査業務等",
+    "blockTotal": null,
+    "name": "株式会社電通アドギア",
+    "corporateNumber": "1010001139760",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和７年度環境再生事業等の理解醸成等に向けた講義・ワークショップ運営業務",
+    "amount": 16475817,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 98.8,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9488
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社産業経済新聞社ほか",
+    "role": "中間貯蔵施設の整備に必要な調査業務等",
+    "blockTotal": null,
+    "name": "ＡＮＡあきんど株式会社",
+    "corporateNumber": "8010401046352",
+    "isOther": false,
+    "recipientTotal": 75327419,
+    "contractSummary": "令和７年度環境再生事業等の理解醸成等に係る公共交通機関を活用した情報発信業務",
+    "amount": 75327419,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 98.5,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9489
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社産業経済新聞社ほか",
+    "role": "中間貯蔵施設の整備に必要な調査業務等",
+    "blockTotal": null,
+    "name": "株式会社オリコム",
+    "corporateNumber": "1010401006924",
+    "isOther": false,
+    "recipientTotal": 64327921,
+    "contractSummary": "令和７年度環境再生事業等の理解醸成等に係るメディア等を活用した国内向け広告等を通じた情報発信業務",
+    "amount": 63755921,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 4,
+    "winRate": 39.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9490
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社産業経済新聞社ほか",
+    "role": "中間貯蔵施設の整備に必要な調査業務等",
+    "blockTotal": null,
+    "name": "株式会社オリコム",
+    "corporateNumber": "1010401006924",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和７年度環境再生事業等の理解醸成等に係る動画加工業務",
+    "amount": 572000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9491
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社産業経済新聞社ほか",
+    "role": "中間貯蔵施設の整備に必要な調査業務等",
+    "blockTotal": null,
+    "name": "株式会社読売エージェンシー",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 54828085,
+    "contractSummary": "令和７年度除去土壌等の福島県外最終処分等に向けた取組に関する全国的な理解醸成及び社会的受容性の段階的な拡大・深化に向けたワークショップ運営業務",
+    "amount": 54373125,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 84.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9492
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社産業経済新聞社ほか",
+    "role": "中間貯蔵施設の整備に必要な調査業務等",
+    "blockTotal": null,
+    "name": "株式会社読売エージェンシー",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和７年度環境再生事業等の理解醸成等に係る広報物作成業務",
+    "amount": 454960,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9493
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社産業経済新聞社ほか",
+    "role": "中間貯蔵施設の整備に必要な調査業務等",
+    "blockTotal": null,
+    "name": "株式会社電通総研",
+    "corporateNumber": "7010401053829",
+    "isOther": false,
+    "recipientTotal": 25869100,
+    "contractSummary": "令和７年度環境再生事業等の理解醸成等に向けた取組の効果の検証・検討等業務",
+    "amount": 25869100,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 84.7,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9494
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社産業経済新聞社ほか",
+    "role": "中間貯蔵施設の整備に必要な調査業務等",
+    "blockTotal": null,
+    "name": "株式会社電通ＰＲコンサルティング",
+    "corporateNumber": "2010001050792",
+    "isOther": false,
+    "recipientTotal": 24407676,
+    "contractSummary": "令和７年度環境再生事業等の理解醸成等に向けた情報発信業務",
+    "amount": 24407676,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 97.3,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9495
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社産業経済新聞社ほか",
+    "role": "中間貯蔵施設の整備に必要な調査業務等",
+    "blockTotal": null,
+    "name": "株式会社エレクトロニック・ライブラリー",
+    "corporateNumber": "3010701001805",
+    "isOther": false,
+    "recipientTotal": 3355535,
+    "contractSummary": "令和７年度環境再生事業等に関する基礎情報収集整理業務",
+    "amount": 3355535,
+    "contractMethod": "随意契約（公募）",
+    "bidders": 1,
+    "winRate": 98.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9496
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社産業経済新聞社ほか",
+    "role": "中間貯蔵施設の整備に必要な調査業務等",
+    "blockTotal": null,
+    "name": "除去土壌等減容化・再生利用技術研究組合",
+    "corporateNumber": "4010005025194",
+    "isOther": false,
+    "recipientTotal": 2854352,
+    "contractSummary": "令和７年度復興再生利用調査・検討業務",
+    "amount": 1920030,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9497
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社産業経済新聞社ほか",
+    "role": "中間貯蔵施設の整備に必要な調査業務等",
+    "blockTotal": null,
+    "name": "除去土壌等減容化・再生利用技術研究組合",
+    "corporateNumber": "4010005025194",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和７年度除去土壌活用に向けた除去土壌運搬等の緊急時対応業務",
+    "amount": 934322,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9498
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社産業経済新聞社ほか",
+    "role": "中間貯蔵施設の整備に必要な調査業務等",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 315822,
+    "contractSummary": "その他",
+    "amount": 315822,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9499
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "中間貯蔵・環境安全事業株式会社",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": 7965068833,
+    "name": "中間貯蔵・環境安全事業株式会社",
+    "corporateNumber": "2010401053420",
+    "isOther": false,
+    "recipientTotal": 7965068833,
+    "contractSummary": "令和７年度中間貯蔵施設の管理等に関する委託業務",
+    "amount": 7965068833,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 98.7,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9500
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "全日空商事株式会社ほか",
+    "role": "環境再生事業等の理解醸成等",
+    "blockTotal": 103400000,
+    "name": "全日空商事株式会社",
+    "corporateNumber": "3010401036985",
+    "isOther": false,
+    "recipientTotal": 64900000,
+    "contractSummary": "輸送手段内提供物品（茶菓）の調達に係る業務(令和７年度環境再生事業等の理解醸成等に係る公共交通機関を活用した情報発信業務)",
+    "amount": 52800000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9501
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "全日空商事株式会社ほか",
+    "role": "環境再生事業等の理解醸成等",
+    "blockTotal": null,
+    "name": "全日空商事株式会社",
+    "corporateNumber": "3010401036985",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "交通デジタル広告の掲載に係る業務(令和７年度環境再生事業等の理解醸成等に係る公共交通機関を活用した情報発信業務)",
+    "amount": 12100000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9502
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "全日空商事株式会社ほか",
+    "role": "環境再生事業等の理解醸成等",
+    "blockTotal": null,
+    "name": "公益財団法人原子力安全研究協会",
+    "corporateNumber": "1010405009411",
+    "isOther": false,
+    "recipientTotal": 38500000,
+    "contractSummary": "放射線の被ばく線量評価等（令和７年度除去土壌等の復興再生利用・最終処分等に向けた検討に係る調査業務）",
+    "amount": 38500000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9503
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "東京パワーテクノロジー株式会社ほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": 2946992316,
+    "name": "東京パワーテクノロジー株式会社",
+    "corporateNumber": "6010401019392",
+    "isOther": false,
+    "recipientTotal": 985836500,
+    "contractSummary": "中間貯蔵施設区域内における分析等支援業務",
+    "amount": 321827000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 98.2,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9504
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "東京パワーテクノロジー株式会社ほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "東京パワーテクノロジー株式会社",
+    "corporateNumber": "6010401019392",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "中間貯蔵施設区域内(大熊)緑地維持管理・除草・伐採業務",
+    "amount": 207900000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 99.4,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9505
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "東京パワーテクノロジー株式会社ほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "東京パワーテクノロジー株式会社",
+    "corporateNumber": "6010401019392",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "中間貯蔵施設区域におけるスクリーニング業務",
+    "amount": 192940000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 83.1,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9506
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "東京パワーテクノロジー株式会社ほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "東京パワーテクノロジー株式会社",
+    "corporateNumber": "6010401019392",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "中間貯蔵施設区域内(双葉)緑地維持管理・除草・伐採業務",
+    "amount": 143000000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 91.4,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9507
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "東京パワーテクノロジー株式会社ほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "東京パワーテクノロジー株式会社",
+    "corporateNumber": "6010401019392",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "土壌貯蔵施設(双葉)浸出水処理施設維持管理等業務",
+    "amount": 113850000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 60.8,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9508
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "東京パワーテクノロジー株式会社ほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "東京パワーテクノロジー株式会社",
+    "corporateNumber": "6010401019392",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "中間貯蔵施設区域内における地下水等の採取業務",
+    "amount": 4675000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 47.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9509
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "東京パワーテクノロジー株式会社ほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "東京パワーテクノロジー株式会社",
+    "corporateNumber": "6010401019392",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "中間貯蔵施設区域内における大気中放射能濃度等測定試料採取等業務",
+    "amount": 1644500,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 55.9,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9510
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "東京パワーテクノロジー株式会社ほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "株式会社アイ・ディー・エー",
+    "corporateNumber": "8070001006008",
+    "isOther": false,
+    "recipientTotal": 398959000,
+    "contractSummary": "中間貯蔵施設区域内家屋等解体等工事監督支援業務",
+    "amount": 240240000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 70.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9511
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "東京パワーテクノロジー株式会社ほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "株式会社アイ・ディー・エー",
+    "corporateNumber": "8070001006008",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "中間貯蔵施設区域内工事監督支援補助業務",
+    "amount": 158719000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 82.8,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9512
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "東京パワーテクノロジー株式会社ほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "日本電気株式会社",
+    "corporateNumber": "7010401022916",
+    "isOther": false,
+    "recipientTotal": 323393057,
+    "contractSummary": "総合管理システムの保守・運用業務",
+    "amount": 323393057,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9513
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "東京パワーテクノロジー株式会社ほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 242255731,
+    "contractSummary": "その他",
+    "amount": 242255731,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9514
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "東京パワーテクノロジー株式会社ほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "清水建設株式会社",
+    "corporateNumber": "1010401013565",
+    "isOther": false,
+    "recipientTotal": 226270000,
+    "contractSummary": "土壌貯蔵施設(大熊)浸出水処理施設維持管理等業務",
+    "amount": 226270000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 4,
+    "winRate": 81.4,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9515
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "東京パワーテクノロジー株式会社ほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "株式会社ＪＥＭＳ",
+    "corporateNumber": "9050001016544",
+    "isOther": false,
+    "recipientTotal": 218573410,
+    "contractSummary": "施設実績管理システムの保守・運用業務",
+    "amount": 218573410,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 95.1,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9516
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "東京パワーテクノロジー株式会社ほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "株式会社ＭＳＫ",
+    "corporateNumber": "7040001076153",
+    "isOther": false,
+    "recipientTotal": 199051040,
+    "contractSummary": "中間貯蔵施設区域内(大熊)入退ゲート管理業務",
+    "amount": 199051040,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": 68.2,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9517
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "東京パワーテクノロジー株式会社ほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "富士防災警備株式会社",
+    "corporateNumber": "1011101019150",
+    "isOther": false,
+    "recipientTotal": 156787578,
+    "contractSummary": "中間貯蔵施設区域内(双葉)入退ゲート管理業務",
+    "amount": 156787578,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": 80.1,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9518
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "東京パワーテクノロジー株式会社ほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "富士電機株式会社",
+    "corporateNumber": "9020001071492",
+    "isOther": false,
+    "recipientTotal": 68706000,
+    "contractSummary": "放射線リアルタイムモニタリング装置の監視・保守業務",
+    "amount": 68706000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 96.1,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9519
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "東京パワーテクノロジー株式会社ほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "株式会社アスム",
+    "corporateNumber": "8380001024003",
+    "isOther": false,
+    "recipientTotal": 66550000,
+    "contractSummary": "中間貯蔵に係る放射線管理支援業務",
+    "amount": 66550000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 73.2,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9520
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "東京パワーテクノロジー株式会社ほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "株式会社オオスミ",
+    "corporateNumber": "9020001001243",
+    "isOther": false,
+    "recipientTotal": 60610000,
+    "contractSummary": "中間貯蔵施設整備事業土壌汚染状況調査業務",
+    "amount": 46750000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 81.7,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9521
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "東京パワーテクノロジー株式会社ほか",
+    "role": "中間貯蔵施設の管理等に関する業務",
+    "blockTotal": null,
+    "name": "株式会社オオスミ",
+    "corporateNumber": "9020001001243",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "中間貯蔵施設区域内における土壌の採取調査業務",
+    "amount": 13860000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 99.8,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9522
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "福島地方環境事務所",
+    "role": "復興庁からの移替予算の執行",
+    "blockTotal": 69000031245,
+    "name": "福島地方環境事務所",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 69000031245,
+    "contractSummary": "移替",
+    "amount": 69000031245,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9523
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "間接経費",
+    "role": "間接経費",
+    "blockTotal": 56965635,
+    "name": "間接経費",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 56965635,
+    "contractSummary": "間接経費",
+    "amount": 56965635,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9524
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "ＪＦＥ・前田特定業務共同企業体ほか",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": 68643122849,
+    "name": "ＪＦＥ・前田特定業務共同企業体",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 26207840552,
+    "contractSummary": "令和６年度から令和７年度までの双葉町減容化施設（中間貯蔵施設）における廃棄物処理その２業務",
+    "amount": 26207840552,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9525
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "ＪＦＥ・前田特定業務共同企業体ほか",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "新日鉄・クボタ・大林・ＴＰＴ特定共同企業体",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 21595742099,
+    "contractSummary": "令和６年度から令和７年度までの双葉町減容化施設（中間貯蔵施設）における廃棄物処理その１業務",
+    "amount": 21595742099,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9526
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "ＪＦＥ・前田特定業務共同企業体ほか",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 7111707446,
+    "contractSummary": "その他",
+    "amount": 7111707446,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9527
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "ＪＦＥ・前田特定業務共同企業体ほか",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "三菱・鹿島共同企業体",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 3884958752,
+    "contractSummary": "令和７年度大熊町における廃棄物処理業務（減容化処理）",
+    "amount": 3884958752,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 99.3,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9528
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "ＪＦＥ・前田特定業務共同企業体ほか",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "鹿島・東急特定建設工事共同企業体",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 2223300000,
+    "contractSummary": "令和５年度中間貯蔵家屋等解体工事（その２）",
+    "amount": 2223300000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9529
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "ＪＦＥ・前田特定業務共同企業体ほか",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "株式会社フジタ",
+    "corporateNumber": "8011001039242",
+    "isOther": false,
+    "recipientTotal": 1873250000,
+    "contractSummary": "令和５年度中間貯蔵家屋等解体工事（その１）",
+    "amount": 1873250000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9530
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "ＪＦＥ・前田特定業務共同企業体ほか",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "安藤ハザマ・不動テトラ・淺沼特定建設工事共同企業体",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1544400000,
+    "contractSummary": "令和５年度中間貯蔵特殊施設等解体工事",
+    "amount": 1544400000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9531
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "ＪＦＥ・前田特定業務共同企業体ほか",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "西松建設株式会社",
+    "corporateNumber": "8010401021454",
+    "isOther": false,
+    "recipientTotal": 1391805000,
+    "contractSummary": "令和４年度中間貯蔵施設区域内家屋等解体工事（その２）",
+    "amount": 1391805000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9532
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "ＪＦＥ・前田特定業務共同企業体ほか",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "株式会社日新土建",
+    "corporateNumber": "3380001001130",
+    "isOther": false,
+    "recipientTotal": 1089720000,
+    "contractSummary": "令和７年度中間貯蔵飯舘小宮中屋敷地区除去土壌等輸送工事",
+    "amount": 507650000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 5,
+    "winRate": 91.5,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9533
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "ＪＦＥ・前田特定業務共同企業体ほか",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "株式会社日新土建",
+    "corporateNumber": "3380001001130",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和６年度中間貯蔵大熊地区除去土壌等輸送工事（その２）",
+    "amount": 366960000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9534
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "ＪＦＥ・前田特定業務共同企業体ほか",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "株式会社日新土建",
+    "corporateNumber": "3380001001130",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和７年度中間貯蔵浪江地区除去土壌等輸送工事（その２）",
+    "amount": 215110000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 5,
+    "winRate": 91.5,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9535
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "ＪＦＥ・前田特定業務共同企業体ほか",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "株式会社鴻池組",
+    "corporateNumber": "5120001026309",
+    "isOther": false,
+    "recipientTotal": 948112000,
+    "contractSummary": "令和６年度中間貯蔵容器残さ分別処理工事",
+    "amount": 948112000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9536
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "ＪＦＥ・前田特定業務共同企業体ほか",
+    "role": "中間貯蔵施設の整備、調査検討業務、用地業務（土地建物調査、測量）等",
+    "blockTotal": null,
+    "name": "前田・熊谷・佐藤特定建設工事共同企業体",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 772287000,
+    "contractSummary": "令和７年度大熊町特定帰還居住区域被災建物等解体撤去等及び除染等工事（その３）",
+    "amount": 772287000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 92.3,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9537
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "土地所有者等",
+    "role": "中間貯蔵施設の整備に係る用地確保等",
+    "blockTotal": 296687861,
+    "name": "土地所有者等",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 296687861,
+    "contractSummary": "中間貯蔵施設の整備に係る用地確保等",
+    "amount": 296687861,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9538
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "内閣官房",
+    "role": "環境省から支出委任を受けた予算の執行",
+    "blockTotal": 3254900,
+    "name": "内閣官房",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 3254900,
+    "contractSummary": "内閣官房への支出委任",
+    "amount": 3254900,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9539
+     ]
+    }
+   },
+   {
+    "block": "L",
+    "blockName": "民間企業",
+    "role": "復興再生利用の実施に関する業務",
+    "blockTotal": 3254900,
+    "name": "民間企業",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 3254900,
+    "contractSummary": "復興再生利用の実施に関する業務",
+    "amount": 3254900,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      9540
+     ]
+    }
+   }
+  ]
+ },
+ "inspection": {
+  "2024": {
+   "selfCheck": "アクティビティについて、測定指標は順調に推移している。長期アウトカムについて、測定指標は横ばいに推移しているが、残る６市町村は特定復興再生拠点区域等由来の除去土壌等の搬入を実施しているところである。",
+   "improvementDirection": "アクティビティについて、目標年度に向け引き続き取り組む。",
+   "externalReviewTarget": "書面点検",
+   "externalReviewFinding": "事業の必要性は認められる。金額が大きい事業であり、令和元年度公開プロセスの議論及び取りまとめコメントも参照し、以下２点を努力いただきたい。・競争入札の結果一者応札となり落札率も高い契約が散見される。契約ごとに1 者応札等となった要因を把握するなどして、入札の競争性、公平性の向上を図ること。・特に契約規模の大きな随意契約についてはより一層のコスト削減を図ること。",
+   "teamFinding": "事業内容の一部改善",
+   "teamFindingDetail": "外部有識者からの指摘を踏まえ、所要の対応を行うこと。",
+   "reflection": "執行等改善",
+   "reflectionDetail": "契約ごとに１者応札となった要因の把握やコスト削減等を検討し、入札の競争性、公平性の向上や一層のコスト削減に務める。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2024-4-1",
+    "sha256": "73aa5512b664cb78499c381e6fa3bc786e95500c166bc94f1f3def07f9f388db",
+    "records": [
+     441
+    ]
+   }
+  },
+  "2025": {
+   "selfCheck": "アクティビティについて、測定指標は順調に推移している。長期アウトカムについて、測定指標は横ばいに推移しているが、残る６市町村は特定復興再生拠点区域等由来の除去土壌等の搬入を実施しているところである。",
+   "improvementDirection": "アクティビティについて、目標年度に向け引き続き取り組む。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "昨年度の外部有識者からの指摘などを踏まえ、契約ごとに１者応札となった要因の把握やコスト削減等を検討し、引き続き、入札の競争性、公平性の向上や一層のコスト削減に努めること。",
+   "reflection": "現状通り",
+   "reflectionDetail": "契約ごとに１者応札となった要因の把握やコスト削減等を検討し、入札の競争性、公平性の向上や一層のコスト削減に努める。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2025-4-1",
+    "sha256": "93248128997ba9cef4ada8f49c4d012dcb5f6fbb72a9a3148e9c07d1ae98184d",
+    "records": [
+     424
+    ]
+   }
+  },
+  "2026": {
+   "selfCheck": "アクティビティについて、測定指標は順調に推移している。長期アウトカムについて、測定指標は横ばいに推移しているが、残る６市町村は特定復興再生拠点区域等由来の除去土壌等の搬入を実施しているところである。\nまた、本事業における補助金は、復興再生利用の推進のため、復興再生利用先の事業実施者等において復興再生土の受入れに当たって生じる追加的経費を国が補助するものであり、政策目的と手段の整合性や公平性は担保されているものと考える。",
+   "improvementDirection": "アクティビティについて、目標年度に向け引き続き取り組む。\n補助金について、今後の復興再生利用を取り巻く状況等を踏まえ、必要に応じて運用の見直しを検討する。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "事業内容の一部改善",
+   "teamFindingDetail": "執行率が低調となっている要因を分析し、効果的かつ効率的な執行とするよう検討すること。",
+   "reflection": "年度内に改善を検討",
+   "reflectionDetail": "事業の性質上、迅速な事業着手が求められる一方で、地元を含む各種調整や事業計画の変更等により不用等が生じているが、今後も地元調整を丁寧に進めつつ効果的かつ効率的な予算執行となるように検討していく。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2026-4-1",
+    "sha256": "6abc32bdc32f8e658d1c040d4bbb4ac0aaaf7c6589000292090a63b58877e242",
+    "records": [
+     407,
+     408,
+     409
+    ]
+   }
+  }
+ }
+}

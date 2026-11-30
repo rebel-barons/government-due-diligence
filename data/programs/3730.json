@@ -1,0 +1,699 @@
+{
+ "id": "3730",
+ "name": "燃料油価格激変緩和対策事業",
+ "ministry": "経済産業省",
+ "policyMinistry": "経済産業省",
+ "selection": {
+  "rankInMinistry": 1,
+  "metric": 1950677545000
+ },
+ "reviewYears": [
+  2024,
+  2025,
+  2026
+ ],
+ "sheets": {
+  "2024": {
+   "name": "燃料油価格激変緩和対策事業",
+   "ministry": "経済産業省",
+   "policyMinistry": "経済産業省",
+   "bureau": "資源エネルギー庁 / 資源・燃料部 / 燃料供給基盤整備課 / 燃料流通政策室",
+   "purpose": "原油価格高騰が、コロナ下からの経済回復の重荷になる事態を防ぐため及び国際情勢の緊迫化による国民生活や経済活動への影響を最小化するための激変緩和措置として、真に影響が生じている範囲に限り燃料油の卸売価格の抑制のための手当てを行うことで、小売価格の急騰を抑制することにより、消費者の負担を低減することを目的とする。",
+   "issues": "ガソリンなど燃料油の新たな価格抑制策を2023年１０月から発動している。具体的には、ガソリン価格について、買い控えなど流通の混乱を避けるため、全国平均で175円程度となるよう、補助金を支給。また、2024年12月からは、出口に向けて段階的に対応している。具体的には、12 月から基準価格（168 円）と高補助率発動価格（185 円）の間の補助率を月 10 分の３ずつ見直し、その後、状況を丁寧に見定めながら、185 円を上回る価格に対する補助率を段階的に（月の価格変動が５円程度となるよう、原則月３分の１ずつ）見直す。",
+   "overview": "ガソリンの全国平均価格が基準を超えた際に、元売事業者等に対して燃料油の卸価格を抑制するための原資を支給することにより、小売価格の急激な上昇を抑制する。",
+   "overviewUrl": "https://nenryo-gekihenkanwa.go.jp/",
+   "category": "前年度事業",
+   "startYear": 2021,
+   "startYearUnknown": false,
+   "endYear": 2025,
+   "noEndPlanned": false,
+   "majorExpense": "エネルギー対策費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     2900
+    ]
+   }
+  },
+  "2025": {
+   "name": "燃料油価格激変緩和対策事業",
+   "ministry": "経済産業省",
+   "policyMinistry": "経済産業省",
+   "bureau": "資源エネルギー庁 / 資源・燃料部 / 燃料供給基盤整備課 / 燃料流通政策室",
+   "purpose": "当面、当分の間税率の扱いについて結論を得て実施するまでの間、足元の物価高にも対応する観点から、現行の燃料油価格激変緩和対策事業を組み直し、定額の価格引下げ措置を実施する。",
+   "issues": "定額の引下げ幅については、すぐに使える基金を活用し速やかに実施することや、足元の物価高にも対応する観点を踏まえ、／・旧暫定税率が課されているガソリン・軽油については１０円／・旧暫定税率が課されていない重油・灯油については５円、航空機燃料については４円／とする。",
+   "overview": "燃料油価格定額引下げ措置を実施し、元売事業者等に対して燃料油の卸価格を抑制するための原資を支給することにより、小売価格の上昇を抑制する。",
+   "overviewUrl": "https://nenryo-teigakuhikisage.go.jp/",
+   "category": "前年度事業",
+   "startYear": 2021,
+   "startYearUnknown": false,
+   "endYear": 2025,
+   "noEndPlanned": false,
+   "majorExpense": "エネルギー対策費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2777
+    ]
+   }
+  },
+  "2026": {
+   "name": "燃料油価格激変緩和対策事業",
+   "ministry": "経済産業省",
+   "policyMinistry": "経済産業省",
+   "bureau": "資源エネルギー庁 / 資源・燃料部 / 燃料供給基盤整備課 / 燃料流通政策室",
+   "purpose": "当面、原油価格の高騰に対応するため、現行の燃料油価格激変緩和対策事業を組み直し、緊急的な激変緩和措置を実施する。",
+   "issues": "原油価格高騰が、コロナ下からの経済回復の重荷になる事態を防ぐため及び国際情勢の緊迫化による国民生活や経済活動への影響を最小化するための激変緩和措置として、燃料油の卸売価格の抑制のための手当てを行うことで、小売価格の急騰を抑制するため燃料油価格激変緩和対策事業を実施してきたところ、当分の間税率の扱いについて結論を得て実施するまでの間、引き続き、消費者の負担を低減し、足元の物価高にも対応する観点から、燃料油価格定額引下げ措置を実施した。\n中東情勢を踏まえ、原油価格の高騰から国民の生活と経済活動を守る必要がある。そのため、ガソリンの小売価格を全国平均で170円程度に抑制するとともに、軽油、重油、灯油などについても同様の措置を講ずる。",
+   "overview": "緊急的な激変緩和措置を実施し、元売事業者等に対して燃料油の卸価格を抑制するための原資を支給することにより、小売価格の上昇を抑制する。",
+   "overviewUrl": "https://nenryo-teigakuhikisage.go.jp/",
+   "category": "前年度事業",
+   "startYear": 2021,
+   "startYearUnknown": false,
+   "endYear": 2026,
+   "noEndPlanned": false,
+   "majorExpense": "エネルギー対策費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     2640
+    ]
+   }
+  }
+ },
+ "financials": {
+  "2024": [
+   {
+    "fiscalYear": 2022,
+    "initialBudget": null,
+    "supplementaryBudget": 4192677775000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": 1573363200000,
+    "totalBudget": 5766040975000,
+    "expenditure": 2743818138000,
+    "nextYearRequest": null,
+    "executionRateReported": 47.6,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      11526
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": null,
+    "supplementaryBudget": 153214983000,
+    "carryoverFromPrevious": 3022222837000,
+    "reserveFunds": -100000000000,
+    "totalBudget": 3075437820000,
+    "expenditure": 2922222837000,
+    "nextYearRequest": null,
+    "executionRateReported": 95.0,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      11525
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": null,
+    "supplementaryBudget": 1032424075000,
+    "carryoverFromPrevious": 153214983000,
+    "reserveFunds": -7942222000,
+    "totalBudget": 1177696836000,
+    "expenditure": null,
+    "nextYearRequest": null,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      11522,
+      11523,
+      11524
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "fiscalYear": 2022,
+    "initialBudget": null,
+    "supplementaryBudget": 4192677775000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": 1573363200000,
+    "totalBudget": 5766040975000,
+    "expenditure": 2743818138000,
+    "nextYearRequest": null,
+    "executionRateReported": 47.6,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      13786
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": null,
+    "supplementaryBudget": 153214983000,
+    "carryoverFromPrevious": 3022222837000,
+    "reserveFunds": -100000000000,
+    "totalBudget": 3075437820000,
+    "expenditure": 2922222837000,
+    "nextYearRequest": null,
+    "executionRateReported": 95.0,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      13785
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": null,
+    "supplementaryBudget": 1032424075000,
+    "carryoverFromPrevious": 153214983000,
+    "reserveFunds": 765038487000,
+    "totalBudget": 1950677545000,
+    "expenditure": 1950677545000,
+    "nextYearRequest": null,
+    "executionRateReported": 100.0,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      13784
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": null,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": 288060924000,
+    "totalBudget": 288060924000,
+    "expenditure": null,
+    "nextYearRequest": null,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      13783
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "fiscalYear": 2022,
+    "initialBudget": null,
+    "supplementaryBudget": 4192677775000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": 1573363200000,
+    "totalBudget": 5766040975000,
+    "expenditure": 2743818138000,
+    "nextYearRequest": null,
+    "executionRateReported": 47.6,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      15643
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": null,
+    "supplementaryBudget": 153214983000,
+    "carryoverFromPrevious": 3022222837000,
+    "reserveFunds": -100000000000,
+    "totalBudget": 3075437820000,
+    "expenditure": 2922222837000,
+    "nextYearRequest": null,
+    "executionRateReported": 95.0,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      15642
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": null,
+    "supplementaryBudget": 1032424075000,
+    "carryoverFromPrevious": 153214983000,
+    "reserveFunds": 765038487000,
+    "totalBudget": 1950677545000,
+    "expenditure": 1950677545000,
+    "nextYearRequest": null,
+    "executionRateReported": 100.0,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      15641
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": null,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": 794847460000,
+    "totalBudget": 794847460000,
+    "expenditure": 794847460000,
+    "nextYearRequest": null,
+    "executionRateReported": 100.0,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      15640
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2026,
+    "initialBudget": null,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": 613639094000,
+    "totalBudget": 613639094000,
+    "expenditure": null,
+    "nextYearRequest": null,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      15639
+     ]
+    }
+   }
+  ]
+ },
+ "kpis": {
+  "2024": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "燃料油価格の激変緩和対策を行う。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      57640,
+      57641,
+      57642,
+      57643,
+      57644
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "元売事業者等に支給した補助金が小売価格に反映されるようにする",
+    "indicator": "レギュラーガソリンの全国平均小売価格が想定価格水準に抑えられていること",
+    "unit": null,
+    "direction": null,
+    "dataSource": "石油製品価格調査、補助金の発動効果(https://nenryo-gekihenkanwa.go.jp/)活動・成果目標の補足。令和4年度：目標値は想定価格水準、達成度は概ね達成令和5年度：目標値は想定価格水準、達成度は概ね達成令和6年度：目標値は想定価格水準と設定",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      57645,
+      57646,
+      57647,
+      57648
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "燃料油価格の引下げ措置の実施",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      58257,
+      58258,
+      58259,
+      58260,
+      58261
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "元売事業者等に支給した補助金が小売価格に反映されるようにする",
+    "indicator": "レギュラーガソリンの全国平均小売価格が想定価格水準に抑えられていること",
+    "unit": "%",
+    "direction": "上がると良い指標",
+    "dataSource": "石油製品価格調査、補助金の発動効果(https://nenryo-teigakuhikisage.go.jp/)活動・成果目標の補足。令和4年度：目標値は想定価格水準、達成度は概ね達成令和5年度：目標値は想定価格水準、達成度は概ね達成令和6年度：目標値は想定価格水準、達成度は概ね達成令和7年度：目標値は想定価格水準と設定",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      58262,
+      58263,
+      58264,
+      58265
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "燃料油価格の引下げ措置の実施",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2021": 29.0,
+      "2022": 34.0,
+      "2023": 34.0,
+      "2024": 34.0,
+      "2025": 33.0,
+      "2026": 33.0
+     },
+     "actual": {
+      "2021": 29.0,
+      "2022": 34.0,
+      "2023": 34.0,
+      "2024": 34.0,
+      "2025": 33.0
+     },
+     "achievement": {
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      57886,
+      57887,
+      57888,
+      57889,
+      57890
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "元売事業者等に支給した補助金が小売価格に反映されるようにする",
+    "indicator": "レギュラーガソリンの全国平均小売価格が想定価格水準に抑えられていること",
+    "unit": "%",
+    "direction": "上がると良い指標",
+    "dataSource": "石油製品価格調査、補助金の発動効果(https://nenryo-teigakuhikisage.go.jp/)\n活動・成果目標の補足。\n令和4年度：目標値は想定価格水準、達成度は概ね達成\n令和5年度：目標値は想定価格水準、達成度は概ね達成\n令和6年度：目標値は想定価格水準、達成度は概ね達成\n令和7年度：目標値は想定価格水準、達成度は概ね達成\n令和8年度：目標値は想定価格水準と設定",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2026": 1.0
+     },
+     "target": {
+      "2026": 0.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      57891,
+      57892,
+      57893,
+      57894
+     ]
+    }
+   }
+  ]
+ },
+ "recipients": {
+  "2024": [
+   {
+    "block": "A",
+    "blockName": "一般社団法人　全国石油協会",
+    "role": "燃料油価格激変緩和基金への追加\n令和5年度造成・積増額：2,922,222,837千円\n令和5年度末基金残高：1,301,696,725千円\n※基金設置法人からの資金の流れは、基金シート参照",
+    "blockTotal": 2922222837000,
+    "name": "一般社団法人全国石油協会",
+    "corporateNumber": "4010005003159",
+    "isOther": false,
+    "recipientTotal": 2922222837000,
+    "contractSummary": "基金造成・積増",
+    "amount": 2922222837000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      54999
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "block": "A",
+    "blockName": "一般社団法人全国石油協会",
+    "role": "燃料油価格激変緩和基金への追加\n令和6年度造成・積増額：1,950,677,545千円\n令和6年度末基金残高：1,202,115,710千円\n※基金設置法人からの資金の流れは、基金シート参照",
+    "blockTotal": 1950677545000,
+    "name": "一般社団法人全国石油協会",
+    "corporateNumber": "4010005003159",
+    "isOther": false,
+    "recipientTotal": 1950677545000,
+    "contractSummary": "基金造成・積増",
+    "amount": 1950677545000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      52143
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "block": "A",
+    "blockName": "一般社団法人全国石油協会",
+    "role": "燃料油価格激変緩和基金への追加\n令和7年度造成・積増額：794,847,460千円\n令和7年度末基金残高：1,163,819,266千円\n※基金設置法人からの基金の流れは、基金シート参照",
+    "blockTotal": 794847460000,
+    "name": "一般社団法人全国石油協会",
+    "corporateNumber": "4010005003159",
+    "isOther": false,
+    "recipientTotal": 794847460000,
+    "contractSummary": "補助金等交付",
+    "amount": 794847460000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      51844
+     ]
+    }
+   }
+  ]
+ },
+ "inspection": {
+  "2024": {
+   "selfCheck": "アクティビティ①の効果に関する点検結果は、右欄に記載のとおり。",
+   "improvementDirection": "アクティビティ①について、流通の混乱を起こさないように事業を終了させていく。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "終了予定",
+   "teamFindingDetail": "以後の記載については基金シートで適切に対応すること。",
+   "reflection": "終了予定",
+   "reflectionDetail": "流通の混乱を起こさないように事業を終了させていく。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2024-4-1",
+    "sha256": "73aa5512b664cb78499c381e6fa3bc786e95500c166bc94f1f3def07f9f388db",
+    "records": [
+     2752
+    ]
+   }
+  },
+  "2025": {
+   "selfCheck": "本事業は原油価格の高騰が国民生活や経済活動に与える影響を最小化するための時限的な措置であるが、補助金なしのガソリン小売価格の状況や経済状況等を鑑み、経済対策などの各種閣議決定等も経ながら事業を継続しているところ、そのために必要な予算を措置したもの。※なお、本事業は当分の間税率の扱いについて結論を得て実施するまでの間、実施する。",
+   "improvementDirection": "引き続き、足元の物価高に対応する観点から燃料油価格定額引下げ措置を実施する。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "終了予定",
+   "teamFindingDetail": "本事業を総括し、その後の事業に活用すること。",
+   "reflection": "終了予定",
+   "reflectionDetail": "本事業は原油価格の高騰が国民生活や経済活動に与える影響を最小化するための時限的な措置であるが、補助金なしのガソリン小売価格の状況や経済状況等を鑑み、経済対策などの各種閣議決定等も経ながら事業を継続しているところ、引き続き、レギュラーガソリンの全国平均小売価格が想定価格水準に抑えられるよう適切な執行に努めていく。※本事業は当分の間税率の扱いについて結論を得て実施するまでの間、実施する。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2025-4-1",
+    "sha256": "93248128997ba9cef4ada8f49c4d012dcb5f6fbb72a9a3148e9c07d1ae98184d",
+    "records": [
+     2644
+    ]
+   }
+  },
+  "2026": {
+   "selfCheck": "アクティビティ①の効果に関する点検結果は、以下に記載のとおり。本事業は原油価格の高騰が国民生活や経済活動に与える影響を最小化するための措置であり、経済対策などの各種閣議決定等も経ながら事業を継続するために必要な予算を措置してきているものである。",
+   "improvementDirection": "アクティビティ①について、中東情勢が今後の物価動向や経済に与える影響を注視しつつ、国民の暮らしや経済活動に支障が生じないよう、適切に対応していく。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "効率的かつ適正に執行されていると考えられるため、引き続き取り組むこと",
+   "reflection": null,
+   "reflectionDetail": null,
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2026-4-1",
+    "sha256": "6abc32bdc32f8e658d1c040d4bbb4ac0aaaf7c6589000292090a63b58877e242",
+    "records": [
+     2506
+    ]
+   }
+  }
+ }
+}

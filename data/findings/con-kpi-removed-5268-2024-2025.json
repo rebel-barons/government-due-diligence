@@ -1,0 +1,137 @@
+{
+  "id": "con-kpi-removed-5268-2024-2025",
+  "programId": "5268",
+  "programName": "航空機修理費（空自）",
+  "ministry": "防衛省",
+  "rule": "CON-KPI-REMOVED",
+  "category": "consistency",
+  "subcategory": "成果指標の削除・入替 (KPI Removal)",
+  "title": "成果指標（アウトカム）1件が2025年度シートで見当たらない",
+  "summary": "2024年度シートにあった成果指標1件が、2025年度シートに同じ名称で存在しない。同年度に追加された成果指標は4件。",
+  "fiscalYears": [
+    2024,
+    2025
+  ],
+  "evidence": [
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2024/rs/3-1_RS_2024_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2024-3-1",
+      "documentTitle": "行政事業レビュー 2024年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+      "reviewYear": 2024,
+      "fiscalYear": 2024,
+      "location": "3-1_RS_2024_効果発現経路_目標・実績.csv 第77502〜77509行（ヘッダー除くデータ行） 項目「活動指標／成果指標」",
+      "records": [
+        77502,
+        77503,
+        77504,
+        77505,
+        77506,
+        77507,
+        77508,
+        77509
+      ],
+      "field": "活動指標／成果指標",
+      "excerpt": "2024年度シート: ・可動機数（可動率）（単位なし）",
+      "comparison": "2025年度シートに同名の成果指標なし",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/3-1_RS_2025_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2025-3-1",
+      "documentTitle": "行政事業レビュー 2025年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第77354〜77357行（ヘッダー除くデータ行） 項目「活動指標／成果指標」",
+      "records": [
+        77354,
+        77355,
+        77356,
+        77357
+      ],
+      "field": "活動指標／成果指標",
+      "excerpt": "2025年度シートで追加: 課程教育の卒業者数（人）",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/3-1_RS_2025_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2025-3-1",
+      "documentTitle": "行政事業レビュー 2025年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第77346〜77349行（ヘッダー除くデータ行） 項目「活動指標／成果指標」",
+      "records": [
+        77346,
+        77347,
+        77348,
+        77349
+      ],
+      "field": "活動指標／成果指標",
+      "excerpt": "2025年度シートで追加: 維持することができた航空機の機数（機）",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/3-1_RS_2025_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2025-3-1",
+      "documentTitle": "行政事業レビュー 2025年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第77358〜77361行（ヘッダー除くデータ行） 項目「活動指標／成果指標」",
+      "records": [
+        77358,
+        77359,
+        77360,
+        77361
+      ],
+      "field": "活動指標／成果指標",
+      "excerpt": "2025年度シートで追加: 維持することができた航空機部隊数（航空団）",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/3-1_RS_2025_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2025-3-1",
+      "documentTitle": "行政事業レビュー 2025年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第77362〜77365行（ヘッダー除くデータ行） 項目「活動指標／成果指標」",
+      "records": [
+        77362,
+        77363,
+        77364,
+        77365
+      ],
+      "field": "活動指標／成果指標",
+      "excerpt": "2025年度シートで追加: 可動機数（可動率）（機）",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    }
+  ],
+  "factStatus": "fact",
+  "question": "削除された成果指標の最終実績と、削除・変更の理由、新しい指標との対応関係を示してください。",
+  "possibleExplanations": [
+    "指標の名称変更・統合（実質的に同じ指標）",
+    "事業内容の見直しに伴う指標の再設定",
+    "目標達成による指標の終了"
+  ],
+  "note": "指標の同一性は「種別＋指標名」の完全一致で判定しています。名称が少しでも変わると削除・追加として表示されます。",
+  "detection": {
+    "method": "deterministic-rule",
+    "script": "scripts/analyze.py"
+  },
+  "status": "unreviewed",
+  "createdAt": "2026-11-30T08:17:02+00:00",
+  "updatedAt": "2026-11-30T08:38:36+00:00",
+  "contentHash": "be901ef0d59a70f9c24338b5fb736676ce0c9017a2551d7d612b27206e18d4be"
+}

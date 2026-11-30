@@ -1,0 +1,73 @@
+{
+  "id": "con-kpi-removed-3209-2024-2025",
+  "programId": "3209",
+  "programName": "麦管理経費（食糧麦買入費、麦管理費）",
+  "ministry": "農林水産省",
+  "rule": "CON-KPI-REMOVED",
+  "category": "consistency",
+  "subcategory": "成果指標の削除・入替 (KPI Removal)",
+  "title": "成果指標（アウトカム）1件が2025年度シートで見当たらない",
+  "summary": "2024年度シートにあった成果指標1件が、2025年度シートに同じ名称で存在しない。同年度に追加された成果指標は1件。",
+  "fiscalYears": [
+    2024,
+    2025
+  ],
+  "evidence": [
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2024/rs/3-1_RS_2024_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2024-3-1",
+      "documentTitle": "行政事業レビュー 2024年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+      "reviewYear": 2024,
+      "fiscalYear": 2024,
+      "location": "3-1_RS_2024_効果発現経路_目標・実績.csv 第48311〜48314行（ヘッダー除くデータ行） 項目「活動指標／成果指標」",
+      "records": [
+        48311,
+        48312,
+        48313,
+        48314
+      ],
+      "field": "活動指標／成果指標",
+      "excerpt": "2024年度シート: 外国産食糧用麦の安定的な輸入及び外国産食糧用麦が適切に備蓄されている状態の実現（アクティビティ１及び２の短期アウトカム達成率の5カ年平均）（％）",
+      "comparison": "2025年度シートに同名の成果指標なし",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/3-1_RS_2025_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2025-3-1",
+      "documentTitle": "行政事業レビュー 2025年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第49203〜49206行（ヘッダー除くデータ行） 項目「活動指標／成果指標」",
+      "records": [
+        49203,
+        49204,
+        49205,
+        49206
+      ],
+      "field": "活動指標／成果指標",
+      "excerpt": "2025年度シートで追加: 外国産食糧用麦の安定的な輸入及び外国産食糧用麦が適切に備蓄されている状態の実現（アクティビティ101及び102の短期アウトカム達成率の5カ年平均）（％）",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    }
+  ],
+  "factStatus": "fact",
+  "question": "削除された成果指標の最終実績と、削除・変更の理由、新しい指標との対応関係を示してください。",
+  "possibleExplanations": [
+    "指標の名称変更・統合（実質的に同じ指標）",
+    "事業内容の見直しに伴う指標の再設定",
+    "目標達成による指標の終了"
+  ],
+  "note": "指標の同一性は「種別＋指標名」の完全一致で判定しています。名称が少しでも変わると削除・追加として表示されます。",
+  "detection": {
+    "method": "deterministic-rule",
+    "script": "scripts/analyze.py"
+  },
+  "status": "unreviewed",
+  "createdAt": "2026-11-30T08:17:02+00:00",
+  "updatedAt": "2026-11-30T08:38:36+00:00",
+  "contentHash": "f59c3b373106a02e0255f3acdb1ebc52184fb8d3198a494e5f48277432b52330"
+}

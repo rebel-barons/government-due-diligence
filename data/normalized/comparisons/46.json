@@ -1,0 +1,675 @@
+{
+ "id": "46",
+ "financialSeries": [
+  {
+   "initialBudget": 35335000000,
+   "supplementaryBudget": 17477000000,
+   "carryoverFromPrevious": 2059000000,
+   "reserveFunds": null,
+   "totalBudget": 54871000000,
+   "expenditure": 51373000000,
+   "nextYearRequest": 52566000000,
+   "fiscalYear": 2021,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 93.6,
+   "executionRateReported": 93.6,
+   "unexecuted": 3498000000,
+   "changeReason": "「新たな成長推進枠」　24,863\n\n「基幹衛星」４機に、「時間軸多様化衛星」４機及び「データ中継衛星」２機を加えた合計１０機の整備を目標とした衛星開発を実施することによる増加。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     129
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": 36605000000,
+   "supplementaryBudget": 17520000000,
+   "carryoverFromPrevious": 2623000000,
+   "reserveFunds": null,
+   "totalBudget": 56748000000,
+   "expenditure": 48644000000,
+   "nextYearRequest": 56647000000,
+   "fiscalYear": 2022,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 85.7,
+   "executionRateReported": 85.7,
+   "unexecuted": 8104000000,
+   "changeReason": "「重要政策推進枠」　23,643\n\n「基幹衛星」４機に、「時間軸多様化衛星」４機及び「データ中継衛星」２機を加えた合計１０機の整備を目標とした衛星開発を実施することによる増加。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     128
+    ]
+   },
+   "initialBudgetChangePct": 3.6
+  },
+  {
+   "initialBudget": 40656000000,
+   "supplementaryBudget": 27500000000,
+   "carryoverFromPrevious": 7946000000,
+   "reserveFunds": null,
+   "totalBudget": 76102000000,
+   "expenditure": 64365921462,
+   "nextYearRequest": 43034000000,
+   "fiscalYear": 2023,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 84.6,
+   "executionRateReported": 84.6,
+   "unexecuted": 11736078538,
+   "changeReason": "「重要政策推進枠」　20,251\n\n光学・レーダ衛星各４機及びデータ中継衛星を加えた機数増により、１０機体制が目指す情報収集能力の向上を早期に達成するため、着実に衛星開発を進めることによる増加。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     127
+    ]
+   },
+   "initialBudgetChangePct": 11.1
+  },
+  {
+   "initialBudget": 30476980000,
+   "supplementaryBudget": 32500000000,
+   "carryoverFromPrevious": 10262421100,
+   "reserveFunds": null,
+   "totalBudget": 73239401100,
+   "expenditure": 69127517929,
+   "nextYearRequest": 35259588000,
+   "fiscalYear": 2024,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 94.4,
+   "executionRateReported": 94.4,
+   "unexecuted": 4111883171,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     126
+    ]
+   },
+   "initialBudgetChangePct": -25.0
+  },
+  {
+   "initialBudget": 24791893000,
+   "supplementaryBudget": 32800000000,
+   "carryoverFromPrevious": 3830863600,
+   "reserveFunds": null,
+   "totalBudget": 61422756600,
+   "expenditure": 60340841000,
+   "nextYearRequest": 38916272000,
+   "fiscalYear": 2025,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 98.2,
+   "executionRateReported": 98.2,
+   "unexecuted": 1081915600,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     125
+    ]
+   },
+   "initialBudgetChangePct": -18.7
+  },
+  {
+   "initialBudget": 26616272000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": 1193249000,
+   "reserveFunds": null,
+   "totalBudget": 27809521000,
+   "expenditure": null,
+   "nextYearRequest": 143732654000,
+   "fiscalYear": 2026,
+   "reportedIn": 2026,
+   "completed": false,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": "『「強く豊かな日本」投資枠』の活用による増加。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     124
+    ]
+   },
+   "initialBudgetChangePct": 7.4
+  }
+ ],
+ "restatements": [],
+ "textChanges": [
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "政府は、外交・防衛等の安全保障及び大規模災害等への対応等の危機管理のために必要な情報の収集を主な目的とした情報収集衛星の導入について、平成10年12月に閣議決定を行った。"
+    },
+    {
+     "op": " ",
+     "text": "この閣議決定において、平成14年度を目途に情報収集衛星を導入することが決まり、その後も、情報収集衛星の開発等を継続的に行い、政府の情報収集機能の強化を図ることとしている。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     24,
+     25
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     22,
+     23
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "国家安全保障戦略（令和4年12月16日閣議決定）等で指摘されているとおり、我が国は戦後最も厳しく複雑な安全保障環境に直面している。"
+    },
+    {
+     "op": " ",
+     "text": "／我が国の安全保障のための情報に関する能力の強化が求められる中、画像情報を収集する手段である情報収集衛星についても、その機能の拡充・強化を図る必要がある。"
+    },
+    {
+     "op": " ",
+     "text": "具体的には、機数増の着実な実施、高精度・高画質な画像情報の収集、情報伝達速度の向上等を通じた情報収集能力の強化が求められている。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     24,
+     25
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     22,
+     23
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2024,
+   "to": 2025,
+   "changed": true,
+   "similarity": 0.877,
+   "added": 2,
+   "removed": 2,
+   "lines": [
+    {
+     "op": "-",
+     "text": "宇宙基本計画及び宇宙基本計画工程表に基づき、光学・レーダ衛星各４機及びデータ中継衛星を加えた機数増を着実に実施し、１０機体制が目指す情報収集能力の向上を早期に達成する。"
+    },
+    {
+     "op": "-",
+     "text": "具体的には、光学８号機、レーダ８号機等の開発及び地上システムの整備等を行う。"
+    },
+    {
+     "op": "+",
+     "text": "宇宙基本計画及び宇宙基本計画工程表に基づき、光学・レーダ衛星各４機及びデータ中継衛星を加えた機数増を着実に実施し、10機体制が目指す情報収集能力の向上を早期に達成する。"
+    },
+    {
+     "op": "+",
+     "text": "具体的には、今後打上げを行う予定の衛星の開発及び地上システムの整備等を行う。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     24,
+     25
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     22,
+     23
+    ]
+   }
+  },
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.8907,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": " ",
+     "text": "政府は、外交・防衛等の安全保障及び大規模災害等への対応等の危機管理のために必要な情報の収集を主な目的とした情報収集衛星の導入について、平成10年12月に閣議決定を行った。"
+    },
+    {
+     "op": "-",
+     "text": "この閣議決定において、平成14年度を目途に情報収集衛星を導入することが決まり、その後も、情報収集衛星の開発等を継続的に行い、政府の情報収集機能の強化を図ることとしている。"
+    },
+    {
+     "op": "+",
+     "text": "この閣議決定において、平成14年度を目途に情報収集衛星を導入することが決まり、我が国を取り巻く厳しい国際情勢の下、それ以降においても安全保障や危機管理のための情報収集衛星の開発等を継続的に行い、政府の情報収集機能の強化を図ることとしている。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     22,
+     23
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     21,
+     22
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.8862,
+   "added": 2,
+   "removed": 2,
+   "lines": [
+    {
+     "op": " ",
+     "text": "国家安全保障戦略（令和4年12月16日閣議決定）等で指摘されているとおり、我が国は戦後最も厳しく複雑な安全保障環境に直面している。"
+    },
+    {
+     "op": "-",
+     "text": "／我が国の安全保障のための情報に関する能力の強化が求められる中、画像情報を収集する手段である情報収集衛星についても、その機能の拡充・強化を図る必要がある。"
+    },
+    {
+     "op": "-",
+     "text": "具体的には、機数増の着実な実施、高精度・高画質な画像情報の収集、情報伝達速度の向上等を通じた情報収集能力の強化が求められている。"
+    },
+    {
+     "op": "+",
+     "text": "我が国の安全保障のための情報に関する能力の強化が求められる中、画像情報を収集する手段である情報収集衛星についても、その機能の拡充・強化を図る必要がある。"
+    },
+    {
+     "op": "+",
+     "text": "具体的には、機数増を着実に実施し、情報収集に関する撮像機会の増加や即時性の大幅な向上等を通じた情報収集能力の強化が求められている。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     22,
+     23
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     21,
+     22
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.4864,
+   "added": 3,
+   "removed": 2,
+   "lines": [
+    {
+     "op": "-",
+     "text": "宇宙基本計画及び宇宙基本計画工程表に基づき、光学・レーダ衛星各４機及びデータ中継衛星を加えた機数増を着実に実施し、10機体制が目指す情報収集能力の向上を早期に達成する。"
+    },
+    {
+     "op": "-",
+     "text": "具体的には、今後打上げを行う予定の衛星の開発及び地上システムの整備等を行う。"
+    },
+    {
+     "op": "+",
+     "text": "我が国が直面する戦後最も厳しく複雑な外交・安全保障環境や、頻発化・激甚化する自然災害等への適切な対応（大規模災害等が発生した場合において必要な場合には、情報収集衛星により得られた画像情報に基づく加工処理画像の公開を含む。"
+    },
+    {
+     "op": "+",
+     "text": "）を進めること等により国民の安全・安心を確保するため、宇宙基本計画（令和5年6月13日閣議決定）及び宇宙基本計画工程表（令和7年12月23日宇宙開発戦略本部決定）に基づき、光学・レーダ衛星各４機及びデータ中継衛星を加えた機数増を着実に実施し、10機体制が目指す情報収集能力の向上を早期に達成する。"
+    },
+    {
+     "op": "+",
+     "text": "具体的には、今後打上げを行う予定の衛星の着実な開発、即時性の向上やデータ量の増加に対応した地上システムの開発及び情報収集衛星システムの機能・性能の向上を図るための重要技術の先行研究開発を進める。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     22,
+     23
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     21,
+     22
+    ]
+   }
+  }
+ ],
+ "schedule": [
+  {
+   "reviewYear": 2024,
+   "startYear": 1998,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     24,
+     25
+    ]
+   }
+  },
+  {
+   "reviewYear": 2025,
+   "startYear": 1998,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     22,
+     23
+    ]
+   }
+  },
+  {
+   "reviewYear": 2026,
+   "startYear": 1998,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     21,
+     22
+    ]
+   }
+  }
+ ],
+ "kpiChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "removed": [],
+   "added": [
+    {
+     "type": "アウトプット",
+     "indicator": "情報収集衛星の打上げ数",
+     "goal": "着実に情報収集衛星を打ち上げるとともに、運用等に必要な地上システムを開発",
+     "unit": "機",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       554,
+       555,
+       556,
+       557
+      ]
+     }
+    }
+   ],
+   "targetChanges": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "removed": [],
+   "added": [],
+   "targetChanges": []
+  }
+ ],
+ "recipients": {
+  "2024": {
+   "recipientCount": 45,
+   "total": 114664936000,
+   "hhi": 2682,
+   "top": [
+    {
+     "name": "国立研究開発法人宇宙航空研究開発機構",
+     "amount": 41854996000,
+     "share": 36.5
+    },
+    {
+     "name": "日本電気株式会社",
+     "amount": 38736955000,
+     "share": 33.8
+    },
+    {
+     "name": "三菱電機株式会社",
+     "amount": 13002256000,
+     "share": 11.3
+    },
+    {
+     "name": "国立研究開発法人情報通信研究機構",
+     "amount": 9490699000,
+     "share": 8.3
+    },
+    {
+     "name": "三菱重工業株式会社",
+     "amount": 3105268000,
+     "share": 2.7
+    },
+    {
+     "name": "日本電気航空宇宙システム株式会社",
+     "amount": 1484197000,
+     "share": 1.3
+    },
+    {
+     "name": "スペースワン株式会社",
+     "amount": 893500000,
+     "share": 0.8
+    },
+    {
+     "name": "株式会社三菱総合研究所",
+     "amount": 690406000,
+     "share": 0.6
+    },
+    {
+     "name": "株式会社日立製作所",
+     "amount": 671663000,
+     "share": 0.6
+    },
+    {
+     "name": "宇宙技術開発株式会社",
+     "amount": 501093000,
+     "share": 0.4
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2025": {
+   "recipientCount": 31,
+   "total": 112014386000,
+   "hhi": 2138,
+   "top": [
+    {
+     "name": "国立研究開発法人宇宙航空研究開発機構",
+     "amount": 35123514000,
+     "share": 31.4
+    },
+    {
+     "name": "日本電気株式会社",
+     "amount": 26790198000,
+     "share": 23.9
+    },
+    {
+     "name": "三菱重工業株式会社",
+     "amount": 18490199000,
+     "share": 16.5
+    },
+    {
+     "name": "三菱電機株式会社",
+     "amount": 16526281000,
+     "share": 14.8
+    },
+    {
+     "name": "国立研究開発法人情報通信研究機構",
+     "amount": 10687467000,
+     "share": 9.5
+    },
+    {
+     "name": "株式会社三菱総合研究所",
+     "amount": 590315000,
+     "share": 0.5
+    },
+    {
+     "name": "宇宙技術開発株式会社",
+     "amount": 537505000,
+     "share": 0.5
+    },
+    {
+     "name": "株式会社日立製作所",
+     "amount": 489108000,
+     "share": 0.4
+    },
+    {
+     "name": "株式会社ライジングサンセキュリティーサービス",
+     "amount": 433457000,
+     "share": 0.4
+    },
+    {
+     "name": "日本電気航空宇宙システム株式会社",
+     "amount": 410114000,
+     "share": 0.4
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2026": {
+   "recipientCount": 30,
+   "total": 105796415000,
+   "hhi": 2318,
+   "top": [
+    {
+     "name": "国立研究開発法人宇宙航空研究開発機構",
+     "amount": 33244233000,
+     "share": 31.4
+    },
+    {
+     "name": "日本電気株式会社",
+     "amount": 32314209000,
+     "share": 30.5
+    },
+    {
+     "name": "三菱電機株式会社",
+     "amount": 14062116000,
+     "share": 13.3
+    },
+    {
+     "name": "国立研究開発法人情報通信研究機構",
+     "amount": 12939567000,
+     "share": 12.2
+    },
+    {
+     "name": "三菱重工業株式会社",
+     "amount": 8864735000,
+     "share": 8.4
+    },
+    {
+     "name": "日本電気航空宇宙システム株式会社",
+     "amount": 834697000,
+     "share": 0.8
+    },
+    {
+     "name": "株式会社三菱総合研究所",
+     "amount": 490528000,
+     "share": 0.5
+    },
+    {
+     "name": "宇宙技術開発株式会社",
+     "amount": 406559000,
+     "share": 0.4
+    },
+    {
+     "name": "株式会社日立製作所",
+     "amount": 405000000,
+     "share": 0.4
+    },
+    {
+     "name": "ＨＩＲＥＣ株式会社",
+     "amount": 323738000,
+     "share": 0.3
+    }
+   ],
+   "rowsWithoutName": 0
+  }
+ },
+ "recipientChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "enteredTop5": [],
+   "leftTop5": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "enteredTop5": [],
+   "leftTop5": []
+  }
+ ]
+}

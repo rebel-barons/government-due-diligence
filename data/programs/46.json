@@ -1,0 +1,4060 @@
+{
+ "id": "46",
+ "name": "情報収集衛星の研究・開発",
+ "ministry": "内閣官房",
+ "policyMinistry": "内閣官房",
+ "selection": {
+  "rankInMinistry": 1,
+  "metric": 73239401100
+ },
+ "reviewYears": [
+  2024,
+  2025,
+  2026
+ ],
+ "sheets": {
+  "2024": {
+   "name": "情報収集衛星の研究・開発",
+   "ministry": "内閣官房",
+   "policyMinistry": "内閣官房",
+   "bureau": "室 / 室２",
+   "purpose": "政府は、外交・防衛等の安全保障及び大規模災害等への対応等の危機管理のために必要な情報の収集を主な目的とした情報収集衛星の導入について、平成10年12月に閣議決定を行った。この閣議決定において、平成14年度を目途に情報収集衛星を導入することが決まり、その後も、情報収集衛星の開発等を継続的に行い、政府の情報収集機能の強化を図ることとしている。",
+   "issues": "国家安全保障戦略（令和4年12月16日閣議決定）等で指摘されているとおり、我が国は戦後最も厳しく複雑な安全保障環境に直面している。／我が国の安全保障のための情報に関する能力の強化が求められる中、画像情報を収集する手段である情報収集衛星についても、その機能の拡充・強化を図る必要がある。具体的には、機数増の着実な実施、高精度・高画質な画像情報の収集、情報伝達速度の向上等を通じた情報収集能力の強化が求められている。",
+   "overview": "宇宙基本計画及び宇宙基本計画工程表に基づき、光学・レーダ衛星各４機及びデータ中継衛星を加えた機数増を着実に実施し、１０機体制が目指す情報収集能力の向上を早期に達成する。具体的には、光学８号機、レーダ８号機等の開発及び地上システムの整備等を行う。",
+   "overviewUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/pdf/csice2.pdf",
+   "category": "前年度事業",
+   "startYear": 1998,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": "担当部局: 内閣情報調査室／担当課室: 内閣衛星情報センター／／作成責任者: 管理部付調査官 三野　元靖／／政策: ---／施策: ---／URL: ---",
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     24,
+     25
+    ]
+   }
+  },
+  "2025": {
+   "name": "情報収集衛星の研究・開発",
+   "ministry": "内閣官房",
+   "policyMinistry": "内閣官房",
+   "bureau": "室 / 室２",
+   "purpose": "政府は、外交・防衛等の安全保障及び大規模災害等への対応等の危機管理のために必要な情報の収集を主な目的とした情報収集衛星の導入について、平成10年12月に閣議決定を行った。この閣議決定において、平成14年度を目途に情報収集衛星を導入することが決まり、その後も、情報収集衛星の開発等を継続的に行い、政府の情報収集機能の強化を図ることとしている。",
+   "issues": "国家安全保障戦略（令和4年12月16日閣議決定）等で指摘されているとおり、我が国は戦後最も厳しく複雑な安全保障環境に直面している。／我が国の安全保障のための情報に関する能力の強化が求められる中、画像情報を収集する手段である情報収集衛星についても、その機能の拡充・強化を図る必要がある。具体的には、機数増の着実な実施、高精度・高画質な画像情報の収集、情報伝達速度の向上等を通じた情報収集能力の強化が求められている。",
+   "overview": "宇宙基本計画及び宇宙基本計画工程表に基づき、光学・レーダ衛星各４機及びデータ中継衛星を加えた機数増を着実に実施し、10機体制が目指す情報収集能力の向上を早期に達成する。具体的には、今後打上げを行う予定の衛星の開発及び地上システムの整備等を行う。",
+   "overviewUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/pdf/csice2.pdf",
+   "category": "前年度事業",
+   "startYear": 1998,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": "担当部局: 内閣情報調査室／担当課室: 内閣衛星情報センター／／作成責任者: 管理部付調査官 尾西 晃典／／政策: ---／施策: ---／URL: ---／／更新概要：2025補正予算／更新理由：令和７年度補正予算（第１号）の成立／更  新  日：令和７年12月24日",
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     22,
+     23
+    ]
+   }
+  },
+  "2026": {
+   "name": "情報収集衛星の研究・開発",
+   "ministry": "内閣官房",
+   "policyMinistry": "内閣官房",
+   "bureau": "局 / 局２",
+   "purpose": "政府は、外交・防衛等の安全保障及び大規模災害等への対応等の危機管理のために必要な情報の収集を主な目的とした情報収集衛星の導入について、平成10年12月に閣議決定を行った。この閣議決定において、平成14年度を目途に情報収集衛星を導入することが決まり、我が国を取り巻く厳しい国際情勢の下、それ以降においても安全保障や危機管理のための情報収集衛星の開発等を継続的に行い、政府の情報収集機能の強化を図ることとしている。",
+   "issues": "国家安全保障戦略（令和4年12月16日閣議決定）等で指摘されているとおり、我が国は戦後最も厳しく複雑な安全保障環境に直面している。\n我が国の安全保障のための情報に関する能力の強化が求められる中、画像情報を収集する手段である情報収集衛星についても、その機能の拡充・強化を図る必要がある。具体的には、機数増を着実に実施し、情報収集に関する撮像機会の増加や即時性の大幅な向上等を通じた情報収集能力の強化が求められている。",
+   "overview": "我が国が直面する戦後最も厳しく複雑な外交・安全保障環境や、頻発化・激甚化する自然災害等への適切な対応（大規模災害等が発生した場合において必要な場合には、情報収集衛星により得られた画像情報に基づく加工処理画像の公開を含む。）を進めること等により国民の安全・安心を確保するため、宇宙基本計画（令和5年6月13日閣議決定）及び宇宙基本計画工程表（令和7年12月23日宇宙開発戦略本部決定）に基づき、光学・レーダ衛星各４機及びデータ中継衛星を加えた機数増を着実に実施し、10機体制が目指す情報収集能力の向上を早期に達成する。具体的には、今後打上げを行う予定の衛星の着実な開発、即時性の向上やデータ量の増加に対応した地上システムの開発及び情報収集衛星システムの機能・性能の向上を図るための重要技術の先行研究開発を進める。",
+   "overviewUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/csice.html",
+   "category": "前年度事業",
+   "startYear": 1998,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "科学技術振興費",
+   "methods": [],
+   "note": "担当部局: 国家情報局\n担当課室: 内閣衛星情報センター\n\n作成責任者: 管理部付調査官 尾西 晃典\n\n政策: ---\n施策: ---\nURL: ---",
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     21,
+     22
+    ]
+   }
+  }
+ },
+ "financials": {
+  "2024": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 35335000000,
+    "supplementaryBudget": 17477000000,
+    "carryoverFromPrevious": 2059000000,
+    "reserveFunds": null,
+    "totalBudget": 54871000000,
+    "expenditure": 51373000000,
+    "nextYearRequest": 52566000000,
+    "executionRateReported": 93.6,
+    "changeReason": "「新たな成長推進枠」　24,863\n\n「基幹衛星」４機に、「時間軸多様化衛星」４機及び「データ中継衛星」２機を加えた合計１０機の整備を目標とした衛星開発を実施することによる増加。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      97
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 36605000000,
+    "supplementaryBudget": 17520000000,
+    "carryoverFromPrevious": 2623000000,
+    "reserveFunds": null,
+    "totalBudget": 56748000000,
+    "expenditure": 48644000000,
+    "nextYearRequest": 56647000000,
+    "executionRateReported": 85.7,
+    "changeReason": "「重要政策推進枠」　23,643\n\n「基幹衛星」４機に、「時間軸多様化衛星」４機及び「データ中継衛星」２機を加えた合計１０機の整備を目標とした衛星開発を実施することによる増加。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      96
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 40656000000,
+    "supplementaryBudget": 27500000000,
+    "carryoverFromPrevious": 7946000000,
+    "reserveFunds": null,
+    "totalBudget": 76102000000,
+    "expenditure": 64365921462,
+    "nextYearRequest": 43034000000,
+    "executionRateReported": 84.6,
+    "changeReason": "「重要政策推進枠」　20,251\n\n光学・レーダ衛星各４機及びデータ中継衛星を加えた機数増により、１０機体制が目指す情報収集能力の向上を早期に達成するため、着実に衛星開発を進めることによる増加。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      95
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 30476980000,
+    "supplementaryBudget": 32500000000,
+    "carryoverFromPrevious": 10262421100,
+    "reserveFunds": null,
+    "totalBudget": 73239401100,
+    "expenditure": null,
+    "nextYearRequest": 35259588000,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      94
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 35335000000,
+    "supplementaryBudget": 17477000000,
+    "carryoverFromPrevious": 2059000000,
+    "reserveFunds": null,
+    "totalBudget": 54871000000,
+    "expenditure": 51373000000,
+    "nextYearRequest": 52566000000,
+    "executionRateReported": 93.6,
+    "changeReason": "「新たな成長推進枠」　24,863\n\n「基幹衛星」４機に、「時間軸多様化衛星」４機及び「データ中継衛星」２機を加えた合計１０機の整備を目標とした衛星開発を実施することによる増加。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      112
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 36605000000,
+    "supplementaryBudget": 17520000000,
+    "carryoverFromPrevious": 2623000000,
+    "reserveFunds": null,
+    "totalBudget": 56748000000,
+    "expenditure": 48644000000,
+    "nextYearRequest": 56647000000,
+    "executionRateReported": 85.7,
+    "changeReason": "「重要政策推進枠」　23,643\n\n「基幹衛星」４機に、「時間軸多様化衛星」４機及び「データ中継衛星」２機を加えた合計１０機の整備を目標とした衛星開発を実施することによる増加。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      111
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 40656000000,
+    "supplementaryBudget": 27500000000,
+    "carryoverFromPrevious": 7946000000,
+    "reserveFunds": null,
+    "totalBudget": 76102000000,
+    "expenditure": 64365921462,
+    "nextYearRequest": 43034000000,
+    "executionRateReported": 84.6,
+    "changeReason": "「重要政策推進枠」　20,251\n\n光学・レーダ衛星各４機及びデータ中継衛星を加えた機数増により、１０機体制が目指す情報収集能力の向上を早期に達成するため、着実に衛星開発を進めることによる増加。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      110
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 30476980000,
+    "supplementaryBudget": 32500000000,
+    "carryoverFromPrevious": 10262421100,
+    "reserveFunds": null,
+    "totalBudget": 73239401100,
+    "expenditure": 69127517929,
+    "nextYearRequest": 35259588000,
+    "executionRateReported": 94.4,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      109
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 24791893000,
+    "supplementaryBudget": 32800000000,
+    "carryoverFromPrevious": 3830863600,
+    "reserveFunds": null,
+    "totalBudget": 61422756600,
+    "expenditure": null,
+    "nextYearRequest": 38916272000,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      108
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 35335000000,
+    "supplementaryBudget": 17477000000,
+    "carryoverFromPrevious": 2059000000,
+    "reserveFunds": null,
+    "totalBudget": 54871000000,
+    "expenditure": 51373000000,
+    "nextYearRequest": 52566000000,
+    "executionRateReported": 93.6,
+    "changeReason": "「新たな成長推進枠」　24,863\n\n「基幹衛星」４機に、「時間軸多様化衛星」４機及び「データ中継衛星」２機を加えた合計１０機の整備を目標とした衛星開発を実施することによる増加。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      129
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 36605000000,
+    "supplementaryBudget": 17520000000,
+    "carryoverFromPrevious": 2623000000,
+    "reserveFunds": null,
+    "totalBudget": 56748000000,
+    "expenditure": 48644000000,
+    "nextYearRequest": 56647000000,
+    "executionRateReported": 85.7,
+    "changeReason": "「重要政策推進枠」　23,643\n\n「基幹衛星」４機に、「時間軸多様化衛星」４機及び「データ中継衛星」２機を加えた合計１０機の整備を目標とした衛星開発を実施することによる増加。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      128
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 40656000000,
+    "supplementaryBudget": 27500000000,
+    "carryoverFromPrevious": 7946000000,
+    "reserveFunds": null,
+    "totalBudget": 76102000000,
+    "expenditure": 64365921462,
+    "nextYearRequest": 43034000000,
+    "executionRateReported": 84.6,
+    "changeReason": "「重要政策推進枠」　20,251\n\n光学・レーダ衛星各４機及びデータ中継衛星を加えた機数増により、１０機体制が目指す情報収集能力の向上を早期に達成するため、着実に衛星開発を進めることによる増加。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      127
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 30476980000,
+    "supplementaryBudget": 32500000000,
+    "carryoverFromPrevious": 10262421100,
+    "reserveFunds": null,
+    "totalBudget": 73239401100,
+    "expenditure": 69127517929,
+    "nextYearRequest": 35259588000,
+    "executionRateReported": 94.4,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      126
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 24791893000,
+    "supplementaryBudget": 32800000000,
+    "carryoverFromPrevious": 3830863600,
+    "reserveFunds": null,
+    "totalBudget": 61422756600,
+    "expenditure": 60340841000,
+    "nextYearRequest": 38916272000,
+    "executionRateReported": 98.2,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      125
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2026,
+    "initialBudget": 26616272000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 1193249000,
+    "reserveFunds": null,
+    "totalBudget": 27809521000,
+    "expenditure": null,
+    "nextYearRequest": 143732654000,
+    "executionRateReported": null,
+    "changeReason": "『「強く豊かな日本」投資枠』の活用による増加。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      124
+     ]
+    }
+   }
+  ]
+ },
+ "kpis": {
+  "2024": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "外交・防衛等の安全保障及び大規模災害等への対応等の危機管理のために必要な情報を収集し、政府の情報収集機能の強化を図るため、情報収集衛星の開発等を着実に実施する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      488,
+      489,
+      490,
+      491,
+      492
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "光学・レーダ衛星各４機及びデータ中継衛星を加えた機数増を着実に実施し、10機体制が目指す情報収集能力の向上を早期に達成する。",
+    "indicator": "情報収集衛星の機数",
+    "unit": "機",
+    "direction": null,
+    "dataSource": "宇宙基本計画、宇宙基本計画工程表",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      493,
+      494,
+      495,
+      496
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "外交・防衛等の安全保障及び大規模災害等への対応等の危機管理のために必要な情報を収集し、政府の情報収集機能の強化を図るため、情報収集衛星の開発等を着実に実施する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      553
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "着実に情報収集衛星を打ち上げるとともに、運用等に必要な地上システムを開発",
+    "indicator": "情報収集衛星の打上げ数",
+    "unit": "機",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      554,
+      555,
+      556,
+      557
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "光学・レーダ衛星各４機及びデータ中継衛星を加えた機数増を着実に実施し、情報収集能力の向上を早期に達成する。",
+    "indicator": "情報収集衛星の機数",
+    "unit": "機",
+    "direction": "上がると良い指標",
+    "dataSource": "宇宙基本計画、宇宙基本計画工程表",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      558,
+      559,
+      560,
+      561
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "外交・防衛等の安全保障及び大規模災害等への対応等の危機管理のために必要な情報を収集し、政府の情報収集機能の強化を図るため、情報収集衛星の開発等を着実に実施する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      516
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "着実に情報収集衛星を打ち上げるとともに、運用等に必要な地上システムを開発",
+    "indicator": "情報収集衛星の打上げ数",
+    "unit": "機",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2023": 1.0,
+      "2024": 1.0,
+      "2025": 0.0,
+      "2026": 1.0
+     },
+     "actual": {
+      "2023": 1.0,
+      "2024": 1.0,
+      "2025": 0.0
+     },
+     "achievement": {
+      "2023": 100.0,
+      "2024": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      517,
+      518,
+      519,
+      520
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "光学・レーダ衛星各４機及びデータ中継衛星を加えた機数増を着実に実施し、情報収集能力の向上を早期に達成する。",
+    "indicator": "情報収集衛星の機数",
+    "unit": "機",
+    "direction": "上がると良い指標",
+    "dataSource": "宇宙基本計画、宇宙基本計画工程表",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2023": 1.0,
+      "2024": 1.0,
+      "2025": 1.0,
+      "2029": 1.0
+     },
+     "target": {
+      "2021": 5.0,
+      "2022": 5.0,
+      "2023": 5.0,
+      "2024": 5.0,
+      "2025": 5.0,
+      "2029": 9.0
+     },
+     "actual": {
+      "2021": 5.0,
+      "2022": 5.0,
+      "2023": 5.0,
+      "2024": 5.0,
+      "2025": 5.0
+     },
+     "achievement": {
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      521,
+      522,
+      523,
+      524
+     ]
+    }
+   }
+  ]
+ },
+ "recipients": {
+  "2024": [
+   {
+    "block": "A",
+    "blockName": "国立研究開発法人宇宙航空研究開発機構",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": 41854996000,
+    "name": "国立研究開発法人宇宙航空研究開発機構",
+    "corporateNumber": "9012405001241",
+    "isOther": false,
+    "recipientTotal": 41854996000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 41854996000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      333
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "国立研究開発法人情報通信研究機構",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": 9490699000,
+    "name": "国立研究開発法人情報通信研究機構",
+    "corporateNumber": "7012405000492",
+    "isOther": false,
+    "recipientTotal": 9490699000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 9490699000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      334
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "日本電気(株)",
+    "role": "情報収集衛星に係る地上システムの開発等",
+    "blockTotal": 6992803000,
+    "name": "日本電気株式会社",
+    "corporateNumber": "7010401022916",
+    "isOther": false,
+    "recipientTotal": 6992803000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 6941447000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      335
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "日本電気(株)",
+    "role": "情報収集衛星に係る地上システムの開発等",
+    "blockTotal": null,
+    "name": "日本電気株式会社",
+    "corporateNumber": "7010401022916",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "情報収集衛星に関する調査研究",
+    "amount": 51356000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      336
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三菱重工業(株)",
+    "role": "情報収集衛星に係るロケット打上げ輸送サービス",
+    "blockTotal": 3105268000,
+    "name": "三菱重工業株式会社",
+    "corporateNumber": "8010401050387",
+    "isOther": false,
+    "recipientTotal": 3105268000,
+    "contractSummary": "情報収集衛星に係るロケット打上げ輸送サービス",
+    "amount": 3105268000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      337
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "スペースワン(株)",
+    "role": "情報収集衛星に係るロケット打上げ輸送サービス",
+    "blockTotal": 893500000,
+    "name": "スペースワン株式会社",
+    "corporateNumber": "8010401132607",
+    "isOther": false,
+    "recipientTotal": 893500000,
+    "contractSummary": "情報収集衛星に係るロケット打上げ輸送サービス",
+    "amount": 893500000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      338
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "(株)日立製作所",
+    "role": "情報収集衛星に関する調査研究等",
+    "blockTotal": 671663000,
+    "name": "株式会社日立製作所",
+    "corporateNumber": "7010001008844",
+    "isOther": false,
+    "recipientTotal": 671663000,
+    "contractSummary": "情報収集衛星に関する調査研究",
+    "amount": 435600000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      339
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "(株)日立製作所",
+    "role": "情報収集衛星に関する調査研究等",
+    "blockTotal": null,
+    "name": "株式会社日立製作所",
+    "corporateNumber": "7010001008844",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 167003000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      340
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "(株)日立製作所",
+    "role": "情報収集衛星に関する調査研究等",
+    "blockTotal": null,
+    "name": "株式会社日立製作所",
+    "corporateNumber": "7010001008844",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "情報収集衛星に関する調査研究",
+    "amount": 69060000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      341
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "(株)三菱総合研究所",
+    "role": "情報収集衛星に係る地上システムの開発支援等",
+    "blockTotal": 690406000,
+    "name": "株式会社三菱総合研究所",
+    "corporateNumber": "6010001030403",
+    "isOther": false,
+    "recipientTotal": 690406000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発支援",
+    "amount": 541521000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      342
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "(株)三菱総合研究所",
+    "role": "情報収集衛星に係る地上システムの開発支援等",
+    "blockTotal": null,
+    "name": "株式会社三菱総合研究所",
+    "corporateNumber": "6010001030403",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "情報収集衛星に関する調査研究",
+    "amount": 130900000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      343
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "(株)三菱総合研究所",
+    "role": "情報収集衛星に係る地上システムの開発支援等",
+    "blockTotal": null,
+    "name": "株式会社三菱総合研究所",
+    "corporateNumber": "6010001030403",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "情報収集衛星に係るモニタリング調査",
+    "amount": 17985000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      344
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "三菱電機(株)",
+    "role": "情報収集衛星に関する調査研究",
+    "blockTotal": 175632000,
+    "name": "三菱電機株式会社",
+    "corporateNumber": "4010001008772",
+    "isOther": false,
+    "recipientTotal": 175632000,
+    "contractSummary": "情報収集衛星に関する調査研究",
+    "amount": 175632000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      345
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "(株)パスコ",
+    "role": "情報収集衛星に関する調査研究",
+    "blockTotal": 149909000,
+    "name": "株式会社パスコ",
+    "corporateNumber": "5013201004656",
+    "isOther": false,
+    "recipientTotal": 149909000,
+    "contractSummary": "情報収集衛星に関する調査研究",
+    "amount": 149909000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      346
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "(株)エイ・イー・エス",
+    "role": "情報収集衛星に関する調査研究",
+    "blockTotal": 141902000,
+    "name": "株式会社エイ・イー・エス",
+    "corporateNumber": "6010001089530",
+    "isOther": false,
+    "recipientTotal": 141902000,
+    "contractSummary": "情報収集衛星に関する調査研究",
+    "amount": 141902000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      347
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "ジャパンメンテナンスアンドオペレーションサービス(株)",
+    "role": "情報収集衛星に係る地上システムの開発",
+    "blockTotal": 83923000,
+    "name": "ジャパンメンテナンスアンドオペレーションサービス株式会社",
+    "corporateNumber": "5010001082800",
+    "isOther": false,
+    "recipientTotal": 83923000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 83923000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      348
+     ]
+    }
+   },
+   {
+    "block": "L",
+    "blockName": "(株)ＮＴＴデータ",
+    "role": "情報収集衛星に関する調査研究",
+    "blockTotal": 48620000,
+    "name": "株式会社ＮＴＴデータ",
+    "corporateNumber": "6010601062093",
+    "isOther": false,
+    "recipientTotal": 48620000,
+    "contractSummary": "情報収集衛星に関する調査研究",
+    "amount": 48620000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      349
+     ]
+    }
+   },
+   {
+    "block": "M",
+    "blockName": "富士通(株)",
+    "role": "情報収集衛星に関する調査研究",
+    "blockTotal": 45248000,
+    "name": "富士通株式会社",
+    "corporateNumber": "1020001071491",
+    "isOther": false,
+    "recipientTotal": 45248000,
+    "contractSummary": "情報収集衛星に関する調査研究",
+    "amount": 45248000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      350
+     ]
+    }
+   },
+   {
+    "block": "N",
+    "blockName": "スカパーＪＳＡＴ(株)",
+    "role": "情報収集衛星に関する調査研究",
+    "blockTotal": 21352000,
+    "name": "スカパーＪＳＡＴ株式会社",
+    "corporateNumber": "7010401072259",
+    "isOther": false,
+    "recipientTotal": 21352000,
+    "contractSummary": "情報収集衛星に関する調査研究",
+    "amount": 21352000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      351
+     ]
+    }
+   },
+   {
+    "block": "O",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": 39788492000,
+    "name": "日本電気株式会社",
+    "corporateNumber": "7010401022916",
+    "isOther": false,
+    "recipientTotal": 25872001000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 25872001000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      352
+     ]
+    }
+   },
+   {
+    "block": "O",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "三菱電機株式会社",
+    "corporateNumber": "4010001008772",
+    "isOther": false,
+    "recipientTotal": 11511255000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 11511255000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      353
+     ]
+    }
+   },
+   {
+    "block": "O",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "宇宙技術開発株式会社",
+    "corporateNumber": "3011201000611",
+    "isOther": false,
+    "recipientTotal": 424547000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 424547000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      354
+     ]
+    }
+   },
+   {
+    "block": "O",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 355502000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 355502000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      355
+     ]
+    }
+   },
+   {
+    "block": "O",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "ＨＩＲＥＣ株式会社",
+    "corporateNumber": "1050001016956",
+    "isOther": false,
+    "recipientTotal": 343958000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 343958000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      356
+     ]
+    }
+   },
+   {
+    "block": "O",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "富士通株式会社",
+    "corporateNumber": "1020001071491",
+    "isOther": false,
+    "recipientTotal": 324002000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 324002000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      357
+     ]
+    }
+   },
+   {
+    "block": "O",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "スカパーＪＳＡＴ株式会社",
+    "corporateNumber": "7010401072259",
+    "isOther": false,
+    "recipientTotal": 283576000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 283576000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      358
+     ]
+    }
+   },
+   {
+    "block": "O",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "株式会社ライジングサンセキュリティーサービス",
+    "corporateNumber": "4011001024314",
+    "isOther": false,
+    "recipientTotal": 254954000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 254954000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      359
+     ]
+    }
+   },
+   {
+    "block": "O",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "住友重機械工業株式会社",
+    "corporateNumber": "9010701005032",
+    "isOther": false,
+    "recipientTotal": 179604000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 179604000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      360
+     ]
+    }
+   },
+   {
+    "block": "O",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "三菱プレシジョン株式会社",
+    "corporateNumber": "8010601032482",
+    "isOther": false,
+    "recipientTotal": 143594000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 143594000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      361
+     ]
+    }
+   },
+   {
+    "block": "O",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "株式会社ＪＥＣＣ",
+    "corporateNumber": "2010001033475",
+    "isOther": false,
+    "recipientTotal": 95499000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 95499000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      362
+     ]
+    }
+   },
+   {
+    "block": "P",
+    "blockName": "民間会社",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": 7049260000,
+    "name": "日本電気株式会社",
+    "corporateNumber": "7010401022916",
+    "isOther": false,
+    "recipientTotal": 5871194000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 5871194000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      363
+     ]
+    }
+   },
+   {
+    "block": "P",
+    "blockName": "民間会社",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "三菱電機株式会社",
+    "corporateNumber": "4010001008772",
+    "isOther": false,
+    "recipientTotal": 1157017000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 1157017000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      364
+     ]
+    }
+   },
+   {
+    "block": "P",
+    "blockName": "民間会社",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "ＨＩＲＥＣ株式会社",
+    "corporateNumber": "1050001016956",
+    "isOther": false,
+    "recipientTotal": 21049000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 21049000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      365
+     ]
+    }
+   },
+   {
+    "block": "Q",
+    "blockName": "民間会社",
+    "role": "情報収集衛星に係る地上システムの開発等",
+    "blockTotal": 2700313000,
+    "name": "日本電気航空宇宙システム株式会社",
+    "corporateNumber": "6012401017070",
+    "isOther": false,
+    "recipientTotal": 1484197000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 1484197000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      366
+     ]
+    }
+   },
+   {
+    "block": "Q",
+    "blockName": "民間会社",
+    "role": "情報収集衛星に係る地上システムの開発等",
+    "blockTotal": null,
+    "name": "エクシオ・デジタルソリューションズ株式会社",
+    "corporateNumber": "1010401081430",
+    "isOther": false,
+    "recipientTotal": 423072000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 423072000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      367
+     ]
+    }
+   },
+   {
+    "block": "Q",
+    "blockName": "民間会社",
+    "role": "情報収集衛星に係る地上システムの開発等",
+    "blockTotal": null,
+    "name": "ＴＩＳソリューションリンク株式会社",
+    "corporateNumber": "8010501016536",
+    "isOther": false,
+    "recipientTotal": 180704000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 180704000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      368
+     ]
+    }
+   },
+   {
+    "block": "Q",
+    "blockName": "民間会社",
+    "role": "情報収集衛星に係る地上システムの開発等",
+    "blockTotal": null,
+    "name": "株式会社ＣＩＪネクスト",
+    "corporateNumber": "8011101045792",
+    "isOther": false,
+    "recipientTotal": 160888000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 160888000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      369
+     ]
+    }
+   },
+   {
+    "block": "Q",
+    "blockName": "民間会社",
+    "role": "情報収集衛星に係る地上システムの開発等",
+    "blockTotal": null,
+    "name": "ＮＥＣネッツエスアイ株式会社",
+    "corporateNumber": "6010001135680",
+    "isOther": false,
+    "recipientTotal": 111467000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 111467000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      370
+     ]
+    }
+   },
+   {
+    "block": "Q",
+    "blockName": "民間会社",
+    "role": "情報収集衛星に係る地上システムの開発等",
+    "blockTotal": null,
+    "name": "株式会社セック",
+    "corporateNumber": "1010901026918",
+    "isOther": false,
+    "recipientTotal": 102731000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 102731000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      371
+     ]
+    }
+   },
+   {
+    "block": "Q",
+    "blockName": "民間会社",
+    "role": "情報収集衛星に係る地上システムの開発等",
+    "blockTotal": null,
+    "name": "三菱電機株式会社",
+    "corporateNumber": "4010001008772",
+    "isOther": false,
+    "recipientTotal": 86350000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 86350000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      372
+     ]
+    }
+   },
+   {
+    "block": "Q",
+    "blockName": "民間会社",
+    "role": "情報収集衛星に係る地上システムの開発等",
+    "blockTotal": null,
+    "name": "ノックスデータ株式会社",
+    "corporateNumber": "3010701007934",
+    "isOther": false,
+    "recipientTotal": 46640000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 46640000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      373
+     ]
+    }
+   },
+   {
+    "block": "Q",
+    "blockName": "民間会社",
+    "role": "情報収集衛星に係る地上システムの開発等",
+    "blockTotal": null,
+    "name": "日本通信エレクトロニック株式会社",
+    "corporateNumber": "6010401022891",
+    "isOther": false,
+    "recipientTotal": 35668000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 35668000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      374
+     ]
+    }
+   },
+   {
+    "block": "Q",
+    "blockName": "民間会社",
+    "role": "情報収集衛星に係る地上システムの開発等",
+    "blockTotal": null,
+    "name": "日本電気通信システム株式会社",
+    "corporateNumber": "6010401022917",
+    "isOther": false,
+    "recipientTotal": 35420000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発等",
+    "amount": 35420000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      375
+     ]
+    }
+   },
+   {
+    "block": "Q",
+    "blockName": "民間会社",
+    "role": "情報収集衛星に係る地上システムの開発等",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 33176000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 33176000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      376
+     ]
+    }
+   },
+   {
+    "block": "R",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星に係るロケット打上げ輸送サービス",
+    "blockTotal": 262176000,
+    "name": "有人宇宙システム株式会社",
+    "corporateNumber": "5010001094250",
+    "isOther": false,
+    "recipientTotal": 73736000,
+    "contractSummary": "情報収集衛星に係るロケット打上げ輸送サービス",
+    "amount": 73736000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      377
+     ]
+    }
+   },
+   {
+    "block": "R",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星に係るロケット打上げ輸送サービス",
+    "blockTotal": null,
+    "name": "株式会社パスコ",
+    "corporateNumber": "5013201004656",
+    "isOther": false,
+    "recipientTotal": 69000000,
+    "contractSummary": "情報収集衛星に係るロケット打上げ輸送サービス",
+    "amount": 69000000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      378
+     ]
+    }
+   },
+   {
+    "block": "R",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星に係るロケット打上げ輸送サービス",
+    "blockTotal": null,
+    "name": "宇宙技術開発株式会社",
+    "corporateNumber": "3011201000611",
+    "isOther": false,
+    "recipientTotal": 38222000,
+    "contractSummary": "情報収集衛星に係るロケット打上げ輸送サービス",
+    "amount": 38222000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      379
+     ]
+    }
+   },
+   {
+    "block": "R",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星に係るロケット打上げ輸送サービス",
+    "blockTotal": null,
+    "name": "株式会社テクニカルサポート",
+    "corporateNumber": "2080401010605",
+    "isOther": false,
+    "recipientTotal": 24883000,
+    "contractSummary": "情報収集衛星に係るロケット打上げ輸送サービス",
+    "amount": 24883000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      380
+     ]
+    }
+   },
+   {
+    "block": "R",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星に係るロケット打上げ輸送サービス",
+    "blockTotal": null,
+    "name": "株式会社奥井組",
+    "corporateNumber": "2030001026824",
+    "isOther": false,
+    "recipientTotal": 23100000,
+    "contractSummary": "情報収集衛星に係るロケット打上げ輸送サービス",
+    "amount": 23100000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      381
+     ]
+    }
+   },
+   {
+    "block": "R",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星に係るロケット打上げ輸送サービス",
+    "blockTotal": null,
+    "name": "タイコエレクトロニクスジャパン合同会社",
+    "corporateNumber": "8020003006415",
+    "isOther": false,
+    "recipientTotal": 15506000,
+    "contractSummary": "情報収集衛星に係るロケット打上げ輸送サービス",
+    "amount": 15506000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      382
+     ]
+    }
+   },
+   {
+    "block": "R",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星に係るロケット打上げ輸送サービス",
+    "blockTotal": null,
+    "name": "東洋航空電子株式会社",
+    "corporateNumber": "9180001080841",
+    "isOther": false,
+    "recipientTotal": 10600000,
+    "contractSummary": "情報収集衛星に係るロケット打上げ輸送サービス",
+    "amount": 10600000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      383
+     ]
+    }
+   },
+   {
+    "block": "R",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星に係るロケット打上げ輸送サービス",
+    "blockTotal": null,
+    "name": "株式会社ＩＨＩエアロスペース",
+    "corporateNumber": "4010601031653",
+    "isOther": false,
+    "recipientTotal": 4400000,
+    "contractSummary": "情報収集衛星に係るロケット打上げ輸送サービス",
+    "amount": 4400000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      384
+     ]
+    }
+   },
+   {
+    "block": "R",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星に係るロケット打上げ輸送サービス",
+    "blockTotal": null,
+    "name": "アイレス電子工業株式会社",
+    "corporateNumber": "4170001005556",
+    "isOther": false,
+    "recipientTotal": 1569000,
+    "contractSummary": "情報収集衛星に係るロケット打上げ輸送サービス",
+    "amount": 1569000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      385
+     ]
+    }
+   },
+   {
+    "block": "R",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星に係るロケット打上げ輸送サービス",
+    "blockTotal": null,
+    "name": "株式会社ウェザーニューズ",
+    "corporateNumber": "6010401003504",
+    "isOther": false,
+    "recipientTotal": 1160000,
+    "contractSummary": "情報収集衛星に係るロケット打上げ輸送サービス",
+    "amount": 1160000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      386
+     ]
+    }
+   },
+   {
+    "block": "S",
+    "blockName": "民間会社",
+    "role": "情報収集衛星に係る地上システムの開発等",
+    "blockTotal": 207916000,
+    "name": "株式会社日立アドバンストシステムズ",
+    "corporateNumber": "9020001007950",
+    "isOther": false,
+    "recipientTotal": 200662000,
+    "contractSummary": "情報収集衛星に関する調査研究等",
+    "amount": 200662000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      387
+     ]
+    }
+   },
+   {
+    "block": "S",
+    "blockName": "民間会社",
+    "role": "情報収集衛星に係る地上システムの開発等",
+    "blockTotal": null,
+    "name": "日本プロセス株式会社",
+    "corporateNumber": "2010401055029",
+    "isOther": false,
+    "recipientTotal": 7254000,
+    "contractSummary": "情報収集衛星に関する調査研究等",
+    "amount": 7254000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      388
+     ]
+    }
+   },
+   {
+    "block": "T",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星に係る地上システムの開発支援等",
+    "blockTotal": 205247000,
+    "name": "一般財団法人リモート・センシング技術センター",
+    "corporateNumber": "8010405009768",
+    "isOther": false,
+    "recipientTotal": 100496000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発支援",
+    "amount": 100496000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      389
+     ]
+    }
+   },
+   {
+    "block": "T",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星に係る地上システムの開発支援等",
+    "blockTotal": null,
+    "name": "宇宙技術開発株式会社",
+    "corporateNumber": "3011201000611",
+    "isOther": false,
+    "recipientTotal": 38324000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発支援等",
+    "amount": 38324000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      390
+     ]
+    }
+   },
+   {
+    "block": "T",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星に係る地上システムの開発支援等",
+    "blockTotal": null,
+    "name": "プラナスソリューションズ株式会社",
+    "corporateNumber": "5011101084091",
+    "isOther": false,
+    "recipientTotal": 37827000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発支援",
+    "amount": 37827000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      391
+     ]
+    }
+   },
+   {
+    "block": "T",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星に係る地上システムの開発支援等",
+    "blockTotal": null,
+    "name": "株式会社Ｒｉｄｇｅ‐ｉ",
+    "corporateNumber": "9010001177423",
+    "isOther": false,
+    "recipientTotal": 28600000,
+    "contractSummary": "情報収集衛星に関する調査研究",
+    "amount": 28600000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      392
+     ]
+    }
+   },
+   {
+    "block": "U",
+    "blockName": "民間会社",
+    "role": "情報収集衛星に関する調査研究",
+    "blockTotal": 7979000,
+    "name": "三菱電機ソフトウエア株式会社",
+    "corporateNumber": "9010401028746",
+    "isOther": false,
+    "recipientTotal": 7979000,
+    "contractSummary": "情報収集衛星に関する調査研究",
+    "amount": 7979000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      393
+     ]
+    }
+   },
+   {
+    "block": "V",
+    "blockName": "民間会社",
+    "role": "情報収集衛星に関する調査研究",
+    "blockTotal": 1316000,
+    "name": "株式会社ニコン",
+    "corporateNumber": "5010001008763",
+    "isOther": false,
+    "recipientTotal": 1316000,
+    "contractSummary": "情報収集衛星に関する調査研究",
+    "amount": 1316000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      394
+     ]
+    }
+   },
+   {
+    "block": "W",
+    "blockName": "民間会社",
+    "role": "情報収集衛星に係る地上システムの開発",
+    "blockTotal": 72959000,
+    "name": "三菱電機株式会社",
+    "corporateNumber": "4010001008772",
+    "isOther": false,
+    "recipientTotal": 72002000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 72002000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      395
+     ]
+    }
+   },
+   {
+    "block": "W",
+    "blockName": "民間会社",
+    "role": "情報収集衛星に係る地上システムの開発",
+    "blockTotal": null,
+    "name": "日本電気株式会社",
+    "corporateNumber": "7010401022916",
+    "isOther": false,
+    "recipientTotal": 957000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 957000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      396
+     ]
+    }
+   },
+   {
+    "block": "X",
+    "blockName": "民間会社",
+    "role": "情報収集衛星に関する調査研究",
+    "blockTotal": 3357000,
+    "name": "株式会社パスコ",
+    "corporateNumber": "5013201004656",
+    "isOther": false,
+    "recipientTotal": 3357000,
+    "contractSummary": "情報収集衛星に関する調査研究",
+    "amount": 3357000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      397
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "block": "A",
+    "blockName": "国立研究開発法人宇宙航空研究開発機構",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": 35123514000,
+    "name": "国立研究開発法人宇宙航空研究開発機構",
+    "corporateNumber": "9012405001241",
+    "isOther": false,
+    "recipientTotal": 35123514000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 35123514000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      339
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "三菱重工業株式会社",
+    "role": "情報収集衛星に係るロケット打上げ輸送サービス",
+    "blockTotal": 18238992000,
+    "name": "三菱重工業株式会社",
+    "corporateNumber": "8010401050387",
+    "isOther": false,
+    "recipientTotal": 18238992000,
+    "contractSummary": "情報収集衛星に係るロケット打上げ輸送サービス",
+    "amount": 18238992000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      340
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "国立研究開発法人情報通信研究機構",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": 10687467000,
+    "name": "国立研究開発法人情報通信研究機構",
+    "corporateNumber": "7012405000492",
+    "isOther": false,
+    "recipientTotal": 10687467000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 10687467000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      341
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "日本電気株式会社",
+    "role": "情報収集衛星に係る地上システムの開発等",
+    "blockTotal": 3800312000,
+    "name": "日本電気株式会社",
+    "corporateNumber": "7010401022916",
+    "isOther": false,
+    "recipientTotal": 3800312000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 3770419000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      342
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "日本電気株式会社",
+    "role": "情報収集衛星に係る地上システムの開発等",
+    "blockTotal": null,
+    "name": "日本電気株式会社",
+    "corporateNumber": "7010401022916",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "情報収集衛星に関する調査研究",
+    "amount": 29893000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      343
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社三菱総合研究所",
+    "role": "情報収集衛星に係る地上システムの開発支援等",
+    "blockTotal": 590315000,
+    "name": "株式会社三菱総合研究所",
+    "corporateNumber": "6010001030403",
+    "isOther": false,
+    "recipientTotal": 590315000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発支援",
+    "amount": 441441000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      344
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社三菱総合研究所",
+    "role": "情報収集衛星に係る地上システムの開発支援等",
+    "blockTotal": null,
+    "name": "株式会社三菱総合研究所",
+    "corporateNumber": "6010001030403",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "情報収集衛星に関する調査研究",
+    "amount": 130889000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      345
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社三菱総合研究所",
+    "role": "情報収集衛星に係る地上システムの開発支援等",
+    "blockTotal": null,
+    "name": "株式会社三菱総合研究所",
+    "corporateNumber": "6010001030403",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "情報収集衛星に係るモニタリング調査等",
+    "amount": 17985000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      346
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社日立製作所",
+    "role": "情報収集衛星に係る地上システムの開発等",
+    "blockTotal": 489108000,
+    "name": "株式会社日立製作所",
+    "corporateNumber": "7010001008844",
+    "isOther": false,
+    "recipientTotal": 489108000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 335400000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      347
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社日立製作所",
+    "role": "情報収集衛星に係る地上システムの開発等",
+    "blockTotal": null,
+    "name": "株式会社日立製作所",
+    "corporateNumber": "7010001008844",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "情報収集衛星に関する調査研究",
+    "amount": 153708000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      348
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "三菱電機株式会社",
+    "role": "情報収集衛星に関する調査研究",
+    "blockTotal": 91055000,
+    "name": "三菱電機株式会社",
+    "corporateNumber": "4010001008772",
+    "isOther": false,
+    "recipientTotal": 91055000,
+    "contractSummary": "情報収集衛星に関する調査研究",
+    "amount": 91055000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      349
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "株式会社パスコ",
+    "role": "情報収集衛星に関する調査研究",
+    "blockTotal": 60177000,
+    "name": "株式会社パスコ",
+    "corporateNumber": "5013201004656",
+    "isOther": false,
+    "recipientTotal": 60177000,
+    "contractSummary": "情報収集衛星に関する調査研究",
+    "amount": 60177000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      350
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "富士通株式会社",
+    "role": "情報収集衛星に関する調査研究",
+    "blockTotal": 36159000,
+    "name": "富士通株式会社",
+    "corporateNumber": "1020001071491",
+    "isOther": false,
+    "recipientTotal": 36159000,
+    "contractSummary": "情報収集衛星に関する調査研究",
+    "amount": 36159000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      351
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "株式会社エイ・イー・エス",
+    "role": "情報収集衛星に関する調査研究",
+    "blockTotal": 10122000,
+    "name": "株式会社エイ・イー・エス",
+    "corporateNumber": "6010001089530",
+    "isOther": false,
+    "recipientTotal": 10122000,
+    "contractSummary": "情報収集衛星に関する調査研究",
+    "amount": 10122000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      352
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "スカパーＪＳＡＴ株式会社",
+    "role": "情報収集衛星に関する調査研究",
+    "blockTotal": 297000,
+    "name": "スカパーＪＳＡＴ株式会社",
+    "corporateNumber": "7010401072259",
+    "isOther": false,
+    "recipientTotal": 297000,
+    "contractSummary": "情報収集衛星に関する調査研究",
+    "amount": 297000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      353
+     ]
+    }
+   },
+   {
+    "block": "L",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": 32331042000,
+    "name": "日本電気株式会社",
+    "corporateNumber": "7010401022916",
+    "isOther": false,
+    "recipientTotal": 21690437000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 21690437000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      354
+     ]
+    }
+   },
+   {
+    "block": "L",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "三菱電機株式会社",
+    "corporateNumber": "4010001008772",
+    "isOther": false,
+    "recipientTotal": 8451193000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 8451193000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      355
+     ]
+    }
+   },
+   {
+    "block": "L",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "宇宙技術開発株式会社",
+    "corporateNumber": "3011201000611",
+    "isOther": false,
+    "recipientTotal": 537505000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 537505000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      356
+     ]
+    }
+   },
+   {
+    "block": "L",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "株式会社ライジングサンセキュリティーサービス",
+    "corporateNumber": "4011001024314",
+    "isOther": false,
+    "recipientTotal": 433457000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 433457000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      357
+     ]
+    }
+   },
+   {
+    "block": "L",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "三菱重工業株式会社",
+    "corporateNumber": "8010401050387",
+    "isOther": false,
+    "recipientTotal": 251207000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 251207000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      358
+     ]
+    }
+   },
+   {
+    "block": "L",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "富士通株式会社",
+    "corporateNumber": "1020001071491",
+    "isOther": false,
+    "recipientTotal": 239602000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 239602000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      359
+     ]
+    }
+   },
+   {
+    "block": "L",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "株式会社ニコン",
+    "corporateNumber": "5010001008763",
+    "isOther": false,
+    "recipientTotal": 200184000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 200184000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      360
+     ]
+    }
+   },
+   {
+    "block": "L",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "ＨＩＲＥＣ株式会社",
+    "corporateNumber": "1050001016956",
+    "isOther": false,
+    "recipientTotal": 194153000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 194153000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      361
+     ]
+    }
+   },
+   {
+    "block": "L",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 156640000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 156640000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      362
+     ]
+    }
+   },
+   {
+    "block": "L",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "三菱プレシジョン株式会社",
+    "corporateNumber": "8010601032482",
+    "isOther": false,
+    "recipientTotal": 115926000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 115926000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      363
+     ]
+    }
+   },
+   {
+    "block": "L",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "一般財団法人リモート・センシング技術センター",
+    "corporateNumber": "8010405009768",
+    "isOther": false,
+    "recipientTotal": 60738000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 60738000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      364
+     ]
+    }
+   },
+   {
+    "block": "M",
+    "blockName": "民間会社",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": 7291422000,
+    "name": "三菱電機株式会社",
+    "corporateNumber": "4010001008772",
+    "isOther": false,
+    "recipientTotal": 5974764000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 5974764000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      365
+     ]
+    }
+   },
+   {
+    "block": "M",
+    "blockName": "民間会社",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "日本電気株式会社",
+    "corporateNumber": "7010401022916",
+    "isOther": false,
+    "recipientTotal": 1299449000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 1299449000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      366
+     ]
+    }
+   },
+   {
+    "block": "M",
+    "blockName": "民間会社",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "ＨＩＲＥＣ株式会社",
+    "corporateNumber": "1050001016956",
+    "isOther": false,
+    "recipientTotal": 17209000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 17209000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      367
+     ]
+    }
+   },
+   {
+    "block": "N",
+    "blockName": "民間会社",
+    "role": "情報収集衛星に係る地上システムの開発等",
+    "blockTotal": 3051534000,
+    "name": "三菱電機株式会社",
+    "corporateNumber": "4010001008772",
+    "isOther": false,
+    "recipientTotal": 2004200000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 2004200000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      368
+     ]
+    }
+   },
+   {
+    "block": "N",
+    "blockName": "民間会社",
+    "role": "情報収集衛星に係る地上システムの開発等",
+    "blockTotal": null,
+    "name": "日本電気航空宇宙システム株式会社",
+    "corporateNumber": "6012401017070",
+    "isOther": false,
+    "recipientTotal": 410114000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発等",
+    "amount": 410114000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      369
+     ]
+    }
+   },
+   {
+    "block": "N",
+    "blockName": "民間会社",
+    "role": "情報収集衛星に係る地上システムの開発等",
+    "blockTotal": null,
+    "name": "ＮＥＣネッツエスアイ株式会社",
+    "corporateNumber": "6010001135680",
+    "isOther": false,
+    "recipientTotal": 231726000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 231726000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      370
+     ]
+    }
+   },
+   {
+    "block": "N",
+    "blockName": "民間会社",
+    "role": "情報収集衛星に係る地上システムの開発等",
+    "blockTotal": null,
+    "name": "エクシオ・デジタルソリューションズ株式会社",
+    "corporateNumber": "1010401081430",
+    "isOther": false,
+    "recipientTotal": 133867000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 133867000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      371
+     ]
+    }
+   },
+   {
+    "block": "N",
+    "blockName": "民間会社",
+    "role": "情報収集衛星に係る地上システムの開発等",
+    "blockTotal": null,
+    "name": "株式会社ＣＩＪネクスト",
+    "corporateNumber": "8011101045792",
+    "isOther": false,
+    "recipientTotal": 69270000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 69270000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      372
+     ]
+    }
+   },
+   {
+    "block": "N",
+    "blockName": "民間会社",
+    "role": "情報収集衛星に係る地上システムの開発等",
+    "blockTotal": null,
+    "name": "ＴＩＳソリューションリンク株式会社",
+    "corporateNumber": "8010501016536",
+    "isOther": false,
+    "recipientTotal": 64350000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 64350000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      373
+     ]
+    }
+   },
+   {
+    "block": "N",
+    "blockName": "民間会社",
+    "role": "情報収集衛星に係る地上システムの開発等",
+    "blockTotal": null,
+    "name": "ノックスデータ株式会社",
+    "corporateNumber": "3010701007934",
+    "isOther": false,
+    "recipientTotal": 42129000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 42129000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      374
+     ]
+    }
+   },
+   {
+    "block": "N",
+    "blockName": "民間会社",
+    "role": "情報収集衛星に係る地上システムの開発等",
+    "blockTotal": null,
+    "name": "日本通信エレクトロニック株式会社",
+    "corporateNumber": "6010401022891",
+    "isOther": false,
+    "recipientTotal": 37001000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発等",
+    "amount": 37001000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      375
+     ]
+    }
+   },
+   {
+    "block": "N",
+    "blockName": "民間会社",
+    "role": "情報収集衛星に係る地上システムの開発等",
+    "blockTotal": null,
+    "name": "株式会社セック",
+    "corporateNumber": "1010901026918",
+    "isOther": false,
+    "recipientTotal": 27485000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 27485000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      376
+     ]
+    }
+   },
+   {
+    "block": "N",
+    "blockName": "民間会社",
+    "role": "情報収集衛星に係る地上システムの開発等",
+    "blockTotal": null,
+    "name": "日本電気通信システム株式会社",
+    "corporateNumber": "6010401022917",
+    "isOther": false,
+    "recipientTotal": 18480000,
+    "contractSummary": "情報収集衛星に関する調査研究",
+    "amount": 18480000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      377
+     ]
+    }
+   },
+   {
+    "block": "N",
+    "blockName": "民間会社",
+    "role": "情報収集衛星に係る地上システムの開発等",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 12912000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発等",
+    "amount": 12912000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      378
+     ]
+    }
+   },
+   {
+    "block": "O",
+    "blockName": "民間会社",
+    "role": "情報収集衛星に係る地上システムの開発等",
+    "blockTotal": 195046000,
+    "name": "株式会社日立アドバンストシステムズ",
+    "corporateNumber": "9020001007950",
+    "isOther": false,
+    "recipientTotal": 184437000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発等",
+    "amount": 184437000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      379
+     ]
+    }
+   },
+   {
+    "block": "O",
+    "blockName": "民間会社",
+    "role": "情報収集衛星に係る地上システムの開発等",
+    "blockTotal": null,
+    "name": "日本プロセス株式会社",
+    "corporateNumber": "2010401055029",
+    "isOther": false,
+    "recipientTotal": 5540000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 5540000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      380
+     ]
+    }
+   },
+   {
+    "block": "O",
+    "blockName": "民間会社",
+    "role": "情報収集衛星に係る地上システムの開発等",
+    "blockTotal": null,
+    "name": "三菱電機株式会社",
+    "corporateNumber": "4010001008772",
+    "isOther": false,
+    "recipientTotal": 5069000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 5069000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      381
+     ]
+    }
+   },
+   {
+    "block": "P",
+    "blockName": "民間会社",
+    "role": "情報収集衛星に関する調査研究",
+    "blockTotal": 7824000,
+    "name": "三菱電機ソフトウエア株式会社",
+    "corporateNumber": "9010401028746",
+    "isOther": false,
+    "recipientTotal": 7824000,
+    "contractSummary": "情報収集衛星に関する調査研究",
+    "amount": 7824000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      382
+     ]
+    }
+   },
+   {
+    "block": "Q",
+    "blockName": "民間会社",
+    "role": "情報収集衛星に関する調査研究",
+    "blockTotal": 10000000,
+    "name": "富士通ディフェンス＆ナショナルセキュリティ株式会社",
+    "corporateNumber": "9020001070098",
+    "isOther": false,
+    "recipientTotal": 10000000,
+    "contractSummary": "情報収集衛星に関する調査研究",
+    "amount": 10000000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      383
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "block": "A",
+    "blockName": "国立研究開発法人宇宙航空研究開発機構",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": 33244233000,
+    "name": "国立研究開発法人宇宙航空研究開発機構",
+    "corporateNumber": "9012405001241",
+    "isOther": false,
+    "recipientTotal": 33244233000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 33244233000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      344
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "国立研究開発法人情報通信研究機構",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": 12939567000,
+    "name": "国立研究開発法人情報通信研究機構",
+    "corporateNumber": "7012405000492",
+    "isOther": false,
+    "recipientTotal": 12939567000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 12939567000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      345
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "三菱重工業株式会社",
+    "role": "情報収集衛星に係るロケット打上げ輸送サービス",
+    "blockTotal": 8780000000,
+    "name": "三菱重工業株式会社",
+    "corporateNumber": "8010401050387",
+    "isOther": false,
+    "recipientTotal": 8780000000,
+    "contractSummary": "情報収集衛星に係るロケット打上げ輸送サービス",
+    "amount": 8780000000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      346
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "日本電気株式会社",
+    "role": "情報収集衛星に係る地上システムの開発",
+    "blockTotal": 4263163000,
+    "name": "日本電気株式会社",
+    "corporateNumber": "7010401022916",
+    "isOther": false,
+    "recipientTotal": 4263163000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 4263163000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      347
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社三菱総合研究所",
+    "role": "情報収集衛星に係る地上システムの開発支援等",
+    "blockTotal": 490528000,
+    "name": "株式会社三菱総合研究所",
+    "corporateNumber": "6010001030403",
+    "isOther": false,
+    "recipientTotal": 490528000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発支援",
+    "amount": 406543000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      348
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社三菱総合研究所",
+    "role": "情報収集衛星に係る地上システムの開発支援等",
+    "blockTotal": null,
+    "name": "株式会社三菱総合研究所",
+    "corporateNumber": "6010001030403",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "情報収集衛星に関する調査研究",
+    "amount": 66000000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      349
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社三菱総合研究所",
+    "role": "情報収集衛星に係る地上システムの開発支援等",
+    "blockTotal": null,
+    "name": "株式会社三菱総合研究所",
+    "corporateNumber": "6010001030403",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "情報収集衛星に係るモニタリング調査等",
+    "amount": 17985000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      350
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社日立製作所",
+    "role": "情報収集衛星に係る地上システムの開発",
+    "blockTotal": 405000000,
+    "name": "株式会社日立製作所",
+    "corporateNumber": "7010001008844",
+    "isOther": false,
+    "recipientTotal": 405000000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 405000000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      351
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "株式会社パスコ",
+    "role": "情報収集衛星に関する調査研究",
+    "blockTotal": 132550000,
+    "name": "株式会社パスコ",
+    "corporateNumber": "5013201004656",
+    "isOther": false,
+    "recipientTotal": 132550000,
+    "contractSummary": "情報収集衛星に関する調査研究",
+    "amount": 132550000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      352
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "三菱電機株式会社",
+    "role": "情報収集衛星に関する調査研究",
+    "blockTotal": 85800000,
+    "name": "三菱電機株式会社",
+    "corporateNumber": "4010001008772",
+    "isOther": false,
+    "recipientTotal": 85800000,
+    "contractSummary": "情報収集衛星に関する調査研究",
+    "amount": 85800000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      353
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": 31051262000,
+    "name": "日本電気株式会社",
+    "corporateNumber": "7010401022916",
+    "isOther": false,
+    "recipientTotal": 22746891000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 22746891000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      354
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "三菱電機株式会社",
+    "corporateNumber": "4010001008772",
+    "isOther": false,
+    "recipientTotal": 6927242000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 6927242000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      355
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "宇宙技術開発株式会社",
+    "corporateNumber": "3011201000611",
+    "isOther": false,
+    "recipientTotal": 406559000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 406559000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      356
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "ＨＩＲＥＣ株式会社",
+    "corporateNumber": "1050001016956",
+    "isOther": false,
+    "recipientTotal": 288217000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 288217000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      357
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 148884000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 148884000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      358
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "一般財団法人リモート・センシング技術センター",
+    "corporateNumber": "8010405009768",
+    "isOther": false,
+    "recipientTotal": 111372000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 111372000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      359
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "三菱プレシジョン株式会社",
+    "corporateNumber": "8010601032482",
+    "isOther": false,
+    "recipientTotal": 102289000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 102289000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      360
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "株式会社ニコン",
+    "corporateNumber": "5010001008763",
+    "isOther": false,
+    "recipientTotal": 88861000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 88861000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      361
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "富士通株式会社",
+    "corporateNumber": "1020001071491",
+    "isOther": false,
+    "recipientTotal": 84920000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 84920000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      362
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "三菱重工業株式会社",
+    "corporateNumber": "8010401050387",
+    "isOther": false,
+    "recipientTotal": 84735000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 84735000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      363
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "富士電機株式会社",
+    "corporateNumber": "7011101052303",
+    "isOther": false,
+    "recipientTotal": 61292000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 61292000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      364
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": 11671770000,
+    "name": "三菱電機株式会社",
+    "corporateNumber": "4010001008772",
+    "isOther": false,
+    "recipientTotal": 6332094000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 6332094000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      365
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "日本電気株式会社",
+    "corporateNumber": "7010401022916",
+    "isOther": false,
+    "recipientTotal": 5304155000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 5304155000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      366
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星の研究・開発",
+    "blockTotal": null,
+    "name": "ＨＩＲＥＣ株式会社",
+    "corporateNumber": "1050001016956",
+    "isOther": false,
+    "recipientTotal": 35521000,
+    "contractSummary": "情報収集衛星の研究・開発",
+    "amount": 35521000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      367
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星に係る地上システムの開発",
+    "blockTotal": 2675509000,
+    "name": "日本電気航空宇宙システム株式会社",
+    "corporateNumber": "6012401017070",
+    "isOther": false,
+    "recipientTotal": 834697000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 834697000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      368
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星に係る地上システムの開発",
+    "blockTotal": null,
+    "name": "三菱電機株式会社",
+    "corporateNumber": "4010001008772",
+    "isOther": false,
+    "recipientTotal": 716980000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 716980000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      369
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星に係る地上システムの開発",
+    "blockTotal": null,
+    "name": "エクシオ・デジタルソリューションズ株式会社",
+    "corporateNumber": "1010401081430",
+    "isOther": false,
+    "recipientTotal": 313785000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 313785000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      370
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星に係る地上システムの開発",
+    "blockTotal": null,
+    "name": "ＮＥＣネッツエスアイ株式会社",
+    "corporateNumber": "6010001135680",
+    "isOther": false,
+    "recipientTotal": 263489000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 263489000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      371
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星に係る地上システムの開発",
+    "blockTotal": null,
+    "name": "ＮＥＣセキュリティ株式会社",
+    "corporateNumber": "3010401094918",
+    "isOther": false,
+    "recipientTotal": 111318000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 111318000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      372
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星に係る地上システムの開発",
+    "blockTotal": null,
+    "name": "株式会社ＣＩＪネクスト",
+    "corporateNumber": "8011101045792",
+    "isOther": false,
+    "recipientTotal": 89546000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 89546000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      373
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星に係る地上システムの開発",
+    "blockTotal": null,
+    "name": "ＴＩＳソリューションリンク株式会社",
+    "corporateNumber": "8010501016536",
+    "isOther": false,
+    "recipientTotal": 87879000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 87879000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      374
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星に係る地上システムの開発",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 80173000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 80173000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      375
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星に係る地上システムの開発",
+    "blockTotal": null,
+    "name": "ＮＥＣネクサソリューションズ株式会社",
+    "corporateNumber": "7010401022924",
+    "isOther": false,
+    "recipientTotal": 65395000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 65395000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      376
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星に係る地上システムの開発",
+    "blockTotal": null,
+    "name": "ＮＣＳ＆Ａ株式会社",
+    "corporateNumber": "8120001072787",
+    "isOther": false,
+    "recipientTotal": 60006000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 60006000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      377
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星に係る地上システムの開発",
+    "blockTotal": null,
+    "name": "日本電気通信システム株式会社",
+    "corporateNumber": "6010401022917",
+    "isOther": false,
+    "recipientTotal": 52241000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 52241000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      378
+     ]
+    }
+   },
+   {
+    "block": "L",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星に係る地上システムの開発",
+    "blockTotal": 45049000,
+    "name": "株式会社日立アドバンストシステムズ",
+    "corporateNumber": "9020001007950",
+    "isOther": false,
+    "recipientTotal": 33053000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 33053000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      379
+     ]
+    }
+   },
+   {
+    "block": "L",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星に係る地上システムの開発",
+    "blockTotal": null,
+    "name": "日本プロセス株式会社",
+    "corporateNumber": "2010401055029",
+    "isOther": false,
+    "recipientTotal": 11996000,
+    "contractSummary": "情報収集衛星に係る地上システムの開発",
+    "amount": 11996000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      380
+     ]
+    }
+   },
+   {
+    "block": "M",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星に関する調査研究",
+    "blockTotal": 11984000,
+    "name": "株式会社Ｒｉｄｇｅ‐ｉ",
+    "corporateNumber": "9010001177423",
+    "isOther": false,
+    "recipientTotal": 10000000,
+    "contractSummary": "情報収集衛星に関する調査研究",
+    "amount": 10000000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      381
+     ]
+    }
+   },
+   {
+    "block": "M",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星に関する調査研究",
+    "blockTotal": null,
+    "name": "三菱電機ソフトウエア株式会社",
+    "corporateNumber": "9010401028746",
+    "isOther": false,
+    "recipientTotal": 1141000,
+    "contractSummary": "情報収集衛星に関する調査研究",
+    "amount": 1141000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      382
+     ]
+    }
+   },
+   {
+    "block": "M",
+    "blockName": "民間会社等",
+    "role": "情報収集衛星に関する調査研究",
+    "blockTotal": null,
+    "name": "三菱電機デジタルイノベーション株式会社",
+    "corporateNumber": "2010401059681",
+    "isOther": false,
+    "recipientTotal": 843000,
+    "contractSummary": "情報収集衛星に関する調査研究",
+    "amount": 843000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      383
+     ]
+    }
+   }
+  ]
+ },
+ "inspection": {
+  "2024": {
+   "selfCheck": "情報収集衛星の開発等に当たっては、設計の共通化、既存技術の活用並びに部品・専用治工具の共通化によりコストの削減に努める等、効率化を図っている。情報収集衛星は、外交・防衛等の安全保障及び大規模災害等への対応等の危機管理に必要な情報収集のために効果的かつ効率的に活用されており、政府の情報収集手段として成果を挙げている。政府の情報収集機能を一層強化するために、引き続き適切な効率化に努めながら、情報収集衛星の研究・開発を行う必要がある。",
+   "improvementDirection": "令和５年度行政事業レビューの所見を踏まえ、事業の実効性を考慮しつつ、競争性の確保に留意した予算の効果的・効率的な執行に努めるとともに、事業の性質や特殊性を勘案した調達方法の検討を行い、随意契約の合理性・妥当性を確保していく。また、実施要領に基づく制度調査及び額の確定調査を継続するとともに、新たに開発に着手する衛星調達については、委託先において衛星の技術的難易度等を勘案し、より価格面の要素に重点を置いた選定を行うなど、効率的な情報収集衛星の研究・開発を継続的に取り組む。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "引き続き、効果的・効率的な事業の実施に努めることとし、効率的に執行した実績を概算要求に反映させること。",
+   "reflection": "現状通り",
+   "reflectionDetail": "所見を踏まえ、事業の実効性を考慮しつつ、引き続き予算の効果的・効率的な執行に努める。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2024-4-1",
+    "sha256": "73aa5512b664cb78499c381e6fa3bc786e95500c166bc94f1f3def07f9f388db",
+    "records": [
+     24
+    ]
+   }
+  },
+  "2025": {
+   "selfCheck": "情報収集衛星の開発等に当たっては、設計の共通化、既存技術の活用及び部品・専用治工具の共通化によりコストの削減に努める等、効率化を図っている。情報収集衛星は、外交・防衛等の安全保障及び大規模災害等への対応等の危機管理に必要な情報収集のために効果的かつ効率的に活用されており、政府の情報収集手段として成果を挙げている。政府の情報収集機能を一層強化するために、引き続き適切な効率化に努めながら、情報収集衛星の研究・開発を行う必要がある。",
+   "improvementDirection": "令和６年度行政事業レビューの所見を踏まえ、事業の実効性を考慮しつつ、競争性の確保に留意した予算の効果的・効率的な執行に努めるとともに、事業の性質や特殊性を勘案した調達方法の検討を行い、随意契約の合理性・妥当性を確保していく。また、実施要領に基づく制度調査及び額の確定調査を継続するとともに、新たに開発に着手する衛星調達については、委託先において衛星の技術的難易度等を勘案し、より価格面の要素に重点を置いた選定を行うなど、効率的な情報収集衛星の研究・開発を継続的に取り組む。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "引き続き、効果的・効率的な事業の実施に努めることとし、効率的に執行した実績を概算要求に反映させること。",
+   "reflection": "現状通り",
+   "reflectionDetail": "所見を踏まえ、事業の実効性を考慮しつつ、引き続き予算の効果的・効率的な執行に努める。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2025-4-1",
+    "sha256": "93248128997ba9cef4ada8f49c4d012dcb5f6fbb72a9a3148e9c07d1ae98184d",
+    "records": [
+     22
+    ]
+   }
+  },
+  "2026": {
+   "selfCheck": "情報収集衛星の開発等に当たっては、設計の共通化、既存技術の活用及び部品・専用治工具の共通化によりコストの削減に努める等、効率化を図っている。\n情報収集衛星は、外交・防衛等の安全保障及び大規模災害等への対応等の危機管理に必要な情報収集のために効果的かつ効率的に活用されており、政府の情報収集手段として成果を挙げている。政府の情報収集機能を一層強化するために、引き続き適切な効率化に努めながら、情報収集衛星の研究・開発を行う必要がある。",
+   "improvementDirection": "令和７年度行政事業レビューの所見を踏まえ、事業の実効性を考慮しつつ、競争性の確保に留意した予算の効果的・効率的な執行に努めるとともに、事業の性質や特殊性を勘案した調達方法の検討を行い、随意契約の合理性・妥当性を確保していく。\nまた、実施要領に基づく制度調査及び額の確定調査を継続するとともに、新たに開発に着手する衛星調達については、委託先において衛星の技術的難易度等を勘案し、より価格面の要素に重点を置いた選定を行うなど、効率的な情報収集衛星の研究・開発を継続的に取り組む。",
+   "externalReviewTarget": "書面点検",
+   "externalReviewFinding": "引き続き事業の適切な執行に努められたい。",
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "外部有識者の所見も踏まえ、引き続き、効果的･効率的な事業の実施に努めることとし、効率的に執行した実績を概算要求に反映させること。",
+   "reflection": "現状通り",
+   "reflectionDetail": "所見を踏まえ、事業の実効性を考慮しつつ、引き続き予算の効果的・効率的な執行に努める。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2026-4-1",
+    "sha256": "6abc32bdc32f8e658d1c040d4bbb4ac0aaaf7c6589000292090a63b58877e242",
+    "records": [
+     21
+    ]
+   }
+  }
+ }
+}

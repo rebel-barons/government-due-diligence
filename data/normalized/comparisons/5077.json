@@ -1,0 +1,604 @@
+{
+ "id": "5077",
+ "financialSeries": [
+  {
+   "initialBudget": 3592000000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": 121000000,
+   "reserveFunds": null,
+   "totalBudget": 3713000000,
+   "expenditure": 3697000000,
+   "nextYearRequest": 3914000000,
+   "fiscalYear": 2021,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 99.6,
+   "executionRateReported": 99.6,
+   "unexecuted": 16000000,
+   "changeReason": "第４次統合原子力防災ネットワークシステムへの更新に係る意見招請・調達支援業務の実施や第４次緊急事対策支援システムへの更改に係る計画・企画策定業務の実施、固定型衛星通信システムの拡張に伴う回線増強、官邸BCP対策の実施に伴い増額している。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     20027
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": 3638000000,
+   "supplementaryBudget": 1320000000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 4958000000,
+   "expenditure": 3489000000,
+   "nextYearRequest": 6696000000,
+   "fiscalYear": 2022,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 70.4,
+   "executionRateReported": 70.4,
+   "unexecuted": 1469000000,
+   "changeReason": "統合原子力防災ネットワークシステム更改に伴う現行システム(第３次統合原子力防災ネットワークシステム）における継続運用及び次期システム（第４次統合原子力防災ネットワークシステム）における開発や、統合原子力防災ネットワークシステムにおける地上回線及び固定型衛星通信システムの拡張に伴う回線増強、官邸BCP対策、第４次緊急時対策支援システムへの更改に係る調達支援業務の実施に伴い増額している。\n「重要政策推進枠」1,113",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     20026
+    ]
+   },
+   "initialBudgetChangePct": 1.3
+  },
+  {
+   "initialBudget": 4071999999,
+   "supplementaryBudget": 1340000000,
+   "carryoverFromPrevious": 624000000,
+   "reserveFunds": null,
+   "totalBudget": 6035999999,
+   "expenditure": 4569619447,
+   "nextYearRequest": 5907999999,
+   "fiscalYear": 2023,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 75.7,
+   "executionRateReported": 75.7,
+   "unexecuted": 1466380552,
+   "changeReason": "主に統合原子力防災ネットワークにおける地上回線及び固定型衛星通信システムの拡張に伴う回線増強、第4次統合原子力防災ネットワークシステム及び第4次緊急時対策支援システムの更新に伴い増額している。\n\n「重要政策推進枠」\n1,835百万円",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     20023,
+     20024,
+     20025
+    ]
+   },
+   "initialBudgetChangePct": 11.9
+  },
+  {
+   "initialBudget": 4162000000,
+   "supplementaryBudget": 1752746000,
+   "carryoverFromPrevious": 1290146000,
+   "reserveFunds": null,
+   "totalBudget": 7204892000,
+   "expenditure": 5288907000,
+   "nextYearRequest": 6514886000,
+   "fiscalYear": 2024,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 73.4,
+   "executionRateReported": 73.4,
+   "unexecuted": 1915985000,
+   "changeReason": "主に統合原子力防災ネットワークにおける地上回線及び固定型衛星通信システムの拡張に伴う回線増強、防災DXに係る調達支援業務において増額している。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     20022
+    ]
+   },
+   "initialBudgetChangePct": 2.2
+  },
+  {
+   "initialBudget": 3574531000,
+   "supplementaryBudget": 2770847000,
+   "carryoverFromPrevious": 1748960000,
+   "reserveFunds": null,
+   "totalBudget": 8094338000,
+   "expenditure": 7342235000,
+   "nextYearRequest": 5331734000,
+   "fiscalYear": 2025,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 90.7,
+   "executionRateReported": 90.7,
+   "unexecuted": 752103000,
+   "changeReason": "主に次期原子力防災システムの設備、統合原子力防災ネットワークにおける運用保守費及び官邸BCP拠点の機器整備／固定衛星通信システムの整備、原子力防災対策車の更新において増額している。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     20021
+    ]
+   },
+   "initialBudgetChangePct": -14.1
+  },
+  {
+   "initialBudget": 2281068000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": 824686000,
+   "reserveFunds": null,
+   "totalBudget": 3105754000,
+   "expenditure": null,
+   "nextYearRequest": 5310049000,
+   "fiscalYear": 2026,
+   "reportedIn": 2026,
+   "completed": false,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     20020
+    ]
+   },
+   "initialBudgetChangePct": -36.2
+  }
+ ],
+ "restatements": [],
+ "textChanges": [
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "原子力災害の危機管理体制に必要不可欠な対応拠点、情報インフラを整備し、原子力災害時における体制の基盤整備を強化する。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     3777
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     3573
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "緊急時の中央の対応拠点となる緊急時対応センター（ERC）及び現地の対応拠点となるオフサイトセンター（OFC)の情報通信設備及びプラントの情報収集・表示を行う緊急時対策支援システム（ERSS）の整備維持管理を24時間365日行う必要がある（各々代替拠点・設備含む）。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     3777
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     3573
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "緊急時の中央の対応拠点となる緊急時対応センター（ERC）及び現地の対応拠点となるオフサイトセンター（OFC)の情報通信設備及びプラントの情報収集・表示を行う緊急時対策支援システム（ERSS）の整備維持管理を24時間365日行う（各々代替拠点・設備含む）。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     3777
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     3573
+    ]
+   }
+  },
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "原子力災害の危機管理体制に必要不可欠な対応拠点、情報インフラを整備し、原子力災害時における体制の基盤整備を強化する。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     3573
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     3375
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "緊急時の中央の対応拠点となる緊急時対応センター（ERC）及び現地の対応拠点となるオフサイトセンター（OFC)の情報通信設備及びプラントの情報収集・表示を行う緊急時対策支援システム（ERSS）の整備維持管理を24時間365日行う必要がある（各々代替拠点・設備含む）。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     3573
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     3375
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "緊急時の中央の対応拠点となる緊急時対応センター（ERC）及び現地の対応拠点となるオフサイトセンター（OFC)の情報通信設備及びプラントの情報収集・表示を行う緊急時対策支援システム（ERSS）の整備維持管理を24時間365日行う（各々代替拠点・設備含む）。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     3573
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     3375
+    ]
+   }
+  }
+ ],
+ "schedule": [
+  {
+   "reviewYear": 2024,
+   "startYear": 2003,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     3777
+    ]
+   }
+  },
+  {
+   "reviewYear": 2025,
+   "startYear": 2003,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     3573
+    ]
+   }
+  },
+  {
+   "reviewYear": 2026,
+   "startYear": 2003,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     3375
+    ]
+   }
+  }
+ ],
+ "kpiChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "removed": [],
+   "added": [
+    {
+     "type": "アウトプット",
+     "indicator": "緊急時対応及び訓練等で統合原子力防災ネットワークシステムを利用した回数",
+     "goal": "緊急時対応及び訓練で統合原子力防災ネットワークシステムを利用した回数",
+     "unit": "回",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       75749,
+       75750,
+       75751,
+       75752
+      ]
+     }
+    }
+   ],
+   "targetChanges": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "removed": [],
+   "added": [],
+   "targetChanges": []
+  }
+ ],
+ "recipients": {
+  "2024": {
+   "recipientCount": 30,
+   "total": 4507187200,
+   "hhi": 2952,
+   "top": [
+    {
+     "name": "みずほ東芝リース株式会社",
+     "amount": 2249259000,
+     "share": 49.9
+    },
+    {
+     "name": "伊藤忠テクノソリューションズ株式会社",
+     "amount": 776331000,
+     "share": 17.2
+    },
+    {
+     "name": "ＫＤＤＩ株式会社",
+     "amount": 399174600,
+     "share": 8.9
+    },
+    {
+     "name": "エヌ・ティ・ティ・コミュニケーションズ株式会社",
+     "amount": 304272600,
+     "share": 6.8
+    },
+    {
+     "name": "東芝ＩＴサービス株式会社",
+     "amount": 229604000,
+     "share": 5.1
+    },
+    {
+     "name": "アバンテック株式会社",
+     "amount": 112307000,
+     "share": 2.5
+    },
+    {
+     "name": "デロイトトーマツコンサルティング合同会社",
+     "amount": 82500000,
+     "share": 1.8
+    },
+    {
+     "name": "株式会社三菱総合研究所",
+     "amount": 55000000,
+     "share": 1.2
+    },
+    {
+     "name": "エヌエスイー株式会社",
+     "amount": 51333000,
+     "share": 1.1
+    },
+    {
+     "name": "富士通Ｊａｐａｎ株式会社",
+     "amount": 44721000,
+     "share": 1.0
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2025": {
+   "recipientCount": 34,
+   "total": 5222838000,
+   "hhi": 2769,
+   "top": [
+    {
+     "name": "みずほ東芝リース株式会社",
+     "amount": 2366942000,
+     "share": 45.3
+    },
+    {
+     "name": "伊藤忠テクノソリューションズ株式会社",
+     "amount": 1261947000,
+     "share": 24.2
+    },
+    {
+     "name": "ＫＤＤＩ株式会社",
+     "amount": 406491000,
+     "share": 7.8
+    },
+    {
+     "name": "東芝ＩＴサービス株式会社",
+     "amount": 304210000,
+     "share": 5.8
+    },
+    {
+     "name": "エヌ・ティ・ティ・コミュニケーションズ株式会社",
+     "amount": 205985000,
+     "share": 3.9
+    },
+    {
+     "name": "デロイトトーマツコンサルティング合同会社",
+     "amount": 171380000,
+     "share": 3.3
+    },
+    {
+     "name": "ＥＹストラテジー・アンド・コンサルティング株式会社",
+     "amount": 117700000,
+     "share": 2.3
+    },
+    {
+     "name": "エヌエスイー株式会社",
+     "amount": 77000000,
+     "share": 1.5
+    },
+    {
+     "name": "富士通Ｊａｐａｎ株式会社",
+     "amount": 44619000,
+     "share": 0.9
+    },
+    {
+     "name": "東日本電信電話株式会社",
+     "amount": 42689000,
+     "share": 0.8
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2026": {
+   "recipientCount": 38,
+   "total": 7317754000,
+   "hhi": 4994,
+   "top": [
+    {
+     "name": "みずほ東芝リース株式会社",
+     "amount": 5114514000,
+     "share": 69.9
+    },
+    {
+     "name": "伊藤忠テクノソリューションズ株式会社",
+     "amount": 443061000,
+     "share": 6.1
+    },
+    {
+     "name": "ＫＤＤＩ株式会社",
+     "amount": 389458000,
+     "share": 5.3
+    },
+    {
+     "name": "ＮＴＴ・ＴＣリース株式会社",
+     "amount": 344101000,
+     "share": 4.7
+    },
+    {
+     "name": "ＮＴＴドコモビジネス株式会社",
+     "amount": 207380000,
+     "share": 2.8
+    },
+    {
+     "name": "東芝ＩＴサービス株式会社",
+     "amount": 194783000,
+     "share": 2.7
+    },
+    {
+     "name": "ＥＹストラテジーアンドコンサルティング株式会社",
+     "amount": 113333000,
+     "share": 1.5
+    },
+    {
+     "name": "ＥＹストラテジー・アンド・コンサルティング株式会社",
+     "amount": 79200000,
+     "share": 1.1
+    },
+    {
+     "name": "エヌエスイー株式会社",
+     "amount": 77000000,
+     "share": 1.1
+    },
+    {
+     "name": "富士通Ｊａｐａｎ株式会社",
+     "amount": 64535000,
+     "share": 0.9
+    }
+   ],
+   "rowsWithoutName": 0
+  }
+ },
+ "recipientChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "enteredTop5": [],
+   "leftTop5": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "enteredTop5": [
+    "ＮＴＴドコモビジネス株式会社",
+    "ＮＴＴ・ＴＣリース株式会社"
+   ],
+   "leftTop5": [
+    "エヌ・ティ・ティ・コミュニケーションズ株式会社",
+    "東芝ＩＴサービス株式会社"
+   ]
+  }
+ ]
+}

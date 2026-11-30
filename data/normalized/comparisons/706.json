@@ -1,0 +1,700 @@
+{
+ "id": "706",
+ "financialSeries": [
+  {
+   "initialBudget": 100113000000,
+   "supplementaryBudget": 11504000000,
+   "carryoverFromPrevious": 167686000000,
+   "reserveFunds": null,
+   "totalBudget": 279303000000,
+   "expenditure": 87333000000,
+   "nextYearRequest": 110793000000,
+   "fiscalYear": 2021,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 31.3,
+   "executionRateReported": 31.3,
+   "unexecuted": 191970000000,
+   "changeReason": "マイナンバーカードの交付・発行枚数の伸び率を踏まえた積算を行っているため。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     2821
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": 102721000000,
+   "supplementaryBudget": 6470000000,
+   "carryoverFromPrevious": 111617000000,
+   "reserveFunds": null,
+   "totalBudget": 220808000000,
+   "expenditure": 122176000000,
+   "nextYearRequest": 52069000000,
+   "fiscalYear": 2022,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 55.3,
+   "executionRateReported": 55.3,
+   "unexecuted": 98632000000,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     2820
+    ]
+   },
+   "initialBudgetChangePct": 2.6
+  },
+  {
+   "initialBudget": 50713000000,
+   "supplementaryBudget": 60454000000,
+   "carryoverFromPrevious": 89558000000,
+   "reserveFunds": null,
+   "totalBudget": 200725000000,
+   "expenditure": 100049000000,
+   "nextYearRequest": 60901000000,
+   "fiscalYear": 2023,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 49.8,
+   "executionRateReported": 49.8,
+   "unexecuted": 100676000000,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     2819
+    ]
+   },
+   "initialBudgetChangePct": -50.6
+  },
+  {
+   "initialBudget": 45428000000,
+   "supplementaryBudget": 110058066000,
+   "carryoverFromPrevious": 86354000000,
+   "reserveFunds": null,
+   "totalBudget": 241840066000,
+   "expenditure": 91158431000,
+   "nextYearRequest": 91973377000,
+   "fiscalYear": 2024,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 37.7,
+   "executionRateReported": 37.7,
+   "unexecuted": 150681635000,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     2818
+    ]
+   },
+   "initialBudgetChangePct": -10.4
+  },
+  {
+   "initialBudget": 20346304000,
+   "supplementaryBudget": 69662255000,
+   "carryoverFromPrevious": 137111378000,
+   "reserveFunds": null,
+   "totalBudget": 227119937000,
+   "expenditure": 118458093000,
+   "nextYearRequest": 82394102000,
+   "fiscalYear": 2025,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 52.2,
+   "executionRateReported": 52.2,
+   "unexecuted": 108661844000,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     2817
+    ]
+   },
+   "initialBudgetChangePct": -55.2
+  },
+  {
+   "initialBudget": 29833769000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": 90008559000,
+   "reserveFunds": null,
+   "totalBudget": 119842328000,
+   "expenditure": null,
+   "nextYearRequest": 117664546000,
+   "fiscalYear": 2026,
+   "reportedIn": 2026,
+   "completed": false,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     2816
+    ]
+   },
+   "initialBudgetChangePct": 46.6
+  }
+ ],
+ "restatements": [],
+ "textChanges": [
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "市区町村がマイナンバーカードを住民に対して安定的に交付できる環境を構築する。"
+    },
+    {
+     "op": " ",
+     "text": "／都道府県がマイナンバーカードの申請促進に必要な事業を実施できる環境を構築する。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     491
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     471
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2024,
+   "to": 2025,
+   "changed": true,
+   "similarity": 0.9802,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "令和６年４月30日時点で累計有効申請件数が10,061万件を超え、マイナンバーカードは最も普及した本人確認のためのツールとなった。"
+    },
+    {
+     "op": "+",
+     "text": "令和７年４月30日時点で累計有効申請件数が11,318万件を超え、マイナンバーカードは最も普及した本人確認のためのツールとなった。"
+    },
+    {
+     "op": " ",
+     "text": "／今後、障害のある方や介護が必要な高齢者、保護者の同伴が必要となる児童など、マイナンバーカードを円滑に取得するための環境整備を必要とされる方への支援を行っていく必要がある。"
+    },
+    {
+     "op": " ",
+     "text": "／併せて、マイナンバーカードの利用シーンの拡大等に取り組み、官民のオンライン・デジタル化を進めていく。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     491
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     471
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "上記の目的を達成するため、マイナンバーカードの交付やそれに必要なシステムの改修等を行うための経費に対する補助等を行う。"
+    },
+    {
+     "op": " ",
+     "text": "／・マイナンバーカードの申請、発行及び交付を行うために必要となる事業費・事務費の補助／・マイナンバーカードの申請促進事業等に要する経費の補助／・マイナンバーカードに搭載される電子証明書の有効性を確認するために必要なシステムの開発等に要する経費の補助／・マイナンバーカード及びそれに関するシステム等について、住民や市区町村からの問合せに対応するコールセンターの運用経費等の補助"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     491
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     471
+    ]
+   }
+  },
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.9872,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": " ",
+     "text": "市区町村がマイナンバーカードを住民に対して安定的に交付できる環境を構築する。"
+    },
+    {
+     "op": "-",
+     "text": "／都道府県がマイナンバーカードの申請促進に必要な事業を実施できる環境を構築する。"
+    },
+    {
+     "op": "+",
+     "text": "都道府県がマイナンバーカードの申請促進に必要な事業を実施できる環境を構築する。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     471
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     458
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.7011,
+   "added": 3,
+   "removed": 3,
+   "lines": [
+    {
+     "op": "-",
+     "text": "令和７年４月30日時点で累計有効申請件数が11,318万件を超え、マイナンバーカードは最も普及した本人確認のためのツールとなった。"
+    },
+    {
+     "op": "-",
+     "text": "／今後、障害のある方や介護が必要な高齢者、保護者の同伴が必要となる児童など、マイナンバーカードを円滑に取得するための環境整備を必要とされる方への支援を行っていく必要がある。"
+    },
+    {
+     "op": "-",
+     "text": "／併せて、マイナンバーカードの利用シーンの拡大等に取り組み、官民のオンライン・デジタル化を進めていく。"
+    },
+    {
+     "op": "+",
+     "text": "令和8年3月31日時点で人口に対する保有枚数が約82％を超え、マイナンバーカードは最も普及した本人確認のためのツールとなった。"
+    },
+    {
+     "op": "+",
+     "text": "障害のある方や介護が必要な高齢者、保護者の同伴が必要となる児童等のマイナンバーカード取得に課題がある方への支援のほか、今後のマイナンバーカード及び電子証明書の有効期限切れ対象者の増加を踏まえた交付・申請受付体制構築のための支援等、マイナンバーカードを円滑に取得するための環境整備を行う必要がある。"
+    },
+    {
+     "op": "+",
+     "text": "併せて、マイナンバーカードの利用シーンの拡大等に取り組み、官民のオンライン・デジタル化を進めていく。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     471
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     458
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.9837,
+   "added": 4,
+   "removed": 1,
+   "lines": [
+    {
+     "op": " ",
+     "text": "上記の目的を達成するため、マイナンバーカードの交付やそれに必要なシステムの改修等を行うための経費に対する補助等を行う。"
+    },
+    {
+     "op": "-",
+     "text": "／・マイナンバーカードの申請、発行及び交付を行うために必要となる事業費・事務費の補助／・マイナンバーカードの申請促進事業等に要する経費の補助／・マイナンバーカードに搭載される電子証明書の有効性を確認するために必要なシステムの開発等に要する経費の補助／・マイナンバーカード及びそれに関するシステム等について、住民や市区町村からの問合せに対応するコールセンターの運用経費等の補助"
+    },
+    {
+     "op": "+",
+     "text": "・マイナンバーカードの申請、発行及び交付を行うために必要となる事業費・事務費の補助"
+    },
+    {
+     "op": "+",
+     "text": "・マイナンバーカードの申請促進事業等に要する経費の補助"
+    },
+    {
+     "op": "+",
+     "text": "・マイナンバーカードに搭載される電子証明書の有効性を確認するために必要なシステムの開発等に要する経費の補助"
+    },
+    {
+     "op": "+",
+     "text": "・マイナンバーカード及びそれに関するシステム等について、住民や市区町村からの問合せに対応するコールセンターの運用経費等の補助"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     471
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     458
+    ]
+   }
+  }
+ ],
+ "schedule": [
+  {
+   "reviewYear": 2024,
+   "startYear": 2013,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     491
+    ]
+   }
+  },
+  {
+   "reviewYear": 2025,
+   "startYear": 2013,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     471
+    ]
+   }
+  },
+  {
+   "reviewYear": 2026,
+   "startYear": 2013,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     458
+    ]
+   }
+  }
+ ],
+ "kpiChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "removed": [],
+   "added": [
+    {
+     "type": "アウトプット",
+     "indicator": "対象団体数",
+     "goal": "カード交付事務等に要する経費に対する支援の対象団体数の増加",
+     "unit": "団体",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       9959,
+       9960,
+       9961,
+       9962
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "マイナンバーカード申請件数",
+     "goal": "マイナンバーカードの普及",
+     "unit": "人",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       9963,
+       9964,
+       9965,
+       9966
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "--",
+     "goal": "デジタル社会の実現",
+     "unit": null,
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       9967,
+       9968,
+       9969,
+       9970
+      ]
+     }
+    }
+   ],
+   "targetChanges": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "removed": [
+    {
+     "type": "アウトカム",
+     "indicator": "マイナンバーカード申請件数",
+     "goal": "マイナンバーカードの普及",
+     "unit": "人",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       9963,
+       9964,
+       9965,
+       9966
+      ]
+     }
+    }
+   ],
+   "added": [
+    {
+     "type": "アウトカム",
+     "indicator": "マイナンバーカード保有枚数",
+     "goal": "マイナンバーカードの普及",
+     "unit": "人",
+     "source": {
+      "documentId": "rs-2026-3-1",
+      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "records": [
+       10203,
+       10204,
+       10205,
+       10206
+      ]
+     }
+    }
+   ],
+   "targetChanges": []
+  }
+ ],
+ "recipients": {
+  "2024": {
+   "recipientCount": 2,
+   "total": 100049000000,
+   "hhi": 6282,
+   "top": [
+    {
+     "name": "地方公共団体",
+     "amount": 75352000000,
+     "share": 75.3
+    },
+    {
+     "name": "地方公共団体情報システム機構",
+     "amount": 24697000000,
+     "share": 24.7
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2025": {
+   "recipientCount": 14,
+   "total": 91393838000,
+   "hhi": 5277,
+   "top": [
+    {
+     "name": "地方公共団体",
+     "amount": 56822434000,
+     "share": 62.2
+    },
+    {
+     "name": "地方公共団体情報システム機構",
+     "amount": 34335997000,
+     "share": 37.6
+    },
+    {
+     "name": "株式会社ＮＴＴデータ",
+     "amount": 96800000,
+     "share": 0.1
+    },
+    {
+     "name": "エヌ・ティ・ティ・コミュニケーションズ株式会社",
+     "amount": 38610000,
+     "share": 0.0
+    },
+    {
+     "name": "日本電気株式会社",
+     "amount": 27236000,
+     "share": 0.0
+    },
+    {
+     "name": "富士通株式会社",
+     "amount": 23144000,
+     "share": 0.0
+    },
+    {
+     "name": "株式会社ＮＴＴデータ・アイ",
+     "amount": 19800000,
+     "share": 0.0
+    },
+    {
+     "name": "株式会社ベイカレント・コンサルティング",
+     "amount": 16082000,
+     "share": 0.0
+    },
+    {
+     "name": "株式会社エヌ・ティ・ティ・データ経営研究所",
+     "amount": 3300000,
+     "share": 0.0
+    },
+    {
+     "name": "株式会社フォーカスシステムズ",
+     "amount": 3300000,
+     "share": 0.0
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2026": {
+   "recipientCount": 19,
+   "total": 121071205000,
+   "hhi": 5208,
+   "top": [
+    {
+     "name": "地方公共団体",
+     "amount": 76775981000,
+     "share": 63.4
+    },
+    {
+     "name": "地方公共団体情報システム機構",
+     "amount": 41682112000,
+     "share": 34.4
+    },
+    {
+     "name": "ＮＴＴドコモビジネス株式会社",
+     "amount": 1088010000,
+     "share": 0.9
+    },
+    {
+     "name": "株式会社ＮＴＴデータ",
+     "amount": 892540000,
+     "share": 0.7
+    },
+    {
+     "name": "富士通株式会社",
+     "amount": 116820000,
+     "share": 0.1
+    },
+    {
+     "name": "株式会社ベイカレント・コンサルティング",
+     "amount": 114928000,
+     "share": 0.1
+    },
+    {
+     "name": "日本電気株式会社",
+     "amount": 104698000,
+     "share": 0.1
+    },
+    {
+     "name": "株式会社ＮＴＴデータ・アイ",
+     "amount": 52800000,
+     "share": 0.0
+    },
+    {
+     "name": "株式会社フォーカスシステムズ",
+     "amount": 52800000,
+     "share": 0.0
+    },
+    {
+     "name": "株式会社ユー・エス・イー",
+     "amount": 50600000,
+     "share": 0.0
+    }
+   ],
+   "rowsWithoutName": 0
+  }
+ },
+ "recipientChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "enteredTop5": [
+    "エヌ・ティ・ティ・コミュニケーションズ株式会社",
+    "日本電気株式会社",
+    "株式会社ＮＴＴデータ"
+   ],
+   "leftTop5": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "enteredTop5": [
+    "富士通株式会社",
+    "ＮＴＴドコモビジネス株式会社"
+   ],
+   "leftTop5": [
+    "エヌ・ティ・ティ・コミュニケーションズ株式会社",
+    "日本電気株式会社"
+   ]
+  }
+ ]
+}

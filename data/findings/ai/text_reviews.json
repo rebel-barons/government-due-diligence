@@ -1,0 +1,504 @@
+[
+  {
+    "key": "315:issues:2024-2025",
+    "inputSha256": "1acf195548990e756ac16695bcb2cab104e5f96376fea5047b4a919f10a2edae",
+    "substantive": true,
+    "changeType": "problem_restated",
+    "title": "現状・課題が越境流通の動向から国際的姿勢の記述へ",
+    "summary": "前年の「データローカライゼーション及び無制限なガバメントアクセス並びに生成AI」等への対応という課題の記述が消え、「排他的なアプローチには与せず」「相互運用性のある国際環境の実現を目指す」という方針の記述に置き換わった。",
+    "whyItMatters": "課題の記述が方針の記述に変わっており、事業が対処する課題の捉え方が変化している。",
+    "possibleExplanations": [
+      "課題記述から方針記述への書き換え",
+      "国際情勢の変化への対応"
+    ],
+    "question": "課題として挙げていた「生成AI」等への対応を現状・課題の記載から外した理由は何か。",
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00"
+  },
+  {
+    "key": "315:overview:2025-2026",
+    "inputSha256": "876e8c91311db68f4e9bfa646e6b6cd9cca9e50aec5f8c4cad160e233b3cfc75",
+    "substantive": false,
+    "changeType": "editorial",
+    "title": "事業の概要の文言整理",
+    "summary": "「新たな構築」の追加や「努める」への言い換えなど、主要取組分野の列挙は同じ内容である。",
+    "whyItMatters": "文言・表現の整理にとどまり、事業の目的・対象・範囲に実質的な変更は読み取れない。",
+    "possibleExplanations": [
+      "記載の整理・平易化",
+      "年次更新に伴う文言調整"
+    ],
+    "question": "文言変更の理由と、実質的な内容変更の有無を確認できるか。",
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00"
+  },
+  {
+    "key": "3303:issues:2024-2025",
+    "inputSha256": "7da7080e51a96cd159baf15268374fabacb08ca3d6ac46c3bafe8d7e63be22b3",
+    "substantive": true,
+    "changeType": "problem_restated",
+    "title": "現状・課題から需要減少の記述が削除",
+    "summary": "「主食用米の全国ベースの需要量は一貫して減少傾向」「年10万トン程度」とする現状認識の記述が削除され、必要な取組の記述のみが残った。",
+    "whyItMatters": "課題の前提となる現状認識の記述がなくなっている。",
+    "possibleExplanations": [
+      "記述の簡素化",
+      "現状認識の別項目への移動"
+    ],
+    "question": "需要減少に関する現状認識を課題欄から削除した理由と、他の欄での記載有無はどうか。",
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00"
+  },
+  {
+    "key": "3303:issues:2025-2026",
+    "inputSha256": "bc18b94ce9edb06869977d9f453a000d6916cee65621aac98666998d3db9860b",
+    "substantive": false,
+    "changeType": "editorial",
+    "title": "現状・課題の文言整理",
+    "summary": "冒頭の「主食用米の需要に応じた生産を進めつつ」を省き、「それぞれ需要に応じた生産の取組」と言い換えているが、取り組むべき品目の列挙は同じである。",
+    "whyItMatters": "文言・表現の整理にとどまり、事業の目的・対象・範囲に実質的な変更は読み取れない。",
+    "possibleExplanations": [
+      "記載の整理・平易化",
+      "年次更新に伴う文言調整"
+    ],
+    "question": "文言変更の理由と、実質的な内容変更の有無を確認できるか。",
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00"
+  },
+  {
+    "key": "3303:purpose:2024-2025",
+    "inputSha256": "fb33d2936a60ce3e53d0b8a59d49a4ecd977b755c83d949b3212426b621dc820",
+    "substantive": false,
+    "changeType": "editorial",
+    "title": "事業の目的の文言整理",
+    "summary": "前年の冒頭にあった「需要が毎年減少することが見込まれる」という前置きが省かれ、支援対象作物と目的の記述は同一である。",
+    "whyItMatters": "文言・表現の整理にとどまり、事業の目的・対象・範囲に実質的な変更は読み取れない。",
+    "possibleExplanations": [
+      "記載の整理・平易化",
+      "年次更新に伴う文言調整"
+    ],
+    "question": "文言変更の理由と、実質的な内容変更の有無を確認できるか。",
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00"
+  },
+  {
+    "key": "3303:purpose:2025-2026",
+    "inputSha256": "079ac4c384af91591828d2a0811bd73883530a3660fd2ce117b1b4d08ecc5e48",
+    "substantive": true,
+    "changeType": "scope_narrowed",
+    "title": "事業の目的で支援対象作物の記述が変化",
+    "summary": "「麦、大豆、飼料用米、米粉用米など主食用米以外の作物」が「麦、大豆や米粉用米等の多様な米など」に変わり、「飼料用米」の明記や「主食用米」との対比が消えた。",
+    "whyItMatters": "支援対象の書き方が変わっており、対象範囲の変化の有無を確認する必要がある。",
+    "possibleExplanations": [
+      "対象作物の表現整理",
+      "制度見直しの反映"
+    ],
+    "question": "「飼料用米」を明記しなくなった点は、交付対象の変更を意味するか。",
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00"
+  },
+  {
+    "key": "3730:issues:2024-2025",
+    "inputSha256": "9c6964cb242f428b31f4006296a738d0a9475a52b7d5cc938147cf704f86cd31",
+    "substantive": true,
+    "changeType": "content_replaced",
+    "title": "現状・課題が補助率見直しから定額引下げ幅へ置換",
+    "summary": "前年の「175円程度」「補助率を段階的に見直す」という記述が、「ガソリン・軽油については１０円」などの定額引下げ幅の記述に置き換わった。",
+    "whyItMatters": "支援の仕組みの説明が全面的に入れ替わっている。",
+    "possibleExplanations": [
+      "制度変更に伴う記述の更新"
+    ],
+    "question": "価格目標水準から定額引下げ幅へ移行した理由は何か。",
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00"
+  },
+  {
+    "key": "3730:issues:2025-2026",
+    "inputSha256": "35ccb98b0ef8dded5b6dfee65d3ed373ed9fd002bf784f33fc3f668657bcd6d5",
+    "substantive": true,
+    "changeType": "content_replaced",
+    "title": "現状・課題に中東情勢と170円程度の抑制が追加",
+    "summary": "前年の定額引下げ幅の記述が、「中東情勢を踏まえ」「全国平均で170円程度に抑制」「軽油、重油、灯油などについても同様の措置」という記述に置き換わった。",
+    "whyItMatters": "課題認識と措置の内容が入れ替わっている。",
+    "possibleExplanations": [
+      "情勢変化に伴う措置の変更"
+    ],
+    "question": "170円程度とする抑制の対象範囲と期間はどう定められているか。",
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00"
+  },
+  {
+    "key": "3730:overview:2024-2025",
+    "inputSha256": "2edfd91a64ff23e9e1472ce7e0da6a6f92e2f46e3810520ad3a329a4244fe88c",
+    "substantive": true,
+    "changeType": "method_changed",
+    "title": "事業の概要で発動条件が定額引下げ措置に変更",
+    "summary": "「ガソリンの全国平均価格が基準を超えた際に」という発動条件が消え、「燃料油価格定額引下げ措置を実施し」に変わった。",
+    "whyItMatters": "支給の方式が条件型から定額型に変わっている。",
+    "possibleExplanations": [
+      "制度の組み直し"
+    ],
+    "question": "基準価格超過を条件としない方式で原資の支給条件はどう定められるか。",
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00"
+  },
+  {
+    "key": "3730:purpose:2024-2025",
+    "inputSha256": "0b481919101b24794f8b8c305edeab411899a794d371814dc35a7d8a1700115b",
+    "substantive": true,
+    "changeType": "content_replaced",
+    "title": "事業の目的が価格抑制から定額引下げへ置換",
+    "summary": "「真に影響が生じている範囲に限り」卸売価格抑制の手当てを行うとの記述が、「現行の燃料油価格激変緩和対策事業を組み直し、定額の価格引下げ措置を実施する」に置き換わった。",
+    "whyItMatters": "事業の手法と位置づけが変わっている。",
+    "possibleExplanations": [
+      "制度の組み直し",
+      "当分の間税率の議論への対応"
+    ],
+    "question": "「組み直し」により従来の対象範囲の限定はどう変わったか。",
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00"
+  },
+  {
+    "key": "3730:purpose:2025-2026",
+    "inputSha256": "c251cc73ac481205b23ddf31660330c14eeda98a2edf5c288952d29c8b82ba5f",
+    "substantive": true,
+    "changeType": "purpose_changed",
+    "title": "事業の目的が物価高対応から原油高騰対応へ変更",
+    "summary": "「足元の物価高にも対応する観点」「定額の価格引下げ措置」が、「原油価格の高騰に対応するため」「緊急的な激変緩和措置」に置き換わった。",
+    "whyItMatters": "事業の目的の根拠が変わっている。",
+    "possibleExplanations": [
+      "情勢変化への対応",
+      "制度趣旨の再整理"
+    ],
+    "question": "目的の根拠を「物価高」から「原油価格の高騰」に改めた理由は何か。",
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00"
+  },
+  {
+    "key": "46:overview:2025-2026",
+    "inputSha256": "8b006e5f071de19aafbfeb68c45b0adcbb7eb67787bd1aa717bc101213523cab",
+    "substantive": true,
+    "changeType": "scope_expanded",
+    "title": "事業の概要に災害対応・先行研究開発が追加",
+    "summary": "「頻発化・激甚化する自然災害等への適切な対応」や「加工処理画像の公開を含む」といった記述が加わり、地上システムも「即時性の向上やデータ量の増加に対応した」開発、「重要技術の先行研究開発」が追加された。",
+    "whyItMatters": "事業の具体的な取組内容と目的の記述が広がっている。",
+    "possibleExplanations": [
+      "宇宙基本計画工程表の改定を反映",
+      "安全保障・災害対応の位置づけの明確化"
+    ],
+    "question": "「加工処理画像の公開」や「重要技術の先行研究開発」を事業内容に加えた経緯と、その実施範囲はどこまでか。",
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00"
+  },
+  {
+    "key": "470:issues:2025-2026",
+    "inputSha256": "625317b26e73dac21c14acdf72e5c280d13fe147cdd08019a5eb061d8fc62f0c",
+    "substantive": true,
+    "changeType": "problem_restated",
+    "title": "現状・課題が出前講座・SNS対応等の具体策へ",
+    "summary": "前年の「全国的に維持・拡充することが重要」という課題が、「「待ち」の対応から転換」「出前講座や見守り活動」「SNSにおけるトラブル」「広域連携」など具体的な課題に置き換わった。",
+    "whyItMatters": "課題の捉え方が一般論から具体的な取組課題へ変わっている。",
+    "possibleExplanations": [
+      "環境変化(高齢化・デジタル化)の反映",
+      "課題記述の具体化"
+    ],
+    "question": "新たに挙げた「広域連携による効率的な相談体制の構築」等は交付金の対象にどう反映されるか。",
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00"
+  },
+  {
+    "key": "470:purpose:2025-2026",
+    "inputSha256": "1df115f517ce89da80dd2189a0cf73f1da02a611342fb0950e726f5837ab9750",
+    "substantive": true,
+    "changeType": "purpose_changed",
+    "title": "事業の目的が相談体制整備から機能維持・強化へ",
+    "summary": "「消費生活センターの設置や消費生活相談員の確保」が「身近な消費生活相談窓口の機能維持」「消費者行政の機能強化」に、「「消費拡大」に資する」が「豊かな消費生活を営むことができる社会の実現」に変わった。",
+    "whyItMatters": "支援の焦点と最終目標の表現が変わっている。",
+    "possibleExplanations": [
+      "交付金の重点の見直し",
+      "政策目標の表現更新"
+    ],
+    "question": "センター設置・相談員確保を目的から外し、「機能維持」を前面に出した理由は何か。",
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00"
+  },
+  {
+    "key": "4843:issues:2025-2026",
+    "inputSha256": "654a8f8b64d0a9cb2a442da60b0eb908831bc07110402ae5978b6a39b8823773",
+    "substantive": true,
+    "changeType": "scope_expanded",
+    "title": "現状・課題に浄化槽の課題が追加",
+    "summary": "「単独処理浄化槽等から合併処理浄化槽への転換の促進」等の浄化槽に関する段落が追加された。焼却施設の施設数も更新されている。",
+    "whyItMatters": "事業が扱う課題の範囲が広がっている。",
+    "possibleExplanations": [
+      "浄化槽を課題として明記"
+    ],
+    "question": "浄化槽転換の課題を加えたことで事業の対象はどう広がるか。",
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00"
+  },
+  {
+    "key": "4843:purpose:2025-2026",
+    "inputSha256": "4680bcb2b8150c18d8877dfd610771db57dde8100485a976f9bf1cdbfe32528e",
+    "substantive": true,
+    "changeType": "scope_expanded",
+    "title": "事業の目的に浄化槽の整備推進が追加",
+    "summary": "「市町村における浄化槽の整備を推進することで、生活環境の保全及び公衆衛生の向上に寄与する」という目的が追加された。",
+    "whyItMatters": "事業の目的の範囲が広がっている。",
+    "possibleExplanations": [
+      "浄化槽関連の目的の明記"
+    ],
+    "question": "浄化槽の整備を目的に明記した経緯は何か。",
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00"
+  },
+  {
+    "key": "4:issues:2025-2026",
+    "inputSha256": "8228c19e80a97988ea22929a8c022fd2f6ae5e58186cab4988266e77ce4fe95b",
+    "substantive": true,
+    "changeType": "problem_restated",
+    "title": "現状・課題が運用等経費の高止まりへ全面差替",
+    "summary": "前年の「重複や非効率が発生している」という課題が、「運用等経費が高止まる傾向」「整備経費へ十分に回すことが困難」という課題に置き換わった。評価軸として「費用対効果の精緻化と最大化」も加わった。",
+    "whyItMatters": "事業が解決しようとする課題の中身が入れ替わっている。",
+    "possibleExplanations": [
+      "デジタル庁移管後の状況変化に合わせた課題の更新",
+      "評価軸の見直し"
+    ],
+    "question": "課題認識を「重複や非効率」から「運用等経費の高止まり」へ改めた根拠となる状況変化は何か。",
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00"
+  },
+  {
+    "key": "4:purpose:2025-2026",
+    "inputSha256": "cf03aa626861f82535fd334c876d4ff47ec3d65a7eb0b3944a4bef74b0b5a3a5",
+    "substantive": true,
+    "changeType": "purpose_changed",
+    "title": "事業の目的に積算根拠・費用対効果の観点が追加",
+    "summary": "「段階的に一括計上」が「一括計上し配分している」に変わり、「積算根拠や費用対効果の妥当性」という観点が追加された。目指す姿も「多様な幸せが実現できる社会」から「効率的なシステム整備や付加価値の高い行政サービスの実現」に置き換わった。",
+    "whyItMatters": "監理の観点と目指す成果の記述が変わっており、事業の位置づけの変化を確認する必要がある。",
+    "possibleExplanations": [
+      "一括計上の運用が進み段階的との表現が不要になった",
+      "監理の重点が費用面へ広がった"
+    ],
+    "question": "「積算根拠や費用対効果の妥当性」を監理する観点を加えた経緯と、目指す姿の記述を改めた理由は何か。",
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00"
+  },
+  {
+    "key": "500:issues:2024-2025",
+    "inputSha256": "e669b947baad54c91731f9abe46201212512a3c083538db25cbe20ff091b52db",
+    "substantive": true,
+    "changeType": "scope_expanded",
+    "title": "現状・課題に「当面10年間」の期間記述が追加",
+    "summary": "「令和３年度からの当面10年間」「第２期復興・創生期間以降も引き続き国が前面に立って取り組む」という期間に関する記述が加わった。",
+    "whyItMatters": "事業の継続期間・終了条件に関わる記述が加わっている。",
+    "possibleExplanations": [
+      "復興・創生期間の枠組みの明記",
+      "期間の見通しの記載追加"
+    ],
+    "question": "「当面10年間」は事業の終了条件や見直しの時期とどう関係するか。",
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00"
+  },
+  {
+    "key": "500:purpose:2024-2025",
+    "inputSha256": "0ddbfbec29502d38e47969236ed11dc3d22e665a920b20a86535760cf0d4584f",
+    "substantive": false,
+    "changeType": "editorial",
+    "title": "事業の目的の文言整理",
+    "summary": "「長期避難者支援〜早期帰還」が「生活拠点整備」に、「情報発信」が「交流人口・関係人口の拡大」に言い換えられているが、帰還・移住定住施策を一括支援し復興を加速化するという枠組みは同じである。",
+    "whyItMatters": "文言・表現の整理にとどまり、事業の目的・対象・範囲に実質的な変更は読み取れない。",
+    "possibleExplanations": [
+      "記載の整理・平易化",
+      "年次更新に伴う文言調整"
+    ],
+    "question": "文言変更の理由と、実質的な内容変更の有無を確認できるか。",
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00"
+  },
+  {
+    "key": "5440:overview:2024-2025",
+    "inputSha256": "604958e9c34bb0524f706f4625d24eff35e31d26bdc43f2b54acc348549759df",
+    "substantive": true,
+    "changeType": "scope_narrowed",
+    "title": "事業の概要の調査項目が変更",
+    "summary": "「監督関連事務にかかるシステム化検討」や「マネー・ローンダリング対策」「海外における監督手法の調査」が消え、「カジノ規制を巡る潜在的課題に関する調査」が加わった。",
+    "whyItMatters": "実施する調査業務の構成が変わっている。",
+    "possibleExplanations": [
+      "年度ごとの調査テーマの入れ替え"
+    ],
+    "question": "システム化検討等の調査を外した理由と、潜在的課題調査の位置づけは何か。",
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00"
+  },
+  {
+    "key": "5440:overview:2025-2026",
+    "inputSha256": "0649f4a48ac52ab6d8a7df5e175cbe7c4791ba98365a86f5f8375a6c8487f5c2",
+    "substantive": false,
+    "changeType": "editorial",
+    "title": "事業の概要の文言整理",
+    "summary": "調査項目の列挙は同じで、冒頭に「諸外国における…最新動向の調査・分析」との説明文が加わり、項目名を簡略化した表現変更である。",
+    "whyItMatters": "文言・表現の整理にとどまり、事業の目的・対象・範囲に実質的な変更は読み取れない。",
+    "possibleExplanations": [
+      "記載の整理・平易化",
+      "年次更新に伴う文言調整"
+    ],
+    "question": "文言変更の理由と、実質的な内容変更の有無を確認できるか。",
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00"
+  },
+  {
+    "key": "6433:overview:2025-2026",
+    "inputSha256": "1a3462102543f3a5fe191c1c3fbd6f9897ea6ea4eb3067599ba8e2feb9a43618",
+    "substantive": true,
+    "changeType": "method_changed",
+    "title": "事業の概要で調査方法と下位法令整備の記述が変更",
+    "summary": "「書面調査」が「オンライン調査」に変わり、前年にあった「政令、規則を制定し…ガイドラインを制定する」の記述がなくなった。「取引適正化検査管理官」も担当に加わった。",
+    "whyItMatters": "調査手法と事業内容が変わっている。",
+    "possibleExplanations": [
+      "法令整備の完了",
+      "調査方法の電子化"
+    ],
+    "question": "下位法令等の制定に係る記述を外した理由と、新たな担当の役割は何か。",
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00"
+  },
+  {
+    "key": "650:purpose:2025-2026",
+    "inputSha256": "b146a829b91c772e805d8d63c6fbe1242c6e79a74a4a3a49e0d6051895c36d5f",
+    "substantive": true,
+    "changeType": "scope_expanded",
+    "title": "事業の目的に特定帰還居住区域の除染土壌受入が追加",
+    "summary": "「特定帰還居住区域の除染等により生じた除去土壌等の受入・分別処理や貯蔵」と「2045年３月まで」の県外最終処分完了が追加され、前年の「技術開発や国民の理解醸成」の記述はなくなった。",
+    "whyItMatters": "対象とする土壌の範囲と目的の書き方が変わっている。",
+    "possibleExplanations": [
+      "避難指示解除区域の拡大に伴う更新",
+      "目的の記述の再構成"
+    ],
+    "question": "特定帰還居住区域の土壌等の受入を目的に加えた経緯と、技術開発・理解醸成の位置づけはどうなったか。",
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00"
+  },
+  {
+    "key": "706:issues:2025-2026",
+    "inputSha256": "85a3eec532b9509584c9459707c7109567937c327b517b5d93881bb878f7d389",
+    "substantive": true,
+    "changeType": "scope_expanded",
+    "title": "現状・課題に有効期限切れ対応の体制整備が追加",
+    "summary": "「電子証明書の有効期限切れ対象者の増加を踏まえた交付・申請受付体制構築のための支援」が新たに加わった。普及状況の数値表現も更新されている。",
+    "whyItMatters": "支援の対象となる課題が追加されている。",
+    "possibleExplanations": [
+      "有効期限切れ更新需要の顕在化",
+      "年次更新に伴う追記"
+    ],
+    "question": "「交付・申請受付体制構築のための支援」の具体的内容と対象は何か。",
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00"
+  },
+  {
+    "key": "7259:issues:2024-2025",
+    "inputSha256": "ad2ebd5f939c59b1b604ef398bee94718c9df514bcd1e86c49e1e2e2cbbb0c90",
+    "substantive": false,
+    "changeType": "editorial",
+    "title": "現状・課題の文言整理",
+    "summary": "「家庭の電力使用量の最も大きい時期」といった理由説明を言い換え、１～３月の電気・ガス料金支援が必要という内容は同じである。",
+    "whyItMatters": "文言・表現の整理にとどまり、事業の目的・対象・範囲に実質的な変更は読み取れない。",
+    "possibleExplanations": [
+      "記載の整理・平易化",
+      "年次更新に伴う文言調整"
+    ],
+    "question": "文言変更の理由と、実質的な内容変更の有無を確認できるか。",
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00"
+  },
+  {
+    "key": "7259:issues:2025-2026",
+    "inputSha256": "b48b90a2a8bf56a6bcfb5c5494487b472dfc9bb63a3828f6f97c8ae7016e3c9e",
+    "substantive": true,
+    "changeType": "scope_expanded",
+    "title": "現状・課題から１～３月の期間限定が削除",
+    "summary": "「寒さの厳しい冬への対応として、１～３月の」という期間の限定が消え、「電気・ガス料金を支援する対策が必要」となった。",
+    "whyItMatters": "支援の対象期間に関する記述が変わっている。",
+    "possibleExplanations": [
+      "期間限定の記載を外した",
+      "別期間の対策を含む"
+    ],
+    "question": "１～３月の限定を外したことで、支援期間はどう変わったか。",
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00"
+  },
+  {
+    "key": "7463:issues:2025-2026",
+    "inputSha256": "e9f57dfcc5491d4b44adb414e9adcbbed33949666585d0f7e27427d44e7d97c1",
+    "substantive": false,
+    "changeType": "editorial",
+    "title": "現状・課題の根拠データ更新",
+    "summary": "「約93万戸」「67％」「約53％」など根拠の数値と調査出典を更新しているが、断熱性能の低い窓が多く費用が障壁であり補助で改修を促すという構成は同じである。",
+    "whyItMatters": "文言・表現の整理にとどまり、事業の目的・対象・範囲に実質的な変更は読み取れない。",
+    "possibleExplanations": [
+      "記載の整理・平易化",
+      "年次更新に伴う文言調整"
+    ],
+    "question": "文言変更の理由と、実質的な内容変更の有無を確認できるか。",
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00"
+  },
+  {
+    "key": "7463:purpose:2024-2025",
+    "inputSha256": "565af9fd995ecfd5e013fc6245b70516c3a52a7c5a67f3f93284f63ad0f52332",
+    "substantive": true,
+    "changeType": "purpose_changed",
+    "title": "事業の目的に「ウェルビーイング」が追加",
+    "summary": "「「ウェルビーイング／高い生活の質」の実現に貢献する」が加わり、「住まいの快適性の向上や光熱費の削減」も目的として追記された。",
+    "whyItMatters": "目的の構成が変わっている。",
+    "possibleExplanations": [
+      "政策目標の追加"
+    ],
+    "question": "目的にウェルビーイングを加えたことで、成果指標はどう変わるか。",
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00"
+  },
+  {
+    "key": "7463:purpose:2025-2026",
+    "inputSha256": "5004f37b9b4aa037ec0e2f3adcce2b6a39f94247b03e82cb3b51876e5df9a823",
+    "substantive": true,
+    "changeType": "purpose_changed",
+    "title": "事業の目的が新たな削減目標の記述へ変更",
+    "summary": "「2035年度に60％、2040年度に73％削減」の目標が記載され、前年の「家庭部門の削減目標」「2030年度に2013年比66％削減」の記述は消えた。",
+    "whyItMatters": "目標年度と目標水準の記述が変わっている。",
+    "possibleExplanations": [
+      "新たな国の目標の反映"
+    ],
+    "question": "目標を2035・2040年度に改めたことで、事業の成果目標はどう変わるか。",
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00"
+  }
+]

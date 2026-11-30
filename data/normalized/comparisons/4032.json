@@ -1,0 +1,603 @@
+{
+ "id": "4032",
+ "financialSeries": [
+  {
+   "initialBudget": 748966000000,
+   "supplementaryBudget": 153121000000,
+   "carryoverFromPrevious": 451718000000,
+   "reserveFunds": null,
+   "totalBudget": 1353805000000,
+   "expenditure": 944776000000,
+   "nextYearRequest": 890229000000,
+   "fiscalYear": 2021,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 69.8,
+   "executionRateReported": 69.8,
+   "unexecuted": 409029000000,
+   "changeReason": "防災・減災、国土強靭化のための５か年加速化対策については、予算編成過程で検討する。\n「新たな成長推進枠」：358,541",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     16684
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": 735394000000,
+   "supplementaryBudget": 140309000000,
+   "carryoverFromPrevious": 409029000000,
+   "reserveFunds": null,
+   "totalBudget": 1284732000000,
+   "expenditure": 915712000000,
+   "nextYearRequest": 875902000000,
+   "fiscalYear": 2022,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 71.3,
+   "executionRateReported": 71.3,
+   "unexecuted": 369020000000,
+   "changeReason": "「防災・減災、国土強靱化のための５か年加速化対策」、「現下の資材価格の高騰等を踏まえた公共事業等の実施に必要な経費」については、予算編成過程で検討する。\n「重要政策推進枠」：370,357",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     16683
+    ]
+   },
+   "initialBudgetChangePct": -1.8
+  },
+  {
+   "initialBudget": 723358000000,
+   "supplementaryBudget": 190221000000,
+   "carryoverFromPrevious": 368860000000,
+   "reserveFunds": 143629000,
+   "totalBudget": 1282582629000,
+   "expenditure": 866073332063,
+   "nextYearRequest": 857387000000,
+   "fiscalYear": 2023,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 67.5,
+   "executionRateReported": 67.5,
+   "unexecuted": 416509296937,
+   "changeReason": "「防災・減災、国土強靱化のための５か年加速化対策」、「現下の資材価格の高騰等を踏まえた公共事業等の実施に必要な経費」については、予算編成過程で検討する。\n\n重要政策推進枠：362,195百万円",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     16682
+    ]
+   },
+   "initialBudgetChangePct": -1.6
+  },
+  {
+   "initialBudget": 708235000000,
+   "supplementaryBudget": 195156300000,
+   "carryoverFromPrevious": 416047120763,
+   "reserveFunds": null,
+   "totalBudget": 1319438420763,
+   "expenditure": 897369998817,
+   "nextYearRequest": 840263000000,
+   "fiscalYear": 2024,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 68.0,
+   "executionRateReported": 68.0,
+   "unexecuted": 422068421946,
+   "changeReason": "当該事業にかかる所要額を要求するため。\n\n重要政策推進枠：370,072,000千円",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     16681
+    ]
+   },
+   "initialBudgetChangePct": -2.1
+  },
+  {
+   "initialBudget": 696975000000,
+   "supplementaryBudget": 197972000000,
+   "carryoverFromPrevious": 421589025366,
+   "reserveFunds": null,
+   "totalBudget": 1316536025366,
+   "expenditure": 925035762000,
+   "nextYearRequest": 839752000000,
+   "fiscalYear": 2025,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 70.3,
+   "executionRateReported": 70.3,
+   "unexecuted": 391500263366,
+   "changeReason": "当該事業にかかる所要額を要求するため。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     16680
+    ]
+   },
+   "initialBudgetChangePct": -1.6
+  },
+  {
+   "initialBudget": 690248000000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": 391387199000,
+   "reserveFunds": 19765000,
+   "totalBudget": 1081654964000,
+   "expenditure": null,
+   "nextYearRequest": 1105203000000,
+   "fiscalYear": 2026,
+   "reportedIn": 2026,
+   "completed": false,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": "・当該事業にかかる所要額を要求するため。\n・「第１次国土強靱化実施中期計画に基づく取組の推進に必要な経費」については、予算編成過程で検討する。\n・「労務費確保の必要性や近年の資材価格の高騰の影響等を考慮した公共事業等の実施に必要な経費」については、予算編成過程で検討する。\n・「戦略産業クラスター等の形成に資するインフラ整備等の推進に必要な経費」については、予算編成過程で検討する。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     16679
+    ]
+   },
+   "initialBudgetChangePct": -1.0
+  }
+ ],
+ "restatements": [],
+ "textChanges": [
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "・道路の交通安全の確保とその円滑化、生活環境の改善を図り、もって、国民経済の健全な発展と生活環境の向上に寄与することを目的とする。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     3096
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2956
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2024,
+   "to": 2025,
+   "changed": true,
+   "similarity": 0.9577,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "・高規格幹線道路については計画延長約14,000kmに対して、12,263km（令和6年4月1日現在）が開通し、整備率が約88%となっている。"
+    },
+    {
+     "op": "+",
+     "text": "・高規格幹線道路については計画延長約14,000kmに対して、12,307km（令和7年4月1日現在）が開通し、整備率が約88%となっている。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     3096
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2956
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2024,
+   "to": 2025,
+   "changed": true,
+   "similarity": 0.9871,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "・直轄国道（一般国道のうち、政令で指定する区間）等の新設・改築等を実施／・主な事業として、高規格幹線道路、地域高規格道路、バイパス等の整備等を実施することで、国民の命と暮らしを守る代替性の確保や地域活性化に資する道路ネットワークによる地域・拠点の連携確保、また、我が国の成長力を確保する物流ネットワークなど基幹ネットワークの整備を実施／・活動実績として、令和5年度の新規開通延長は約77kmとなっており、測定指標である「道路による都市間速達性の確保率」の向上に寄与"
+    },
+    {
+     "op": "+",
+     "text": "・直轄国道（一般国道のうち、政令で指定する区間）等の新設・改築等を実施／・主な事業として、高規格幹線道路、地域高規格道路、バイパス等の整備等を実施することで、国民の命と暮らしを守る代替性の確保や地域活性化に資する道路ネットワークによる地域・拠点の連携確保、また、我が国の成長力を確保する物流ネットワークなど基幹ネットワークの整備を実施／・活動実績として、令和6年度の新規開通延長は約80kmとなっており、測定指標である「道路による都市間速達性の確保率」の向上に寄与"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     3096
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2956
+    ]
+   }
+  },
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "・道路の交通安全の確保とその円滑化、生活環境の改善を図り、もって、国民経済の健全な発展と生活環境の向上に寄与することを目的とする。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2956
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     2797
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.9577,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "・高規格幹線道路については計画延長約14,000kmに対して、12,307km（令和7年4月1日現在）が開通し、整備率が約88%となっている。"
+    },
+    {
+     "op": "+",
+     "text": "・高規格幹線道路については計画延長約14,000kmに対して、12,396km（令和8年4月1日現在）が開通し、整備率が約88%となっている。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2956
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     2797
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.9828,
+   "added": 3,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "・直轄国道（一般国道のうち、政令で指定する区間）等の新設・改築等を実施／・主な事業として、高規格幹線道路、地域高規格道路、バイパス等の整備等を実施することで、国民の命と暮らしを守る代替性の確保や地域活性化に資する道路ネットワークによる地域・拠点の連携確保、また、我が国の成長力を確保する物流ネットワークなど基幹ネットワークの整備を実施／・活動実績として、令和6年度の新規開通延長は約80kmとなっており、測定指標である「道路による都市間速達性の確保率」の向上に寄与"
+    },
+    {
+     "op": "+",
+     "text": "・直轄国道（一般国道のうち、政令で指定する区間）等の新設・改築等を実施"
+    },
+    {
+     "op": "+",
+     "text": "・主な事業として、高規格幹線道路、地域高規格道路、バイパス等の整備等を実施することで、国民の命と暮らしを守る代替性の確保や地域活性化に資する道路ネットワークによる地域・拠点の連携確保、また、我が国の成長力を確保する物流ネットワークなど基幹ネットワークの整備を実施"
+    },
+    {
+     "op": "+",
+     "text": "・活動実績として、令和7年度の新規開通延長は約89kmとなっており、測定指標である「道路による都市間速達性の確保率」の向上に寄与"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2956
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     2797
+    ]
+   }
+  }
+ ],
+ "schedule": [
+  {
+   "reviewYear": 2024,
+   "startYear": 1952,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     3096
+    ]
+   }
+  },
+  {
+   "reviewYear": 2025,
+   "startYear": 1952,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2956
+    ]
+   }
+  },
+  {
+   "reviewYear": 2026,
+   "startYear": 1952,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     2797
+    ]
+   }
+  }
+ ],
+ "kpiChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "removed": [],
+   "added": [],
+   "targetChanges": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "removed": [],
+   "added": [],
+   "targetChanges": []
+  }
+ ],
+ "recipients": {
+  "2024": {
+   "recipientCount": 63,
+   "total": 1807549864136,
+   "hhi": 2445,
+   "top": [
+    {
+     "name": "その他",
+     "amount": 824213759027,
+     "share": 45.6
+    },
+    {
+     "name": "関東地方整備局",
+     "amount": 193625346132,
+     "share": 10.7
+    },
+    {
+     "name": "近畿地方整備局",
+     "amount": 152989560026,
+     "share": 8.5
+    },
+    {
+     "name": "中部地方整備局",
+     "amount": 147829235856,
+     "share": 8.2
+    },
+    {
+     "name": "九州地方整備局",
+     "amount": 123230442962,
+     "share": 6.8
+    },
+    {
+     "name": "中国地方整備局",
+     "amount": 95276630447,
+     "share": 5.3
+    },
+    {
+     "name": "東北地方整備局",
+     "amount": 74201807052,
+     "share": 4.1
+    },
+    {
+     "name": "四国地方整備局",
+     "amount": 63998361806,
+     "share": 3.5
+    },
+    {
+     "name": "北陸地方整備局",
+     "amount": 47305026834,
+     "share": 2.6
+    },
+    {
+     "name": "横浜湘南道路トンネル工事　西松・戸田・奥村特定建設工事共同企業体",
+     "amount": 18337780000,
+     "share": 1.0
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2025": {
+   "recipientCount": 68,
+   "total": 1727524074958,
+   "hhi": 2442,
+   "top": [
+    {
+     "name": "その他",
+     "amount": 789588793436,
+     "share": 45.7
+    },
+    {
+     "name": "関東地方整備局",
+     "amount": 160389840887,
+     "share": 9.3
+    },
+    {
+     "name": "近畿地方整備局",
+     "amount": 149846612925,
+     "share": 8.7
+    },
+    {
+     "name": "中部地方整備局",
+     "amount": 142571732647,
+     "share": 8.3
+    },
+    {
+     "name": "九州地方整備局",
+     "amount": 123781849612,
+     "share": 7.2
+    },
+    {
+     "name": "中国地方整備局",
+     "amount": 93549640784,
+     "share": 5.4
+    },
+    {
+     "name": "東北地方整備局",
+     "amount": 72692474874,
+     "share": 4.2
+    },
+    {
+     "name": "四国地方整備局",
+     "amount": 65060971100,
+     "share": 3.8
+    },
+    {
+     "name": "北陸地方整備局",
+     "amount": 48358382384,
+     "share": 2.8
+    },
+    {
+     "name": "東日本高速道路株式会社",
+     "amount": 23002291651,
+     "share": 1.3
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2026": {
+   "recipientCount": 67,
+   "total": 1764661660462,
+   "hhi": 2375,
+   "top": [
+    {
+     "name": "その他",
+     "amount": 791357213775,
+     "share": 44.8
+    },
+    {
+     "name": "関東地方整備局",
+     "amount": 190768617112,
+     "share": 10.8
+    },
+    {
+     "name": "近畿地方整備局",
+     "amount": 140853451784,
+     "share": 8.0
+    },
+    {
+     "name": "中部地方整備局",
+     "amount": 136227406732,
+     "share": 7.7
+    },
+    {
+     "name": "九州地方整備局",
+     "amount": 121695376123,
+     "share": 6.9
+    },
+    {
+     "name": "中国地方整備局",
+     "amount": 97291888884,
+     "share": 5.5
+    },
+    {
+     "name": "東北地方整備局",
+     "amount": 80522405608,
+     "share": 4.6
+    },
+    {
+     "name": "四国地方整備局",
+     "amount": 60218005071,
+     "share": 3.4
+    },
+    {
+     "name": "北陸地方整備局",
+     "amount": 49875507273,
+     "share": 2.8
+    },
+    {
+     "name": "東日本高速道路株式会社",
+     "amount": 34454330901,
+     "share": 2.0
+    }
+   ],
+   "rowsWithoutName": 0
+  }
+ },
+ "recipientChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "enteredTop5": [],
+   "leftTop5": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "enteredTop5": [],
+   "leftTop5": []
+  }
+ ]
+}

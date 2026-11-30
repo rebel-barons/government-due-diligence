@@ -1,0 +1,1500 @@
+{
+ "id": "5440",
+ "name": "カジノ事業者等の監督体制の整備",
+ "ministry": "カジノ管理委員会",
+ "policyMinistry": "カジノ管理委員会",
+ "selection": {
+  "rankInMinistry": 1,
+  "metric": 103500000
+ },
+ "reviewYears": [
+  2024,
+  2025,
+  2026
+ ],
+ "sheets": {
+  "2024": {
+   "name": "カジノ事業者等の監督体制の整備",
+   "ministry": "カジノ管理委員会",
+   "policyMinistry": "カジノ管理委員会",
+   "bureau": "事務局 / 監督調査部 / 監督総括課",
+   "purpose": "特定複合観光施設区域整備法では、適切な国の監視及び管理の下で運営される健全なカジノ事業の収益を活用して、ＩＲ区域の整備を推進することにより、国際競争力の高い魅力ある滞在型観光を実現することとされている。／将来のカジノ事業者等に対する監督に備え、監督等のための手法・体制等を整備することを目的とする。",
+   "issues": "カジノ事業の監査・監督事務の実施に向けては、当該事務について経験を有する海外規制当局の関係法令や手法を調査・分析した上で、我が国の実態に即した実施方法を検討することが重要である。／これまで海外カジノ規制当局とは縷々交流してきたものの、意見交換等の主たる対象はカジノ事業の免許審査に関する内容であったため、事業免許付与後及びカジノ開業後の監査・監督事務の具体的手法等については更なる情報収集が必要な状況となっている。",
+   "overview": "①以下の調査業務を実施する。／・カジノゲームへの依存に関する文献調査委託業務／・カジノ広告勧誘に関する文献調査委託業務／・海外におけるカジノ事業の監督手法の調査・分析及び我が国のカジノ事業の監督事務の実施手法に係る提案／・カジノにおけるマネー・ローンダリング対策の監督・啓発に資する取組状況調査業務／②監督関連事務にかかるシステム化検討（業務詳細・機能分析）等業務",
+   "overviewUrl": "https://www.jcrc.go.jp/content/000001421.pdf",
+   "category": "前年度事業",
+   "startYear": 2020,
+   "startYearUnknown": false,
+   "endYear": 2029,
+   "noEndPlanned": false,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     3969
+    ]
+   }
+  },
+  "2025": {
+   "name": "カジノ事業者等の監督体制の整備",
+   "ministry": "カジノ管理委員会",
+   "policyMinistry": "カジノ管理委員会",
+   "bureau": "事務局 / 監督調査部 / 監督総括課",
+   "purpose": "特定複合観光施設区域整備法では、適切な国の監視及び管理の下で運営される健全なカジノ事業の収益を活用して、ＩＲ区域の整備を推進することにより、国際競争力の高い魅力ある滞在型観光を実現することとされている。／将来のカジノ事業者等に対する監督に備え、監督等のための手法・体制等を整備することを目的とする。",
+   "issues": "カジノ事業の監査・監督事務の実施に向けては、当該事務について経験を有する海外規制当局の関係法令や手法を調査・分析した上で、我が国の実態に即した実施方法を検討することが重要である。／これまで海外カジノ規制当局とは縷々交流してきたものの、意見交換等の主たる対象はカジノ事業の免許審査に関する内容であったため、事業免許付与後及びカジノ開業後の監査・監督事務の具体的手法等については更なる情報収集が必要な状況となっている。",
+   "overview": "以下の調査業務を実施する。／・カジノ規制を巡る潜在的課題に関する調査 ／・カジノ行為への依存に関する調査委託業務／・カジノ広告勧誘に関する調査委託業務",
+   "overviewUrl": "https://www.jcrc.go.jp/content/000002530.pdf",
+   "category": "前年度事業",
+   "startYear": 2020,
+   "startYearUnknown": false,
+   "endYear": 2029,
+   "noEndPlanned": false,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     3757
+    ]
+   }
+  },
+  "2026": {
+   "name": "カジノ事業者等の監督体制の整備",
+   "ministry": "カジノ管理委員会",
+   "policyMinistry": "カジノ管理委員会",
+   "bureau": "事務局 / 監督調査部 / 監督総括課",
+   "purpose": "特定複合観光施設区域整備法では、適切な国の監視及び管理の下で運営される健全なカジノ事業の収益を活用して、ＩＲ区域の整備を推進することにより、国際競争力の高い魅力ある滞在型観光を実現することとされている。\n将来のカジノ事業者等に対する監督に備え、監督等のための手法・体制等を整備することを目的とする。",
+   "issues": "カジノ事業の監査・監督事務の実施に向けては、当該事務について経験を有する海外規制当局の関係法令や手法を調査・分析した上で、我が国の実態に即した実施方法を検討することが重要である。\nこれまで海外カジノ規制当局とは縷々交流してきたものの、意見交換等の主たる対象はカジノ事業の免許審査に関する内容であったため、事業免許付与後及びカジノ開業後の監査・監督事務の具体的手法等については更なる情報収集が必要な状況となっている。",
+   "overview": "カジノ事業者等の開始に向けた監督体制の整備やカジノ事業者等に対する厳格なカジノ規制の実施に向けた準備のため、諸外国におけるカジノ規制を巡る運用上の課題や、カジノ規制のあり方に将来的に影響を及ぼしうる事柄に関する最新動向の調査・分析等を実施する。\n　・カジノ規制を巡る潜在的課題に関する調査\n　・カジノ行為への依存に関する調査\n　・カジノ広告勧誘に関する調査",
+   "overviewUrl": "https://www.jcrc.go.jp/content/000002530.pdf",
+   "category": "前年度事業",
+   "startYear": 2020,
+   "startYearUnknown": false,
+   "endYear": 2029,
+   "noEndPlanned": false,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     3549
+    ]
+   }
+  }
+ },
+ "financials": {
+  "2024": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 115500000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 115500000,
+    "expenditure": 92644000,
+    "nextYearRequest": 247500000,
+    "executionRateReported": 80.2,
+    "changeReason": "必要な調査案件が増加することから、要求増。\n\n新たな成長推進枠：193",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      15880
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 209000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 209000000,
+    "expenditure": 85595000,
+    "nextYearRequest": 221000000,
+    "executionRateReported": 41.0,
+    "changeReason": "必要な調査案件が増加するため。\n重要政策推進枠：154",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      15879
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 164000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 164000000,
+    "expenditure": 112153000,
+    "nextYearRequest": 148500000,
+    "executionRateReported": 68.4,
+    "changeReason": "重要政策推進枠：149",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      15878
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 103500000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 103500000,
+    "expenditure": null,
+    "nextYearRequest": 187433000,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      15877
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 115500000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 115500000,
+    "expenditure": 92644000,
+    "nextYearRequest": 247500000,
+    "executionRateReported": 80.2,
+    "changeReason": "必要な調査案件が増加することから、要求増。\n\n新たな成長推進枠：193",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      18710
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 209000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 209000000,
+    "expenditure": 85595000,
+    "nextYearRequest": 221000000,
+    "executionRateReported": 41.0,
+    "changeReason": "必要な調査案件が増加するため。\n重要政策推進枠：154",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      18709
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 164000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 164000000,
+    "expenditure": 112153000,
+    "nextYearRequest": 148500000,
+    "executionRateReported": 68.4,
+    "changeReason": "重要政策推進枠：149",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      18708
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 103500000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 103500000,
+    "expenditure": 80706000,
+    "nextYearRequest": 187433000,
+    "executionRateReported": 78.0,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      18707
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 108900000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 108900000,
+    "expenditure": null,
+    "nextYearRequest": 209350000,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      18706
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 115500000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 115500000,
+    "expenditure": 92644000,
+    "nextYearRequest": 247500000,
+    "executionRateReported": 80.2,
+    "changeReason": "必要な調査案件が増加することから、要求増。\n\n新たな成長推進枠：193",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      21076
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 209000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 209000000,
+    "expenditure": 85595000,
+    "nextYearRequest": 221000000,
+    "executionRateReported": 41.0,
+    "changeReason": "必要な調査案件が増加するため。\n重要政策推進枠：154",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      21075
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 164000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 164000000,
+    "expenditure": 112153000,
+    "nextYearRequest": 148500000,
+    "executionRateReported": 68.4,
+    "changeReason": "重要政策推進枠：149",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      21074
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 103500000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 103500000,
+    "expenditure": 80706000,
+    "nextYearRequest": 187433000,
+    "executionRateReported": 78.0,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      21073
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 108900000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 108900000,
+    "expenditure": 46088000,
+    "nextYearRequest": 209350000,
+    "executionRateReported": 42.3,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      21072
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2026,
+    "initialBudget": 94559000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 94559000,
+    "expenditure": null,
+    "nextYearRequest": 141283000,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      21071
+     ]
+    }
+   }
+  ]
+ },
+ "kpis": {
+  "2024": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "①効果的なカジノゲームへの依存防止対策を推進する上で必要となるギャンブル等依存症に関する文献、②カジノ広告勧誘規制を検討する上で必要となるカジノ広告勧誘に関する文献について、それぞれ収集及び整理の効率的な実施とともに、学会や国際会議等に参加し最新の情報を収集した上で、調査結果の総括を委託したもの。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      79119,
+      79123,
+      79124,
+      79125,
+      79126,
+      79139,
+      79140,
+      79141,
+      79142,
+      79143,
+      79144,
+      79145,
+      79146
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "豊富な経験を有する海外規制当局の監督事務に関する法令や具体的な実施手法の調査・分析、及びそれらの結果等を踏まえた我が国における監査・監督事務の実施手法に関する提案等を委託したもの。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      79120,
+      79127,
+      79128,
+      79129,
+      79130,
+      79147,
+      79148,
+      79149,
+      79150,
+      79151,
+      79152,
+      79153,
+      79154
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "カジノ事業者が行うマネー・ローンダリング（以下、「マネロン」という。）対策が的確に行われるよう、①金融活動作業部会※（Financial Action Task Force。以下、「ＦＡＴＦ」という。）が公表する報告書「RBA（Risk Based Approach） Guidance for Casinos（カジノのリスク評価に関する指導書）」等の翻訳・分析や②ＦＡＴＦが行った第４次審査の結果のうち、カジノ関係指摘事項の整理・分析、③①及び②を踏まえたカジノ事業者への啓発ガイダンス（教育プログラム）の作成に必要な情報収集・整理及び考察を委託したもの。※　金融活動作業部会　マネロン・テロ資金対策の国際基準（ＦＡＴＦ勧告）を策定し、その履行状況について相互審査を行う多国間の枠組み。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      79121,
+      79131,
+      79132,
+      79133,
+      79134,
+      79155,
+      79156,
+      79157,
+      79158,
+      79159,
+      79160,
+      79161,
+      79162
+     ]
+    }
+   },
+   {
+    "number": "4",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "将来のカジノ事業者等に対する効率的・合理的な監督関連事務を実現するため、業務横断的なデータ利活用を目的とした情報管理手法について委託したもの。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      79122,
+      79135,
+      79136,
+      79137,
+      79138,
+      79163,
+      79164,
+      79165,
+      79166,
+      79167,
+      79168,
+      79169,
+      79170
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "我が国のカジノ施設の開業後に生じうる、カジノ規制を巡る潜在的課題とその対応について検討を行うため、我が国に先行する諸外国の運用上の課題や、カジノ規制の在り方に将来的に影響を及ぼしうる事柄についての最新動向の調査・分析を委託したもの。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      78904,
+      78906,
+      78907,
+      78908,
+      78909
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "①効果的なカジノゲームへの依存防止対策を推進する上で必要となるギャンブル等依存症に関する文献、②カジノ広告勧誘規制を検討する上で必要となるカジノ広告勧誘に関する文献について、それぞれ収集及び整理の効率的な実施とともに、学会や国際会議等に参加し最新の情報を収集した上で、調査結果の総括を委託したもの。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      78905,
+      78910,
+      78911,
+      78912,
+      78913
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "カジノ行為に対する依存防止対策の推進及びカジノ広告勧誘規制の検討を行う上で必要な文献等（50件）の整理及び総括",
+    "indicator": "収集した文献等のうち、キーワードで分類し整理したものの総数",
+    "unit": "件",
+    "direction": null,
+    "dataSource": "＜活動実績＞　令和６年度は、カジノ行為に対する依存防止対策の推進について、技術革新等を踏まえた諸外国の事例並びに相談対応に関する文献収集の調査及びヒアリング調査を実施した。広告勧誘規制の検討については、インターネット上の最新のカジノ広告勧誘や諸外国におけるカジノ広告勧誘規制への違反事例等に関する文献の収集を実施した。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      78914,
+      78915,
+      78916,
+      78917
+     ]
+    }
+   },
+   {
+    "number": "4",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "中長期的な観点からの我が国のカジノ規制に生じうる課題等の整理",
+    "indicator": "--",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "海外事例等の調査・分析結果を踏まえ、今後の我が国のカジノ規制に生じうる課題等の整理を目標としていることから、定量的な指標を設定することが困難であるため。",
+    "qualitativeResult": "2024年度は、諸外国におけるカジノ規制の新規導入・変更に関して、米国・英国・豪州における第三者（規制当局及びカジノ事業者を除く。）により検証・研究・規制当局への助言等が行われた事例や、デジタル化・人工知能の発達・人々の価値観や行動の変化等、昨今のカジノ業界を巡る動向及びカジノ規制への影響に関する検討・研究事例についての調査・分析を行った。加えて、海外有識者との意見交換等により、論点の深掘りを実施した。",
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      78918,
+      78919,
+      78920,
+      78921
+     ]
+    }
+   },
+   {
+    "number": "5",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "調査結果を活用した依存防止対策に関する監督手法の検討・整理及び広告勧誘指針案の作成",
+    "indicator": "－",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "海外での文献調査や実態調査の結果を踏まえ、カジノ免許付与後のカジノ事業者の監督手法の検討及び広告勧誘指針案の作成を目標としていることから、定量的な指標を設定することが困難であるため。",
+    "qualitativeResult": "令和６年度は、技術革新等を踏まえたカジノ行為に対する依存防止対策に関する諸外国の実例並びに相談対応に関する文献収集の調査及びヒアリング調査を実施し、監督手法の確立に向けて、日本人に対する声掛け等の留意点等を整理した。　また、インターネット上の最新のカジノ広告勧誘や諸外国におけるカジノ広告勧誘規制への違反事例等に関する文献を収集・整理し、広告勧誘指針案の作成に向けた検討を行った。",
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      78922,
+      78923,
+      78924,
+      78925
+     ]
+    }
+   },
+   {
+    "number": "6",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "健全なカジノ事業を実現するためのカジノ規制の整備・運用",
+    "indicator": "--",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "健全なカジノ事業を実現するためのカジノ規制の整備・運用に活用することを目標としており、定量的な指標を設定することが困難であるため。",
+    "qualitativeResult": "健全なカジノ事業を実現するためのカジノ規制の整備・運用に当たっては、①諸外国におけるカジノ規制の最新動向の調査・分析等を行い、②今後の我が国のカジノ規制に生じうる課題等とその対応の在り方について検討を行う必要があるところ、本委託調査では、①を実施した。今後、①のアップデートを行うとともに、②に係る業務を行い、我が国の実態に即した適切なカジノ規制を整備・運用する。",
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      78926,
+      78927,
+      78928,
+      78929
+     ]
+    }
+   },
+   {
+    "number": "7",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "依存防止対策に関する監督手法の確立及び広告勧誘指針の策定・公表並びにこれらに基づくカジノ事業者等の厳正な監督の実施",
+    "indicator": "ー",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "依存防止対策に関する監督手法の確立及び広告勧誘指針の策定・公表並びにこれらに基づくカジノ事業者等の厳正な監督の実施を目標としており、定量的な指標を設定することが困難であるため。",
+    "qualitativeResult": "令和６年度においては、カジノ行為に対する依存防止対策に関する監督手法の確立に向けた論点について整理を行ったほか、広告勧誘指針の策定・公表に向けた同指針案の作成のための論点整理を行ったところ。　今後、諸外国における事例の調査等を実施することにより監督手法に係る論点や広告勧誘指針案の充実化を図った上、監督手法を確立するとともに、広告勧誘指針を策定・公表し、カジノ事業者等の厳正な監督を実施する。",
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      78930,
+      78931,
+      78932,
+      78933
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "民間事業者への委託によるカジノ規制を巡る潜在的課題に関する調査・分析等の結果及び海外規制当局との意見交換等を踏まえて、監査に関する指針の検討に係るカジノ管理委員会への報告を行う。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      78308
+     ]
+    }
+   },
+   {
+    "number": "102",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "我が国のカジノ施設の開業後に向けて、カジノ規制を巡る潜在的課題とその対応について検討を行うため、民間事業者に委託し、我が国が法制定時に参考とした諸外国のうち米国ネバダ州のGGR集計手続に関する運用状況について調査及び分析を行う。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      78309
+     ]
+    }
+   },
+   {
+    "number": "103",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "民間事業者に委託し、カジノ事業者等に対する依存防止対策に関する監督手法の検討・整備に向け、諸外国のカジノ施設等において導入されている依存防止対策に関する最新の制度及び事例の調査・分析を実施するとともに、広告勧誘規制に関する過去の調査結果を活用した分析等を行う。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      78310
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "監査に関する指針の検討に係るカジノ管理委員会への報告",
+    "indicator": "監査に関する指針の検討に係るカジノ管理委員会の開催数",
+    "unit": "件",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2025": 1.0,
+      "2026": 0.0
+     },
+     "actual": {
+      "2025": 1.0
+     },
+     "achievement": {
+      "2025": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      78311,
+      78312,
+      78313,
+      78314
+     ]
+    }
+   },
+   {
+    "number": "202",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "我が国のカジノ施設の開業に向けて、カジノ規制を巡る潜在的課題とその対応について検討を行うための調査・分析の実施",
+    "indicator": "調査の実施件数",
+    "unit": "件",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2025": 1.0,
+      "2026": 0.0
+     },
+     "actual": {
+      "2025": 1.0
+     },
+     "achievement": {
+      "2025": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      78315,
+      78316,
+      78317,
+      78318
+     ]
+    }
+   },
+   {
+    "number": "203",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "依存防止対策及び広告勧誘規制の調査・分析",
+    "indicator": "諸外国のカジノ施設等において導入されている依存防止対策及び広告勧誘規制の事例数",
+    "unit": "件",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2025": 4.0,
+      "2026": 4.0
+     },
+     "actual": {
+      "2025": 5.0
+     },
+     "achievement": {
+      "2025": 125.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      78319,
+      78320,
+      78321,
+      78322
+     ]
+    }
+   },
+   {
+    "number": "301",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "中長期的な観点からの我が国のカジノ規制に生じうる課題等の整理",
+    "indicator": "--",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "諸外国の実態の調査・分析の結果を踏まえ、今後の我が国のカジノ規制に生じうる課題等の整理・運用を目標としているため、成果を定量的な指標によって把握することは困難である。",
+    "qualitativeResult": "令和７年度においては、主要カジノ市場のカジノ規制に関する体系的調査及びこれまでに実施した委託調査・分析等の結果や海外規制当局との意見交換等により得られたカジノ事業の監督等に関する知見などを活用し、監査に関する指針の検討を行い、カジノ管理委員会において監査の基本的な考え方の報告を行った。また、我が国が法令制定時に参考とした諸外国の中から米国ネバダ州のＧＧＲ集計手続に関する最新の運用状況についての調査・分析を行った。",
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      78323,
+      78324,
+      78325,
+      78326
+     ]
+    }
+   },
+   {
+    "number": "302",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "調査結果を活用した依存防止対策に関する監督手法の検討・整備及び広告勧誘指針案の作成",
+    "indicator": "－",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "海外での実態調査等の結果を踏まえ、カジノ免許付与後のカジノ事業者等の監督手法の検討・整備及び広告勧誘指針案の作成を目標としているため、成果を定量的な指標によって把握することは困難である。",
+    "qualitativeResult": "令和７年度においては、米国・カナダ及び豪州のカジノ施設における「Play Smart」及び「Game Sense」についての制度及び事例の調査・分析を実施し、依存防止対策に関する監督手法の検討としてカジノ事業者による評価手法等の検討を行った。また、広告勧誘については、過年度の文献調査を活用等して、広告勧誘指針案の作成に向けた論点整理を実施した。",
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      78327,
+      78328,
+      78329,
+      78330
+     ]
+    }
+   },
+   {
+    "number": "401",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "健全なカジノ事業を実現するためのカジノ規制の整備・運用",
+    "indicator": "--",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "健全なカジノ事業を実現するためのカジノ規制の整備・運用に活用することを目標としており、定量的な指標を設定することが困難であるため。",
+    "qualitativeResult": "令和７年度においては、主要カジノ市場のカジノ規制に関する体系的調査及びこれまでに実施した委託調査・分析等の結果や海外規制当局との意見交換を通じて得られた知見を活用し、監査に関する指針を整理した。また、米国ネバダ州のＧＧＲ集計手続に関する最新の運用状況についての調査・分析等を通じて、我が国のカジノ規制における課題及び対応の方向性を整理した。これらの取組を通じて、健全なカジノ事業の実現に向けたカジノ規制の整備・運用に活用するための準備を進めた。",
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      78331,
+      78332,
+      78333,
+      78334
+     ]
+    }
+   },
+   {
+    "number": "402",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "依存防止対策に関する監督手法の確立及び広告勧誘指針の策定・公表並びにこれらに基づくカジノ事業者等の厳正な監督の実施",
+    "indicator": "ー",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "依存防止対策に関する監督手法の確立及び広告勧誘指針の策定・公表並びにこれらに基づくカジノ事業者等の厳正な監督の実施を目標としており、定量的な指標を設定することが困難であるため。",
+    "qualitativeResult": "令和７年度においては、依存防止対策に関する監督手法の検討を行うとともに、広告勧誘指針案の作成に向けた論点整理を実施した。\n引き続き、諸外国における事例の調査・分析等の結果を踏まえ、監督手法の確立及び広報勧誘指針の策定・公表に向けた検討を進め、カジノ事業の開始を見据えた厳正な監督体制の整備を推進する。",
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      78335,
+      78336,
+      78337,
+      78338
+     ]
+    }
+   }
+  ]
+ },
+ "recipients": {
+  "2024": [
+   {
+    "block": "A",
+    "blockName": "学校法人北里研究所",
+    "role": "効果的な依存防止対策に係る調査",
+    "blockTotal": 18755000,
+    "name": "学校法人北里研究所",
+    "corporateNumber": "6010405001652",
+    "isOther": false,
+    "recipientTotal": 18755000,
+    "contractSummary": "令和５年度カジノゲームへの依存に関する文献調査委託業務",
+    "amount": 18755000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      81986
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社マクロミル",
+    "role": "依存防止対策に係る調査の一部",
+    "blockTotal": 1496000,
+    "name": "株式会社マクロミル",
+    "corporateNumber": "9010001157227",
+    "isOther": false,
+    "recipientTotal": 1496000,
+    "contractSummary": "その他",
+    "amount": 1496000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      81987
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "学校法人関東学院",
+    "role": "効果的な広告勧誘規制に係る調査",
+    "blockTotal": 7928000,
+    "name": "学校法人関東学院",
+    "corporateNumber": "2020005002137",
+    "isOther": false,
+    "recipientTotal": 7928000,
+    "contractSummary": "令和５年度カジノ広告勧誘に関する文献調査委託業務",
+    "amount": 7928000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      81988
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "学校法人関西学院ほか",
+    "role": "広告勧誘規制に係る調査の一部",
+    "blockTotal": 2000000,
+    "name": "学校法人関西学院",
+    "corporateNumber": "6140005015791",
+    "isOther": false,
+    "recipientTotal": 1000000,
+    "contractSummary": "その他",
+    "amount": 1000000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      81989
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "学校法人関西学院ほか",
+    "role": "広告勧誘規制に係る調査の一部",
+    "blockTotal": null,
+    "name": "田中　洋",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 1000000,
+    "contractSummary": "その他",
+    "amount": 1000000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      81990
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "ワールドインテリジェンスパートナーズジャパン株式会社",
+    "role": "海外におけるカジノ事業の監督手法の調査・分析及び我が国のカジノ事業の実施手法に係る提案",
+    "blockTotal": 23100000,
+    "name": "ワールドインテリジェンスパートナーズジャパン株式会社",
+    "corporateNumber": "2010001113277",
+    "isOther": false,
+    "recipientTotal": 23100000,
+    "contractSummary": "海外におけるカジノ事業の監督手法の調査・分析及び我が国のカジノ事業の監督事務の実施手法に係る提案",
+    "amount": 23100000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      81991
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "有限責任監査法人トーマツ",
+    "role": "カジノにおけるマネー・ローンダリング対策の監督・啓発に資する取組状況調査業務",
+    "blockTotal": 19800000,
+    "name": "有限責任監査法人トーマツ",
+    "corporateNumber": "5010405001703",
+    "isOther": false,
+    "recipientTotal": 19800000,
+    "contractSummary": "カジノにおけるマネー・ローンダリング対策の監督・啓発に資する取組状況調査業務",
+    "amount": 19800000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 4,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      81992
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "株式会社野村総合研究所",
+    "role": "監督関連事務にかかるシステム化検討（業務詳細・機能分析）等業務",
+    "blockTotal": 42570000,
+    "name": "株式会社野村総合研究所",
+    "corporateNumber": "4010001054032",
+    "isOther": false,
+    "recipientTotal": 42570000,
+    "contractSummary": "監督関連事務にかかるシステム化検討（業務詳細・機能分析）等業務",
+    "amount": 42570000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      81993
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "block": "A",
+    "blockName": "有限責任あずさ監査法人",
+    "role": "カジノ規制を巡る潜在的課題に関する調査",
+    "blockTotal": 49236000,
+    "name": "有限責任あずさ監査法人",
+    "corporateNumber": "3011105000996",
+    "isOther": false,
+    "recipientTotal": 49236000,
+    "contractSummary": "カジノ規制を巡る潜在的課題に関する調査",
+    "amount": 49236000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 99.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      78766
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "ＮＯＶＡホールディングス株式会社",
+    "role": "通訳、講演機材手配業務",
+    "blockTotal": 3771000,
+    "name": "ＮＯＶＡホールディングス株式会社",
+    "corporateNumber": "2010001139553",
+    "isOther": false,
+    "recipientTotal": 3771000,
+    "contractSummary": "その他",
+    "amount": 3771000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      78767
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "学校法人北里研究所",
+    "role": "効果的な依存防止対策に係る調査",
+    "blockTotal": 24035000,
+    "name": "学校法人北里研究所",
+    "corporateNumber": "6010405001652",
+    "isOther": false,
+    "recipientTotal": 24035000,
+    "contractSummary": "カジノ行為への依存に関する調査",
+    "amount": 24035000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      78768
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社マクロミル",
+    "role": "依存防止対策に係る調査の一部",
+    "blockTotal": 3729000,
+    "name": "株式会社マクロミル",
+    "corporateNumber": "9010001157227",
+    "isOther": false,
+    "recipientTotal": 3729000,
+    "contractSummary": "その他",
+    "amount": 3729000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      78769
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "学校法人関東学院",
+    "role": "効果的な広告勧誘規制に係る調査",
+    "blockTotal": 7435000,
+    "name": "学校法人関東学院",
+    "corporateNumber": "2020005002137",
+    "isOther": false,
+    "recipientTotal": 7435000,
+    "contractSummary": "カジノ広告勧誘に関する調査委託業務",
+    "amount": 7435000,
+    "contractMethod": "随意契約（公募）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      78770
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "学校法人東京経済大学ほか",
+    "role": "広告勧誘規制に係る調査の一部",
+    "blockTotal": 2000000,
+    "name": "学校法人東京経済大学",
+    "corporateNumber": "3012405000141",
+    "isOther": false,
+    "recipientTotal": 1000000,
+    "contractSummary": "その他",
+    "amount": 1000000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      78771
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "学校法人東京経済大学ほか",
+    "role": "広告勧誘規制に係る調査の一部",
+    "blockTotal": null,
+    "name": "学校法人専修大学",
+    "corporateNumber": "5010005002341",
+    "isOther": false,
+    "recipientTotal": 1000000,
+    "contractSummary": "その他",
+    "amount": 1000000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      78772
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "block": "A",
+    "blockName": "有限責任監査法人トーマツ",
+    "role": "ＧＧＲ集計手続に関する調査及び分析業務",
+    "blockTotal": 19800000,
+    "name": "有限責任監査法人トーマツ",
+    "corporateNumber": "5010405001703",
+    "isOther": false,
+    "recipientTotal": 19800000,
+    "contractSummary": "ＧＧＲ集計手続に関する調査及び分析業務",
+    "amount": 19800000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      77501
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "有限責任あずさ監査法人",
+    "role": "諸外国におけるカジノ事業による依存防止対策に関する実態調査業務",
+    "blockTotal": 16388000,
+    "name": "有限責任あずさ監査法人",
+    "corporateNumber": "3011105000996",
+    "isOther": false,
+    "recipientTotal": 16388000,
+    "contractSummary": "諸外国におけるカジノ事業による依存防止対策に関する実態調査業務",
+    "amount": 16388000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      77502
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "PwCコンサルティング合同会社",
+    "role": "カジノ規制を巡る潜在的課題に関する調査",
+    "blockTotal": 9900000,
+    "name": "ＰｗＣコンサルティング合同会社",
+    "corporateNumber": "1010401023102",
+    "isOther": false,
+    "recipientTotal": 9900000,
+    "contractSummary": "主要カジノ市場のカジノ規制に関する体系的調査業務",
+    "amount": 9900000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 4,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      77503
+     ]
+    }
+   }
+  ]
+ },
+ "inspection": {
+  "2024": {
+   "selfCheck": "・アクティビティ１について、カジノの依存防止及び広告勧誘規制の検討を行う上で必要な文献等及び最新の情報について収集しており、本事業は適切に定性的な成果実績を蓄積した。・アクティビティ２について、監督事務の検討・策定の一助となる厳格なカジノ規制の整備・運用に係る知見の蓄積を目標としており、本事業は適切に定性的な成果実績を蓄積した。・アクティビティ３について、カジノにおけるマネー・ローンダリング対策に係る知見の蓄積を目標としており、本事業は適切に定性的な成果実績を蓄積した。・アクティビティ４について、監督事務システムの構築のために前年度において策定した標準的な監督業務プロセスを詳細化することを目標としており、本事業は適切に定性的な成果実績を蓄積した。・令和５年度の執行率が68％となっているが、これは入札等により、当初想定していた予算額より安価であったことが要因である。",
+   "improvementDirection": "各アクティビティについて、今後も引き続き適正に予算を執行するとともに、円滑なカジノ監督事務の整備に努める。",
+   "externalReviewTarget": "書面点検",
+   "externalReviewFinding": "・　カジノゲームへの依存及びカジノ広告勧誘に関する文献調査　　カジノゲームへの依存及びカジノ広告勧誘に関する文献調査については、調査対象の分野に関し、これまでの調査結果を踏まえて適切に設定されている旨確認できた。ギャンブル等依存症対策の推進については、関係省庁との情報共有が重要である。・　海外におけるカジノ事業の監督手法の調査・分析及び我が国のカジノ事業の監督事務の実施手法に係る提案　　海外におけるカジノ事業の監督手法の調査・分析及び我が国のカジノ事業の監督事務の実施手法に係る提案については、調査対象国の妥当性が確認できた。今回の調査結果を我が国の監督手法を検討するに当たりどのように取り入れるかが重要である。・　カジノにおけるマネー・ローンダリング対策の監督・啓発に資する取組状況調査　　カジノにおけるマネー・ローンダリング対策の監督・啓発に資する取組状況調査については、海外規制当局、カジノ事業者との情報共有が重要である。・　監督関連事務にかかるシステム化検討（業務詳細・機能分析）等業務　　監督関連事務にかかるシステム化検討（業務詳細・機能分析）等業務については、システムを運用していく過程で必要な機能を追加できるよう柔軟な構築方法が重要である。",
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "本事業は、引き続き、効果的・効率的な事業の実施に努めるべきである。",
+   "reflection": "現状通り",
+   "reflectionDetail": "外部有識者の所見を踏まえて、引き続き、効果的・効率的な事業の実施に努める。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2024-4-1",
+    "sha256": "73aa5512b664cb78499c381e6fa3bc786e95500c166bc94f1f3def07f9f388db",
+    "records": [
+     3782
+    ]
+   }
+  },
+  "2025": {
+   "selfCheck": "・アクティビティ１について、諸外国の運用上の課題や、カジノ規制の在り方に将来的に影響を及ぼしうる事柄についての最新動向について調査・分析しており、本事業は適切に定性的な成果実績を蓄積した。・アクティビティ２について、カジノの依存防止及び広告勧誘規制の検討を行う上で必要な文献等及び最新の情報について収集しており、本事業は適切に定性的な成果実績を蓄積した。・令和６年度の執行率が78％となっているが、これは入札等により、当初想定していた予算額より安価であったことが要因である。",
+   "improvementDirection": "・各アクティビティについて、今後も引き続き適正に予算を執行するとともに、円滑なカジノ監督事務の整備に努める。",
+   "externalReviewTarget": "書面点検",
+   "externalReviewFinding": "・ カジノ規制を巡る潜在的課題に関する調査については、特段の問題は無く、活動の内容や目標は整合的である。・ カジノ行為への依存に関する調査委託業務及びカジノ広告勧誘に関する調査委託業務については、アウトプットとアウトカムの関係及びそれらの目標について、より適切な整理が必要ではないか。",
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "外部有識者の所見を踏まえて、 カジノ行為への依存に関する調査委託業務及びカジノ広告勧誘に関する調査委託業務については、活動・効果目標等について、将来の施策を見据えた適切な内容に修正するとともに、引き続き、効果的・効率的な事業の実施に努めるべきである。",
+   "reflection": "現状通り",
+   "reflectionDetail": "外部有識者の所見を踏まえて、カジノ行為への依存に関する調査委託業務及びカジノ広告勧誘に関する調査委託業務については、活動・効果目標等について、アウトプットとアウトカムの関係が整合的になるよう見直しを行った。引き続き、効果的・効率的な事業の実施に努める。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2025-4-1",
+    "sha256": "93248128997ba9cef4ada8f49c4d012dcb5f6fbb72a9a3148e9c07d1ae98184d",
+    "records": [
+     3586
+    ]
+   }
+  },
+  "2026": {
+   "selfCheck": "・アクティビティ101について、委託調査・分析等の結果や海外規制当局との意見交換等により得られた知見を活用し、監査に関する指針の検討及びカジノ管理委員会への報告を行うなど、中長期的な観点からの我が国のカジノ規制に生じうる課題等の整理に向けた定性的な成果実績を適切に蓄積した。\n\n・アクティビティ102について、米国ネバダ州のＧＧＲ集計手続に関する最新の運用状況についての調査・分析を行うなど、中長期的な観点からの我が国のカジノ規制に生じうる課題等の整理に向けた定性的な成果実績を適切に蓄積した。\n\n・アクティビティ103について、諸外国のカジノ施設等における依存防止対策の事例収集・分析を行うとともに、広告勧誘指針案の作成に向けた論点整理を実施するなど、依存防止対策に関する監督手法の検討・整理及び広告勧誘指針案の作成に向けた定性的な成果実績を適切に蓄積した。",
+   "improvementDirection": "各委託調査の結果を活用して監督事務に関する指針の策定に向けた検討を進め、カジノ監督体制の整備に努める。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "引き続き、事業の適切な進捗管理、効果的かつ効率的な実施に努めること。",
+   "reflection": "現状通り",
+   "reflectionDetail": "引き続き、効果的かつ効率的な事業の実施に努める。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2026-4-1",
+    "sha256": "6abc32bdc32f8e658d1c040d4bbb4ac0aaaf7c6589000292090a63b58877e242",
+    "records": [
+     3382
+    ]
+   }
+  }
+ }
+}

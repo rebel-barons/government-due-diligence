@@ -1,0 +1,1454 @@
+{
+ "id": "7629",
+ "name": "物価高騰対応重点支援地方創生臨時交付金",
+ "ministry": "内閣府",
+ "policyMinistry": "内閣府",
+ "selection": {
+  "rankInMinistry": 1,
+  "metric": 3411966050993
+ },
+ "reviewYears": [
+  2024,
+  2025,
+  2026
+ ],
+ "sheets": {
+  "2024": {
+   "name": "物価高騰対応重点支援地方創生臨時交付金",
+   "ministry": "内閣府",
+   "policyMinistry": "内閣府",
+   "bureau": "政策統括官（経済財政分析担当） / 地方創生推進室",
+   "purpose": "物価高に最も切実に苦しんでいる低所得者に迅速に支援を届けるとともに、物価高で困難な状況にある生活者・事業者に対し、地方公共団体が地域の実情に応じたきめ細やかな支援を行うことができるよう、事業に要する費用に対し、国が交付金を交付することにより、エネルギー・食料品価格等の物価高騰の影響を受けた生活者や事業者の支援を通じた地方創生を図ることを目的とする。",
+   "issues": "物価高騰対応重点支援地方創生臨時交付金は、地方公共団体が物価高で困難な状況にある生活者・事業者を地域の実情に応じてきめ細かく支援できるようにするために措置された。",
+   "overview": "エネルギー・食料品価格等の物価高騰の影響を受けた生活者や事業者の支援を通じた地方創生に資する事業を実施するため実施計画を策定した地方公共団体に対し、物価高騰対応重点支援地方創生臨時交付金を交付する。",
+   "overviewUrl": "https://www.chisou.go.jp/tiiki/rinjikoufukin/juutenshien/7_gaiyou.pdf",
+   "category": "前年度事業",
+   "startYear": 2023,
+   "startYearUnknown": false,
+   "endYear": 2024,
+   "noEndPlanned": false,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     5067
+    ]
+   }
+  },
+  "2025": {
+   "name": "物価高騰対応重点支援地方創生臨時交付金",
+   "ministry": "内閣府",
+   "policyMinistry": "内閣府",
+   "bureau": "政策統括官（経済財政分析担当） / 地方創生推進室",
+   "purpose": "物価高に最も切実に苦しんでいる低所得者に迅速に支援を届けるとともに、物価高で困難な状況にある生活者・事業者に対し、地方公共団体が地域の実情に応じたきめ細やかな支援を行うことができるよう、事業に要する費用に対し、国が交付金を交付することにより、エネルギー・食料品価格等の物価高騰の影響を受けた生活者や事業者の支援を通じた地方創生を図ることを目的とする。",
+   "issues": "物価高騰対応重点支援地方創生臨時交付金は、地方公共団体が物価高で困難な状況にある生活者・事業者を地域の実情に応じてきめ細かく支援できるようにするために措置された。",
+   "overview": "エネルギー・食料品価格等の物価高騰の影響を受けた生活者や事業者の支援を通じた地方創生に資する事業を実施するため実施計画を策定した地方公共団体に対し、物価高騰対応重点支援地方創生臨時交付金を交付する。",
+   "overviewUrl": "https://www.chisou.go.jp/tiiki/rinjikoufukin/juutenshien/7_gaiyou.pdf",
+   "category": "前年度事業",
+   "startYear": 2023,
+   "startYearUnknown": false,
+   "endYear": 2025,
+   "noEndPlanned": false,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": "https://www.chisou.go.jp/tiiki/rinjikoufukin/chousa/r6chousa.html（令和６年度分）臨時交付金の効果検証に関する調査・とりまとめ／更新日：令和７年12月24日／更新概要：予算額執行額表の2025補正予算の追記／更新理由：令和７年度補正予算（第１号）の成立",
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     4693
+    ]
+   }
+  },
+  "2026": {
+   "name": "物価高騰対応重点支援地方創生臨時交付金",
+   "ministry": "内閣府",
+   "policyMinistry": "内閣府",
+   "bureau": "政策統括官（経済財政分析担当） / 地方創生推進室",
+   "purpose": "物価高に最も切実に苦しんでいる低所得者に迅速に支援を届けるとともに、物価高で困難な状況にある生活者・事業者に対し、地方公共団体が地域の実情に応じたきめ細やかな支援を行うことができるよう、事業に要する費用に対し、国が交付金を交付することにより、エネルギー・食料品価格等の物価高騰の影響を受けた生活者や事業者の支援を通じた地方創生を図ることを目的とする。",
+   "issues": "物価高騰対応重点支援地方創生臨時交付金は、地方公共団体が物価高で困難な状況にある生活者・事業者を地域の実情に応じてきめ細かく支援できるようにするために措置された。",
+   "overview": "エネルギー・食料品価格等の物価高騰の影響を受けた生活者や事業者の支援を通じた地方創生に資する事業を実施するため実施計画を策定した地方公共団体に対し、物価高騰対応重点支援地方創生臨時交付金を交付する。",
+   "overviewUrl": "https://www.chisou.go.jp/tiiki/rinjikoufukin/juutenshien.html",
+   "category": "前年度事業",
+   "startYear": 2023,
+   "startYearUnknown": false,
+   "endYear": 2026,
+   "noEndPlanned": false,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     4349
+    ]
+   }
+  }
+ },
+ "financials": {
+  "2024": [
+   {
+    "fiscalYear": 2023,
+    "initialBudget": null,
+    "supplementaryBudget": 1559225000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": 1131060000000,
+    "totalBudget": 2690285000000,
+    "expenditure": 1012106761000,
+    "nextYearRequest": null,
+    "executionRateReported": 37.6,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      18443
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": null,
+    "supplementaryBudget": 1735142370000,
+    "carryoverFromPrevious": 1676823680993,
+    "reserveFunds": null,
+    "totalBudget": 3411966050993,
+    "expenditure": null,
+    "nextYearRequest": null,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      18442
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "fiscalYear": 2023,
+    "initialBudget": null,
+    "supplementaryBudget": 1559225000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": 1131060000000,
+    "totalBudget": 2690285000000,
+    "expenditure": 1012106761000,
+    "nextYearRequest": null,
+    "executionRateReported": 37.6,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      21802
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": null,
+    "supplementaryBudget": 1735142370000,
+    "carryoverFromPrevious": 1676823680993,
+    "reserveFunds": null,
+    "totalBudget": 3411966050993,
+    "expenditure": 2151949970000,
+    "nextYearRequest": null,
+    "executionRateReported": 63.1,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      21801
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": null,
+    "supplementaryBudget": 2037657327000,
+    "carryoverFromPrevious": 1230624500380,
+    "reserveFunds": 100000000000,
+    "totalBudget": 3368281827380,
+    "expenditure": null,
+    "nextYearRequest": null,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      21800
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "fiscalYear": 2023,
+    "initialBudget": null,
+    "supplementaryBudget": 1559225000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": 1131060000000,
+    "totalBudget": 2690285000000,
+    "expenditure": 1012106761000,
+    "nextYearRequest": null,
+    "executionRateReported": 37.6,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      24533
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": null,
+    "supplementaryBudget": 1735142370000,
+    "carryoverFromPrevious": 1676823680993,
+    "reserveFunds": null,
+    "totalBudget": 3411966050993,
+    "expenditure": 2151949970000,
+    "nextYearRequest": null,
+    "executionRateReported": 63.1,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      24532
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": null,
+    "supplementaryBudget": 2037657327000,
+    "carryoverFromPrevious": 1230624500380,
+    "reserveFunds": 100000000000,
+    "totalBudget": 3368281827380,
+    "expenditure": 1475287705000,
+    "nextYearRequest": null,
+    "executionRateReported": 43.8,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      24531
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2026,
+    "initialBudget": null,
+    "supplementaryBudget": 100000000000,
+    "carryoverFromPrevious": 1837876384000,
+    "reserveFunds": null,
+    "totalBudget": 1937876384000,
+    "expenditure": null,
+    "nextYearRequest": null,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      24530
+     ]
+    }
+   }
+  ]
+ },
+ "kpis": {
+  "2024": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "地方公共団体に対し、物価高騰対応重点支援地方創生臨時交付金を交付する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      101265,
+      101266,
+      101267,
+      101268,
+      101269
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "各地方公共団体が物価高騰対応のために必要な事業を実施する。",
+    "indicator": "実施計画を策定した地方公共団体数",
+    "unit": "団体",
+    "direction": null,
+    "dataSource": "令和５年度物価高騰対応重点支援地方創生臨時交付金実施計画",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      101270,
+      101271,
+      101272,
+      101273
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "事業期間を通じて交付金が物価高騰対応に効果的であったとする地方公共団体の割合を高める。",
+    "indicator": "事業期間を通じて交付金が物価高騰対応に効果的であったと回答した地方公共団体の割合",
+    "unit": "%",
+    "direction": null,
+    "dataSource": "地方創生臨時交付金（令和５年度分）の効果検証に係る報告書（仮）",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      101274,
+      101275,
+      101276,
+      101277
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "地方公共団体に対し、物価高騰対応重点支援地方創生臨時交付金を交付する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      100175,
+      100176,
+      100177,
+      100178,
+      100179
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "各地方公共団体が物価高騰対応のために必要な事業を実施する。",
+    "indicator": "実施計画を策定した地方公共団体数",
+    "unit": "団体",
+    "direction": "上がると良い指標",
+    "dataSource": "令和６年度物価高騰対応重点支援地方創生臨時交付金実施計画",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      100180,
+      100181,
+      100182,
+      100183
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "事業期間を通じて交付金が物価高騰対応に効果的であったとする地方公共団体の割合を高める。",
+    "indicator": "事業期間を通じて交付金が物価高騰対応に効果的であったと回答した地方公共団体の割合",
+    "unit": "%",
+    "direction": "上がると良い指標",
+    "dataSource": "新型コロナウイルス感染症対応地方創生臨時交付金及び物価高騰対応重点支援地方創生臨時交付金（令和５年度分）の効果検証に係る報告書",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      100184,
+      100185,
+      100186,
+      100187
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "地方公共団体に対し、物価高騰対応重点支援地方創生臨時交付金を交付する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0,
+      "2026": 100.0
+     },
+     "actual": {
+      "2023": 85.8,
+      "2024": 82.9,
+      "2025": 98.4
+     },
+     "achievement": {
+      "2023": 85.8,
+      "2024": 82.9,
+      "2025": 98.4
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      98338,
+      98339,
+      98340,
+      98341,
+      98342
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "各地方公共団体が物価高騰対応のために必要な事業を実施する。",
+    "indicator": "実施計画を策定した地方公共団体数",
+    "unit": "団体",
+    "direction": "上がると良い指標",
+    "dataSource": "令和７年度物価高騰対応重点支援地方創生臨時交付金実施計画",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2025": 1.0
+     },
+     "target": {
+      "2023": 1788.0,
+      "2024": 1788.0,
+      "2025": 1788.0,
+      "2026": 1788.0
+     },
+     "actual": {
+      "2023": 1788.0,
+      "2024": 1788.0,
+      "2025": 1788.0
+     },
+     "achievement": {
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      98343,
+      98344,
+      98345,
+      98346
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "事業期間を通じて交付金が物価高騰対応に効果的であったとする地方公共団体の割合を高める。",
+    "indicator": "事業期間を通じて交付金が物価高騰対応に効果的であったと回答した地方公共団体の割合",
+    "unit": "%",
+    "direction": "上がると良い指標",
+    "dataSource": "物価高騰対応重点支援地方創生臨時交付金（令和６年度分）の効果検証に係る報告書",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2026": 1.0
+     },
+     "target": {
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0,
+      "2026": 100.0
+     },
+     "actual": {
+      "2023": 99.6,
+      "2024": 99.2
+     },
+     "achievement": {
+      "2023": 99.6,
+      "2024": 99.2
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      98347,
+      98348,
+      98349,
+      98350
+     ]
+    }
+   }
+  ]
+ },
+ "recipients": {
+  "2024": [
+   {
+    "block": "A",
+    "blockName": "総務省",
+    "role": "内閣府から予算を移替えし、各地方公共団体へ交付金を交付",
+    "blockTotal": 1012106760563,
+    "name": "総務省",
+    "corporateNumber": "2000012020001",
+    "isOther": false,
+    "recipientTotal": 1012106760563,
+    "contractSummary": "地方公共団体に対する物価高騰対応重点支援地方創生臨時交付金の交付",
+    "amount": 1012106760563,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      94282
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "実施計画に基づく事業の実施",
+    "blockTotal": 1012106760563,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 454431662418,
+    "contractSummary": "物価高騰対応重点支援地方創生臨時交付金",
+    "amount": 454431662418,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      94283
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "実施計画に基づく事業の実施",
+    "blockTotal": null,
+    "name": "東京都",
+    "corporateNumber": "8000020130001",
+    "isOther": false,
+    "recipientTotal": 106116873301,
+    "contractSummary": "物価高騰対応重点支援地方創生臨時交付金",
+    "amount": 106116873301,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      94284
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "実施計画に基づく事業の実施",
+    "blockTotal": null,
+    "name": "大阪府",
+    "corporateNumber": "4000020270008",
+    "isOther": false,
+    "recipientTotal": 92434013606,
+    "contractSummary": "物価高騰対応重点支援地方創生臨時交付金",
+    "amount": 92434013606,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      94285
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "実施計画に基づく事業の実施",
+    "blockTotal": null,
+    "name": "北海道",
+    "corporateNumber": "7000020010006",
+    "isOther": false,
+    "recipientTotal": 62368966799,
+    "contractSummary": "物価高騰対応重点支援地方創生臨時交付金",
+    "amount": 62368966799,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      94286
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "実施計画に基づく事業の実施",
+    "blockTotal": null,
+    "name": "神奈川県",
+    "corporateNumber": "1000020140007",
+    "isOther": false,
+    "recipientTotal": 57413030421,
+    "contractSummary": "物価高騰対応重点支援地方創生臨時交付金",
+    "amount": 57413030421,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      94287
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "実施計画に基づく事業の実施",
+    "blockTotal": null,
+    "name": "兵庫県",
+    "corporateNumber": "8000020280003",
+    "isOther": false,
+    "recipientTotal": 52248381691,
+    "contractSummary": "物価高騰対応重点支援地方創生臨時交付金",
+    "amount": 52248381691,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      94288
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "実施計画に基づく事業の実施",
+    "blockTotal": null,
+    "name": "埼玉県",
+    "corporateNumber": "1000020110001",
+    "isOther": false,
+    "recipientTotal": 46201107615,
+    "contractSummary": "物価高騰対応重点支援地方創生臨時交付金",
+    "amount": 46201107615,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      94289
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "実施計画に基づく事業の実施",
+    "blockTotal": null,
+    "name": "福岡県",
+    "corporateNumber": "6000020400009",
+    "isOther": false,
+    "recipientTotal": 43434945789,
+    "contractSummary": "物価高騰対応重点支援地方創生臨時交付金",
+    "amount": 43434945789,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      94290
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "実施計画に基づく事業の実施",
+    "blockTotal": null,
+    "name": "千葉県",
+    "corporateNumber": "4000020120006",
+    "isOther": false,
+    "recipientTotal": 41085954125,
+    "contractSummary": "物価高騰対応重点支援地方創生臨時交付金",
+    "amount": 41085954125,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      94291
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "実施計画に基づく事業の実施",
+    "blockTotal": null,
+    "name": "愛知県",
+    "corporateNumber": "1000020230006",
+    "isOther": false,
+    "recipientTotal": 29043448741,
+    "contractSummary": "物価高騰対応重点支援地方創生臨時交付金",
+    "amount": 29043448741,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      94292
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "実施計画に基づく事業の実施",
+    "blockTotal": null,
+    "name": "京都府",
+    "corporateNumber": "2000020260002",
+    "isOther": false,
+    "recipientTotal": 27328376057,
+    "contractSummary": "物価高騰対応重点支援地方創生臨時交付金",
+    "amount": 27328376057,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      94293
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "block": "A",
+    "blockName": "総務省",
+    "role": "内閣府から予算を移替えし、各地方公共団体へ交付金を交付",
+    "blockTotal": 2789292629000,
+    "name": "総務省",
+    "corporateNumber": "2000012020001",
+    "isOther": false,
+    "recipientTotal": 2789292629000,
+    "contractSummary": "地方公共団体に対する物価高騰対応重点支援地方創生臨時交付金の交付",
+    "amount": 2789292629000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92076
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "実施計画に基づく事業の実施",
+    "blockTotal": 2151949970000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 1024273345000,
+    "contractSummary": "物価高騰対応重点支援地方創生臨時交付金",
+    "amount": 1024273345000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92077
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "実施計画に基づく事業の実施",
+    "blockTotal": null,
+    "name": "東京都",
+    "corporateNumber": "8000020130001",
+    "isOther": false,
+    "recipientTotal": 183728537000,
+    "contractSummary": "物価高騰対応重点支援地方創生臨時交付金",
+    "amount": 183728537000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92078
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "実施計画に基づく事業の実施",
+    "blockTotal": null,
+    "name": "大阪府",
+    "corporateNumber": "4000020270008",
+    "isOther": false,
+    "recipientTotal": 149260848000,
+    "contractSummary": "物価高騰対応重点支援地方創生臨時交付金",
+    "amount": 149260848000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92079
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "実施計画に基づく事業の実施",
+    "blockTotal": null,
+    "name": "愛知県",
+    "corporateNumber": "1000020230006",
+    "isOther": false,
+    "recipientTotal": 123067677000,
+    "contractSummary": "物価高騰対応重点支援地方創生臨時交付金",
+    "amount": 123067677000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92080
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "実施計画に基づく事業の実施",
+    "blockTotal": null,
+    "name": "神奈川県",
+    "corporateNumber": "1000020140007",
+    "isOther": false,
+    "recipientTotal": 116755852000,
+    "contractSummary": "物価高騰対応重点支援地方創生臨時交付金",
+    "amount": 116755852000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92081
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "実施計画に基づく事業の実施",
+    "blockTotal": null,
+    "name": "北海道",
+    "corporateNumber": "7000020010006",
+    "isOther": false,
+    "recipientTotal": 109987533000,
+    "contractSummary": "物価高騰対応重点支援地方創生臨時交付金",
+    "amount": 109987533000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92082
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "実施計画に基づく事業の実施",
+    "blockTotal": null,
+    "name": "埼玉県",
+    "corporateNumber": "1000020110001",
+    "isOther": false,
+    "recipientTotal": 103891923000,
+    "contractSummary": "物価高騰対応重点支援地方創生臨時交付金",
+    "amount": 103891923000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92083
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "実施計画に基づく事業の実施",
+    "blockTotal": null,
+    "name": "福岡県",
+    "corporateNumber": "6000020400009",
+    "isOther": false,
+    "recipientTotal": 101592589000,
+    "contractSummary": "物価高騰対応重点支援地方創生臨時交付金",
+    "amount": 101592589000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92084
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "実施計画に基づく事業の実施",
+    "blockTotal": null,
+    "name": "千葉県",
+    "corporateNumber": "4000020120006",
+    "isOther": false,
+    "recipientTotal": 96384836000,
+    "contractSummary": "物価高騰対応重点支援地方創生臨時交付金",
+    "amount": 96384836000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92085
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "実施計画に基づく事業の実施",
+    "blockTotal": null,
+    "name": "兵庫県",
+    "corporateNumber": "8000020280003",
+    "isOther": false,
+    "recipientTotal": 86749958000,
+    "contractSummary": "物価高騰対応重点支援地方創生臨時交付金",
+    "amount": 86749958000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92086
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "実施計画に基づく事業の実施",
+    "blockTotal": null,
+    "name": "静岡県",
+    "corporateNumber": "7000020220001",
+    "isOther": false,
+    "recipientTotal": 56256872000,
+    "contractSummary": "物価高騰対応重点支援地方創生臨時交付金",
+    "amount": 56256872000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92087
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "block": "A",
+    "blockName": "総務省",
+    "role": "内閣府から予算を移替えし、各地方公共団体へ交付金を交付",
+    "blockTotal": 2721239832000,
+    "name": "総務省",
+    "corporateNumber": "2000012020001",
+    "isOther": false,
+    "recipientTotal": 2721239832000,
+    "contractSummary": "地方公共団体に対する物価高騰対応重点支援地方創生臨時交付金の交付",
+    "amount": 2721239832000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      89788
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "実施計画に基づく事業の実施",
+    "blockTotal": 1475287705000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 733914292000,
+    "contractSummary": "物価高騰対応重点支援地方創生臨時交付金",
+    "amount": 733914292000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      89789
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "実施計画に基づく事業の実施",
+    "blockTotal": null,
+    "name": "東京都",
+    "corporateNumber": "8000020130001",
+    "isOther": false,
+    "recipientTotal": 108228533000,
+    "contractSummary": "物価高騰対応重点支援地方創生臨時交付金",
+    "amount": 108228533000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      89790
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "実施計画に基づく事業の実施",
+    "blockTotal": null,
+    "name": "大阪府",
+    "corporateNumber": "4000020270008",
+    "isOther": false,
+    "recipientTotal": 94551977000,
+    "contractSummary": "物価高騰対応重点支援地方創生臨時交付金",
+    "amount": 94551977000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      89791
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "実施計画に基づく事業の実施",
+    "blockTotal": null,
+    "name": "神奈川県",
+    "corporateNumber": "1000020140007",
+    "isOther": false,
+    "recipientTotal": 81916120000,
+    "contractSummary": "物価高騰対応重点支援地方創生臨時交付金",
+    "amount": 81916120000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      89792
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "実施計画に基づく事業の実施",
+    "blockTotal": null,
+    "name": "愛知県",
+    "corporateNumber": "1000020230006",
+    "isOther": false,
+    "recipientTotal": 81317013000,
+    "contractSummary": "物価高騰対応重点支援地方創生臨時交付金",
+    "amount": 81317013000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      89793
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "実施計画に基づく事業の実施",
+    "blockTotal": null,
+    "name": "埼玉県",
+    "corporateNumber": "1000020110001",
+    "isOther": false,
+    "recipientTotal": 70839942000,
+    "contractSummary": "物価高騰対応重点支援地方創生臨時交付金",
+    "amount": 70839942000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      89794
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "実施計画に基づく事業の実施",
+    "blockTotal": null,
+    "name": "北海道",
+    "corporateNumber": "7000020010006",
+    "isOther": false,
+    "recipientTotal": 70580435000,
+    "contractSummary": "物価高騰対応重点支援地方創生臨時交付金",
+    "amount": 70580435000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      89795
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "実施計画に基づく事業の実施",
+    "blockTotal": null,
+    "name": "兵庫県",
+    "corporateNumber": "8000020280003",
+    "isOther": false,
+    "recipientTotal": 67068449000,
+    "contractSummary": "物価高騰対応重点支援地方創生臨時交付金",
+    "amount": 67068449000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      89796
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "実施計画に基づく事業の実施",
+    "blockTotal": null,
+    "name": "千葉県",
+    "corporateNumber": "4000020120006",
+    "isOther": false,
+    "recipientTotal": 62356672000,
+    "contractSummary": "物価高騰対応重点支援地方創生臨時交付金",
+    "amount": 62356672000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      89797
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "実施計画に基づく事業の実施",
+    "blockTotal": null,
+    "name": "福岡県",
+    "corporateNumber": "6000020400009",
+    "isOther": false,
+    "recipientTotal": 60023596000,
+    "contractSummary": "物価高騰対応重点支援地方創生臨時交付金",
+    "amount": 60023596000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      89798
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "地方公共団体",
+    "role": "実施計画に基づく事業の実施",
+    "blockTotal": null,
+    "name": "静岡県",
+    "corporateNumber": "7000020220001",
+    "isOther": false,
+    "recipientTotal": 44490676000,
+    "contractSummary": "物価高騰対応重点支援地方創生臨時交付金",
+    "amount": 44490676000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      89799
+     ]
+    }
+   }
+  ]
+ },
+ "inspection": {
+  "2024": {
+   "selfCheck": "事業の効果的な実施のため、地方公共団体に対して事業の実施状況や効果の公表を要請するとともに、国においても、本交付金を活用して実施した事業の効果検証等を行い、地方公共団体へ情報提供している。",
+   "improvementDirection": "引き続き、本交付金の効率的執行に努める。また、事業の実施状況や効果については、各地方公共団体において公表されるよう、制度要綱化し、国においても、今後、効果検証を行っていくこととしている。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "終了予定",
+   "teamFindingDetail": "巨額の国費が投入された事業であったことも踏まえ、本事業終了後も、別途実施する効果促進事業等において、事業の有効性、効率性及び成果実績などの検証を多角的に行い、今後、類似の事業を実施する場合には、本事業で得られた知見やノウハウを最大限生かし、より効率的・効果的な事業に実施に努めること。",
+   "reflection": "終了予定",
+   "reflectionDetail": "事業の有効性、効率性及び成果実績について、地方公共団体の公表等を踏まえつつ、多角的に検証するために、令和７年度の概算要求において、効果促進事業を計上していく。また、類似の事業を実施する場合には、本事業で得られた知見やノウハウを最大限生かし、より効率的・効果的な事業の実施に努める。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2024-4-1",
+    "sha256": "73aa5512b664cb78499c381e6fa3bc786e95500c166bc94f1f3def07f9f388db",
+    "records": [
+     4841
+    ]
+   }
+  },
+  "2025": {
+   "selfCheck": "事業の効果的な実施のため、地方公共団体に対して事業の実施状況や効果の公表を要請するとともに、国においても、本交付金を活用して実施した事業の効果検証等を行い、地方公共団体へ情報提供している。",
+   "improvementDirection": "引き続き、本交付金の効率的執行に努める。また、事業の実施状況や効果については、各地方公共団体において公表されるよう、制度要綱化し、国においても、今後、効果検証を行っていくこととしている。",
+   "externalReviewTarget": "書面点検",
+   "externalReviewFinding": "長期アウトカム指標を地方公共団体の見解に基づいて設定しているが、物価という客観的に測定可能なものを対象としている事業であり、その指標それ自体を設定するべきではないか。",
+   "teamFinding": "終了予定",
+   "teamFindingDetail": "事業の効果の説明責任を果たすため、本レビューシートにおける説明内容の更なるブラッシュアップに努めること。また、外部有識者の所見を踏まえ、事業の有効性、効率性及び成果実績について、より一層の検証に努め、定量的なアウトカムの目標値の見直しを検討すること。",
+   "reflection": "終了予定",
+   "reflectionDetail": "本交付金は、全国の地方公共団体における地域の実情に応じた柔軟かつ迅速な物価高騰対策を通じて、国民の生活を下支えすることを主眼としている。このため、地方公共団体による様々な取り組みを全国画一的な指標で評価することは困難であり、各地方公共団体が自らの事業特性に応じて効果測定を行い、その効果を成果に設定する現行の運用が、より適切かつ実効的であると考える。この点について、「後続アウトカムへのつながり」で補足説明する。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2025-4-1",
+    "sha256": "93248128997ba9cef4ada8f49c4d012dcb5f6fbb72a9a3148e9c07d1ae98184d",
+    "records": [
+     4487
+    ]
+   }
+  },
+  "2026": {
+   "selfCheck": "①効果検証を強化し、成果に基づく制度運用へ転換すべき\n②政策目的と手段を精査し、公平で目的に即した政策設計・運用を徹底すべき\n地方公共団体における効果検証を通じた必要な事業内容の見直しを促進しつつ、より効果的な執行管理を行っていく。\n\n③事業構造や執行面の改善により、透明性・効率性を高め、不正・中抜きを防止すべき\n④補助金依存体質を改め、自治体・事業者の自立や成長につながる仕組みに改めるべき\n⑤申請・報告等の事務負担を軽減し、現場が本来業務に専念できるようにすべき\n地方公共団体における情報発信の強化を通じた事業の透明性等の向上を図るとともに、地方公共団体の事務負担軽減に向けたサポートを継続しつつ、より効果的な執行管理を行っていく。",
+   "improvementDirection": "①効果検証を強化し、成果に基づく制度運用へ転換すべき\n②政策目的と手段を精査し、公平で目的に即した政策設計・運用を徹底すべき\n地方公共団体における効果検証を通じた必要な事業内容の見直しを促進しつつ、より効果的な執行管理を行っていく。\n\n③事業構造や執行面の改善により、透明性・効率性を高め、不正・中抜きを防止すべき\n④補助金依存体質を改め、自治体・事業者の自立や成長につながる仕組みに改めるべき\n⑤申請・報告等の事務負担を軽減し、現場が本来業務に専念できるようにすべき\n地方公共団体における情報発信の強化を通じた事業の透明性等の向上を図るとともに、地方公共団体の事務負担軽減に向けたサポートを継続しつつ、より効果的な執行管理を行っていく。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": "-",
+   "teamFinding": "終了予定",
+   "teamFindingDetail": "事業の効果の説明責任を果たすため、本レビューシートにおける説明内容の更なるブラッシュアップに努めること。また、事業の有効性、効率性及び成果実績について、より一層の検証に努めること。",
+   "reflection": "予定通り終了",
+   "reflectionDetail": "本交付金は、全国の地方公共団体における地域の実情に応じた柔軟かつ迅速な物価高騰対策を通じて、国民の生活を下支えすることを主眼としている。このため、地方公共団体による様々な取り組みを全国画一的な指標で評価することは困難であり、各地方公共団体が自らの事業特性に応じて効果測定を行い、その効果を成果に設定する現行の運用が、より適切かつ実効的であると考える。この点について、「後続アウトカムへのつながり」で補足説明する。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2026-4-1",
+    "sha256": "6abc32bdc32f8e658d1c040d4bbb4ac0aaaf7c6589000292090a63b58877e242",
+    "records": [
+     4156
+    ]
+   }
+  }
+ }
+}

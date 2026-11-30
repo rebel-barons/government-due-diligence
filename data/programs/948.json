@@ -1,0 +1,6973 @@
+{
+ "id": "948",
+ "name": "法務省施設の整備充実",
+ "ministry": "法務省",
+ "policyMinistry": "法務省",
+ "selection": {
+  "rankInMinistry": 1,
+  "metric": 58983169000
+ },
+ "reviewYears": [
+  2024,
+  2025,
+  2026
+ ],
+ "sheets": {
+  "2024": {
+   "name": "法務省施設の整備充実",
+   "ministry": "法務省",
+   "policyMinistry": "法務省",
+   "bureau": "大臣官房 / 施設課",
+   "purpose": "法務省施設の整備を図ることにより、国家の基本的機能である治安維持や国民の権利保護に資することを目的としている。",
+   "issues": "法務省施設には、現行の耐震基準制定（昭和５６年）以前に建築された施設が多数存在している（収容施設：約４０.４％、官署施設：約４２.５％）上、これら施設の経年による老朽化が著しい状態にあり、必要な機能の発揮に支障を来しているとともに、近年多発する自然災害への対応が困難な状況にある。　／震災等の大規模災害の発生により、法務省施設が倒壊・損壊した場合は、我が国の治安、国民の生命・身体、財産等に対し、直接影響又は被害を招く結果となりかねないことから、老朽化した施設等の建替え、改修等の所要の対策を講じていく必要がある。",
+   "overview": "経年などにより整備を図る必要がある収容施設（刑務所、拘置所、少年院、少年鑑別所及び入国者収容所）及び官署施設（法務総合庁舎、法務局、検察庁、矯正管区、保護観察所、出入国在留管理局、公安調査庁及び研修所）のうち、特に老朽化が著しく、整備を必要とする施設においては、耐震改修、長寿命化改修、更新、適時改修のいずれかの手法により整備を実施する。／／　事業の一部については、国庫債務負担行為による事業が含まれている。",
+   "overviewUrl": null,
+   "category": "前年度事業",
+   "startYear": null,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     656
+    ]
+   }
+  },
+  "2025": {
+   "name": "法務省施設の整備充実",
+   "ministry": "法務省",
+   "policyMinistry": "法務省",
+   "bureau": "大臣官房 / 施設課",
+   "purpose": "法務省施設の整備を図ることにより、国家の基本的機能である治安維持や国民の権利保護に資することを目的としている。",
+   "issues": "法務省施設には、現行の耐震基準制定（昭和５６年）以前に建築された施設が多数存在している（収容施設：約３９．２％、官署施設：約４２．０％）上、これら施設の経年による老朽化が著しい状態にあり、必要な機能の発揮に支障を来しているとともに、近年多発する自然災害への対応が困難な状況にある。　／震災等の大規模災害の発生により、法務省施設が倒壊・損壊した場合は、我が国の治安、国民の生命・身体、財産等に対し、直接影響又は被害を招く結果となりかねないことから、老朽化した施設等の建替え、改修等の所要の対策を講じていく必要がある。",
+   "overview": "経年などにより整備を図る必要がある収容施設（刑務所、拘置所、少年院、少年鑑別所及び入国者収容所）及び官署施設（法務総合庁舎、法務局、検察庁、矯正管区、保護観察所、出入国在留管理局、公安調査庁及び研修所）のうち、特に老朽化が著しく、整備を必要とする施設においては、建替え、耐震改修、長寿命化改修、適時改修のいずれかの手法により整備を実施する。",
+   "overviewUrl": null,
+   "category": "前年度事業",
+   "startYear": null,
+   "startYearUnknown": true,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": "令和７年１２月１６日　補正予算成立に伴い補正予算額追記",
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     626
+    ]
+   }
+  },
+  "2026": {
+   "name": "法務省施設の整備充実",
+   "ministry": "法務省",
+   "policyMinistry": "法務省",
+   "bureau": "大臣官房 / 施設課",
+   "purpose": "法務省施設の整備を図ることにより、国家の基本的機能である治安維持や国民の権利保護に資することを目的としている。",
+   "issues": "法務省施設には、現行の耐震基準制定（昭和５６年）以前に建築された施設が多数存在している（収容施設：約３８．７％、官署施設：約４１．６％）上、これら施設の経年による老朽化が著しい状態にあり、必要な機能の発揮に支障を来しているとともに、近年多発する自然災害への対応が困難な状況にある。　\n震災等の大規模災害の発生により、法務省施設が倒壊・損壊した場合は、我が国の治安、国民の生命・身体、財産等に対し、直接影響又は被害を招く結果となりかねないことから、老朽化した施設等の建替え、改修等の所要の対策を講じていく必要がある。",
+   "overview": "経年などにより整備を図る必要がある収容施設（刑務所、拘置所、少年院、少年鑑別所及び入国者収容所）及び官署施設（法務総合庁舎、法務局、検察庁、矯正管区、保護観察所、出入国在留管理局、公安調査庁及び研修所）のうち、特に老朽化が著しく、整備を必要とする施設においては、建替え、耐震改修、長寿命化改修、適時改修のいずれかの手法により整備を実施する。",
+   "overviewUrl": null,
+   "category": "前年度事業",
+   "startYear": null,
+   "startYearUnknown": true,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     603
+    ]
+   }
+  }
+ },
+ "financials": {
+  "2024": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 20293000000,
+    "supplementaryBudget": 12400000000,
+    "carryoverFromPrevious": 40458000000,
+    "reserveFunds": null,
+    "totalBudget": 73151000000,
+    "expenditure": 39088000000,
+    "nextYearRequest": 32930000000,
+    "executionRateReported": 53.4,
+    "changeReason": "新たな成長推進枠：10,458",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      2695
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 24273000000,
+    "supplementaryBudget": 15391000000,
+    "carryoverFromPrevious": 32434000000,
+    "reserveFunds": null,
+    "totalBudget": 72098000000,
+    "expenditure": 43207000000,
+    "nextYearRequest": 29190000000,
+    "executionRateReported": 59.9,
+    "changeReason": "「重要政策推進枠：10,464」",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      2694
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 18899714000,
+    "supplementaryBudget": 8598935000,
+    "carryoverFromPrevious": 27203408000,
+    "reserveFunds": null,
+    "totalBudget": 54702057000,
+    "expenditure": 35080484000,
+    "nextYearRequest": 28321813000,
+    "executionRateReported": 64.1,
+    "changeReason": "「重要政策推進枠：８，１４３」",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      2693
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 22309861000,
+    "supplementaryBudget": 19256292000,
+    "carryoverFromPrevious": 17244316000,
+    "reserveFunds": 172700000,
+    "totalBudget": 58983169000,
+    "expenditure": null,
+    "nextYearRequest": 27408434000,
+    "executionRateReported": null,
+    "changeReason": "国庫債務負担行為（既議決分）の歳出化額の差額による増",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      2692
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 20293000000,
+    "supplementaryBudget": 12400000000,
+    "carryoverFromPrevious": 40458000000,
+    "reserveFunds": null,
+    "totalBudget": 73151000000,
+    "expenditure": 39088000000,
+    "nextYearRequest": 32930000000,
+    "executionRateReported": 53.4,
+    "changeReason": "新たな成長推進枠：10,458",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      3205
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 24273000000,
+    "supplementaryBudget": 15391000000,
+    "carryoverFromPrevious": 32434000000,
+    "reserveFunds": null,
+    "totalBudget": 72098000000,
+    "expenditure": 43207000000,
+    "nextYearRequest": 29190000000,
+    "executionRateReported": 59.9,
+    "changeReason": "「重要政策推進枠：10,464」",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      3204
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 18899714000,
+    "supplementaryBudget": 8598935000,
+    "carryoverFromPrevious": 27203408000,
+    "reserveFunds": null,
+    "totalBudget": 54702057000,
+    "expenditure": 35080484000,
+    "nextYearRequest": 28321813000,
+    "executionRateReported": 64.1,
+    "changeReason": "「重要政策推進枠：８，１４３」",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      3203
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 22309861000,
+    "supplementaryBudget": 19256292000,
+    "carryoverFromPrevious": 17244316000,
+    "reserveFunds": 172700000,
+    "totalBudget": 58983169000,
+    "expenditure": 39949644000,
+    "nextYearRequest": 27408434000,
+    "executionRateReported": 67.7,
+    "changeReason": "国庫債務負担行為（既議決分）の歳出化額の差額による増",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      3202
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 15011341000,
+    "supplementaryBudget": 28726707000,
+    "carryoverFromPrevious": 17562758000,
+    "reserveFunds": null,
+    "totalBudget": 61300806000,
+    "expenditure": null,
+    "nextYearRequest": 23308897000,
+    "executionRateReported": null,
+    "changeReason": "国庫債務負担行為の歳出化額の差額による増",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      3201
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 20293000000,
+    "supplementaryBudget": 12400000000,
+    "carryoverFromPrevious": 40458000000,
+    "reserveFunds": null,
+    "totalBudget": 73151000000,
+    "expenditure": 39088000000,
+    "nextYearRequest": 32930000000,
+    "executionRateReported": 53.4,
+    "changeReason": "新たな成長推進枠：10,458",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      3665
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 24273000000,
+    "supplementaryBudget": 15391000000,
+    "carryoverFromPrevious": 32434000000,
+    "reserveFunds": null,
+    "totalBudget": 72098000000,
+    "expenditure": 43207000000,
+    "nextYearRequest": 29190000000,
+    "executionRateReported": 59.9,
+    "changeReason": "「重要政策推進枠：10,464」",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      3664
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 18899714000,
+    "supplementaryBudget": 8598935000,
+    "carryoverFromPrevious": 27203408000,
+    "reserveFunds": null,
+    "totalBudget": 54702057000,
+    "expenditure": 35080484000,
+    "nextYearRequest": 28321813000,
+    "executionRateReported": 64.1,
+    "changeReason": "「重要政策推進枠：８，１４３」",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      3663
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 22309861000,
+    "supplementaryBudget": 19256292000,
+    "carryoverFromPrevious": 17244316000,
+    "reserveFunds": 172700000,
+    "totalBudget": 58983169000,
+    "expenditure": 39949644000,
+    "nextYearRequest": 27408434000,
+    "executionRateReported": 67.7,
+    "changeReason": "国庫債務負担行為（既議決分）の歳出化額の差額による増",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      3662
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 15011341000,
+    "supplementaryBudget": 28726707000,
+    "carryoverFromPrevious": 17562758000,
+    "reserveFunds": null,
+    "totalBudget": 61300806000,
+    "expenditure": 27405278238,
+    "nextYearRequest": 23308897000,
+    "executionRateReported": 44.7,
+    "changeReason": "国庫債務負担行為の歳出化額の差額による増",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      3661
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2026,
+    "initialBudget": 19828272000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 31302535761,
+    "reserveFunds": null,
+    "totalBudget": 51130807761,
+    "expenditure": null,
+    "nextYearRequest": 61242200000,
+    "executionRateReported": null,
+    "changeReason": "国庫債務負担行為の歳出化額の差額による増\n建設資材等物価高騰対策経費につき、事項要求",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      3660
+     ]
+    }
+   }
+  ]
+ },
+ "kpis": {
+  "2024": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "収容施設のうち、特に老朽化が著しく、整備を必要とする施設において、建替え、耐震改修、長寿命化改修等のいずれかの手法により整備を実施する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      13357,
+      13359,
+      13360,
+      13361,
+      13362
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "官署施設のうち、特に老朽化が著しく、整備を必要とする施設において、建替え、耐震改修、長寿命化改修等のいずれかの手法により整備を実施する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      13358,
+      13363,
+      13364,
+      13365,
+      13366
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "収容施設の耐震化率の向上",
+    "indicator": "収容施設の耐震化（耐震性能が確保されている収容施設の総延べ面積㎡/収容施設の総延べ面積㎡）",
+    "unit": "%",
+    "direction": "上がると良い指標",
+    "dataSource": "一般会計営繕計画内訳書等",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      13367,
+      13368,
+      13369,
+      13370
+     ]
+    }
+   },
+   {
+    "number": "4",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "官署施設の耐震化率の向上",
+    "indicator": "官署施設の耐震化（耐震性能が確保されている官署施設の総延べ面積㎡/官署施設の総延べ面積㎡）",
+    "unit": "%",
+    "direction": "上がると良い指標",
+    "dataSource": "一般会計営繕計画内訳書等",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      13371,
+      13372,
+      13373,
+      13374
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "収容施設のうち、特に老朽化が著しく、整備を必要とする施設において、建替え、耐震改修、長寿命化改修、適時改修のいずれかの手法により整備を実施する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      13386
+     ]
+    }
+   },
+   {
+    "number": "102",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "官署施設のうち、特に老朽化が著しく、整備を必要とする施設において、建替え、耐震改修、長寿命化改修、適時改修のいずれかの手法により整備を実施する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      13387
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "【旧アウトプット】収容施設の老朽化した施設の整備の実施",
+    "indicator": "収容施設の整備（建替え、耐震改修、長寿命化改修等）件数",
+    "unit": "件",
+    "direction": null,
+    "dataSource": "一般会計営繕計画内訳書等",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      13388,
+      13389,
+      13390,
+      13391
+     ]
+    }
+   },
+   {
+    "number": "202",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "【新アウトプット】収容施設の耐震化率の向上",
+    "indicator": "収容施設の耐震化（耐震性能が確保されている延べ面積㎡／総延べ面積㎡）",
+    "unit": "％",
+    "direction": null,
+    "dataSource": "耐震診断結果報告書等アクティビティとアウトカムのつながりの整理を行い、旧長期アウトカムを新アウトプットとした上で、より具体的かつ明確な目標を設定した。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      13392,
+      13393,
+      13394,
+      13395
+     ]
+    }
+   },
+   {
+    "number": "203",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "【旧アウトプット】官署施設の老朽化した施設の整備の実施",
+    "indicator": "官署施設の整備（建替え、耐震改修、長寿命化改修等）件数",
+    "unit": "件",
+    "direction": null,
+    "dataSource": "一般会計営繕計画内訳書等",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      13396,
+      13397,
+      13398,
+      13399
+     ]
+    }
+   },
+   {
+    "number": "204",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "【新アウトプット】官署施設の耐震化率の向上",
+    "indicator": "官署施設の耐震化（耐震性能が確保されている延べ面積㎡／総延べ面積㎡）",
+    "unit": "％",
+    "direction": null,
+    "dataSource": "耐震診断結果報告書等アクティビティとアウトカムのつながりの整理を行い、旧長期アウトカムを新アウトプットとした上で、より具体的かつ明確な目標を設定した。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      13400,
+      13401,
+      13402,
+      13403
+     ]
+    }
+   },
+   {
+    "number": "301",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "【新アウトカム】建物の健全性の向上",
+    "indicator": "耐震化対策を実施した収容施設のうち、震度５強以上の地震災害により、駆体等に影響を及ぼす甚大な被害を受けた施設の被害件数",
+    "unit": "件",
+    "direction": "下がると良い指標",
+    "dataSource": "被災情報伝達様式等アクティビティとアウトカムのつながりの整理を行い、旧長期アウトカムを新アウトプットとした上で、より具体的かつ明確な目標を設定した。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      13404,
+      13405,
+      13406,
+      13407
+     ]
+    }
+   },
+   {
+    "number": "302",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "【新アウトカム】建物の健全性の向上",
+    "indicator": "耐震化対策を実施した官署施設のうち、震度５強以上の地震災害により、駆体等に影響を及ぼす甚大な被害を受けた施設の被害件数",
+    "unit": "件",
+    "direction": "下がると良い指標",
+    "dataSource": "被災情報伝達様式等アクティビティとアウトカムのつながりの整理を行い、旧長期アウトカムを新アウトプットとした上で、より具体的かつ明確な目標を設定した。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      13408,
+      13409,
+      13410,
+      13411
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "【旧アウトカム】収容施設の耐震化率の向上",
+    "indicator": "収容施設の耐震化（耐震性能が確保されている収容施設の総延べ面積㎡／収容施設の総延べ面積㎡）",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": "一般会計営繕計画内訳書等",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      13412,
+      13413,
+      13414,
+      13415
+     ]
+    }
+   },
+   {
+    "number": "502",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "【新アウトカム】職員及び被収容者の生命・身体の安全確保被収容者の逃走などの未然の防止",
+    "indicator": "耐震化対策を実施した収容施設のうち、震度５強以上の地震災害により、駆体等に影響を及ぼす甚大な被害を受け、施設運営が不可能となった施設の件数",
+    "unit": "件",
+    "direction": "下がると良い指標",
+    "dataSource": "被災情報伝達様式等アクティビティとアウトカムのつながりの整理を行い、旧長期アウトカムを新アウトプットとした上で、より具体的かつ明確な目標を設定した。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      13416,
+      13417,
+      13418,
+      13419
+     ]
+    }
+   },
+   {
+    "number": "503",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "【旧アウトカム】官署施設の耐震化率の向上",
+    "indicator": "官署施設の耐震化（耐震性能が確保されている官署施設の総延べ面積㎡／官署施設の総延べ面積㎡）",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": "一般会計営繕計画内訳書等",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      13420,
+      13421,
+      13422,
+      13423
+     ]
+    }
+   },
+   {
+    "number": "504",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "【新アウトカム】来庁者及び職員の安心・安全の確保",
+    "indicator": "耐震化対策を実施した官署施設のうち、震度５強以上の地震災害により、駆体等に影響を及ぼす甚大な被害を受け、施設運営が不可能となった施設の件数",
+    "unit": "件",
+    "direction": "下がると良い指標",
+    "dataSource": "被災情報伝達様式等アクティビティとアウトカムのつながりの整理を行い、旧長期アウトカムを新アウトプットとした上で、より具体的かつ明確な目標を設定した。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      13424,
+      13425,
+      13426,
+      13427
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "収容施設のうち、特に老朽化が著しく、整備を必要とする施設において、建替え、耐震改修、長寿命化改修、適時改修のいずれかの手法により整備を実施する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      13618
+     ]
+    }
+   },
+   {
+    "number": "102",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "官署施設のうち、特に老朽化が著しく、整備を必要とする施設において、建替え、耐震改修、長寿命化改修、適時改修のいずれかの手法により整備を実施する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      13619
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "収容施設の耐震化率の向上",
+    "indicator": "収容施設の耐震化\n（耐震性能が確保されている延べ面積㎡／総延べ面積㎡）",
+    "unit": "％",
+    "direction": null,
+    "dataSource": "耐震診断結果報告書等",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2021": 92.0,
+      "2022": 92.0,
+      "2023": 92.0,
+      "2024": 92.0,
+      "2025": 92.0,
+      "2026": 92.0
+     },
+     "actual": {
+      "2021": 86.4,
+      "2022": 87.1,
+      "2023": 88.6,
+      "2024": 89.0,
+      "2025": 89.8
+     },
+     "achievement": {
+      "2021": 93.9,
+      "2022": 94.7,
+      "2023": 96.3,
+      "2024": 96.7,
+      "2025": 97.6
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      13620,
+      13621,
+      13622,
+      13623
+     ]
+    }
+   },
+   {
+    "number": "202",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "官署施設の耐震化率の向上",
+    "indicator": "官署施設の耐震化\n（耐震性能が確保されている延べ面積㎡／総延べ面積㎡）",
+    "unit": "％",
+    "direction": null,
+    "dataSource": "耐震診断結果報告書等",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2021": 98.7,
+      "2022": 98.7,
+      "2023": 98.7,
+      "2024": 98.7,
+      "2025": 98.7,
+      "2026": 98.7
+     },
+     "actual": {
+      "2021": 96.8,
+      "2022": 97.3,
+      "2023": 97.4,
+      "2024": 97.4,
+      "2025": 97.4
+     },
+     "achievement": {
+      "2021": 98.1,
+      "2022": 98.6,
+      "2023": 98.7,
+      "2024": 98.7,
+      "2025": 98.7
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      13624,
+      13625,
+      13626,
+      13627
+     ]
+    }
+   },
+   {
+    "number": "301",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "建物の健全性の向上",
+    "indicator": "耐震化対策を実施した収容施設のうち、震度５強以上の地震災害により、駆体等に影響を及ぼす甚大な被害を受けた施設の被害件数",
+    "unit": "件",
+    "direction": "下がると良い指標",
+    "dataSource": "被災情報伝達様式等",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2029": 1.0
+     },
+     "target": {
+      "2025": 0.0,
+      "2026": 0.0,
+      "2027": 0.0,
+      "2028": 0.0,
+      "2029": 0.0
+     },
+     "actual": {
+      "2025": 0.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      13628,
+      13629,
+      13630,
+      13631
+     ]
+    }
+   },
+   {
+    "number": "302",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "建物の健全性の向上",
+    "indicator": "耐震化対策を実施した官署施設のうち、震度５強以上の地震災害により、駆体等に影響を及ぼす甚大な被害を受けた施設の被害件数",
+    "unit": "件",
+    "direction": "下がると良い指標",
+    "dataSource": "被災情報伝達様式等",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2029": 1.0
+     },
+     "target": {
+      "2025": 0.0,
+      "2026": 0.0,
+      "2027": 0.0,
+      "2028": 0.0,
+      "2029": 0.0
+     },
+     "actual": {
+      "2025": 0.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      13632,
+      13633,
+      13634,
+      13635
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "職員及び被収容者の生命・身体の安全確保\n被収容者の逃走などの未然の防止",
+    "indicator": "耐震化対策を実施した収容施設のうち、震度５強以上の地震災害により、駆体等に影響を及ぼす甚大な被害を受け、施設運営が不可能となった施設の件数",
+    "unit": "件",
+    "direction": "下がると良い指標",
+    "dataSource": "被災情報伝達様式等",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2029": 1.0
+     },
+     "target": {
+      "2025": 0.0,
+      "2026": 0.0,
+      "2027": 0.0,
+      "2028": 0.0,
+      "2029": 0.0
+     },
+     "actual": {
+      "2025": 0.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      13636,
+      13637,
+      13638,
+      13639
+     ]
+    }
+   },
+   {
+    "number": "502",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "来庁者及び職員の安全・安心の確保",
+    "indicator": "耐震化対策を実施した官署施設のうち、震度５強以上の地震災害により、駆体等に影響を及ぼす甚大な被害を受け、施設運営が不可能となった施設の件数",
+    "unit": "件",
+    "direction": "下がると良い指標",
+    "dataSource": "被災情報伝達様式等",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2029": 1.0
+     },
+     "target": {
+      "2025": 0.0,
+      "2026": 0.0,
+      "2027": 0.0,
+      "2028": 0.0,
+      "2029": 0.0
+     },
+     "actual": {
+      "2025": 0.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      13640,
+      13641,
+      13642,
+      13643
+     ]
+    }
+   }
+  ]
+ },
+ "recipients": {
+  "2024": [
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": 16950943000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 5178438000,
+    "contractSummary": "施設の新営・改修等の瀬美及び施設整備に必要な物品購入等",
+    "amount": 5178438000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14835
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "株式会社竹中工務店",
+    "corporateNumber": "3120001077469",
+    "isOther": false,
+    "recipientTotal": 3972404000,
+    "contractSummary": "大阪拘置所新営（建築）第３期工事",
+    "amount": 3972404000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14836
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "大豊建設株式会社",
+    "corporateNumber": "3010001034869",
+    "isOther": false,
+    "recipientTotal": 2021144000,
+    "contractSummary": "新潟刑務所処遇管理棟等新営（建築）工事",
+    "amount": 2021144000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14837
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "株式会社クリハラント",
+    "corporateNumber": "9120001063141",
+    "isOther": false,
+    "recipientTotal": 886710000,
+    "contractSummary": "新潟刑務所処遇管理棟等新営（電気設備）工事",
+    "amount": 886710000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14838
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "大成ユーレック株式会社",
+    "corporateNumber": "3010701005574",
+    "isOther": false,
+    "recipientTotal": 854558000,
+    "contractSummary": "令和３年度府中刑務所職員宿舎（１）等新営（建築）工事",
+    "amount": 854558000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14839
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "株式会社奥村組",
+    "corporateNumber": "7120001004931",
+    "isOther": false,
+    "recipientTotal": 816200000,
+    "contractSummary": "高松刑務所医務病室棟新営（建築）工事",
+    "amount": 816200000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14840
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "清水建設株式会社",
+    "corporateNumber": "1010401013565",
+    "isOther": false,
+    "recipientTotal": 767817000,
+    "contractSummary": "沼津法務総合庁舎新営（建築）工事",
+    "amount": 767817000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14841
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "大日本土木株式会社",
+    "corporateNumber": "6200001003034",
+    "isOther": false,
+    "recipientTotal": 656890000,
+    "contractSummary": "沖縄刑務所職員宿舎等新営（建築）工事",
+    "amount": 656890000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14842
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "株式会社テクノ菱和",
+    "corporateNumber": "3010401018661",
+    "isOther": false,
+    "recipientTotal": 609125000,
+    "contractSummary": "新潟刑務所処遇管理棟等新営（機械設備）工事",
+    "amount": 609125000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14843
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "株式会社熊谷組",
+    "corporateNumber": "1210001001082",
+    "isOther": false,
+    "recipientTotal": 601901000,
+    "contractSummary": "長野刑務所収容棟等新営（建築）工事",
+    "amount": 601901000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14844
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "大成建設株式会社",
+    "corporateNumber": "4011101011880",
+    "isOther": false,
+    "recipientTotal": 585756000,
+    "contractSummary": "松江刑務所収容棟D棟等新営（建築）工事",
+    "amount": 585756000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14845
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ＩＡＣＥトラベルほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": 24261000,
+    "name": "株式会社ＩＡＣＥトラベル",
+    "corporateNumber": "7010001128717",
+    "isOther": false,
+    "recipientTotal": 13156000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 13156000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14846
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ＩＡＣＥトラベルほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "大臣官房施設課",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 8448000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 8448000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14847
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ＩＡＣＥトラベルほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "矯正局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 2179000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 2179000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14848
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ＩＡＣＥトラベルほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "刑事局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 253000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 253000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14849
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ＩＡＣＥトラベルほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "法務総合研究所",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 100000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 100000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14850
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ＩＡＣＥトラベルほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "民事局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 63000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 63000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14851
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ＩＡＣＥトラベルほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "保護局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 62000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 62000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14852
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "島根あさひソーシャルサポート株式会社ほか",
+    "role": "PFI事業",
+    "blockTotal": 2189203000,
+    "name": "島根あさひソーシャルサポート株式会社",
+    "corporateNumber": "6280001004702",
+    "isOther": false,
+    "recipientTotal": 1323976000,
+    "contractSummary": "不動産の購入（PFI事業）",
+    "amount": 1323976000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14853
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "島根あさひソーシャルサポート株式会社ほか",
+    "role": "PFI事業",
+    "blockTotal": null,
+    "name": "社会復帰サポート美祢株式会社",
+    "corporateNumber": "1011001044785",
+    "isOther": false,
+    "recipientTotal": 865227000,
+    "contractSummary": "不動産の購入（PFI事業）",
+    "amount": 865227000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14854
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "中国地方整備局ほか",
+    "role": "地方整備局による施設整備",
+    "blockTotal": 5862105000,
+    "name": "中国地方整備局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 3423407000,
+    "contractSummary": "地方整備局による施設整備",
+    "amount": 3423407000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14855
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "中国地方整備局ほか",
+    "role": "地方整備局による施設整備",
+    "blockTotal": null,
+    "name": "四国地方整備局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 1281187000,
+    "contractSummary": "地方整備局による施設整備",
+    "amount": 1281187000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14856
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "中国地方整備局ほか",
+    "role": "地方整備局による施設整備",
+    "blockTotal": null,
+    "name": "関東地方整備局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 506776000,
+    "contractSummary": "地方整備局による施設整備",
+    "amount": 506776000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14857
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "中国地方整備局ほか",
+    "role": "地方整備局による施設整備",
+    "blockTotal": null,
+    "name": "九州地方整備局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 208220000,
+    "contractSummary": "地方整備局による施設整備",
+    "amount": 208220000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14858
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "中国地方整備局ほか",
+    "role": "地方整備局による施設整備",
+    "blockTotal": null,
+    "name": "東北地方整備局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 162595000,
+    "contractSummary": "地方整備局による施設整備",
+    "amount": 162595000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14859
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "中国地方整備局ほか",
+    "role": "地方整備局による施設整備",
+    "blockTotal": null,
+    "name": "北陸地方整備局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 128173000,
+    "contractSummary": "地方整備局による施設整備",
+    "amount": 128173000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14860
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "中国地方整備局ほか",
+    "role": "地方整備局による施設整備",
+    "blockTotal": null,
+    "name": "中部地方整備局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 121050000,
+    "contractSummary": "地方整備局による施設整備",
+    "amount": 121050000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14861
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "中国地方整備局ほか",
+    "role": "地方整備局による施設整備",
+    "blockTotal": null,
+    "name": "北海道開発局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 23082000,
+    "contractSummary": "地方整備局による施設整備",
+    "amount": 23082000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14862
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "中国地方整備局ほか",
+    "role": "地方整備局による施設整備",
+    "blockTotal": null,
+    "name": "近畿地方整備局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 6887000,
+    "contractSummary": "地方整備局による施設整備",
+    "amount": 6887000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14863
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "中国地方整備局ほか",
+    "role": "地方整備局による施設整備",
+    "blockTotal": null,
+    "name": "国土交通省",
+    "corporateNumber": "2000012100001",
+    "isOther": false,
+    "recipientTotal": 728000,
+    "contractSummary": "地方整備局による施設整備",
+    "amount": 728000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14864
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社銭高組ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": 5857428000,
+    "name": "株式会社錢高組",
+    "corporateNumber": "5120001049004",
+    "isOther": false,
+    "recipientTotal": 1929969000,
+    "contractSummary": "令和３年度松江法務総合庁舎（建築）工事",
+    "amount": 1929969000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14865
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社銭高組ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "西松建設株式会社",
+    "corporateNumber": "8010401021454",
+    "isOther": false,
+    "recipientTotal": 994536000,
+    "contractSummary": "令和４年度徳島法務総合庁舎（建築その他）工事",
+    "amount": 994536000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14866
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社銭高組ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 971815000,
+    "contractSummary": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "amount": 971815000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14867
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社銭高組ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "栗原工業株式会社",
+    "corporateNumber": "8120001059636",
+    "isOther": false,
+    "recipientTotal": 579661000,
+    "contractSummary": "令和３年度松江法務総合庁舎（電気設備）工事",
+    "amount": 579661000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14868
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社銭高組ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "大成設備株式会社",
+    "corporateNumber": "5011101011888",
+    "isOther": false,
+    "recipientTotal": 546513000,
+    "contractSummary": "令和３年度松江法務総合庁舎（機械設備）工事",
+    "amount": 546513000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14869
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社銭高組ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "三建設備工業株式会社",
+    "corporateNumber": "6010001044155",
+    "isOther": false,
+    "recipientTotal": 239675000,
+    "contractSummary": "令和４年度徳島法務総合庁舎（機械設備）工事",
+    "amount": 239675000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14870
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社銭高組ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "株式会社鴻池組",
+    "corporateNumber": "5120001026309",
+    "isOther": false,
+    "recipientTotal": 192852000,
+    "contractSummary": "令和４年度岡山地方法務局（建築その他）工事",
+    "amount": 192852000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14871
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社銭高組ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "株式会社大藪組",
+    "corporateNumber": "2290001047159",
+    "isOther": false,
+    "recipientTotal": 139975000,
+    "contractSummary": "令和４年度大牟田検察支部仮庁舎新営工事",
+    "amount": 139975000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14872
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社銭高組ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "日本エレベーター製造株式会社",
+    "corporateNumber": "8010001032926",
+    "isOther": false,
+    "recipientTotal": 94662000,
+    "contractSummary": "令和４年度仙台法務総合庁舎エレベーター設備改修工事",
+    "amount": 94662000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14873
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社銭高組ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "株式会社安東工務店",
+    "corporateNumber": "4030001026087",
+    "isOther": false,
+    "recipientTotal": 85567000,
+    "contractSummary": "東京法務局新宿出張所（２３）建築改修その他工事",
+    "amount": 85567000,
+    "contractMethod": "指名競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 92.5,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14874
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社銭高組ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "株式会社リン・ドス",
+    "corporateNumber": "7010001008423",
+    "isOther": false,
+    "recipientTotal": 82203000,
+    "contractSummary": "千葉法務局船橋支局（２３）建築改修その他工事",
+    "amount": 82203000,
+    "contractMethod": "指名競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 94.4,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14875
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "中国地方整備局ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": 4677000,
+    "name": "中国地方整備局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 2517000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 2517000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14876
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "中国地方整備局ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "関東地方整備局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 844000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 844000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14877
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "中国地方整備局ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "中部地方整備局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 334000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 334000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14878
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "中国地方整備局ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "九州地方整備局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 304000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 304000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14879
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "中国地方整備局ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "四国地方整備局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 251000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 251000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14880
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "中国地方整備局ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "北陸地方整備局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 138000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 138000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14881
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "中国地方整備局ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "北海道開発局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 136000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 136000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14882
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "中国地方整備局ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "近畿地方整備局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 117000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 117000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14883
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "中国地方整備局ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "東北地方整備局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 36000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 36000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14884
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "中国地方整備局ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "国土交通省",
+    "corporateNumber": "2000012100001",
+    "isOther": false,
+    "recipientTotal": 0,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 0,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14885
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "千葉刑務所ほか",
+    "role": "地方支分局による施設整備",
+    "blockTotal": 10053972000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 5484688000,
+    "contractSummary": "地方支分局による施設整備",
+    "amount": 5484688000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14886
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "千葉刑務所ほか",
+    "role": "地方支分局による施設整備",
+    "blockTotal": null,
+    "name": "千葉刑務所",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 820507000,
+    "contractSummary": "地方支分局による施設整備",
+    "amount": 820507000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14887
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "千葉刑務所ほか",
+    "role": "地方支分局による施設整備",
+    "blockTotal": null,
+    "name": "市原刑務所",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 818247000,
+    "contractSummary": "地方支分局による施設整備",
+    "amount": 818247000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14888
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "千葉刑務所ほか",
+    "role": "地方支分局による施設整備",
+    "blockTotal": null,
+    "name": "熊本刑務所",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 789067000,
+    "contractSummary": "地方支分局による施設整備",
+    "amount": 789067000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14889
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "千葉刑務所ほか",
+    "role": "地方支分局による施設整備",
+    "blockTotal": null,
+    "name": "網走刑務所",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 753294000,
+    "contractSummary": "地方支分局による施設整備",
+    "amount": 753294000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14890
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "千葉刑務所ほか",
+    "role": "地方支分局による施設整備",
+    "blockTotal": null,
+    "name": "高知刑務所",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 324529000,
+    "contractSummary": "地方支分局による施設整備",
+    "amount": 324529000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14891
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "千葉刑務所ほか",
+    "role": "地方支分局による施設整備",
+    "blockTotal": null,
+    "name": "徳島刑務所",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 238018000,
+    "contractSummary": "地方支分局による施設整備",
+    "amount": 238018000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14892
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "千葉刑務所ほか",
+    "role": "地方支分局による施設整備",
+    "blockTotal": null,
+    "name": "栃木刑務所",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 221309000,
+    "contractSummary": "地方支分局による施設整備",
+    "amount": 221309000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14893
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "千葉刑務所ほか",
+    "role": "地方支分局による施設整備",
+    "blockTotal": null,
+    "name": "東京出入国在留管理庁",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 218751000,
+    "contractSummary": "地方支分局による施設整備",
+    "amount": 218751000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14894
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "千葉刑務所ほか",
+    "role": "地方支分局による施設整備",
+    "blockTotal": null,
+    "name": "帯広刑務所",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 193385000,
+    "contractSummary": "地方支分局による施設整備",
+    "amount": 193385000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14895
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "千葉刑務所ほか",
+    "role": "地方支分局による施設整備",
+    "blockTotal": null,
+    "name": "宮城刑務所",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 192177000,
+    "contractSummary": "地方支分局による施設整備",
+    "amount": 192177000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14896
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "大成ユーレック株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設の整備に必要な物品購入等",
+    "blockTotal": 10031179000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 8207007000,
+    "contractSummary": "施設の新営・改修等の整備及び施設の整備に必要な物品購入等（その他）",
+    "amount": 8207007000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14897
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "大成ユーレック株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設の整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "大成ユーレック株式会社",
+    "corporateNumber": "3010701005574",
+    "isOther": false,
+    "recipientTotal": 625218000,
+    "contractSummary": "令和４年度千葉刑務所耐震改修工事（第１期）",
+    "amount": 323070000,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14898
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "大成ユーレック株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設の整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "大成ユーレック株式会社",
+    "corporateNumber": "3010701005574",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和４年度千葉刑務所宿舎大規模改修工事（第３期）",
+    "amount": 302148000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 91.4,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14899
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "大成ユーレック株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設の整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "株式会社北斗建設",
+    "corporateNumber": "7460301003236",
+    "isOther": false,
+    "recipientTotal": 228800000,
+    "contractSummary": "令和４年度網走刑務所外塀耐震改修工事",
+    "amount": 228800000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 98.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14900
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "大成ユーレック株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設の整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "株式会社早水組",
+    "corporateNumber": "8460301003219",
+    "isOther": false,
+    "recipientTotal": 163590000,
+    "contractSummary": "令和５年度網走刑務所二見ヶ岡農場新営工事（第２期）",
+    "amount": 163590000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 93.1,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14901
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "大成ユーレック株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設の整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "日本装芸株式会社",
+    "corporateNumber": "4010801008955",
+    "isOther": false,
+    "recipientTotal": 162800000,
+    "contractSummary": "東京出入国在留管理局庁舎事務室等改修工事",
+    "amount": 162800000,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": 1,
+    "winRate": 99.2,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14902
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "大成ユーレック株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設の整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "昌栄建設株式会社",
+    "corporateNumber": "9120001147984",
+    "isOther": false,
+    "recipientTotal": 151470000,
+    "contractSummary": "令和４年度大阪刑務所丸の内拘置支所庁舎棟耐震改修工事",
+    "amount": 151470000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 74.1,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14903
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "大成ユーレック株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設の整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "宝電設工業株式会社",
+    "corporateNumber": "2120101037019",
+    "isOther": false,
+    "recipientTotal": 146300000,
+    "contractSummary": "令和４年度大阪中之島合同庁舎中央監視設備改修（第１期）工事",
+    "amount": 146300000,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": 1,
+    "winRate": 99.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14904
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "大成ユーレック株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設の整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "白石建設株式会社",
+    "corporateNumber": "9310001010495",
+    "isOther": false,
+    "recipientTotal": 129800000,
+    "contractSummary": "令和５年度長崎刑務所夜間単独共同室B棟模様替等工事",
+    "amount": 129800000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 99.2,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14905
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "大成ユーレック株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設の整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "佐々木塗装工業株式会社",
+    "corporateNumber": "6430001056711",
+    "isOther": false,
+    "recipientTotal": 76054000,
+    "contractSummary": "令和４年度月形刑務所職員宿舎外壁改修等工事（第２期）",
+    "amount": 76054000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 9,
+    "winRate": 85.6,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14906
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "大成ユーレック株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設の整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "東照建設株式会社",
+    "corporateNumber": "8400001000414",
+    "isOther": false,
+    "recipientTotal": 71280000,
+    "contractSummary": "令和４年度盛岡少年刑務所一関拘置支所及び一関法務合同宿舎耐震改修等工事",
+    "amount": 71280000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 75.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14907
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "大成ユーレック株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設の整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "エア・ウォーター北海道・産業ガス株式会社",
+    "corporateNumber": "2430001022196",
+    "isOther": false,
+    "recipientTotal": 68860000,
+    "contractSummary": "令和５年度札幌刑務所医務病室棟等改修工事（電気設備）",
+    "amount": 68860000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 95.9,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14908
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "福岡矯正管区ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": 22793000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 13946000,
+    "contractSummary": "施設整備のための旅費（その他）",
+    "amount": 13946000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14909
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "福岡矯正管区ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "福岡矯正管区",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 1398000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 1398000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14910
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "福岡矯正管区ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "札幌矯正管区",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 1363000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 1363000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14911
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "福岡矯正管区ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "福岡刑務所",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 1343000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 1343000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14912
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "福岡矯正管区ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "東京矯正管区",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 853000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 853000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14913
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "福岡矯正管区ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "福岡高等検察庁",
+    "corporateNumber": "2000012140006",
+    "isOther": false,
+    "recipientTotal": 740000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 740000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14914
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "福岡矯正管区ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "大阪拘置所",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 737000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 737000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14915
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "福岡矯正管区ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "東京地方検察庁",
+    "corporateNumber": "6000012140010",
+    "isOther": false,
+    "recipientTotal": 681000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 681000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14916
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "福岡矯正管区ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "仙台矯正管区",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 617000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 617000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14917
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "福岡矯正管区ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "大阪矯正管区",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 587000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 587000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14918
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "福岡矯正管区ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "広島拘置所",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 528000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 528000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      14919
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営、改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": 24240822000,
+    "name": "株式会社竹中工務店",
+    "corporateNumber": "3120001077469",
+    "isOther": false,
+    "recipientTotal": 11618647000,
+    "contractSummary": "大阪拘置所新営（建築）第３期工事",
+    "amount": 11618647000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      14989
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営、改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "五洋建設株式会社",
+    "corporateNumber": "1010001000006",
+    "isOther": false,
+    "recipientTotal": 2867735000,
+    "contractSummary": "大阪医療刑務所新営（建築）工事",
+    "amount": 2867735000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      14990
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営、改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 2078015000,
+    "contractSummary": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "amount": 2078015000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      14991
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営、改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "株式会社きんでん",
+    "corporateNumber": "1120001063033",
+    "isOther": false,
+    "recipientTotal": 1972147000,
+    "contractSummary": "大阪医療刑務所新営（電気設備）工事",
+    "amount": 1211757000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      14992
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営、改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "株式会社きんでん",
+    "corporateNumber": "1120001063033",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "大阪拘置所新営（電気設備）第３期工事",
+    "amount": 760390000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      14993
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営、改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "清水建設株式会社",
+    "corporateNumber": "1010401013565",
+    "isOther": false,
+    "recipientTotal": 1849579000,
+    "contractSummary": "沼津法務総合庁舎新営（建築）工事",
+    "amount": 1849579000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      14994
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営、改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "新日本空調株式会社",
+    "corporateNumber": "2010001062912",
+    "isOther": false,
+    "recipientTotal": 1324033000,
+    "contractSummary": "大阪拘置所新営（機械設備）第３期工事",
+    "amount": 1324033000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      14995
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営、改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "大成設備株式会社",
+    "corporateNumber": "5011101011888",
+    "isOther": false,
+    "recipientTotal": 708238000,
+    "contractSummary": "大阪医療刑務所新営（機械設備）工事",
+    "amount": 708238000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      14996
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営、改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "栗原工業株式会社",
+    "corporateNumber": "8120001059636",
+    "isOther": false,
+    "recipientTotal": 704486000,
+    "contractSummary": "沼津法務総合庁舎新営（電気設備）工事",
+    "amount": 704486000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      14997
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営、改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "菱和設備株式会社",
+    "corporateNumber": "8080001005719",
+    "isOther": false,
+    "recipientTotal": 603758000,
+    "contractSummary": "沼津法務総合庁舎新営（機械設備）工事",
+    "amount": 603758000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      14998
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営、改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "第一建設株式会社",
+    "corporateNumber": "6080001003039",
+    "isOther": false,
+    "recipientTotal": 266112000,
+    "contractSummary": "令和６年度静岡刑務所職員宿舎改修（建築）工事",
+    "amount": 266112000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      14999
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営、改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "日本建設株式会社",
+    "corporateNumber": "5010001033084",
+    "isOther": false,
+    "recipientTotal": 248072000,
+    "contractSummary": "東京拘置所車庫等棟新営（建築）工事",
+    "amount": 248072000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15000
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ＩＡＣＥトラベルほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": 19100000,
+    "name": "株式会社ＩＡＣＥトラベル",
+    "corporateNumber": "7010001128717",
+    "isOther": false,
+    "recipientTotal": 11192000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 11192000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15001
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ＩＡＣＥトラベルほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "大臣官房施設課",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 6230000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 6230000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15002
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ＩＡＣＥトラベルほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "矯正局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1313000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 1313000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15003
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ＩＡＣＥトラベルほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "刑事局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 161000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 161000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15004
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ＩＡＣＥトラベルほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "法務総合研究所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 99000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 99000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15005
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ＩＡＣＥトラベルほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "保護局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 71000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 71000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15006
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ＩＡＣＥトラベルほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "民事局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 34000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 34000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15007
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "島根あさひソーシャルサポート株式会社ほか",
+    "role": "ＰＦＩ事業",
+    "blockTotal": 2189197000,
+    "name": "島根あさひソーシャルサポート株式会社",
+    "corporateNumber": "6280001004702",
+    "isOther": false,
+    "recipientTotal": 1323976000,
+    "contractSummary": "不動産の購入（ＰＦＩ事業）",
+    "amount": 1323976000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15008
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "島根あさひソーシャルサポート株式会社ほか",
+    "role": "ＰＦＩ事業",
+    "blockTotal": null,
+    "name": "社会復帰サポート美祢株式会社",
+    "corporateNumber": "1011001044785",
+    "isOther": false,
+    "recipientTotal": 865221000,
+    "contractSummary": "不動産の購入（ＰＦＩ事業）",
+    "amount": 865221000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15009
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "四国地方整備局ほか",
+    "role": "地方整備局による施設整備",
+    "blockTotal": 8200979000,
+    "name": "四国地方整備局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 5619960000,
+    "contractSummary": "地方整備局による施設整備",
+    "amount": 5619960000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15010
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "四国地方整備局ほか",
+    "role": "地方整備局による施設整備",
+    "blockTotal": null,
+    "name": "中国地方整備局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1282770000,
+    "contractSummary": "地方整備局による施設整備",
+    "amount": 1282770000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15011
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "四国地方整備局ほか",
+    "role": "地方整備局による施設整備",
+    "blockTotal": null,
+    "name": "近畿地方整備局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 500141000,
+    "contractSummary": "地方整備局による施設整備",
+    "amount": 500141000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15012
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "四国地方整備局ほか",
+    "role": "地方整備局による施設整備",
+    "blockTotal": null,
+    "name": "関東地方整備局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 392862000,
+    "contractSummary": "地方整備局による施設整備",
+    "amount": 392862000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15013
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "四国地方整備局ほか",
+    "role": "地方整備局による施設整備",
+    "blockTotal": null,
+    "name": "九州地方整備局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 192808000,
+    "contractSummary": "地方整備局による施設整備",
+    "amount": 192808000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15014
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "四国地方整備局ほか",
+    "role": "地方整備局による施設整備",
+    "blockTotal": null,
+    "name": "北陸地方整備局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 139719000,
+    "contractSummary": "地方整備局による施設整備",
+    "amount": 139719000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15015
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "四国地方整備局ほか",
+    "role": "地方整備局による施設整備",
+    "blockTotal": null,
+    "name": "中部地方整備局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 62170000,
+    "contractSummary": "地方整備局による施設整備",
+    "amount": 62170000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15016
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "四国地方整備局ほか",
+    "role": "地方整備局による施設整備",
+    "blockTotal": null,
+    "name": "国土交通省",
+    "corporateNumber": "2000012100001",
+    "isOther": false,
+    "recipientTotal": 10438000,
+    "contractSummary": "地方整備局による施設整備",
+    "amount": 10438000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15017
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "四国地方整備局ほか",
+    "role": "地方整備局による施設整備",
+    "blockTotal": null,
+    "name": "北海道開発局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 111000,
+    "contractSummary": "地方整備局による施設整備",
+    "amount": 111000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15018
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "西松建設株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": 8197880000,
+    "name": "西松建設株式会社",
+    "corporateNumber": "8010401021454",
+    "isOther": false,
+    "recipientTotal": 3368191000,
+    "contractSummary": "令和４－６年度徳島法務総合庁舎建築その他工事",
+    "amount": 3368191000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15019
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "西松建設株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "株式会社四電工",
+    "corporateNumber": "7470001004244",
+    "isOther": false,
+    "recipientTotal": 1116108000,
+    "contractSummary": "令和４ー６年度徳島法務総合庁舎電気設備工事",
+    "amount": 1116108000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15020
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "西松建設株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "三建設備工業株式会社",
+    "corporateNumber": "6010001044155",
+    "isOther": false,
+    "recipientTotal": 901025000,
+    "contractSummary": "令和４ー６年度徳島法務総合庁舎機械設備工事",
+    "amount": 901025000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15021
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "西松建設株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 832498000,
+    "contractSummary": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "amount": 832498000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15022
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "西松建設株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "株式会社鴻池組",
+    "corporateNumber": "5120001026309",
+    "isOther": false,
+    "recipientTotal": 540783000,
+    "contractSummary": "令和４年度　岡山地方法務局建築その他工事",
+    "amount": 540783000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15023
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "西松建設株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "南海辰村建設株式会社",
+    "corporateNumber": "3120001039386",
+    "isOther": false,
+    "recipientTotal": 428898000,
+    "contractSummary": "神戸地方検察庁尼崎支部仮庁舎整備工事",
+    "amount": 428898000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15024
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "西松建設株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "栗原工業株式会社",
+    "corporateNumber": "8120001059636",
+    "isOther": false,
+    "recipientTotal": 308612000,
+    "contractSummary": "令和４年度岡山地方法務局電気設備工事",
+    "amount": 308612000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15025
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "西松建設株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "株式会社松田平田設計",
+    "corporateNumber": "8010401028152",
+    "isOther": false,
+    "recipientTotal": 238569000,
+    "contractSummary": "横浜法務総合庁舎外（２２）設計業務",
+    "amount": 238569000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15026
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "西松建設株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "新菱冷熱工業株式会社",
+    "corporateNumber": "8011101010326",
+    "isOther": false,
+    "recipientTotal": 200699000,
+    "contractSummary": "令和４年度岡山地方法務局機械設備工事",
+    "amount": 200699000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15027
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "西松建設株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "株式会社錢高組",
+    "corporateNumber": "5120001049004",
+    "isOther": false,
+    "recipientTotal": 153542000,
+    "contractSummary": "令和３年度松江法務総合庁舎建築工事",
+    "amount": 153542000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15028
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "西松建設株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "日本オーチス・エレベータ株式会社",
+    "corporateNumber": "9010001075825",
+    "isOther": false,
+    "recipientTotal": 108955000,
+    "contractSummary": "令和４－６年度徳島法務総合庁舎エレベーター設備工事",
+    "amount": 108955000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15029
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "中国地方整備局ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": 3099000,
+    "name": "中国地方整備局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1715000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 1715000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15030
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "中国地方整備局ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "四国地方整備局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 339000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 339000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15031
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "中国地方整備局ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "九州地方整備局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 314000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 314000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15032
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "中国地方整備局ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "関東地方整備局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 296000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 296000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15033
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "中国地方整備局ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "近畿地方整備局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 230000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 230000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15034
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "中国地方整備局ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "北海道開発局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 111000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 111000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15035
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "中国地方整備局ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "中部地方整備局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 76000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 76000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15036
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "中国地方整備局ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "北陸地方整備局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 18000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 18000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15037
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "網走刑務所ほか",
+    "role": "地方支分部局による施設整備",
+    "blockTotal": 5299546000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 2861692000,
+    "contractSummary": "地方支分局による施設整備（その他）",
+    "amount": 2861692000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15038
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "網走刑務所ほか",
+    "role": "地方支分部局による施設整備",
+    "blockTotal": null,
+    "name": "網走刑務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 548305000,
+    "contractSummary": "地方支分局による施設整備",
+    "amount": 548305000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15039
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "網走刑務所ほか",
+    "role": "地方支分部局による施設整備",
+    "blockTotal": null,
+    "name": "広島刑務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 312306000,
+    "contractSummary": "地方支分局による施設整備",
+    "amount": 312306000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15040
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "網走刑務所ほか",
+    "role": "地方支分部局による施設整備",
+    "blockTotal": null,
+    "name": "宮城刑務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 282527000,
+    "contractSummary": "地方支分局による施設整備",
+    "amount": 282527000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15041
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "網走刑務所ほか",
+    "role": "地方支分部局による施設整備",
+    "blockTotal": null,
+    "name": "沖縄刑務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 208395000,
+    "contractSummary": "地方支分局による施設整備",
+    "amount": 208395000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15042
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "網走刑務所ほか",
+    "role": "地方支分部局による施設整備",
+    "blockTotal": null,
+    "name": "大阪刑務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 200568000,
+    "contractSummary": "地方支分局による施設整備",
+    "amount": 200568000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15043
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "網走刑務所ほか",
+    "role": "地方支分部局による施設整備",
+    "blockTotal": null,
+    "name": "松山刑務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 191329000,
+    "contractSummary": "地方支分局による施設整備",
+    "amount": 191329000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15044
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "網走刑務所ほか",
+    "role": "地方支分部局による施設整備",
+    "blockTotal": null,
+    "name": "横浜刑務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 185489000,
+    "contractSummary": "地方支分局による施設整備",
+    "amount": 185489000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15045
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "網走刑務所ほか",
+    "role": "地方支分部局による施設整備",
+    "blockTotal": null,
+    "name": "長崎地方検察庁",
+    "corporateNumber": "9000012140040",
+    "isOther": false,
+    "recipientTotal": 179138000,
+    "contractSummary": "地方支分局による施設整備",
+    "amount": 179138000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15046
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "網走刑務所ほか",
+    "role": "地方支分部局による施設整備",
+    "blockTotal": null,
+    "name": "福岡刑務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 171014000,
+    "contractSummary": "地方支分局による施設整備",
+    "amount": 171014000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15047
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "網走刑務所ほか",
+    "role": "地方支分部局による施設整備",
+    "blockTotal": null,
+    "name": "金沢刑務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 158783000,
+    "contractSummary": "地方支分局による施設整備",
+    "amount": 158783000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15048
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "株式会社仙台土建ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": 5277623000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 3306066000,
+    "contractSummary": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "amount": 3306066000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15049
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "株式会社仙台土建ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "株式会社仙台土建",
+    "corporateNumber": "8370001006654",
+    "isOther": false,
+    "recipientTotal": 267300000,
+    "contractSummary": "令和４年度宮城刑務所構内整備等工事",
+    "amount": 267300000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 95.9,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15050
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "株式会社仙台土建ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "株式会社早水組",
+    "corporateNumber": "8460301003219",
+    "isOther": false,
+    "recipientTotal": 247480000,
+    "contractSummary": "令和５年度網走刑務所二見ケ岡農場新営工事（第２期）",
+    "amount": 247480000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 93.1,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15051
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "株式会社仙台土建ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "株式会社プランニング三誠",
+    "corporateNumber": "6240001014853",
+    "isOther": false,
+    "recipientTotal": 238700000,
+    "contractSummary": "令和５年度広島刑務所職員宿舎２号棟改修等工事",
+    "amount": 238700000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 89.3,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15052
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "株式会社仙台土建ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "株式会社北斗建設",
+    "corporateNumber": "7460301003236",
+    "isOther": false,
+    "recipientTotal": 231000000,
+    "contractSummary": "令和５年度網走刑務所外塀耐震改修工事（第２期）",
+    "amount": 231000000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 96.6,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15053
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "株式会社仙台土建ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "株式会社大江工務",
+    "corporateNumber": "3500001004715",
+    "isOther": false,
+    "recipientTotal": 177100000,
+    "contractSummary": "令和５年度松山刑務所職員宿舎Ｃ棟等とりこわし工事",
+    "amount": 177100000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 4,
+    "winRate": 92.1,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15054
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "株式会社仙台土建ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "田中工業株式会社",
+    "corporateNumber": "8310001009860",
+    "isOther": false,
+    "recipientTotal": 175857000,
+    "contractSummary": "令和５年度長崎地方検察庁石垣補強工事",
+    "amount": 175857000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 4,
+    "winRate": 86.3,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15055
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "株式会社仙台土建ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "日飛興産株式会社",
+    "corporateNumber": "7020001006608",
+    "isOther": false,
+    "recipientTotal": 175120000,
+    "contractSummary": "令和６年度横浜刑務所炊場棟改修工事",
+    "amount": 175120000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 98.6,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15056
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "株式会社仙台土建ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "株式会社照屋土建",
+    "corporateNumber": "5360001005338",
+    "isOther": false,
+    "recipientTotal": 173800000,
+    "contractSummary": "令和５年度沖縄刑務所構内整備工事",
+    "amount": 173800000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 15,
+    "winRate": 83.5,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15057
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "株式会社仙台土建ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "友信建設株式会社",
+    "corporateNumber": "5290001045184",
+    "isOther": false,
+    "recipientTotal": 162000000,
+    "contractSummary": "令和５年度福岡刑務所構内整備工事",
+    "amount": 162000000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 81.1,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15058
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "株式会社仙台土建ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "不二熱学工業株式会社",
+    "corporateNumber": "4120001077542",
+    "isOther": false,
+    "recipientTotal": 123200000,
+    "contractSummary": "令和６年度大阪刑務所居室棟空調設備新設工事（第１期）",
+    "amount": 123200000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 93.7,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15059
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "福岡矯正管区ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": 21863000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 12612000,
+    "contractSummary": "施設整備のための旅費（その他）",
+    "amount": 12612000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15060
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "福岡矯正管区ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "福岡矯正管区",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1990000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 1990000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15061
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "福岡矯正管区ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "札幌矯正管区",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1708000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 1708000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15062
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "福岡矯正管区ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "仙台矯正管区",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 909000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 909000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15063
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "福岡矯正管区ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "福岡高等検察庁",
+    "corporateNumber": "2000012140006",
+    "isOther": false,
+    "recipientTotal": 828000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 828000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15064
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "福岡矯正管区ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "東京矯正管区",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 726000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 726000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15065
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "福岡矯正管区ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "府中刑務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 714000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 714000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15066
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "福岡矯正管区ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "東京地方検察庁",
+    "corporateNumber": "6000012140010",
+    "isOther": false,
+    "recipientTotal": 697000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 697000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15067
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "福岡矯正管区ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "大阪拘置所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 589000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 589000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15068
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "福岡矯正管区ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "広島矯正管区",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 558000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 558000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15069
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "福岡矯正管区ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "出入国在留管理庁",
+    "corporateNumber": "7000012030004",
+    "isOther": false,
+    "recipientTotal": 532000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 532000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15070
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "関西電力送配電株式会社",
+    "role": "不動産の購入",
+    "blockTotal": 60000,
+    "name": "関西電力送配電株式会社",
+    "corporateNumber": "6120001220018",
+    "isOther": false,
+    "recipientTotal": 60000,
+    "contractSummary": "令和６年度浪速少年院庁舎用地取得事業",
+    "amount": 60000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      15071
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営、改修等の整備及び施設整備に必要な物品購入",
+    "blockTotal": 15941735000,
+    "name": "株式会社竹中工務店",
+    "corporateNumber": "3120001077469",
+    "isOther": false,
+    "recipientTotal": 8813844000,
+    "contractSummary": "大阪拘置所新営（建築）第３期工事",
+    "amount": 8813844000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14885
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営、改修等の整備及び施設整備に必要な物品購入",
+    "blockTotal": null,
+    "name": "株式会社きんでん",
+    "corporateNumber": "1120001063033",
+    "isOther": false,
+    "recipientTotal": 2376179000,
+    "contractSummary": "大阪拘置所新営（電気設備）第３期工事",
+    "amount": 2376179000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14886
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営、改修等の整備及び施設整備に必要な物品購入",
+    "blockTotal": null,
+    "name": "新日本空調株式会社",
+    "corporateNumber": "2010001062912",
+    "isOther": false,
+    "recipientTotal": 1381725000,
+    "contractSummary": "大阪拘置所新営（機械設備）第３期工事",
+    "amount": 1381725000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14887
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営、改修等の整備及び施設整備に必要な物品購入",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 1342900000,
+    "contractSummary": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "amount": 1342900000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14888
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営、改修等の整備及び施設整備に必要な物品購入",
+    "blockTotal": null,
+    "name": "浅海電気株式会社",
+    "corporateNumber": "8120001059958",
+    "isOther": false,
+    "recipientTotal": 395623000,
+    "contractSummary": "女子中間ケアセンター（仮称）新営（電気設備）第１期工事",
+    "amount": 395623000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14889
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営、改修等の整備及び施設整備に必要な物品購入",
+    "blockTotal": null,
+    "name": "石井工業株式会社",
+    "corporateNumber": "7040001063457",
+    "isOther": false,
+    "recipientTotal": 357023000,
+    "contractSummary": "千葉刑務所職員宿舎（２）新営（建築）工事",
+    "amount": 357023000,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": 1,
+    "winRate": 99.9,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14890
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営、改修等の整備及び施設整備に必要な物品購入",
+    "blockTotal": null,
+    "name": "株式会社丸竹竹田組",
+    "corporateNumber": "6430001023422",
+    "isOther": false,
+    "recipientTotal": 330880000,
+    "contractSummary": "札幌刑務所職員宿舎構内整備工事",
+    "amount": 330880000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 91.1,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14891
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営、改修等の整備及び施設整備に必要な物品購入",
+    "blockTotal": null,
+    "name": "株式会社佐伯工務店",
+    "corporateNumber": "3030001003533",
+    "isOther": false,
+    "recipientTotal": 312903000,
+    "contractSummary": "川越刑務所炊場棟新営（建築）工事",
+    "amount": 312903000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14892
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営、改修等の整備及び施設整備に必要な物品購入",
+    "blockTotal": null,
+    "name": "川崎設備工業株式会社",
+    "corporateNumber": "2180001035307",
+    "isOther": false,
+    "recipientTotal": 239529000,
+    "contractSummary": "女子中間ケアセンター（仮称）新営（機械設備）第１期工事",
+    "amount": 239529000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14893
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営、改修等の整備及び施設整備に必要な物品購入",
+    "blockTotal": null,
+    "name": "今岡工業株式会社",
+    "corporateNumber": "4280001003061",
+    "isOther": false,
+    "recipientTotal": 200000000,
+    "contractSummary": "松江刑務所仮庁舎等新営工事",
+    "amount": 200000000,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": 1,
+    "winRate": 99.4,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14894
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営、改修等の整備及び施設整備に必要な物品購入",
+    "blockTotal": null,
+    "name": "株式会社山下設計",
+    "corporateNumber": "8010001088943",
+    "isOther": false,
+    "recipientTotal": 191129000,
+    "contractSummary": "大阪拘置所新営第３期工事設計その２業務",
+    "amount": 81256000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14895
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営、改修等の整備及び施設整備に必要な物品購入",
+    "blockTotal": null,
+    "name": "株式会社山下設計",
+    "corporateNumber": "8010001088943",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "大阪拘置所新営第３期工事監理業務",
+    "amount": 58610000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14896
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社竹中工務店ほか",
+    "role": "施設の新営、改修等の整備及び施設整備に必要な物品購入",
+    "blockTotal": null,
+    "name": "株式会社山下設計",
+    "corporateNumber": "8010001088943",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "大阪拘置所実施設計業務",
+    "amount": 51263000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 94.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14897
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ＩＡＣＥトラベルほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": 16097000,
+    "name": "株式会社ＩＡＣＥトラベル",
+    "corporateNumber": "7010001128717",
+    "isOther": false,
+    "recipientTotal": 9574000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 9574000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14898
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ＩＡＣＥトラベルほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 3757000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 3757000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14899
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ＩＡＣＥトラベルほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "職員Ａ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 426000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 426000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14900
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ＩＡＣＥトラベルほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "職員Ｂ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 404000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 404000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14901
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ＩＡＣＥトラベルほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "職員Ｃ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 396000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 396000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14902
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ＩＡＣＥトラベルほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "職員Ｄ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 395000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 395000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14903
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ＩＡＣＥトラベルほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "職員Ｅ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 288000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 288000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14904
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ＩＡＣＥトラベルほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "職員Ｆ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 274000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 274000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14905
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ＩＡＣＥトラベルほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "職員Ｇ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 218000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 218000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14906
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ＩＡＣＥトラベルほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "職員Ｈ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 188000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 188000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14907
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ＩＡＣＥトラベルほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "職員Ｉ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 177000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 177000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14908
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "島根あさひソーシャルサポート株式会社",
+    "role": "ＰＦＩ事業",
+    "blockTotal": 1323976000,
+    "name": "島根あさひソーシャルサポート株式会社",
+    "corporateNumber": "6280001004702",
+    "isOther": false,
+    "recipientTotal": 1323976000,
+    "contractSummary": "不動産の購入（PFI事業）",
+    "amount": 1323976000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14909
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "中国地方整備局ほか",
+    "role": "地方整備局等による施設整備",
+    "blockTotal": 3639947000,
+    "name": "中国地方整備局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1721294000,
+    "contractSummary": "地方整備局による施設整備",
+    "amount": 1721294000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14910
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "中国地方整備局ほか",
+    "role": "地方整備局等による施設整備",
+    "blockTotal": null,
+    "name": "北陸地方整備局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 598387000,
+    "contractSummary": "地方整備局による施設整備",
+    "amount": 598387000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14911
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "中国地方整備局ほか",
+    "role": "地方整備局等による施設整備",
+    "blockTotal": null,
+    "name": "関東地方整備局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 387302000,
+    "contractSummary": "地方整備局による施設整備",
+    "amount": 387302000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14912
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "中国地方整備局ほか",
+    "role": "地方整備局等による施設整備",
+    "blockTotal": null,
+    "name": "四国地方整備局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 235736000,
+    "contractSummary": "地方整備局による施設整備",
+    "amount": 235736000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14913
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "中国地方整備局ほか",
+    "role": "地方整備局等による施設整備",
+    "blockTotal": null,
+    "name": "九州地方整備局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 203978000,
+    "contractSummary": "地方整備局による施設整備",
+    "amount": 203978000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14914
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "中国地方整備局ほか",
+    "role": "地方整備局等による施設整備",
+    "blockTotal": null,
+    "name": "中部地方整備局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 158830000,
+    "contractSummary": "地方整備局による施設整備",
+    "amount": 158830000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14915
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "中国地方整備局ほか",
+    "role": "地方整備局等による施設整備",
+    "blockTotal": null,
+    "name": "近畿地方整備局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 152138000,
+    "contractSummary": "地方整備局による施設整備",
+    "amount": 152138000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14916
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "中国地方整備局ほか",
+    "role": "地方整備局等による施設整備",
+    "blockTotal": null,
+    "name": "北海道開発局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 147800000,
+    "contractSummary": "地方整備局による施設整備",
+    "amount": 147800000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14917
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "中国地方整備局ほか",
+    "role": "地方整備局等による施設整備",
+    "blockTotal": null,
+    "name": "沖縄総合事務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 28813000,
+    "contractSummary": "地方整備局による施設整備",
+    "amount": 28813000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14918
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "中国地方整備局ほか",
+    "role": "地方整備局等による施設整備",
+    "blockTotal": null,
+    "name": "東北地方整備局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 4820000,
+    "contractSummary": "地方整備局による施設整備",
+    "amount": 4820000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14919
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "中国地方整備局ほか",
+    "role": "地方整備局等による施設整備",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 849000,
+    "contractSummary": "地方整備局による施設整備",
+    "amount": 849000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14920
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社鴻池組ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": 3636938000,
+    "name": "株式会社鴻池組",
+    "corporateNumber": "5120001026309",
+    "isOther": false,
+    "recipientTotal": 998999000,
+    "contractSummary": "岡山地方法務局構内整備工事（建築その他改修工事）",
+    "amount": 998999000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14921
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社鴻池組ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 726090000,
+    "contractSummary": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "amount": 726090000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14922
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社鴻池組ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "株式会社植木組",
+    "corporateNumber": "8110001017149",
+    "isOther": false,
+    "recipientTotal": 509870000,
+    "contractSummary": "新潟地方検察庁三条支部庁舎新営工事（新築工事）",
+    "amount": 509870000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14923
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社鴻池組ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "新菱冷熱工業株式会社",
+    "corporateNumber": "8011101010326",
+    "isOther": false,
+    "recipientTotal": 423984000,
+    "contractSummary": "岡山地方法務局構内整備工事（機械設備改修工事）",
+    "amount": 423984000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14924
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社鴻池組ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "株式会社松田平田設計",
+    "corporateNumber": "8010401028152",
+    "isOther": false,
+    "recipientTotal": 226130000,
+    "contractSummary": "奈良法務総合庁舎実施設計業務",
+    "amount": 147948000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14925
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社鴻池組ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "株式会社松田平田設計",
+    "corporateNumber": "8010401028152",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "横浜法務総合庁舎実施設計業務",
+    "amount": 78182000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14926
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社鴻池組ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "株式会社新電気",
+    "corporateNumber": "4030001036755",
+    "isOther": false,
+    "recipientTotal": 182637000,
+    "contractSummary": "法務省浦安総合センター空調設備等改修工事（電気設備）",
+    "amount": 182637000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14927
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社鴻池組ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "株式会社藤原組",
+    "corporateNumber": "8270001000683",
+    "isOther": false,
+    "recipientTotal": 154595000,
+    "contractSummary": "鳥取地方検察庁・区検察庁給排水設備等改修工事（建築その他改修工事）",
+    "amount": 154595000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 4,
+    "winRate": 95.1,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14928
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社鴻池組ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "株式会社管野組",
+    "corporateNumber": "9460301002351",
+    "isOther": false,
+    "recipientTotal": 123750000,
+    "contractSummary": "旭川地方検察庁紋別支部外壁、建具、屋上防水等改修工事（建築その他工事）",
+    "amount": 123750000,
+    "contractMethod": "随意契約（不落・不調）",
+    "bidders": 1,
+    "winRate": 98.2,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14929
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社鴻池組ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "西松建設株式会社",
+    "corporateNumber": "8010401021454",
+    "isOther": false,
+    "recipientTotal": 117649000,
+    "contractSummary": "徳島法務総合庁舎新営工事（建築その他工事）",
+    "amount": 117649000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14930
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社鴻池組ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "栗原工業株式会社",
+    "corporateNumber": "8120001059636",
+    "isOther": false,
+    "recipientTotal": 101074000,
+    "contractSummary": "岡山地方法務局構内整備工事（電気設備改修工事）",
+    "amount": 101074000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14931
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社鴻池組ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "株式会社村脇電気",
+    "corporateNumber": "9190001008718",
+    "isOther": false,
+    "recipientTotal": 72160000,
+    "contractSummary": "津法務総合庁舎自動火災報知設備等改修工事（電気設備改修工事）",
+    "amount": 72160000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 98.3,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14932
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "中国地方整備局ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": 3009000,
+    "name": "中国地方整備局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 923000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 923000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14933
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "中国地方整備局ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "北海道開発局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 672000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 672000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14934
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "中国地方整備局ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "関東地方整備局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 517000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 517000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14935
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "中国地方整備局ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "中部地方整備局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 202000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 202000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14936
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "中国地方整備局ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "九州地方整備局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 181000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 181000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14937
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "中国地方整備局ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "北陸地方整備局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 171000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 171000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14938
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "中国地方整備局ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "近畿地方整備局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 136000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 136000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14939
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "中国地方整備局ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "東北地方整備局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 128000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 128000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14940
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "中国地方整備局ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "四国地方整備局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 79000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 79000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14941
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "横浜刑務所ほか",
+    "role": "地方支分部局による施設整備",
+    "blockTotal": 6483523000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 3848606000,
+    "contractSummary": "地方支分部局による施設整備",
+    "amount": 3848606000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14942
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "横浜刑務所ほか",
+    "role": "地方支分部局による施設整備",
+    "blockTotal": null,
+    "name": "横浜刑務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 419311000,
+    "contractSummary": "地方支分部局による施設整備",
+    "amount": 419311000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14943
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "横浜刑務所ほか",
+    "role": "地方支分部局による施設整備",
+    "blockTotal": null,
+    "name": "大阪刑務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 402936000,
+    "contractSummary": "地方支分部局による施設整備",
+    "amount": 402936000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14944
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "横浜刑務所ほか",
+    "role": "地方支分部局による施設整備",
+    "blockTotal": null,
+    "name": "北九州医療刑務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 294982000,
+    "contractSummary": "地方支分部局による施設整備",
+    "amount": 294982000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14945
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "横浜刑務所ほか",
+    "role": "地方支分部局による施設整備",
+    "blockTotal": null,
+    "name": "広島刑務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 285480000,
+    "contractSummary": "地方支分部局による施設整備",
+    "amount": 285480000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14946
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "横浜刑務所ほか",
+    "role": "地方支分部局による施設整備",
+    "blockTotal": null,
+    "name": "久里浜少年院",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 267677000,
+    "contractSummary": "地方支分部局による施設整備",
+    "amount": 267677000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14947
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "横浜刑務所ほか",
+    "role": "地方支分部局による施設整備",
+    "blockTotal": null,
+    "name": "東京法務局",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 259505000,
+    "contractSummary": "地方支分部局による施設整備",
+    "amount": 259505000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14948
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "横浜刑務所ほか",
+    "role": "地方支分部局による施設整備",
+    "blockTotal": null,
+    "name": "金沢刑務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 251985000,
+    "contractSummary": "地方支分部局による施設整備",
+    "amount": 251985000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14949
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "横浜刑務所ほか",
+    "role": "地方支分部局による施設整備",
+    "blockTotal": null,
+    "name": "播磨社会復帰促進センター",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 182959000,
+    "contractSummary": "地方支分部局による施設整備",
+    "amount": 182959000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14950
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "横浜刑務所ほか",
+    "role": "地方支分部局による施設整備",
+    "blockTotal": null,
+    "name": "出入国在留管理庁",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 139741000,
+    "contractSummary": "地方支分部局による施設整備",
+    "amount": 139741000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14951
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "横浜刑務所ほか",
+    "role": "地方支分部局による施設整備",
+    "blockTotal": null,
+    "name": "高松刑務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 130341000,
+    "contractSummary": "地方支分部局による施設整備",
+    "amount": 130341000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14952
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "不二熱学工業株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": 6466443000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 4343707000,
+    "contractSummary": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "amount": 4343707000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14953
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "不二熱学工業株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "不二熱学工業株式会社",
+    "corporateNumber": "4120001077542",
+    "isOther": false,
+    "recipientTotal": 358600000,
+    "contractSummary": "大阪刑務所居室棟空調設備新設工事",
+    "amount": 358600000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 93.7,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14954
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "不二熱学工業株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "ＮＰＫ株式会社",
+    "corporateNumber": "7020001006608",
+    "isOther": false,
+    "recipientTotal": 292036000,
+    "contractSummary": "横浜刑務所炊場棟改修工事",
+    "amount": 292036000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 98.6,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14955
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "不二熱学工業株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "株式会社プランニング三誠",
+    "corporateNumber": "6240001014853",
+    "isOther": false,
+    "recipientTotal": 271700000,
+    "contractSummary": "広島刑務所職員宿舎３号棟等改修工事",
+    "amount": 271700000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 91.1,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14956
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "不二熱学工業株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "株式会社スワン商会",
+    "corporateNumber": "1021001040627",
+    "isOther": false,
+    "recipientTotal": 249350000,
+    "contractSummary": "久里浜少年院耐震改修工事",
+    "amount": 249350000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 99.6,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14957
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "不二熱学工業株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "品川区",
+    "corporateNumber": "6000020131091",
+    "isOther": false,
+    "recipientTotal": 249076000,
+    "contractSummary": "品川区新総合庁舎整備工事",
+    "amount": 249076000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14958
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "不二熱学工業株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "株式会社九電工ホーム",
+    "corporateNumber": "6290001006986",
+    "isOther": false,
+    "recipientTotal": 195030000,
+    "contractSummary": "北九州医療刑務所構内整備（建築）工事",
+    "amount": 195030000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 96.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14959
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "不二熱学工業株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "泉谷電気工事株式会社",
+    "corporateNumber": "1120101042151",
+    "isOther": false,
+    "recipientTotal": 135300000,
+    "contractSummary": "播磨社会復帰促進センター収容棟空調設備改修工事",
+    "amount": 135300000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 90.5,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14960
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "不二熱学工業株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "ジョンソンコントロールズ株式会社",
+    "corporateNumber": "8011001046081",
+    "isOther": false,
+    "recipientTotal": 132603000,
+    "contractSummary": "法務総合研究所札幌支所自動制御設備等改修工事",
+    "amount": 55000000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 83.9,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14961
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "不二熱学工業株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "ジョンソンコントロールズ株式会社",
+    "corporateNumber": "8011001046081",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "東京出入国在留管理局自動制御装置更新工事（第４期）",
+    "amount": 38060000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 95.7,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14962
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "不二熱学工業株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "ジョンソンコントロールズ株式会社",
+    "corporateNumber": "8011001046081",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "東日本入国管理センター中央監視装置更新工事",
+    "amount": 35145000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 97.1,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14963
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "不二熱学工業株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "ジョンソンコントロールズ株式会社",
+    "corporateNumber": "8011001046081",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "名古屋法務合同庁舎空調自動制御設備補修工事",
+    "amount": 2748000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 84.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14964
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "不二熱学工業株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "ジョンソンコントロールズ株式会社",
+    "corporateNumber": "8011001046081",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "帯広法務総合庁舎中央監視装置自動制御機器等更新工事",
+    "amount": 1650000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14965
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "不二熱学工業株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "タタミ建設株式会社",
+    "corporateNumber": "4220001017629",
+    "isOther": false,
+    "recipientTotal": 129118000,
+    "contractSummary": "金沢刑務所職員宿舎O棟（建築）改修工事",
+    "amount": 129118000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 99.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14966
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "不二熱学工業株式会社ほか",
+    "role": "施設の新営・改修等の整備及び施設整備に必要な物品購入等",
+    "blockTotal": null,
+    "name": "松浦建設株式会社",
+    "corporateNumber": "1021001033176",
+    "isOther": false,
+    "recipientTotal": 109923000,
+    "contractSummary": "横浜刑務所横須賀刑務支所庁舎事務室等耐震改修工事（第３期）",
+    "amount": 109923000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 88.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14967
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "九州矯正管区ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": 17080000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 8682000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 8682000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14968
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "九州矯正管区ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "九州矯正管区",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1515000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 1515000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14969
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "九州矯正管区ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "中国矯正管区",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1361000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 1361000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14970
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "九州矯正管区ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "東北矯正管区",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 885000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 885000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14971
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "九州矯正管区ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "北海道矯正管区",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 851000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 851000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14972
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "九州矯正管区ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "宮城刑務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 750000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 750000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14973
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "九州矯正管区ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "大阪刑務所",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 725000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 725000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14974
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "九州矯正管区ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "福岡高等検察庁",
+    "corporateNumber": "2000012140006",
+    "isOther": false,
+    "recipientTotal": 618000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 618000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14975
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "九州矯正管区ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "関東矯正管区",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 605000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 605000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14976
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "九州矯正管区ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "東京地方検察庁",
+    "corporateNumber": "6000012140010",
+    "isOther": false,
+    "recipientTotal": 544000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 544000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14977
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "九州矯正管区ほか",
+    "role": "施設整備のための旅費",
+    "blockTotal": null,
+    "name": "東日本成人矯正医療センター",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 544000,
+    "contractSummary": "施設整備のための旅費",
+    "amount": 544000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      14978
+     ]
+    }
+   }
+  ]
+ },
+ "inspection": {
+  "2024": {
+   "selfCheck": "法務本省で契約している案件については、支出先と締結した契約に基づき、契約金額・内容等を確認し、工事の完成検査時等において、契約の履行状況を把握しており、また、地方で契約している案件については、報告書等により、契約金額・履行状況等を把握していることから、事業目的の実現や効果の発揮の観点からの検証が十分に行われている。",
+   "improvementDirection": "国民の安全・安心確保のため、治安維持機能を備えた施設を整備することを大前提に、計画手法、設計手法及び調達方法の見直しなどにより、コスト削減に取り組んでいるところ、今後も引き続き、所要の機能・品質を維持した上で、一層のコスト削減が可能になるかを検討していく。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "引き続き効率的な予算の執行に努められたい。事業目的を踏まえて、アクティビティとアウトカムのつながりを整理していただきたい。",
+   "reflection": "現状通り",
+   "reflectionDetail": "所見を踏まえて、次年度作成の際に事業目的を踏まえたアクティビティとアウトカムのつながりを含めた内容を再度検討することとしたい。なお、限られた予算及び人的資源等の中で耐震化率を向上させるため、国土交通省による緊急度判定等を考慮し、優先度の高い案件について要求した。また、入札公告の掲示箇所の増加及び公告期間を長めに設定するなど、引き続き一者応札解消に努めた。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2024-4-1",
+    "sha256": "73aa5512b664cb78499c381e6fa3bc786e95500c166bc94f1f3def07f9f388db",
+    "records": [
+     642
+    ]
+   }
+  },
+  "2025": {
+   "selfCheck": "法務本省で契約している案件については、支出先と締結した契約に基づき、契約金額・内容等を確認し、工事の完成検査時等において、契約の履行状況を把握しており、また、地方で契約している案件については、報告書等により、契約金額・履行状況等を把握していることから、事業目的の実現や効果の発揮の観点からの検証が十分に行われている。",
+   "improvementDirection": "国民の安全・安心確保のため、治安維持機能を備えた施設を整備することを大前提に、計画手法、設計手法及び調達方法の見直しなどにより、コスト削減に取り組んでいるところ、今後も引き続き、所要の機能・品質を維持した上で、一層のコスト削減が可能になるかを検討していく。",
+   "externalReviewTarget": "書面点検",
+   "externalReviewFinding": "気候変動により災害の激甚化が予想される中、引き続き、各種防災・減災の取組を進められたい。",
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "引き続き効率的な予算執行に努められたい。効果発現経路がわかりやすく記載されている。",
+   "reflection": "現状通り",
+   "reflectionDetail": "所見を踏まえ、引き続き各防災・減災対策を進めていく。なお、限られた予算及び人的資源等の中で耐震化率等を向上させるため、国土交通省による緊急度判定等を考慮し、優先度の高い案件について予算要求を行った。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2025-4-1",
+    "sha256": "93248128997ba9cef4ada8f49c4d012dcb5f6fbb72a9a3148e9c07d1ae98184d",
+    "records": [
+     615
+    ]
+   }
+  },
+  "2026": {
+   "selfCheck": "法務本省で契約している案件については、支出先と締結した契約に基づき、契約金額・内容等を確認し、工事の完成検査時等において、契約の履行状況を把握しており、また、地方で契約している案件については、報告書等により、契約金額・履行状況等を把握していることから、事業目的の実現や効果の発揮の観点からの検証が十分に行われている。",
+   "improvementDirection": "国民の安全・安心確保のため、治安維持機能を備えた施設を整備することを大前提に、計画手法、設計手法及び調達方法の見直しなどにより、コスト削減に取り組んでいるところ、今後も引き続き、所要の機能・品質を維持した上で、一層のコスト削減が可能になるかを検討していく。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "引き続き効率的な予算執行に努められたい。\n効果発現経路がわかりやすく記載されている。",
+   "reflection": "現状通り",
+   "reflectionDetail": "所見を踏まえ、引き続き各防災・減災対策を進めていく。なお、限られた予算及び人的資源等の中で耐震化率等を向上させるため、国土交通省による緊急度判定等を考慮し、優先度の高い案件について予算要求を行った。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2026-4-1",
+    "sha256": "6abc32bdc32f8e658d1c040d4bbb4ac0aaaf7c6589000292090a63b58877e242",
+    "records": [
+     588
+    ]
+   }
+  }
+ }
+}

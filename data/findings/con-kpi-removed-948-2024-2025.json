@@ -1,0 +1,193 @@
+{
+  "id": "con-kpi-removed-948-2024-2025",
+  "programId": "948",
+  "programName": "法務省施設の整備充実",
+  "ministry": "法務省",
+  "rule": "CON-KPI-REMOVED",
+  "category": "consistency",
+  "subcategory": "成果指標の削除・入替 (KPI Removal)",
+  "title": "成果指標（アウトカム）2件が2025年度シートで見当たらない",
+  "summary": "2024年度シートにあった成果指標2件が、2025年度シートに同じ名称で存在しない。同年度に追加された成果指標は6件。",
+  "fiscalYears": [
+    2024,
+    2025
+  ],
+  "evidence": [
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2024/rs/3-1_RS_2024_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2024-3-1",
+      "documentTitle": "行政事業レビュー 2024年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+      "reviewYear": 2024,
+      "fiscalYear": 2024,
+      "location": "3-1_RS_2024_効果発現経路_目標・実績.csv 第13367〜13370行（ヘッダー除くデータ行） 項目「活動指標／成果指標」",
+      "records": [
+        13367,
+        13368,
+        13369,
+        13370
+      ],
+      "field": "活動指標／成果指標",
+      "excerpt": "2024年度シート: 収容施設の耐震化（耐震性能が確保されている収容施設の総延べ面積㎡/収容施設の総延べ面積㎡）（%）",
+      "comparison": "2025年度シートに同名の成果指標なし",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2024/rs/3-1_RS_2024_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2024-3-1",
+      "documentTitle": "行政事業レビュー 2024年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+      "reviewYear": 2024,
+      "fiscalYear": 2024,
+      "location": "3-1_RS_2024_効果発現経路_目標・実績.csv 第13371〜13374行（ヘッダー除くデータ行） 項目「活動指標／成果指標」",
+      "records": [
+        13371,
+        13372,
+        13373,
+        13374
+      ],
+      "field": "活動指標／成果指標",
+      "excerpt": "2024年度シート: 官署施設の耐震化（耐震性能が確保されている官署施設の総延べ面積㎡/官署施設の総延べ面積㎡）（%）",
+      "comparison": "2025年度シートに同名の成果指標なし",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/3-1_RS_2025_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2025-3-1",
+      "documentTitle": "行政事業レビュー 2025年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第13404〜13407行（ヘッダー除くデータ行） 項目「活動指標／成果指標」",
+      "records": [
+        13404,
+        13405,
+        13406,
+        13407
+      ],
+      "field": "活動指標／成果指標",
+      "excerpt": "2025年度シートで追加: 耐震化対策を実施した収容施設のうち、震度５強以上の地震災害により、駆体等に影響を及ぼす甚大な被害を受けた施設の被害件数（件）",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/3-1_RS_2025_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2025-3-1",
+      "documentTitle": "行政事業レビュー 2025年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第13408〜13411行（ヘッダー除くデータ行） 項目「活動指標／成果指標」",
+      "records": [
+        13408,
+        13409,
+        13410,
+        13411
+      ],
+      "field": "活動指標／成果指標",
+      "excerpt": "2025年度シートで追加: 耐震化対策を実施した官署施設のうち、震度５強以上の地震災害により、駆体等に影響を及ぼす甚大な被害を受けた施設の被害件数（件）",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/3-1_RS_2025_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2025-3-1",
+      "documentTitle": "行政事業レビュー 2025年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第13412〜13415行（ヘッダー除くデータ行） 項目「活動指標／成果指標」",
+      "records": [
+        13412,
+        13413,
+        13414,
+        13415
+      ],
+      "field": "活動指標／成果指標",
+      "excerpt": "2025年度シートで追加: 収容施設の耐震化（耐震性能が確保されている収容施設の総延べ面積㎡／収容施設の総延べ面積㎡）（％）",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/3-1_RS_2025_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2025-3-1",
+      "documentTitle": "行政事業レビュー 2025年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第13416〜13419行（ヘッダー除くデータ行） 項目「活動指標／成果指標」",
+      "records": [
+        13416,
+        13417,
+        13418,
+        13419
+      ],
+      "field": "活動指標／成果指標",
+      "excerpt": "2025年度シートで追加: 耐震化対策を実施した収容施設のうち、震度５強以上の地震災害により、駆体等に影響を及ぼす甚大な被害を受け、施設運営が不可能となった施設の件数（件）",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/3-1_RS_2025_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2025-3-1",
+      "documentTitle": "行政事業レビュー 2025年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第13420〜13423行（ヘッダー除くデータ行） 項目「活動指標／成果指標」",
+      "records": [
+        13420,
+        13421,
+        13422,
+        13423
+      ],
+      "field": "活動指標／成果指標",
+      "excerpt": "2025年度シートで追加: 官署施設の耐震化（耐震性能が確保されている官署施設の総延べ面積㎡／官署施設の総延べ面積㎡）（％）",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/3-1_RS_2025_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2025-3-1",
+      "documentTitle": "行政事業レビュー 2025年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第13424〜13427行（ヘッダー除くデータ行） 項目「活動指標／成果指標」",
+      "records": [
+        13424,
+        13425,
+        13426,
+        13427
+      ],
+      "field": "活動指標／成果指標",
+      "excerpt": "2025年度シートで追加: 耐震化対策を実施した官署施設のうち、震度５強以上の地震災害により、駆体等に影響を及ぼす甚大な被害を受け、施設運営が不可能となった施設の件数（件）",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    }
+  ],
+  "factStatus": "fact",
+  "question": "削除された成果指標の最終実績と、削除・変更の理由、新しい指標との対応関係を示してください。",
+  "possibleExplanations": [
+    "指標の名称変更・統合（実質的に同じ指標）",
+    "事業内容の見直しに伴う指標の再設定",
+    "目標達成による指標の終了"
+  ],
+  "note": "指標の同一性は「種別＋指標名」の完全一致で判定しています。名称が少しでも変わると削除・追加として表示されます。",
+  "detection": {
+    "method": "deterministic-rule",
+    "script": "scripts/analyze.py"
+  },
+  "status": "unreviewed",
+  "createdAt": "2026-11-30T08:17:02+00:00",
+  "updatedAt": "2026-11-30T08:38:36+00:00",
+  "contentHash": "1c88b99080e4daeb89c69f70b5fee0aac677100a14964909452dea1c84ca0e7c"
+}

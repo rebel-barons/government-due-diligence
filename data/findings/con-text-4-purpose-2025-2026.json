@@ -1,0 +1,72 @@
+{
+  "id": "con-text-4-purpose-2025-2026",
+  "programId": "4",
+  "programName": "情報システムの整備（情報通信技術調達等適正・効率化推進費）",
+  "ministry": "デジタル庁",
+  "rule": "CON-TEXT",
+  "category": "consistency",
+  "subcategory": "事業の目的の変更 (Narrative Change)",
+  "title": "事業の目的に積算根拠・費用対効果の観点が追加",
+  "summary": "「段階的に一括計上」が「一括計上し配分している」に変わり、「積算根拠や費用対効果の妥当性」という観点が追加された。目指す姿も「多様な幸せが実現できる社会」から「効率的なシステム整備や付加価値の高い行政サービスの実現」に置き換わった。",
+  "fiscalYears": [
+    2025,
+    2026
+  ],
+  "evidence": [
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/1-2_RS_2025_%E5%9F%BA%E6%9C%AC%E6%83%85%E5%A0%B1_%E4%BA%8B%E6%A5%AD%E6%A6%82%E8%A6%81%E7%AD%89.zip",
+      "documentId": "rs-2025-1-2",
+      "documentTitle": "行政事業レビュー 2025年度 1-2 基本情報_事業概要等（CSV）",
+      "documentSha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "1-2_RS_2025_基本情報_事業概要等.csv 第2行（ヘッダー除くデータ行） 項目「事業の目的」",
+      "records": [
+        2
+      ],
+      "field": "事業の目的",
+      "excerpt": "各府省庁が行う情報システムの整備・運用に関する各プロジェクトが、共通機能の活用等の政府方針に沿っているかという観点から、各府省庁と連携し一元的なプロジェクト監理を実施するとともに、この結果を予算要求や執行に反映させるため、デジタル庁が情報システム関係予算を段階的に一括計上する。／これらの取組を通じて「デジタルの活用により、一人ひとりのニーズに合ったサービスを選ぶことができ、多様な幸せが実現できる社会」を目指す。",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2026/rs/1-2_RS_2026_%E5%9F%BA%E6%9C%AC%E6%83%85%E5%A0%B1_%E4%BA%8B%E6%A5%AD%E6%A6%82%E8%A6%81%E7%AD%89.zip",
+      "documentId": "rs-2026-1-2",
+      "documentTitle": "行政事業レビュー 2026年度 1-2 基本情報_事業概要等（CSV）",
+      "documentSha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+      "reviewYear": 2026,
+      "fiscalYear": 2026,
+      "location": "1-2_RS_2026_基本情報_事業概要等.csv 第2行（ヘッダー除くデータ行） 項目「事業の目的」",
+      "records": [
+        2
+      ],
+      "field": "事業の目的",
+      "excerpt": "各府省庁が行う情報システムの整備・運用に関する各プロジェクトの内容や実施に必要な経費について、積算根拠や費用対効果の妥当性といった観点や、共通機能の活用等の政府方針に沿っているかという観点から、各府省庁と連携し一元的なプロジェクト監理を実施するとともに、この結果を予算要求や執行に反映させるため、デジタル庁が情報システム関係予算を一括計上し配分している。\nこれらの仕組みを通じてユーザー視点での行政サービスの改革と業務システムの改革を一体的に進め、効率的なシステム整備や付加価値の高い行政サービスの実現を目指す。",
+      "comparison": "文字列類似度 0.6782（difflib.SequenceMatcher）",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    }
+  ],
+  "factStatus": "analysis",
+  "whyItMatters": "監理の観点と目指す成果の記述が変わっており、事業の位置づけの変化を確認する必要がある。",
+  "question": "「積算根拠や費用対効果の妥当性」を監理する観点を加えた経緯と、目指す姿の記述を改めた理由は何か。",
+  "possibleExplanations": [
+    "一括計上の運用が進み段階的との表現が不要になった",
+    "監理の重点が費用面へ広がった"
+  ],
+  "ai": {
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00",
+    "changeType": "purpose_changed"
+  },
+  "detection": {
+    "method": "deterministic-diff + ai-semantic-review",
+    "script": "scripts/analyze.py"
+  },
+  "status": "unreviewed",
+  "createdAt": "2026-11-30T08:19:54+00:00",
+  "updatedAt": "2026-11-30T08:38:36+00:00",
+  "contentHash": "f35a537bbf78a47272724f8311ce9df7adad8f1898d9e34554a8eb749fddd4bc"
+}

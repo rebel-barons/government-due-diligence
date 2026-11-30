@@ -1,0 +1,706 @@
+{
+ "id": "470",
+ "financialSeries": [
+  {
+   "initialBudget": 1850000000,
+   "supplementaryBudget": 1400000000,
+   "carryoverFromPrevious": 1375000000,
+   "reserveFunds": null,
+   "totalBudget": 4625000000,
+   "expenditure": 2716000000,
+   "nextYearRequest": 2850000000,
+   "fiscalYear": 2021,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 58.7,
+   "executionRateReported": 58.7,
+   "unexecuted": 1909000000,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1783
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": 1750000000,
+   "supplementaryBudget": 2000000000,
+   "carryoverFromPrevious": 1400000000,
+   "reserveFunds": null,
+   "totalBudget": 5150000000,
+   "expenditure": 2738000000,
+   "nextYearRequest": 3000000000,
+   "fiscalYear": 2022,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 53.2,
+   "executionRateReported": 53.2,
+   "unexecuted": 2412000000,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1782
+    ]
+   },
+   "initialBudgetChangePct": -5.4
+  },
+  {
+   "initialBudget": 1750000000,
+   "supplementaryBudget": 1500000000,
+   "carryoverFromPrevious": 1837000000,
+   "reserveFunds": null,
+   "totalBudget": 5087000000,
+   "expenditure": 2749307000,
+   "nextYearRequest": 2800000000,
+   "fiscalYear": 2023,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 54.0,
+   "executionRateReported": 54.0,
+   "unexecuted": 2337693000,
+   "changeReason": "消費生活相談のサービス向上への体制再構築に必要な経費を要求したことによる増加",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1781
+    ]
+   },
+   "initialBudgetChangePct": 0.0
+  },
+  {
+   "initialBudget": 1650000000,
+   "supplementaryBudget": 1600000000,
+   "carryoverFromPrevious": 1500000000,
+   "reserveFunds": null,
+   "totalBudget": 4750000000,
+   "expenditure": 2575134000,
+   "nextYearRequest": 2500000000,
+   "fiscalYear": 2024,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 54.2,
+   "executionRateReported": 54.2,
+   "unexecuted": 2174866000,
+   "changeReason": "消費生活相談のサービス向上への体制再構築に必要な経費を要求したことによる増加",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1780
+    ]
+   },
+   "initialBudgetChangePct": -5.7
+  },
+  {
+   "initialBudget": 1550000000,
+   "supplementaryBudget": 1760000000,
+   "carryoverFromPrevious": 1600000000,
+   "reserveFunds": null,
+   "totalBudget": 4910000000,
+   "expenditure": 2528003000,
+   "nextYearRequest": 2550000000,
+   "fiscalYear": 2025,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 51.5,
+   "executionRateReported": 51.5,
+   "unexecuted": 2381997000,
+   "changeReason": "今後の地方消費者行政を取り巻く環境変化に適切に対応し、地方消費者行政の更なる充実・強化を図るため。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1779
+    ]
+   },
+   "initialBudgetChangePct": -6.1
+  },
+  {
+   "initialBudget": 1500000000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": 1760000000,
+   "reserveFunds": null,
+   "totalBudget": 3260000000,
+   "expenditure": null,
+   "nextYearRequest": 3300000000,
+   "fiscalYear": 2026,
+   "reportedIn": 2026,
+   "completed": false,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": "今後の地方消費者行政を取り巻く環境変化に適切に対応し、地方消費者行政の更なる充実・強化を図るため。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1778
+    ]
+   },
+   "initialBudgetChangePct": -3.2
+  }
+ ],
+ "restatements": [],
+ "textChanges": [
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2024,
+   "to": 2025,
+   "changed": true,
+   "similarity": 0.9161,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "地方消費者行政強化交付金等の活用によって、消費生活センターの設置や消費生活相談員の確保等、地方消費者行政強化作戦2020の目標達成に向けた地方公共団体における消費者行政の計画的・安定的な取組を促進することにより、地域の現場における対応力の強化を図り、「消費拡大」に資する「消費者の安全・安心」を幅広く確保する。"
+    },
+    {
+     "op": "+",
+     "text": "地方消費者行政強化交付金等の活用によって、消費生活センターの設置や消費生活相談員の確保等、地方公共団体における消費者行政の計画的・安定的な取組を促進することにより、地域の現場における対応力の強化を図り、「消費拡大」に資する「消費者の安全・安心」を幅広く確保する。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     320
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     307
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "どこに住んでいても質の高い相談・救済を受けられ、消費者の安全・安心が確保される地域体制を全国的に維持・拡充することが重要な課題である。"
+    },
+    {
+     "op": " ",
+     "text": "そのためには地方の自主性・自立性が十分発揮されることに留意しつつ、地方における計画的・安定的な取組を財政面から支援する必要がある。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     320
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     307
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "都道府県及び市町村等の消費者行政の強化及び推進のために必要な経費を交付し、国として取り組むべき重要な消費者政策の推進のため、積極的に取り組む地方公共団体を支援する事業及び消費生活相談体制の維持・充実、消費者問題解決力の高い地域社会作り等による消費者行政推進に向けた地方公共団体の取組を支援する。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     320
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     307
+    ]
+   }
+  },
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.4324,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "地方消費者行政強化交付金等の活用によって、消費生活センターの設置や消費生活相談員の確保等、地方公共団体における消費者行政の計画的・安定的な取組を促進することにより、地域の現場における対応力の強化を図り、「消費拡大」に資する「消費者の安全・安心」を幅広く確保する。"
+    },
+    {
+     "op": "+",
+     "text": "地方消費者行政強化交付金等の活用によって、身近な消費生活相談窓口の機能維持や、消費者を取り巻く環境変化に対応した消費者行政の機能強化を図る都道府県及び市町村等の取組を支援することにより、国の消費者行政の基盤でもある地方消費者行政の充実・強化を図り、もって消費者が安心して安全で豊かな消費生活を営むことができる社会の実現に寄与する。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     307
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     299
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.1691,
+   "added": 1,
+   "removed": 2,
+   "lines": [
+    {
+     "op": "-",
+     "text": "どこに住んでいても質の高い相談・救済を受けられ、消費者の安全・安心が確保される地域体制を全国的に維持・拡充することが重要な課題である。"
+    },
+    {
+     "op": "-",
+     "text": "そのためには地方の自主性・自立性が十分発揮されることに留意しつつ、地方における計画的・安定的な取組を財政面から支援する必要がある。"
+    },
+    {
+     "op": "+",
+     "text": "身近な相談窓口の充実など、これまでの地方消費者行政の成果が後退しないための適切な対策を講じるとともに、高齢化の加速、単身世帯増、デジタル化等の環境変化に対応するため、「待ち」の対応から転換し、地域に積極的に出向く出前講座や見守り活動の充実の取組、相談員の担い手確保のための計画的・効果的な取組、SNSにおけるトラブルなど複雑・高度な相談への対応力強化、広域連携による効率的な相談体制の構築等について対応していく必要がある。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     307
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     299
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "都道府県及び市町村等の消費者行政の強化及び推進のために必要な経費を交付し、国として取り組むべき重要な消費者政策の推進のため、積極的に取り組む地方公共団体を支援する事業及び消費生活相談体制の維持・充実、消費者問題解決力の高い地域社会作り等による消費者行政推進に向けた地方公共団体の取組を支援する。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     307
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     299
+    ]
+   }
+  }
+ ],
+ "schedule": [
+  {
+   "reviewYear": 2024,
+   "startYear": 2008,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     320
+    ]
+   }
+  },
+  {
+   "reviewYear": 2025,
+   "startYear": 2008,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     307
+    ]
+   }
+  },
+  {
+   "reviewYear": 2026,
+   "startYear": 2008,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     299
+    ]
+   }
+  }
+ ],
+ "kpiChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "removed": [],
+   "added": [
+    {
+     "type": "アウトプット",
+     "indicator": "強化事業の実施事業数",
+     "goal": "各地方公共団体において強化事業実施計画書に基づいて事業を実施",
+     "unit": "事業",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       6762,
+       6763,
+       6764,
+       6765
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "消費生活相談員の配置市区町村の都道府県内人口カバー率90％以上",
+     "goal": "消費生活相談の質の向上",
+     "unit": "都道府県",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       6766,
+       6767,
+       6768,
+       6769
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "消費生活センターの設置市区町村の都道府県内人口カバー率90％以上",
+     "goal": "消費生活相談体制の強化",
+     "unit": "都道府県",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       6770,
+       6771,
+       6772,
+       6773
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "第５期消費者基本計画における施策の実施状況",
+     "goal": "地方消費者行政の充実・強化（第５期消費者基本計画に掲げた事項の達成）",
+     "unit": null,
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       6774,
+       6775,
+       6776,
+       6777
+      ]
+     }
+    }
+   ],
+   "targetChanges": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "removed": [
+    {
+     "type": "アウトプット",
+     "indicator": "強化事業の実施事業数",
+     "goal": "各地方公共団体において強化事業実施計画書に基づいて事業を実施",
+     "unit": "事業",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       6762,
+       6763,
+       6764,
+       6765
+      ]
+     }
+    }
+   ],
+   "added": [
+    {
+     "type": "アウトプット",
+     "indicator": "事業の実施事業数",
+     "goal": "各地方公共団体において事業実施計画書に基づいて事業を実施",
+     "unit": "事業",
+     "source": {
+      "documentId": "rs-2026-3-1",
+      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "records": [
+       6936,
+       6937,
+       6938,
+       6939
+      ]
+     }
+    }
+   ],
+   "targetChanges": []
+  }
+ ],
+ "recipients": {
+  "2024": {
+   "recipientCount": 21,
+   "total": 4351297000,
+   "hhi": 3984,
+   "top": [
+    {
+     "name": "その他",
+     "amount": 2707908000,
+     "share": 62.2
+    },
+    {
+     "name": "東京都",
+     "amount": 177066000,
+     "share": 4.1
+    },
+    {
+     "name": "北海道",
+     "amount": 164550000,
+     "share": 3.8
+    },
+    {
+     "name": "神奈川県",
+     "amount": 163039000,
+     "share": 3.7
+    },
+    {
+     "name": "愛知県",
+     "amount": 160545000,
+     "share": 3.7
+    },
+    {
+     "name": "兵庫県",
+     "amount": 160095000,
+     "share": 3.7
+    },
+    {
+     "name": "大阪府",
+     "amount": 159513000,
+     "share": 3.7
+    },
+    {
+     "name": "埼玉県",
+     "amount": 132587000,
+     "share": 3.0
+    },
+    {
+     "name": "徳島県",
+     "amount": 93098000,
+     "share": 2.1
+    },
+    {
+     "name": "福岡県",
+     "amount": 88364000,
+     "share": 2.0
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2025": {
+   "recipientCount": 21,
+   "total": 4022985000,
+   "hhi": 3795,
+   "top": [
+    {
+     "name": "その他",
+     "amount": 2438121000,
+     "share": 60.6
+    },
+    {
+     "name": "北海道",
+     "amount": 177614000,
+     "share": 4.4
+    },
+    {
+     "name": "東京都",
+     "amount": 172986000,
+     "share": 4.3
+    },
+    {
+     "name": "愛知県",
+     "amount": 169343000,
+     "share": 4.2
+    },
+    {
+     "name": "兵庫県",
+     "amount": 150026000,
+     "share": 3.7
+    },
+    {
+     "name": "神奈川県",
+     "amount": 147752000,
+     "share": 3.7
+    },
+    {
+     "name": "大阪府",
+     "amount": 141160000,
+     "share": 3.5
+    },
+    {
+     "name": "埼玉県",
+     "amount": 125015000,
+     "share": 3.1
+    },
+    {
+     "name": "徳島県",
+     "amount": 85308000,
+     "share": 2.1
+    },
+    {
+     "name": "福岡県",
+     "amount": 78254000,
+     "share": 1.9
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2026": {
+   "recipientCount": 21,
+   "total": 3857529000,
+   "hhi": 3825,
+   "top": [
+    {
+     "name": "その他",
+     "amount": 2345973000,
+     "share": 60.8
+    },
+    {
+     "name": "北海道",
+     "amount": 201624000,
+     "share": 5.2
+    },
+    {
+     "name": "東京都",
+     "amount": 193609000,
+     "share": 5.0
+    },
+    {
+     "name": "兵庫県",
+     "amount": 156981000,
+     "share": 4.1
+    },
+    {
+     "name": "大阪府",
+     "amount": 140472000,
+     "share": 3.6
+    },
+    {
+     "name": "神奈川県",
+     "amount": 127585000,
+     "share": 3.3
+    },
+    {
+     "name": "埼玉県",
+     "amount": 110893000,
+     "share": 2.9
+    },
+    {
+     "name": "徳島県",
+     "amount": 103060000,
+     "share": 2.7
+    },
+    {
+     "name": "愛知県",
+     "amount": 97679000,
+     "share": 2.5
+    },
+    {
+     "name": "京都府",
+     "amount": 73475000,
+     "share": 1.9
+    }
+   ],
+   "rowsWithoutName": 0
+  }
+ },
+ "recipientChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "enteredTop5": [
+    "兵庫県"
+   ],
+   "leftTop5": [
+    "神奈川県"
+   ]
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "enteredTop5": [
+    "大阪府"
+   ],
+   "leftTop5": [
+    "愛知県"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1676 @@
+{
+ "id": "7645",
+ "name": "医療費助成・予防接種・母子保健等に係る情報連携システム基盤の構築事業",
+ "ministry": "デジタル庁",
+ "policyMinistry": "デジタル庁",
+ "selection": {
+  "rankInMinistry": 2,
+  "metric": 3138833000
+ },
+ "reviewYears": [
+  2024,
+  2025,
+  2026
+ ],
+ "sheets": {
+  "2024": {
+   "name": "医療費助成・予防接種・母子保健等に係る情報連携システム基盤の構築事業",
+   "ministry": "デジタル庁",
+   "policyMinistry": "デジタル庁",
+   "bureau": "国民向けサービス / 準公共・相互連携担当",
+   "purpose": "マイナンバーカードの利用シーンを拡大し、令和6年12月2日のマイナ保険証を基本とする運用への円滑な移行に向けてマイナンバーカードの利便性を国民に早期に実感いただくために実施するものである。",
+   "issues": "・国公費や地方単独の医療費助成について、医療機関等を受診等する際にマイナンバーカード（マイナ保険証）とは別に、紙の受給者証を持参し提示する必要がある／・予防接種や妊婦健診、乳幼児健診について、予診票・問診票を何度も手書きする必要がある。また、健診結果や接種記録をタイムリーに確認することができない／・介護保険について、被保険者、市町村、事業所等の間で介護保険被保険者証がやり取りされており、効率的な業務となっていない",
+   "overview": "医療費助成・予防接種・母子保健・介護分野における、自治体・医療機関等をつなぐ情報連携システム（Public Medical Hub：PMH）を活用した情報連携の先行実施事業に当たって、オンライン資格確認をはじめとする関連システムの改修等を行う。",
+   "overviewUrl": null,
+   "category": "前年度事業",
+   "startYear": 2023,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": "作成責任者: 参事官　上田 尚弘／／政策: デジタル社会の形成に関する施策の推進／施策: ---／URL: https://www.digital.go.jp/policies/assessment/",
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     5082
+    ]
+   }
+  },
+  "2025": {
+   "name": "医療費助成・予防接種・母子保健等に係る情報連携システム基盤の構築事業",
+   "ministry": "デジタル庁",
+   "policyMinistry": "デジタル庁",
+   "bureau": "国民向けサービス / 健康・医療・介護班",
+   "purpose": "マイナンバーカードの利用シーンを拡大し、令和6年12月2日のマイナ保険証を基本とする運用への円滑な移行に向けてマイナンバーカードの利便性を国民に早期に実感いただくために実施するものである。",
+   "issues": "・国公費や地方単独の医療費助成について、医療機関等を受診等する際にマイナンバーカード（マイナ保険証）とは別に、紙の受給者証を持参し提示する必要がある／・予防接種や妊婦健診、乳幼児健診について、予診票・問診票を何度も手書きする必要がある。また、健診結果や接種記録をタイムリーに確認することができない／・介護保険について、被保険者、市町村、事業所等の間で介護保険被保険者証がやり取りされており、効率的な業務となっていない",
+   "overview": "医療費助成・予防接種・母子保健・介護分野における、自治体・医療機関等をつなぐ情報連携システム（Public Medical Hub：PMH）を活用した情報連携の先行実施事業に当たって、オンライン資格確認をはじめとする関連システムの改修等を行う。",
+   "overviewUrl": null,
+   "category": "前年度事業",
+   "startYear": 2023,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": "更新概要：2025年度補正予算額を記入 ／更新理由：2025年度補正予算成立に伴うもの ／更新日：2025年12月末",
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     4708
+    ]
+   }
+  },
+  "2026": {
+   "name": "医療費助成・予防接種・母子保健等に係る情報連携システム基盤の構築事業",
+   "ministry": "デジタル庁",
+   "policyMinistry": "デジタル庁",
+   "bureau": "国民向けサービス / 健康・医療・介護班",
+   "purpose": "マイナンバーカードの利用シーンを拡大し、令和6年12月2日のマイナ保険証を基本とする運用への円滑な移行に向けてマイナンバーカードの利便性を国民に早期に実感いただくために実施するものである。",
+   "issues": "・国公費や地方単独の医療費助成について、医療機関等を受診等する際にマイナンバーカード（マイナ保険証）とは別に、紙の受給者証を持参し提示する必要がある\n・予防接種や妊婦健診、乳幼児健診について、予診票・問診票を何度も手書きする必要がある。また、健診結果や接種記録をタイムリーに確認することができない\n・介護保険について、被保険者、市町村、事業所等の間で介護保険被保険者証がやり取りされており、効率的な業務となっていない",
+   "overview": "医療費助成・予防接種・母子保健・介護分野における、自治体・医療機関等をつなぐ情報連携システム（Public Medical Hub：PMH）を活用した情報連携の先行実施事業に当たって、オンライン資格確認をはじめとする関連システムの改修等を行う。",
+   "overviewUrl": "https://www.digital.go.jp/policies/health/public-medical-hub",
+   "category": "前年度事業",
+   "startYear": 2023,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": "更新概要：2025年度補正予算額を記入 \n更新理由：2025年度補正予算成立に伴うもの \n更新日：2025年12月末",
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     4362
+    ]
+   }
+  }
+ },
+ "financials": {
+  "2024": [
+   {
+    "fiscalYear": 2023,
+    "initialBudget": null,
+    "supplementaryBudget": 2460000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 2460000000,
+    "expenditure": null,
+    "nextYearRequest": null,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      18474
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 0,
+    "supplementaryBudget": 678833000,
+    "carryoverFromPrevious": 2460000000,
+    "reserveFunds": null,
+    "totalBudget": 3138833000,
+    "expenditure": null,
+    "nextYearRequest": 53900000,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      18473
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "fiscalYear": 2023,
+    "initialBudget": null,
+    "supplementaryBudget": 2460000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 2460000000,
+    "expenditure": null,
+    "nextYearRequest": null,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      21848
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 0,
+    "supplementaryBudget": 678833000,
+    "carryoverFromPrevious": 2460000000,
+    "reserveFunds": null,
+    "totalBudget": 3138833000,
+    "expenditure": 1693326000,
+    "nextYearRequest": 0,
+    "executionRateReported": 53.9,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      21847
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 0,
+    "supplementaryBudget": 650000000,
+    "carryoverFromPrevious": 678833000,
+    "reserveFunds": null,
+    "totalBudget": 1328833000,
+    "expenditure": null,
+    "nextYearRequest": 38322000,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      21846
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "fiscalYear": 2023,
+    "initialBudget": null,
+    "supplementaryBudget": 2460000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 2460000000,
+    "expenditure": null,
+    "nextYearRequest": null,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      24586
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 0,
+    "supplementaryBudget": 678833000,
+    "carryoverFromPrevious": 2460000000,
+    "reserveFunds": null,
+    "totalBudget": 3138833000,
+    "expenditure": 1693326000,
+    "nextYearRequest": 0,
+    "executionRateReported": 53.9,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      24585
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 0,
+    "supplementaryBudget": 650000000,
+    "carryoverFromPrevious": 678833000,
+    "reserveFunds": null,
+    "totalBudget": 1328833000,
+    "expenditure": 652188000,
+    "nextYearRequest": 38322000,
+    "executionRateReported": 49.1,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      24584
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2026,
+    "initialBudget": null,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 650000000,
+    "reserveFunds": null,
+    "totalBudget": 650000000,
+    "expenditure": null,
+    "nextYearRequest": 461538000,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      24583
+     ]
+    }
+   }
+  ]
+ },
+ "kpis": {
+  "2024": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "医療費助成・予防接種・母子保健・介護分野におけるPMHを活用した情報連携の先行実施事業に当たって、オンライン資格確認システムをはじめとする関連システムの改修等を行う",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      101539,
+      101540,
+      101541,
+      101542,
+      101543
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "一部医療機関等・自治体における業務効率化",
+    "indicator": "・一部医療機関の資格過誤に関わる業務の削減・一部自治体の各種対象事務に関わる業務の削減",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "現行運用との併用となり定量的な削減効果を測ることが困難であるため。",
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      101544,
+      101545,
+      101546,
+      101547
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "医療機関等・自治体における業務効率化",
+    "indicator": "・医療機関等の資格過誤に関わる業務の削減・自治体の各種対象事務に関わる業務の削減",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "現行運用との併用となり定量的な削減効果を測ることが困難であるため。",
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      101548,
+      101549,
+      101550,
+      101551
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "医療費助成・予防接種・母子保健・介護分野におけるPMHを活用した情報連携の先行実施事業に当たって、オンライン資格確認システムをはじめとする関連システムの改修等を行う",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      100570
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "先行実施自治体における事業開始",
+    "indicator": "先行実施自治体数",
+    "unit": "団体",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      100571,
+      100572,
+      100573,
+      100574
+     ]
+    }
+   },
+   {
+    "number": "301",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "一部医療機関等・自治体における業務効率化",
+    "indicator": "・一部医療機関の資格過誤に関わる業務の削減・一部自治体の各種対象事務に関わる業務の削減",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "現行運用との併用となり定量的な削減効果を測ることが困難であるため。",
+    "qualitativeResult": "医療機関・自治体における業務効率化",
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      100575,
+      100576,
+      100577,
+      100578
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "医療機関等・自治体における業務効率化",
+    "indicator": "・医療機関等の資格過誤に関わる業務の削減・自治体の各種対象事務に関わる業務の削減",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "現行運用との併用となり定量的な削減効果を測ることが困難であるため。",
+    "qualitativeResult": "医療機関・自治体における業務効率化",
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      100579,
+      100580,
+      100581,
+      100582
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "医療費助成・予防接種・母子保健・介護分野におけるPMHを活用した情報連携の先行実施事業に当たって、オンライン資格確認システムをはじめとする関連システムの改修等を行う",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      98763
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "先行実施自治体における事業開始",
+    "indicator": "先行実施自治体数",
+    "unit": "団体",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2023": 16.0,
+      "2024": 400.0,
+      "2025": 359.0,
+      "2026": 1400.0
+     },
+     "actual": {
+      "2024": 183.0,
+      "2025": 622.0
+     },
+     "achievement": {
+      "2024": 45.8,
+      "2025": 173.3
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      98764,
+      98765,
+      98766,
+      98767
+     ]
+    }
+   },
+   {
+    "number": "301",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "一部医療機関等・自治体における業務効率化",
+    "indicator": "・一部医療機関の資格過誤に関わる業務の削減\n・一部自治体の各種対象事務に関わる業務の削減",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "現行運用との併用となり定量的な削減効果を測ることが困難であるため。",
+    "qualitativeResult": "医療機関・自治体における業務効率化",
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      98768,
+      98769,
+      98770,
+      98771
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "医療機関等・自治体における業務効率化",
+    "indicator": "・医療機関等の資格過誤に関わる業務の削減\n・自治体の各種対象事務に関わる業務の削減",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "現行運用との併用となり定量的な削減効果を測ることが困難であるため。",
+    "qualitativeResult": "医療機関・自治体における業務効率化",
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      98772,
+      98773,
+      98774,
+      98775
+     ]
+    }
+   }
+  ]
+ },
+ "recipients": {
+  "2024": [
+   {
+    "block": "A",
+    "blockName": "アクセンチュア株式会社",
+    "role": "PMHの取組における調査研究事業の実施",
+    "blockTotal": 0,
+    "name": "アクセンチュア株式会社",
+    "corporateNumber": "7010401001556",
+    "isOther": false,
+    "recipientTotal": 0,
+    "contractSummary": "医療費助成・予防接種・母子保健等に係る情報連携システムに関する調査研究",
+    "amount": 0,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      94351
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "社会保険診療報酬支払基金",
+    "role": "PMHの取組のオンライン資格確認等システムにおける調査研究事業の実施",
+    "blockTotal": 0,
+    "name": "社会保険診療報酬支払基金",
+    "corporateNumber": "3010405002439",
+    "isOther": false,
+    "recipientTotal": 0,
+    "contractSummary": "医療費助成・予防接種・母子保健等に係る情報連携の調査研究（オンライン資格確認等システム領域）",
+    "amount": 0,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      94352
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "事業者",
+    "role": "医療DXに係る調査研究事業の実施",
+    "blockTotal": 0,
+    "name": "事業者",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 0,
+    "contractSummary": "医療DXに係る調査研究",
+    "amount": 0,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      94353
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "block": "A",
+    "blockName": "富士通Japan株式会社ほか",
+    "role": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "blockTotal": 842750000,
+    "name": "富士通Ｊａｐａｎ株式会社",
+    "corporateNumber": "5010001006767",
+    "isOther": false,
+    "recipientTotal": 199739000,
+    "contractSummary": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "amount": 164831000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92237
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "富士通Japan株式会社ほか",
+    "role": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "blockTotal": null,
+    "name": "富士通Ｊａｐａｎ株式会社",
+    "corporateNumber": "5010001006767",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "amount": 30508000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92238
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "富士通Japan株式会社ほか",
+    "role": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "blockTotal": null,
+    "name": "富士通Ｊａｐａｎ株式会社",
+    "corporateNumber": "5010001006767",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "amount": 4400000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92239
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "富士通Japan株式会社ほか",
+    "role": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 190076000,
+    "contractSummary": "その他",
+    "amount": 190076000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92240
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "富士通Japan株式会社ほか",
+    "role": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "blockTotal": null,
+    "name": "日本電子計算株式会社",
+    "corporateNumber": "2010601038584",
+    "isOther": false,
+    "recipientTotal": 95780000,
+    "contractSummary": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "amount": 51645000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92241
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "富士通Japan株式会社ほか",
+    "role": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "blockTotal": null,
+    "name": "日本電子計算株式会社",
+    "corporateNumber": "2010601038584",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "amount": 44135000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92242
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "富士通Japan株式会社ほか",
+    "role": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "blockTotal": null,
+    "name": "株式会社日立システムズ",
+    "corporateNumber": "6010701025710",
+    "isOther": false,
+    "recipientTotal": 54854000,
+    "contractSummary": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "amount": 54167000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92243
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "富士通Japan株式会社ほか",
+    "role": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "blockTotal": null,
+    "name": "株式会社日立システムズ",
+    "corporateNumber": "6010701025710",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "amount": 687000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92244
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "富士通Japan株式会社ほか",
+    "role": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "blockTotal": null,
+    "name": "株式会社松阪電子計算センター",
+    "corporateNumber": "7190001010568",
+    "isOther": false,
+    "recipientTotal": 49691000,
+    "contractSummary": "PMH(医療費助成)先行事業における自治体システム領域の調査研究",
+    "amount": 24860000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92245
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "富士通Japan株式会社ほか",
+    "role": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "blockTotal": null,
+    "name": "株式会社松阪電子計算センター",
+    "corporateNumber": "7190001010568",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "amount": 24831000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92246
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "富士通Japan株式会社ほか",
+    "role": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "blockTotal": null,
+    "name": "トーテックアメニティ株式会社",
+    "corporateNumber": "7180001038759",
+    "isOther": false,
+    "recipientTotal": 48939000,
+    "contractSummary": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "amount": 41085000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92247
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "富士通Japan株式会社ほか",
+    "role": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "blockTotal": null,
+    "name": "トーテックアメニティ株式会社",
+    "corporateNumber": "7180001038759",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "amount": 7854000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92248
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "富士通Japan株式会社ほか",
+    "role": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "blockTotal": null,
+    "name": "株式会社ＴＫＣ",
+    "corporateNumber": "5060001002844",
+    "isOther": false,
+    "recipientTotal": 48840000,
+    "contractSummary": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "amount": 48840000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92249
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "富士通Japan株式会社ほか",
+    "role": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "blockTotal": null,
+    "name": "株式会社電算",
+    "corporateNumber": "1100001002083",
+    "isOther": false,
+    "recipientTotal": 44253000,
+    "contractSummary": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "amount": 44253000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92250
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "富士通Japan株式会社ほか",
+    "role": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "blockTotal": null,
+    "name": "みずほリサーチ＆テクノロジーズ株式会社",
+    "corporateNumber": "9010001027685",
+    "isOther": false,
+    "recipientTotal": 41250000,
+    "contractSummary": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "amount": 41250000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92251
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "富士通Japan株式会社ほか",
+    "role": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "blockTotal": null,
+    "name": "株式会社両備システムズ",
+    "corporateNumber": "8260001007077",
+    "isOther": false,
+    "recipientTotal": 36080000,
+    "contractSummary": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "amount": 33044000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92252
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "富士通Japan株式会社ほか",
+    "role": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "blockTotal": null,
+    "name": "株式会社両備システムズ",
+    "corporateNumber": "8260001007077",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "amount": 3036000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92253
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "富士通Japan株式会社ほか",
+    "role": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "blockTotal": null,
+    "name": "日本電気株式会社",
+    "corporateNumber": "7010401022916",
+    "isOther": false,
+    "recipientTotal": 33248000,
+    "contractSummary": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "amount": 23562000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92254
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "富士通Japan株式会社ほか",
+    "role": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "blockTotal": null,
+    "name": "日本電気株式会社",
+    "corporateNumber": "7010401022916",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "amount": 4290000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92255
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "富士通Japan株式会社ほか",
+    "role": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "blockTotal": null,
+    "name": "日本電気株式会社",
+    "corporateNumber": "7010401022916",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "amount": 2069000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92256
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "富士通Japan株式会社ほか",
+    "role": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "blockTotal": null,
+    "name": "日本電気株式会社",
+    "corporateNumber": "7010401022916",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "amount": 1259000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92257
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "富士通Japan株式会社ほか",
+    "role": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "blockTotal": null,
+    "name": "日本電気株式会社",
+    "corporateNumber": "7010401022916",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "amount": 1210000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92258
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "富士通Japan株式会社ほか",
+    "role": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "blockTotal": null,
+    "name": "日本電気株式会社",
+    "corporateNumber": "7010401022916",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "PMH(医療費助成)先行実施事業における自治体システム領域の調査研究",
+    "amount": 858000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92259
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "アクセンチュア株式会社",
+    "role": "医療費助成・予防接種・母子保健等に係る情報連携システムに関する調査研究",
+    "blockTotal": 636932000,
+    "name": "アクセンチュア株式会社",
+    "corporateNumber": "7010401001556",
+    "isOther": false,
+    "recipientTotal": 636932000,
+    "contractSummary": "医療費助成・予防接種・母子保健等に係る情報連携システムに関する調査研究",
+    "amount": 636932000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92260
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "社会保険診療報酬支払基金",
+    "role": "医療費助成・予防接種・母子保健等に係る情報連携の調査研究(オンライン資格確認等システム領域)(改修分)",
+    "blockTotal": 137975000,
+    "name": "社会保険診療報酬支払基金",
+    "corporateNumber": "3010405002439",
+    "isOther": false,
+    "recipientTotal": 137975000,
+    "contractSummary": "医療費助成・予防接種・母子保健等に係る情報連携の調査研究(オンライン資格確認等システム領域)(改修分)",
+    "amount": 137975000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92261
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "社会保険診療報酬支払基金",
+    "role": "医療費助成・予防接種・母子保健等に係る情報連携の調査研究(オンライン資格確認等システム領域)",
+    "blockTotal": 70776000,
+    "name": "社会保険診療報酬支払基金",
+    "corporateNumber": "3010405002439",
+    "isOther": false,
+    "recipientTotal": 70776000,
+    "contractSummary": "医療費助成・予防接種・母子保健等に係る情報連携の調査研究(オンライン資格確認等システム領域)",
+    "amount": 70776000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92262
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "社会保険診療報酬支払基金",
+    "role": "PMH向け医療機関マスタの自動連携業務",
+    "blockTotal": 1645000,
+    "name": "社会保険診療報酬支払基金",
+    "corporateNumber": "3010405002439",
+    "isOther": false,
+    "recipientTotal": 1645000,
+    "contractSummary": "PMH向け医療機関マスタの自動連携業務",
+    "amount": 1645000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92263
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "菱洋エレクトロ株式会社",
+    "role": "マイナ保険証に係る資格確認用PC端末の購入",
+    "blockTotal": 832000,
+    "name": "菱洋エレクトロ株式会社",
+    "corporateNumber": "8010001060398",
+    "isOther": false,
+    "recipientTotal": 832000,
+    "contractSummary": "マイナ保険証に係る資格確認用PC端末の購入",
+    "amount": 832000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92264
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "社会保険診療報酬支払基金",
+    "role": "PMH事業に係る医療機関等の問合せ対応等業務",
+    "blockTotal": 780000,
+    "name": "社会保険診療報酬支払基金",
+    "corporateNumber": "3010405002439",
+    "isOther": false,
+    "recipientTotal": 780000,
+    "contractSummary": "PMH事業に係る医療機関等の問合せ対応等業務",
+    "amount": 780000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92265
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "リコージャパン株式会社",
+    "role": "顔認証付きカードリーダー端末庁内体験会のためのPC端末の借入業務の実施",
+    "blockTotal": 964000,
+    "name": "リコージャパン株式会社",
+    "corporateNumber": "1010001110829",
+    "isOther": false,
+    "recipientTotal": 964000,
+    "contractSummary": "顔認証付きカードリーダー端末庁内体験会のためのPC端末の借入業務の実施",
+    "amount": 523000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92266
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "リコージャパン株式会社",
+    "role": "顔認証付きカードリーダー端末庁内体験会のためのPC端末の借入業務の実施",
+    "blockTotal": null,
+    "name": "リコージャパン株式会社",
+    "corporateNumber": "1010001110829",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "顔認証付きカードリーダー端末庁内体験会のためのPC端末の借入業務の実施",
+    "amount": 441000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92267
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "富士通Ｊａｐａｎ株式会社ほか",
+    "role": "マイナ保険証に係る顔認証付きカードリーダーの購入",
+    "blockTotal": 664000,
+    "name": "富士通Ｊａｐａｎ株式会社",
+    "corporateNumber": "5010001006767",
+    "isOther": false,
+    "recipientTotal": 187000,
+    "contractSummary": "マイナ保険証に係る顔認証付きカードリーダーの購入",
+    "amount": 187000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92268
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "富士通Ｊａｐａｎ株式会社ほか",
+    "role": "マイナ保険証に係る顔認証付きカードリーダーの購入",
+    "blockTotal": null,
+    "name": "パナソニックコネクト株式会社",
+    "corporateNumber": "3010001129215",
+    "isOther": false,
+    "recipientTotal": 165000,
+    "contractSummary": "マイナ保険証に係る顔認証付きカードリーダーの購入",
+    "amount": 165000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92269
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "富士通Ｊａｐａｎ株式会社ほか",
+    "role": "マイナ保険証に係る顔認証付きカードリーダーの購入",
+    "blockTotal": null,
+    "name": "キヤノンマーケティングジャパン株式会社",
+    "corporateNumber": "5010401008297",
+    "isOther": false,
+    "recipientTotal": 162000,
+    "contractSummary": "マイナ保険証に係る顔認証付きカードリーダーの購入",
+    "amount": 162000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92270
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "富士通Ｊａｐａｎ株式会社ほか",
+    "role": "マイナ保険証に係る顔認証付きカードリーダーの購入",
+    "blockTotal": null,
+    "name": "アトラス情報サービス株式会社",
+    "corporateNumber": "7120001073852",
+    "isOther": false,
+    "recipientTotal": 150000,
+    "contractSummary": "マイナ保険証に係る顔認証付きカードリーダーの購入",
+    "amount": 150000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92271
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "㈱日本レジストリサービス",
+    "role": "医療費助成・予防接種・母子保健等に係る情報連携のためのドメイン名（pmh.go.jp）の登録更新",
+    "blockTotal": 8000,
+    "name": "株式会社日本レジストリサービス",
+    "corporateNumber": "8010001072212",
+    "isOther": false,
+    "recipientTotal": 8000,
+    "contractSummary": "医療費助成・予防接種・母子保健等に係る情報連携のためのドメイン名（pmh.go.jp）の登録更新",
+    "amount": 8000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      92272
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "block": "A",
+    "blockName": "社会保険診療報酬支払基金",
+    "role": "医療費助成・予防接種・母子保健等に係る情報連携の調査研究(オンライン資格確認等システム領域)",
+    "blockTotal": 435265000,
+    "name": "社会保険診療報酬支払基金",
+    "corporateNumber": "3010405002439",
+    "isOther": false,
+    "recipientTotal": 435265000,
+    "contractSummary": "PMHを活用した情報連携におけるオンライン資格確認等システム領域の調査研究",
+    "amount": 435265000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      89953
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "デロイトトーマツコンサルティング合同会社",
+    "role": "医療DX（医療費助成分野）におけるPMHと関連システムとの連携及び運用効率化に係る調査研究等",
+    "blockTotal": 138985000,
+    "name": "デロイトトーマツコンサルティング合同会社",
+    "corporateNumber": "7010001088960",
+    "isOther": false,
+    "recipientTotal": 138985000,
+    "contractSummary": "令和７年度　医療DX（医療費助成分野）におけるPMH（自治体・医療機関等をつなぐ情報連携システム（Public Medical Hub））と関連システムとの連携及び運用効率化に係る調査研究等",
+    "amount": 138985000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 2,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      89954
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "富士通株式会社",
+    "role": "PMHと医療機関等の端末の連携に係る調査研究",
+    "blockTotal": 35455000,
+    "name": "富士通株式会社",
+    "corporateNumber": "1020001071491",
+    "isOther": false,
+    "recipientTotal": 35455000,
+    "contractSummary": "令和7年度　自治体・医療機関等をつなぐ情報連携システム（Public Medical Hub）と医療機関等の端末の連携に係る調査研究",
+    "amount": 35455000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      89955
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "富士通Japan株式会社",
+    "role": "PMHにおける指定難病等の医療費助成の自己負担上限額管理に係る情報連携の実証事業（医療機関等システム領域）",
+    "blockTotal": 23100000,
+    "name": "富士通Ｊａｐａｎ株式会社",
+    "corporateNumber": "5010001006767",
+    "isOther": false,
+    "recipientTotal": 23100000,
+    "contractSummary": "令和7年度　自治体・医療機関等をつなぐ情報連携システム （PMH）における指定難病等の医療費助成の自己負担上限額管理に係る情報連携の実証事業（医療機関等システム領域）",
+    "amount": 23100000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      89956
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社ソフトウエア・サービス",
+    "role": "PMHにおける指定難病等の医療費助成の自己負担上限額管理に係る情報連携の実証事業（医療機関等システム領域）",
+    "blockTotal": 19287000,
+    "name": "株式会社ソフトウェア・サービス",
+    "corporateNumber": "4120001103331",
+    "isOther": false,
+    "recipientTotal": 19287000,
+    "contractSummary": "令和7年度　自治体・医療機関等をつなぐ情報連携システム （PMH）における指定難病等の医療費助成の自己負担上限額管理に係る情報連携の実証事業（医療機関等システム領域）",
+    "amount": 19287000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      89957
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社EMシステムズ",
+    "role": "PMHにおける指定難病等の医療費助成の自己負担上限額管理に係る情報連携の実証事業（薬局等システム領域）",
+    "blockTotal": 88000,
+    "name": "株式会社イーエムシステムズ",
+    "corporateNumber": "8120001053779",
+    "isOther": false,
+    "recipientTotal": 88000,
+    "contractSummary": "令和7年度　自治体・医療機関等をつなぐ情報連携システム （PMH）における指定難病等の医療費助成の自己負担上限額管理に係る情報連携の実証事業（薬局等システム領域）",
+    "amount": 88000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      89958
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "株式会社日本レジストリサービス",
+    "role": "医療費助成・予防接種・母子保健等に係る情報連携のためのドメイン名（pmh.go.jp）の登録更新",
+    "blockTotal": 8000,
+    "name": "株式会社日本レジストリサービス",
+    "corporateNumber": "8010001072212",
+    "isOther": false,
+    "recipientTotal": 8000,
+    "contractSummary": "令和7年度　医療費助成・予防接種・母子保健等に係る情報連携のためのドメイン名（pmh.go.jp）の登録更新",
+    "amount": 8000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      89959
+     ]
+    }
+   }
+  ]
+ },
+ "inspection": {
+  "2024": {
+   "selfCheck": "マイナ保険証を基本とする仕組みへの移行に向けて、マイナ保険証の利用率を向上させるための有効な取組であると考えられ、国費投入の妥当性がある(概算要求提出時点（令和6年8月末時点）での記載)",
+   "improvementDirection": "医療費助成・予防接種・母子保健等に係る情報連携システム基盤と連携するシステムの改修に係る費用について、例えば自治体独自のカスタマイズ等を行っている等の理由から当初想定を上回っており、全国展開に当たっては改善の余地がある(概算要求提出時点（令和6年8月末時点）での記載)",
+   "externalReviewTarget": "書面点検",
+   "externalReviewFinding": "アウトカムについては、定量的なアウトカムの設定を引き続き検討されたい。(概算要求提出時点（令和6年8月末時点）での記載)",
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "外部有識者から提言のあった事項の改善に取り組むとともに、事業の有効性・効率性・成果について、適切かつ的確に検証し、効率的執行に努めるべき。(概算要求提出時点（令和6年8月末時点）での記載)",
+   "reflection": "現状通り",
+   "reflectionDetail": "外部有識者からの意見も参考にしながら必要な取組みを行う。また、引き続き、事業の有効性・効率性・成果について適切かつ的確に検証し、効率的執行に努める。(概算要求提出時点（令和6年8月末時点）での記載)",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2024-4-1",
+    "sha256": "73aa5512b664cb78499c381e6fa3bc786e95500c166bc94f1f3def07f9f388db",
+    "records": [
+     4856
+    ]
+   }
+  },
+  "2025": {
+   "selfCheck": "PMHシステムと連動するオンライン資格確認システムについて、PMH側で必要となる医療機関マスタの自動連係（自動更新）を行うことや、患者がマイナ保険証を利用した際に顔認証付きカードリーダーに表示される画面において当該患者が有する医療費助成の受給者証の種類を表示するとともに個別選択を可能にするなど、PMHの全国展開に向けて必要な対応を行った。​また、令和6年度は400自治体が参加できるよう周知・協力依頼も含め、様々な取組を行ったが、自治体システム標準化の影響もあり、目標数には届かなかった。令和7年度は厚生労働省が自治体向けの補助金を創設しており、令和8年度中に全国規模での導入ができるよう、厚生労働省と連携して、取り組む。",
+   "improvementDirection": "PMHは、オンライン資格確認システム等と連動して稼働しているものであるため、 PMHを活用した情報連携の実証事業にあたっては、オンライン資格確認等システムで改修等の対応が必要である。さらに令和8年度の全国展開に向けて、オンライン資格確認等システム領域の改修等に関する課題を引き続き改善する必要がある。​なお、自治体システム・医療機関システムとの連携については、制度所管である厚生労働省等において補助金を創設することとしており、これまでの課題を共有・改善しつつ、引き続き、更なる対象拡大に向けて連携して取り組んでいく。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "事業の有効性・効率性・成果について、適切かつ的確に検証し、効率的執行に努めるべき。",
+   "reflection": "現状通り",
+   "reflectionDetail": "引き続き、事業の有効性・効率性・成果について適切かつ的確に検証し、効率的執行に努める。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2025-4-1",
+    "sha256": "93248128997ba9cef4ada8f49c4d012dcb5f6fbb72a9a3148e9c07d1ae98184d",
+    "records": [
+     4502
+    ]
+   }
+  },
+  "2026": {
+   "selfCheck": "PMHシステムと連動するオンライン資格確認システムについて、PMH側で必要な改善に伴う改修を行い、令和8年度以降の全国展開に向けた対応を継続的に実施している。\nまた、特に医療費助成分野については、厚生労働省が自治体向けの補助金を創設し、デジタル庁と厚生労働省が連携して自治体対応に取り組んだ結果、600を超える自治体が参加し、当初目標を達成するとともに、全国展開に向けて着実に推進した。",
+   "improvementDirection": "PMHを活用した情報連携には、オンライン資格確認システム側の改修等の対応が必要であり、令和８年度以降の全国展開に向けて、課題を整理しながら引き続き改善を図る必要がある。​また、自治体システムや医療機関システムとの連携については、厚生労働省が実施する補助金事業を活用しながら、対象自治体・医療機関等の更なる拡大に向けて連携して取り組んでいく。",
+   "externalReviewTarget": "書面点検",
+   "externalReviewFinding": "アウトカムについては、定量的なアウトカムの設定を引き続き検討されたい。\n本システム基盤は、マイナンバーの紐づけはできないものか。",
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "外部有識者から提言のあった事項の改善に取り組むとともに、事業の有効性・効率性・成果について適切かつ的確に検証し、効率的執行に努めるべき。",
+   "reflection": "現状通り",
+   "reflectionDetail": "PMHは医療費助成、予防接種、母子保健等の共通基盤であるため、定量的なアウトカムの設定は困難である。各制度所管において定量的なアウトカムの設定を検討することが適当である。\nPMHには各自治体がマイナンバーを紐付けしたデータを格納しているが、医療機関等ではマイナンバー法上、マイナンバーを取り扱うことができないため、外部との情報連携においては、PMHが別途発行した識別子を用いて情報連携が行われる仕組みとなっている。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2026-4-1",
+    "sha256": "6abc32bdc32f8e658d1c040d4bbb4ac0aaaf7c6589000292090a63b58877e242",
+    "records": [
+     4169
+    ]
+   }
+  }
+ }
+}

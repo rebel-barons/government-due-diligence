@@ -1,0 +1,408 @@
+{
+ "id": "20214",
+ "financialSeries": [
+  {
+   "initialBudget": null,
+   "supplementaryBudget": 841916000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 841916000,
+   "expenditure": 0,
+   "nextYearRequest": 112313000,
+   "fiscalYear": 2024,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 0.0,
+   "executionRateReported": 0.0,
+   "unexecuted": 841916000,
+   "changeReason": "「政府実行計画」におけるＬＥＤ照明の導入割合を2030年度までに100％にするという目標に向けて、計画的かつ早急に進める必要があるため。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     25742
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": null,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": 841916000,
+   "reserveFunds": null,
+   "totalBudget": 841916000,
+   "expenditure": 787600000,
+   "nextYearRequest": null,
+   "fiscalYear": 2025,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 93.5,
+   "executionRateReported": 93.5,
+   "unexecuted": 54316000,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     25741
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": null,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": null,
+   "expenditure": null,
+   "nextYearRequest": 151767000,
+   "fiscalYear": 2026,
+   "reportedIn": 2026,
+   "completed": false,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     25740
+    ]
+   },
+   "initialBudgetChangePct": null
+  }
+ ],
+ "restatements": [],
+ "textChanges": [
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "「政府がその事務及び事業に関し温室効果ガスの排出の削減等のため実行すべき措置について定める計画（令和３年１０月２２日閣議決定。"
+    },
+    {
+     "op": " ",
+     "text": "以下、「政府実行計画」という。"
+    },
+    {
+     "op": " ",
+     "text": "）」において、「既存設備を含めた政府全体のＬＥＤ照明の導入割合を２０３０年度までに１００％とする」とされていること等を踏まえて、金融庁が入居する中央合同庁舎第７号館について、ＬＥＤ照明の導入その他の設備等の更新を進めていく必要がある。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     5522
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     5108
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2024,
+   "to": 2025,
+   "changed": true,
+   "similarity": 0.9912,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "中央合同庁舎７号館については、竣工から18年目を迎える中で、自動火災報知設備が耐用年数を迎えるなど、更新が必要な設備・施設が増加している。"
+    },
+    {
+     "op": "+",
+     "text": "中央合同庁舎７号館については、竣工から19年目を迎える中で、自動火災報知設備が耐用年数を迎えるなど、更新が必要な設備・施設が増加している。"
+    },
+    {
+     "op": " ",
+     "text": "特に、LED照明については、「政府実行計画」を踏まえて、計画的かつ早急に進める必要がある。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     5522
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     5108
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "計画的に中央合同庁舎第７号館のＬＥＤ照明の導入等を進める。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     5522
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     5108
+    ]
+   }
+  },
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.9769,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "「政府がその事務及び事業に関し温室効果ガスの排出の削減等のため実行すべき措置について定める計画（令和３年１０月２２日閣議決定。"
+    },
+    {
+     "op": "+",
+     "text": "「政府がその事務及び事業に関し温室効果ガスの排出の削減等のため実行すべき措置について定める計画（令和７年２月１８日閣議決定。"
+    },
+    {
+     "op": " ",
+     "text": "以下、「政府実行計画」という。"
+    },
+    {
+     "op": " ",
+     "text": "）」において、「既存設備を含めた政府全体のＬＥＤ照明の導入割合を２０３０年度までに１００％とする」とされていること等を踏まえて、金融庁が入居する中央合同庁舎第７号館について、ＬＥＤ照明の導入その他の設備等の更新を進めていく必要がある。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     5108
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     4706
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.9258,
+   "added": 2,
+   "removed": 2,
+   "lines": [
+    {
+     "op": "-",
+     "text": "中央合同庁舎７号館については、竣工から19年目を迎える中で、自動火災報知設備が耐用年数を迎えるなど、更新が必要な設備・施設が増加している。"
+    },
+    {
+     "op": "-",
+     "text": "特に、LED照明については、「政府実行計画」を踏まえて、計画的かつ早急に進める必要がある。"
+    },
+    {
+     "op": "+",
+     "text": "中央合同庁舎７号館については、竣工から20年目を迎える中で、照明制御設備が耐用年数を迎えるなど、更新が必要な設備・施設が増加している。"
+    },
+    {
+     "op": "+",
+     "text": "特に、LED照明の導入については、「政府実行計画」を踏まえて、計画的かつ早急に進める必要がある。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     5108
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     4706
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "計画的に中央合同庁舎第７号館のＬＥＤ照明の導入等を進める。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     5108
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     4706
+    ]
+   }
+  }
+ ],
+ "schedule": [
+  {
+   "reviewYear": 2024,
+   "startYear": 2025,
+   "endYear": 2030,
+   "noEndPlanned": false,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     5522
+    ]
+   }
+  },
+  {
+   "reviewYear": 2025,
+   "startYear": 2025,
+   "endYear": 2030,
+   "noEndPlanned": false,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     5108
+    ]
+   }
+  },
+  {
+   "reviewYear": 2026,
+   "startYear": 2025,
+   "endYear": 2030,
+   "noEndPlanned": false,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     4706
+    ]
+   }
+  }
+ ],
+ "kpiChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "removed": [],
+   "added": [],
+   "targetChanges": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "removed": [],
+   "added": [],
+   "targetChanges": []
+  }
+ ],
+ "recipients": {
+  "2024": {
+   "recipientCount": 0,
+   "total": null,
+   "hhi": null,
+   "top": [],
+   "rowsWithoutName": 0
+  },
+  "2025": {
+   "recipientCount": 1,
+   "total": 0,
+   "hhi": null,
+   "top": [
+    {
+     "name": "第二期霞が関Ｒ７株式会社",
+     "amount": 0,
+     "share": null
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2026": {
+   "recipientCount": 1,
+   "total": 787600000,
+   "hhi": 10000,
+   "top": [
+    {
+     "name": "第二期霞が関Ｒ７株式会社",
+     "amount": 787600000,
+     "share": 100.0
+    }
+   ],
+   "rowsWithoutName": 0
+  }
+ },
+ "recipientChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "enteredTop5": [
+    "第二期霞が関Ｒ７株式会社"
+   ],
+   "leftTop5": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "enteredTop5": [],
+   "leftTop5": []
+  }
+ ]
+}

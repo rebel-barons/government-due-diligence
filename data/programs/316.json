@@ -1,0 +1,2860 @@
+{
+ "id": "316",
+ "name": "個人情報の利活用及び監督に必要な経費",
+ "ministry": "個人情報保護委員会",
+ "policyMinistry": "個人情報保護委員会",
+ "selection": {
+  "rankInMinistry": 2,
+  "metric": 238539000
+ },
+ "reviewYears": [
+  2024,
+  2025,
+  2026
+ ],
+ "sheets": {
+  "2024": {
+   "name": "個人情報の利活用及び監督に必要な経費",
+   "ministry": "個人情報保護委員会",
+   "policyMinistry": "個人情報保護委員会",
+   "bureau": "事務局 / 参事官（個人情報）",
+   "purpose": "当事業は、個人情報の保護に関する法律（以下「個人情報保護法」という。）に基づき、「個人情報の適正かつ効果的な活用が新たな産業の創出並びに活力ある経済社会及び豊かな国民生活の実現に資するものであることその他の個人情報の有用性に配慮しつつ、個人の権利利益を保護する」ための事業である。",
+   "issues": "・2023年４月の令和３年改正法の全面施行に伴い、地方公共団体等についても、個人情報保護法により全国共通のルールが適用された。こうした所掌事務の拡大に対応するため、引き続き個人情報保護委員会の体制強化と更なる専門性の向上を図るとともに、官民や地域の枠を越え、さらには国境を越えたデータ流通や社会全体のデジタル化に対応した個人の権利利益の保護の要請に対応する。／・個人情報等の適正な取扱いを確保するため、国内外の事業者に対して適切かつ効率的・効果的な監督を行うとともに、行政機関等に対し積極的な調査を行い効果的な監視を行う。また、事業者及び行政機関等に対し、安全管理措置等に関する周知広報に積極的に取り組む。／・デジタル技術の急速な進展等、個人情報等をめぐる国内外の状況変化等に適時適切に対応するため、多様な関係者とコミュニケーションを図りながら、個人情報の有用性に配慮しつつ、個人の権利利益を保護するための取組を行う。／・2023年度に実施した実地調査等において、国の行政機関等、地方公共団体等における安全管理措置について、改善を要する事項が複数認められた。そのため、今後も実地調査等を実施するとともに、安全管理措置等に関する周知・広報を積極的に行うことで、国の行政機関等、地方公共団体等、事業者における安全管理措置の底上げを図る必要がある。",
+   "overview": "個人情報保護法において、「個人情報の適正かつ効果的な活用が新たな産業の創出並びに活力ある経済社会及び豊かな国民生活の実現に資するものであることその他の個人情報の有用性に配慮しつつ、個人の権利利益を保護するため、個人情報の適正な取扱いの確保を図ること」が個人情報保護委員会の任務とされており、その任務を達成するため、個人情報の保護及び利活用に関する施策を推進することとする。",
+   "overviewUrl": "https://www.ppc.go.jp/aboutus/commission/",
+   "category": "前年度事業",
+   "startYear": 2015,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     219
+    ]
+   }
+  },
+  "2025": {
+   "name": "個人情報の利活用及び監督に必要な経費",
+   "ministry": "個人情報保護委員会",
+   "policyMinistry": "個人情報保護委員会",
+   "bureau": "事務局 / 参事官（個人情報）",
+   "purpose": "当事業は、個人情報の保護に関する法律（以下「個人情報保護法」という。）に基づき、「個人情報の適正かつ効果的な活用が新たな産業の創出並びに活力ある経済社会及び豊かな国民生活の実現に資するものであることその他の個人情報の有用性に配慮しつつ、個人の権利利益を保護する」ための事業である。",
+   "issues": "・2023年４月の令和３年改正法の全面施行に伴い、地方公共団体等についても、個人情報保護法により全国共通のルールが適用された。こうした所掌事務の拡大に対応するため、引き続き個人情報保護委員会の体制強化と更なる専門性の向上を図るとともに、官民や地域の枠を越え、さらには国境を越えたデータ流通や社会全体のデジタル化に対応した個人の権利利益の保護の要請に対応する。／・個人情報等の適正な取扱いを確保するため、国内外の事業者に対して適切かつ効率的・効果的な監督を行うとともに、行政機関等に対し積極的な調査を行い効果的な監視を行う。また、事業者及び行政機関等に対し、安全管理措置等に関する周知広報に積極的に取り組む。／・デジタル技術の急速な進展等、個人情報等をめぐる国内外の状況変化等に適時適切に対応するため、多様な関係者とコミュニケーションを図りながら、個人情報の有用性に配慮しつつ、個人の権利利益を保護するための取組を行う。／・実施した実地調査等において、国の行政機関等、地方公共団体等における安全管理措置について、改善を要する事項が複数認められた。そのため、今後も実地調査等を実施するとともに、安全管理措置等に関する周知・広報を積極的に行うことで、国の行政機関等、地方公共団体等、事業者における安全管理措置の底上げを図る必要がある。",
+   "overview": "個人情報保護法において、「個人情報の適正かつ効果的な活用が新たな産業の創出並びに活力ある経済社会及び豊かな国民生活の実現に資するものであることその他の個人情報の有用性に配慮しつつ、個人の権利利益を保護するため、個人情報の適正な取扱いの確保を図ること」が個人情報保護委員会の任務とされており、その任務を達成するため、個人情報の保護及び利活用に関する施策を推進することとする。",
+   "overviewUrl": "https://www.ppc.go.jp/aboutus/commission/",
+   "category": "前年度事業",
+   "startYear": 2015,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     210
+    ]
+   }
+  },
+  "2026": {
+   "name": "個人情報の利活用及び監督に必要な経費",
+   "ministry": "個人情報保護委員会",
+   "policyMinistry": "個人情報保護委員会",
+   "bureau": "事務局 / 参事官（個人情報）",
+   "purpose": "当事業は、個人情報の保護に関する法律（以下「個人情報保護法」という。）に基づき、「個人情報の適正かつ効果的な活用が新たな産業の創出並びに活力ある経済社会及び豊かな国民生活の実現に資するものであることその他の個人情報の有用性に配慮しつつ、個人の権利利益を保護する」ための事業である。",
+   "issues": "・2023年４月の令和３年改正法の全面施行に伴い、地方公共団体等についても、個人情報保護法により全国共通のルールが適用された。こうした所掌事務の拡大に対応するため、引き続き個人情報保護委員会の体制強化と更なる専門性の向上を図るとともに、官民や地域の枠を越え、さらには国境を越えたデータ流通や社会全体のデジタル化に対応した個人の権利利益の保護の要請に対応する。\n・個人情報等の適正な取扱いを確保するため、国内外の事業者に対して適切かつ効率的・効果的な監督を行うとともに、行政機関等に対し積極的な調査を行い効果的な監視を行う。また、事業者及び行政機関等に対し、安全管理措置等に関する周知広報に積極的に取り組む。\n・AI等のデジタル技術の急速な進展等、個人情報等をめぐる国内外の状況変化等に適時適切に対応するため、多様な関係者とコミュニケーションを図りながら、個人情報の有用性に配慮しつつ、個人の権利利益を保護するための取組を行う。\n・実施した実地調査等において、国の行政機関等、地方公共団体等における安全管理措置について、改善を要する事項が複数認められた。そのため、今後も実地調査等を実施するとともに、安全管理措置等に関する周知・広報を積極的に行うことで、国の行政機関等、地方公共団体等、事業者における安全管理措置の底上げを図る必要がある。",
+   "overview": "個人情報保護法において、「個人情報の適正かつ効果的な活用が新たな産業の創出並びに活力ある経済社会及び豊かな国民生活の実現に資するものであることその他の個人情報の有用性に配慮しつつ、個人の権利利益を保護するため、個人情報の適正な取扱いの確保を図ること」が個人情報保護委員会の任務とされており、その任務を達成するため、個人情報の保護及び利活用に関する施策を推進することとする。",
+   "overviewUrl": "https://www.ppc.go.jp/aboutus/commission/",
+   "category": "前年度事業",
+   "startYear": 2015,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     202
+    ]
+   }
+  }
+ },
+ "financials": {
+  "2024": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 137899999,
+    "supplementaryBudget": -1800000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": -15000000,
+    "totalBudget": 121099999,
+    "expenditure": 92000000,
+    "nextYearRequest": 337006000,
+    "executionRateReported": 76.0,
+    "changeReason": "政府情報システム経費は、デジタル庁に一括計上。\n「新たな成長推進枠」188百万円。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      856
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 280625000,
+    "supplementaryBudget": 23300000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": 20479000,
+    "totalBudget": 324404000,
+    "expenditure": 281500000,
+    "nextYearRequest": 348491000,
+    "executionRateReported": 86.8,
+    "changeReason": "「重要政策推進枠」130百万円。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      855
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 252000000,
+    "supplementaryBudget": 20000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 272000000,
+    "expenditure": 184087000,
+    "nextYearRequest": 279000000,
+    "executionRateReported": 67.7,
+    "changeReason": "【主な増減理由】\n・令和４年４月施行の行政機関及び独立行政法人等に係る規律や、令和５年４月施行の地方公共団体の機関及び地方独立行政法人に係る規律などについて、その施行状況把握に係る経費\n・個人情報等の適正な取扱いに関する諸外国の法制度や、個人情報等を取り巻く最新の動向把握に係る経費\n・デジタル技術の飛躍的な進展による個人情報を取り巻く環境の急速な変化を踏まえ、国内外における個人情報に関連するデータ活用の実態把握に係る経費\n・漏えい等事案の報告について、セキュリティ専門機関も活用した適切な対応に係る経費\n・個人データの第三者提供を行う事業者における、個人情報の取扱いに関する実態把握に係る経費\n\n【要望額】\n　6年度要望額107百万円",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      854
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 238539000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 238539000,
+    "expenditure": null,
+    "nextYearRequest": 266133000,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      853
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 137899999,
+    "supplementaryBudget": -1800000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": -15000000,
+    "totalBudget": 121099999,
+    "expenditure": 92000000,
+    "nextYearRequest": 337006000,
+    "executionRateReported": 76.0,
+    "changeReason": "政府情報システム経費は、デジタル庁に一括計上。\n「新たな成長推進枠」188百万円。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1030
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 280625000,
+    "supplementaryBudget": 23300000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": 20479000,
+    "totalBudget": 324404000,
+    "expenditure": 281500000,
+    "nextYearRequest": 348491000,
+    "executionRateReported": 86.8,
+    "changeReason": "「重要政策推進枠」130百万円。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1029
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 252000000,
+    "supplementaryBudget": 20000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 272000000,
+    "expenditure": 184087000,
+    "nextYearRequest": 279000000,
+    "executionRateReported": 67.7,
+    "changeReason": "【主な増減理由】\n・令和４年４月施行の行政機関及び独立行政法人等に係る規律や、令和５年４月施行の地方公共団体の機関及び地方独立行政法人に係る規律などについて、その施行状況把握に係る経費\n・個人情報等の適正な取扱いに関する諸外国の法制度や、個人情報等を取り巻く最新の動向把握に係る経費\n・デジタル技術の飛躍的な進展による個人情報を取り巻く環境の急速な変化を踏まえ、国内外における個人情報に関連するデータ活用の実態把握に係る経費\n・漏えい等事案の報告について、セキュリティ専門機関も活用した適切な対応に係る経費\n・個人データの第三者提供を行う事業者における、個人情報の取扱いに関する実態把握に係る経費\n\n【要望額】\n　6年度要望額107百万円",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1028
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 238539000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 238539000,
+    "expenditure": 99431000,
+    "nextYearRequest": 266133000,
+    "executionRateReported": 41.7,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1027
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 259775000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 259775000,
+    "expenditure": null,
+    "nextYearRequest": 284483000,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1026
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 137899999,
+    "supplementaryBudget": -1800000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": -15000000,
+    "totalBudget": 121099999,
+    "expenditure": 92000000,
+    "nextYearRequest": 337006000,
+    "executionRateReported": 76.0,
+    "changeReason": "政府情報システム経費は、デジタル庁に一括計上。\n「新たな成長推進枠」188百万円。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1191
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 280625000,
+    "supplementaryBudget": 23300000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": 20479000,
+    "totalBudget": 324404000,
+    "expenditure": 281500000,
+    "nextYearRequest": 348491000,
+    "executionRateReported": 86.8,
+    "changeReason": "「重要政策推進枠」130百万円。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1190
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 252000000,
+    "supplementaryBudget": 20000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 272000000,
+    "expenditure": 184087000,
+    "nextYearRequest": 279000000,
+    "executionRateReported": 67.7,
+    "changeReason": "【主な増減理由】\n・令和４年４月施行の行政機関及び独立行政法人等に係る規律や、令和５年４月施行の地方公共団体の機関及び地方独立行政法人に係る規律などについて、その施行状況把握に係る経費\n・個人情報等の適正な取扱いに関する諸外国の法制度や、個人情報等を取り巻く最新の動向把握に係る経費\n・デジタル技術の飛躍的な進展による個人情報を取り巻く環境の急速な変化を踏まえ、国内外における個人情報に関連するデータ活用の実態把握に係る経費\n・漏えい等事案の報告について、セキュリティ専門機関も活用した適切な対応に係る経費\n・個人データの第三者提供を行う事業者における、個人情報の取扱いに関する実態把握に係る経費\n\n【要望額】\n　6年度要望額107百万円",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1189
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 238539000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 238539000,
+    "expenditure": 99431000,
+    "nextYearRequest": 266133000,
+    "executionRateReported": 41.7,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1188
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 259775000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 259775000,
+    "expenditure": 167297000,
+    "nextYearRequest": 284483000,
+    "executionRateReported": 64.4,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1187
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2026,
+    "initialBudget": 253598000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 253598000,
+    "expenditure": null,
+    "nextYearRequest": 305598000,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1186
+     ]
+    }
+   }
+  ]
+ },
+ "kpis": {
+  "2024": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "認定個人情報保護団体の対象事業者に対して研修会を実施し、対象事業者の個人情報保護法の基礎的な理解を深め、個人情報等の適正な取扱いにつなげる。なお、令和４年度までは１回の研修会の参加者を50人としていたが、令和５年度からは１回の参加者を100人としている。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      4474,
+      4476,
+      4477,
+      4478,
+      4479,
+      4484,
+      4485,
+      4486,
+      4487,
+      4488,
+      4489,
+      4490,
+      4491,
+      4492,
+      4493,
+      4494,
+      4495
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "個人情報の適正な取扱いを確保するため、国の行政機関等、地方公共団体等に対して実地調査等を実施する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      4475,
+      4480,
+      4481,
+      4482,
+      4483,
+      4496,
+      4497,
+      4498,
+      4499
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "認定個人情報保護団体の対象事業者に対して研修会を実施し、対象事業者の個人情報保護法の基礎的な理解を深め、個人情報等の適正な取扱いにつなげる。なお、令和４年度までは１回の研修会の参加者を50人としていたが、令和５年度からは１回の参加者を100人としている。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      4541
+     ]
+    }
+   },
+   {
+    "number": "102",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "個人情報の適正な取扱いを確保するため、国の行政機関等、地方公共団体等に対して実地調査等を実施する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      4542
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "認定個人情報保護団体の対象事業者向け研修会の開催",
+    "indicator": "認定個人情報保護団体の対象事業者向け研修会の開催件数",
+    "unit": "件",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      4543,
+      4544,
+      4545,
+      4546
+     ]
+    }
+   },
+   {
+    "number": "202",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "国の行政機関等、地方公共団体等に対する実地調査等の実施",
+    "indicator": "実地調査等の実施件数",
+    "unit": "件",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      4547,
+      4548,
+      4549,
+      4550
+     ]
+    }
+   },
+   {
+    "number": "301",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "認定個人情報保護団体対象事業者向け研修会における一定の満足度の確保",
+    "indicator": "研修会開催後のアンケート（４段階）における、「とても満足」「やや満足」の占める割合",
+    "unit": "%",
+    "direction": "上がると良い指標",
+    "dataSource": "令和５年度 「認定個人情報保護団体 対象事業者向け実務研修会」の運営業務　実績報告書",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      4551,
+      4552,
+      4553,
+      4554
+     ]
+    }
+   },
+   {
+    "number": "401",
+    "type": "アウトカム",
+    "period": "中期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "認定個人情報保護団体数",
+    "indicator": "認定個人情報保護団体として認定されている団体数",
+    "unit": "%",
+    "direction": "上がると良い指標",
+    "dataSource": "団体数の確認",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      4555,
+      4556,
+      4557,
+      4558
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "個人情報等の適正かつ効果的な活用の促進",
+    "indicator": "-",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "認定個人情報保護団体の対象事業者による個人情報等の適正な取扱いについて、定量的に評価することが困難なため。",
+    "qualitativeResult": "認定個人情報保護団体の対象事業者向け研修会について計10回開催し、研修会参加者からの90％以上の満足度を確保し、認定個人情報保護団体数については微減したものの概ね維持をした。これら取組全体により、個人情報等の適正かつ効果的な活用の促進を行った。",
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      4559,
+      4560,
+      4561,
+      4562
+     ]
+    }
+   },
+   {
+    "number": "502",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "国の行政機関等、地方公共団体等における安全管理措置の底上げ",
+    "indicator": "国の行政機関等、地方公共団体等における漏えい等報告の件数（法令上報告が義務付けられているもの）※2025年度より「施行状況調査の結果における、安全管理措置の規定に未整備項目がない国の行政機関等、地方公共団体等の割合」に成果指標を変更",
+    "unit": "件",
+    "direction": "下がると良い指標",
+    "dataSource": "『個人情報保護委員会年次報告』※　成果目標（長期アウトカム）の定量的な成果指標である「国の行政機関等、地方公共団体等における漏えい等報告の件数（法令上報告が義務付けられているもの）」について、2022年度より国の行政機関等に対して個人情報保護法に基づく漏えい等報告が義務付けられたため、2022年度以降の数値を記載する。また、地方公共団体等に対しては2023年度より義務付けられたため、2023年度の活動実績からは、地方公共団体等における漏えい等報告の件数も含めて計上する。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      4563,
+      4564,
+      4565,
+      4566,
+      4567,
+      4568,
+      4569,
+      4570
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "認定個人情報保護団体の対象事業者に対して研修会を実施し、対象事業者の個人情報保護法の基礎的な理解を深め、個人情報等の適正な取扱いにつなげる。なお、2022年度までは1回の研修会の参加者を50人としていたが、2023年度からは1回の参加者を100人としている。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      4576
+     ]
+    }
+   },
+   {
+    "number": "102",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "個人情報の適正な取扱いを確保するため、国の行政機関等、地方公共団体等に対して実地調査等を実施する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      4577
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "認定個人情報保護団体の対象事業者向け研修会の開催",
+    "indicator": "認定個人情報保護団体の対象事業者向け研修会の開催件数",
+    "unit": "件",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2020": 6.0,
+      "2021": 8.0,
+      "2022": 10.0,
+      "2023": 10.0,
+      "2024": 10.0,
+      "2025": 10.0,
+      "2026": 10.0
+     },
+     "actual": {
+      "2020": 6.0,
+      "2021": 8.0,
+      "2022": 10.0,
+      "2023": 10.0,
+      "2024": 10.0,
+      "2025": 10.0
+     },
+     "achievement": {
+      "2020": 100.0,
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      4578,
+      4579,
+      4580,
+      4581
+     ]
+    }
+   },
+   {
+    "number": "202",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "国の行政機関等、地方公共団体等に対する実地調査等の実施",
+    "indicator": "実地調査等の実施件数",
+    "unit": "件",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2022": 20.0,
+      "2023": 70.0,
+      "2024": 55.0,
+      "2025": 55.0,
+      "2026": 55.0
+     },
+     "actual": {
+      "2022": 26.0,
+      "2023": 65.0,
+      "2024": 56.0,
+      "2025": 51.0
+     },
+     "achievement": {
+      "2022": 130.0,
+      "2023": 92.9,
+      "2024": 101.8,
+      "2025": 92.7
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      4582,
+      4583,
+      4584,
+      4585
+     ]
+    }
+   },
+   {
+    "number": "301",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "認定個人情報保護団体対象事業者向け研修会における一定の満足度の確保",
+    "indicator": "研修会開催後のアンケート(4段階)における、「とても満足」「やや満足」の占める割合",
+    "unit": "%",
+    "direction": "上がると良い指標",
+    "dataSource": "令和６年度「認定個人情報保護団体対象事業者向け実務研修会」の運営業務実績報告書",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2024": 1.0
+     },
+     "target": {
+      "2021": 80.0,
+      "2022": 93.0,
+      "2023": 90.0,
+      "2024": 90.0,
+      "2025": 90.0,
+      "2026": 90.0
+     },
+     "actual": {
+      "2021": 92.0,
+      "2022": 94.0,
+      "2023": 93.0,
+      "2024": 90.0,
+      "2025": 92.0
+     },
+     "achievement": {
+      "2021": 115.0,
+      "2022": 101.1,
+      "2023": 103.3,
+      "2024": 100.0,
+      "2025": 102.2
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      4586,
+      4587,
+      4588,
+      4589
+     ]
+    }
+   },
+   {
+    "number": "302",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "国の行政機関等、地方公共団体等における安全管理措置の底上げ",
+    "indicator": "施行状況調査の結果における、安全管理措置の規定に未整備項目がない国の行政機関等、地方公共団体等の割合\n\n※前年度においては、長期アウトカムの成果指標として用いていたが、「アクティビティの成果や有効性を早期に的確に検証するための目標・指標」という短期アウトカムの趣旨に合致することから、本指標を短期アウトカムに変更した。",
+    "unit": "%",
+    "direction": "上がると良い指標",
+    "dataSource": "施行状況調査において、国の行政機関等、地方公共団体等から\n受けた報告結果。\n（※）2024年度調査（2025年度実施）からより正確な実態把握のため選択肢を細分化した。そのため、2024年度欄に記載の割合には、情報セキュリティポリシー等に同様の規定があることを理由に規定を定めているとした機関が含まれている。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2027": 1.0
+     },
+     "target": {
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0,
+      "2026": 100.0,
+      "2027": 100.0
+     },
+     "actual": {
+      "2023": 57.9,
+      "2024": 78.1
+     },
+     "achievement": {
+      "2023": 57.9,
+      "2024": 78.1
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      4590,
+      4591,
+      4592,
+      4593
+     ]
+    }
+   },
+   {
+    "number": "401",
+    "type": "アウトカム",
+    "period": "中期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "認定個人情報保護団体数",
+    "indicator": "認定個人情報保護団体として認定されている団体数",
+    "unit": "箇所",
+    "direction": "上がると良い指標",
+    "dataSource": "団体数の確認\n（注）2025年度末に合併前の2団体が解散したため、団体数も2団体減少したが、年度明けに合併後の法人が新たに認定個人情報保護団体となった。2026年度当初の団体数は40団体。\n\n＜参考指標（2026年度より設定）＞　\n認定個人情報保護団体の対象事業者数\n・2023年度末：30,368社\n・2024年度末：27,110社\n・2025年度末：26,028社\n（・2026年度当初：26,971社）（※）\n（※）2024年度末に比べて2026年度当初の対象事業者数が減少している要因としては、各団体における対象事業者の増減に加え、2026年度当初の合併に伴う重複対象事業者分の減少が挙げられる。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2024": 1.0
+     },
+     "target": {
+      "2022": 43.0,
+      "2023": 45.0,
+      "2024": 45.0,
+      "2025": 42.0,
+      "2026": 40.0
+     },
+     "actual": {
+      "2021": 41.0,
+      "2022": 43.0,
+      "2023": 44.0,
+      "2024": 41.0,
+      "2025": 39.0
+     },
+     "achievement": {
+      "2022": 100.0,
+      "2023": 97.8,
+      "2024": 91.1,
+      "2025": 92.9
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      4594,
+      4595,
+      4596,
+      4597
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "個人情報等の適正かつ効果的な活用の促進",
+    "indicator": "-",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "認定個人情報保護団体の対象事業者による個人情報等の適正な取扱いについて、定量的に評価することが困難なため。",
+    "qualitativeResult": "認定個人情報保護団体の対象事業者向け研修会について計10回開催し、研修会参加者からの90％以上（2023年度:93％、2024年度:90％、2025年度:92％）の高い満足度を維持し、認定個人情報保護団体数は合併により微減したものの概ね維持をした。これら取組全体により、個人情報等の適正かつ効果的な活用の促進を行った。",
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      4598,
+      4599,
+      4600,
+      4601,
+      4602,
+      4603,
+      4604,
+      4605
+     ]
+    }
+   },
+   {
+    "number": "502",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "国の行政機関等、地方公共団体等における安全管理措置の底上げ",
+    "indicator": "施行状況調査の結果における、安全管理措置の規定に未整備項目がない国の行政機関等、地方公共団体等の割合\n\n※2026年度より短期アウトカムに変更。",
+    "unit": "%",
+    "direction": "上がると良い指標",
+    "dataSource": "施行状況調査において、国の行政機関等、地方公共団体等から受けた報告結果。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2027": 1.0
+     },
+     "target": {
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0,
+      "2026": 100.0,
+      "2027": 100.0
+     },
+     "actual": {
+      "2023": 57.9,
+      "2024": 78.1
+     },
+     "achievement": {
+      "2023": 57.9,
+      "2024": 78.1
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      4606,
+      4607,
+      4608,
+      4609,
+      4610,
+      4611,
+      4612,
+      4613
+     ]
+    }
+   }
+  ]
+ },
+ "recipients": {
+  "2024": [
+   {
+    "block": "A",
+    "blockName": "株式会社野村総合研究所ほか",
+    "role": "一般競争契約（総合評価）",
+    "blockTotal": 70194000,
+    "name": "株式会社野村総合研究所",
+    "corporateNumber": "4010001054032",
+    "isOther": false,
+    "recipientTotal": 26400000,
+    "contractSummary": "ウェアラブル端末により取得した生体情報等を活用する技術・サービスに関する海外・国内動向調査",
+    "amount": 26400000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 84.4,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      4637
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社野村総合研究所ほか",
+    "role": "一般競争契約（総合評価）",
+    "blockTotal": null,
+    "name": "渥美坂井法律事務所弁護士法人",
+    "corporateNumber": "4010005021094",
+    "isOther": false,
+    "recipientTotal": 19800000,
+    "contractSummary": "個人情報保護に関する海外動向調査",
+    "amount": 19800000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 99.8,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      4638
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社野村総合研究所ほか",
+    "role": "一般競争契約（総合評価）",
+    "blockTotal": null,
+    "name": "株式会社日本総合研究所",
+    "corporateNumber": "4010701026082",
+    "isOther": false,
+    "recipientTotal": 12800000,
+    "contractSummary": "個人情報保護に係る主要課題に関する海外・国内動向調査",
+    "amount": 12800000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 3,
+    "winRate": 94.9,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      4639
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社野村総合研究所ほか",
+    "role": "一般競争契約（総合評価）",
+    "blockTotal": null,
+    "name": "株式会社ファイブドライブ",
+    "corporateNumber": "4010001095076",
+    "isOther": false,
+    "recipientTotal": 11194000,
+    "contractSummary": "個人データの漏えい等事案の対応に関する後方支援業務",
+    "amount": 11194000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 3,
+    "winRate": 80.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      4640
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ぎょうせいほか",
+    "role": "一般競争契約（最低価格）",
+    "blockTotal": 105191000,
+    "name": "株式会社ぎょうせい",
+    "corporateNumber": "1010001100425",
+    "isOther": false,
+    "recipientTotal": 29524000,
+    "contractSummary": "地方公共団体における個人情報保護法施行条例等に関する分析等業務",
+    "amount": 29524000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 99.5,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      4641
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ぎょうせいほか",
+    "role": "一般競争契約（最低価格）",
+    "blockTotal": null,
+    "name": "株式会社東京商工リサーチ",
+    "corporateNumber": "5010001134287",
+    "isOther": false,
+    "recipientTotal": 20829000,
+    "contractSummary": "改正個人情報保護法に関する施行状況等調査",
+    "amount": 20829000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 70.6,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      4642
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ぎょうせいほか",
+    "role": "一般競争契約（最低価格）",
+    "blockTotal": null,
+    "name": "株式会社野村総合研究所",
+    "corporateNumber": "4010001054032",
+    "isOther": false,
+    "recipientTotal": 12100000,
+    "contractSummary": "行政機関等における個人情報保護法に基づく個人情報ファイルの管理状況等に係る調査業務",
+    "amount": 12100000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 83.6,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      4643
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ぎょうせいほか",
+    "role": "一般競争契約（最低価格）",
+    "blockTotal": null,
+    "name": "渥美坂井法律事務所弁護士法人",
+    "corporateNumber": "4010005021094",
+    "isOther": false,
+    "recipientTotal": 9900000,
+    "contractSummary": "個人情報保護に関する諸外国法制度調査",
+    "amount": 9900000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 81.8,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      4644
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ぎょうせいほか",
+    "role": "一般競争契約（最低価格）",
+    "blockTotal": null,
+    "name": "ワールドインテリジェンスパートナーズジャパン株式会社",
+    "corporateNumber": "2010001113277",
+    "isOther": false,
+    "recipientTotal": 8712000,
+    "contractSummary": "諸外国の個人データ保護機関による監視・監督等に関する調査",
+    "amount": 8712000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 6,
+    "winRate": 58.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      4645
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ぎょうせいほか",
+    "role": "一般競争契約（最低価格）",
+    "blockTotal": null,
+    "name": "ガートナージャパン株式会社",
+    "corporateNumber": "6010401096936",
+    "isOther": false,
+    "recipientTotal": 7590000,
+    "contractSummary": "クラウドサービスに係る個人情報の取扱状況等に関する調査",
+    "amount": 7590000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 57.5,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      4646
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ぎょうせいほか",
+    "role": "一般競争契約（最低価格）",
+    "blockTotal": null,
+    "name": "株式会社アズコムデータセキュリティ",
+    "corporateNumber": "6030001066131",
+    "isOther": false,
+    "recipientTotal": 6930000,
+    "contractSummary": "共同利用についての通知等に関する調査",
+    "amount": 6930000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      4647
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ぎょうせいほか",
+    "role": "一般競争契約（最低価格）",
+    "blockTotal": null,
+    "name": "株式会社ヒップ",
+    "corporateNumber": "7011001055661",
+    "isOther": false,
+    "recipientTotal": 4703000,
+    "contractSummary": "令和５年度「認定個人情報保護団体　対象事業者向けセミナー」開催に伴う運営業務",
+    "amount": 4703000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 97.8,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      4648
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ぎょうせいほか",
+    "role": "一般競争契約（最低価格）",
+    "blockTotal": null,
+    "name": "株式会社ゴートップ",
+    "corporateNumber": "7190001010262",
+    "isOther": false,
+    "recipientTotal": 2516000,
+    "contractSummary": "「安全管理措置等に関する地方公共団体向け説明会」の運営支援業務",
+    "amount": 2516000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      4649
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社ぎょうせいほか",
+    "role": "一般競争契約（最低価格）",
+    "blockTotal": null,
+    "name": "株式会社オーエムシー",
+    "corporateNumber": "9011101039249",
+    "isOther": false,
+    "recipientTotal": 2387000,
+    "contractSummary": "令和５年度 「認定個人情報保護団体対象事業者向け実務研修会」の運営業務",
+    "amount": 2387000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 4,
+    "winRate": 37.4,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      4650
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社オーエムシーほか",
+    "role": "随意契約（少額）",
+    "blockTotal": 3365000,
+    "name": "株式会社オーエムシーほか",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 3365000,
+    "contractSummary": "令和５年度「認定個人情報保護団体連絡会」運営業務の実施ほか",
+    "amount": 3365000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      4651
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "個人Ａほか",
+    "role": "旅費",
+    "blockTotal": 5278000,
+    "name": "個人Ａほか",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 5278000,
+    "contractSummary": "その他",
+    "amount": 5278000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      4652
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "その他",
+    "role": "諸謝金",
+    "blockTotal": 23000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 23000,
+    "contractSummary": "その他",
+    "amount": 23000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      4653
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "その他",
+    "role": "その他",
+    "blockTotal": 36000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 36000,
+    "contractSummary": "その他",
+    "amount": 36000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      4654
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "block": "A",
+    "blockName": "第一法規株式会社ほか",
+    "role": "一般競争入札（最低価格）",
+    "blockTotal": 61827000,
+    "name": "第一法規株式会社",
+    "corporateNumber": "7010401017486",
+    "isOther": false,
+    "recipientTotal": 21340000,
+    "contractSummary": "行政機関等における個人情報保護法の運用状況等に係る調査",
+    "amount": 21340000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 69.3,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      4607
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "第一法規株式会社ほか",
+    "role": "一般競争入札（最低価格）",
+    "blockTotal": null,
+    "name": "株式会社ぎょうせい",
+    "corporateNumber": "1010001100425",
+    "isOther": false,
+    "recipientTotal": 16478000,
+    "contractSummary": "地方公共団体における個人情報保護法施行条例等に関する分析結果に係るフォローアップ等業務",
+    "amount": 16478000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 94.9,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      4608
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "第一法規株式会社ほか",
+    "role": "一般競争入札（最低価格）",
+    "blockTotal": null,
+    "name": "有限会社ビジョンブリッジ",
+    "corporateNumber": "3011102030410",
+    "isOther": false,
+    "recipientTotal": 7646000,
+    "contractSummary": "個人情報保護制度に関する地方公共団体担当者研修会の運営等業務",
+    "amount": 7646000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 36.7,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      4609
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "第一法規株式会社ほか",
+    "role": "一般競争入札（最低価格）",
+    "blockTotal": null,
+    "name": "株式会社アズコムデータセキュリティ",
+    "corporateNumber": "6030001066131",
+    "isOther": false,
+    "recipientTotal": 6600000,
+    "contractSummary": "中小規模事業者における個人情報等の安全管理措置に関する実態調査",
+    "amount": 6600000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 76.8,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      4610
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "第一法規株式会社ほか",
+    "role": "一般競争入札（最低価格）",
+    "blockTotal": null,
+    "name": "株式会社オーエムシー",
+    "corporateNumber": "9011101039249",
+    "isOther": false,
+    "recipientTotal": 3218000,
+    "contractSummary": "令和６年度「認定個人情報保護団体　対象事業者向け実務研修会」開催に伴う運営業務",
+    "amount": 3218000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 69.3,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      4611
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "第一法規株式会社ほか",
+    "role": "一般競争入札（最低価格）",
+    "blockTotal": null,
+    "name": "株式会社インソース",
+    "corporateNumber": "5010001080795",
+    "isOther": false,
+    "recipientTotal": 2728000,
+    "contractSummary": "個人情報保護制度に関する地方公共団体等向けの教育コンテンツ制作業務",
+    "amount": 2728000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 16.6,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      4612
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "第一法規株式会社ほか",
+    "role": "一般競争入札（最低価格）",
+    "blockTotal": null,
+    "name": "株式会社ロイヤリティマーケティング",
+    "corporateNumber": "1011001058851",
+    "isOther": false,
+    "recipientTotal": 2662000,
+    "contractSummary": "個人情報取扱事業者による個人情報の取扱いに関する国民の意識調査",
+    "amount": 2662000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 7,
+    "winRate": 59.2,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      4613
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "第一法規株式会社ほか",
+    "role": "一般競争入札（最低価格）",
+    "blockTotal": null,
+    "name": "株式会社日本廣告社",
+    "corporateNumber": "1011101048439",
+    "isOther": false,
+    "recipientTotal": 1155000,
+    "contractSummary": "安全管理措置に関する研修用動画コンテンツ等制作業務",
+    "amount": 1155000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 7,
+    "winRate": 24.2,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      4614
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社野村総合研究所ほか",
+    "role": "一般競争入札（総合評価）",
+    "blockTotal": 23760000,
+    "name": "株式会社野村総合研究所",
+    "corporateNumber": "4010001054032",
+    "isOther": false,
+    "recipientTotal": 13200000,
+    "contractSummary": "実効性のある社内管理体制に関する調査",
+    "amount": 13200000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 83.3,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      4615
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社野村総合研究所ほか",
+    "role": "一般競争入札（総合評価）",
+    "blockTotal": null,
+    "name": "株式会社ファイブドライブ",
+    "corporateNumber": "4010001095076",
+    "isOther": false,
+    "recipientTotal": 10560000,
+    "contractSummary": "個人データ等の漏えい等事案への対応等に関する後方支援業務",
+    "amount": 10560000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 80.2,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      4616
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "一般財団法人ＡＶＣＣほか",
+    "role": "随意契約（少額）",
+    "blockTotal": 7671000,
+    "name": "一般財団法人ＡＶＣＣ",
+    "corporateNumber": "3010005002707",
+    "isOther": false,
+    "recipientTotal": 2915000,
+    "contractSummary": "その他",
+    "amount": 2568000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      4617
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "一般財団法人ＡＶＣＣほか",
+    "role": "随意契約（少額）",
+    "blockTotal": null,
+    "name": "一般財団法人ＡＶＣＣ",
+    "corporateNumber": "3010005002707",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "「認定個人情報保護団体及び対象事業者向け合同連絡会」 実施に係る会議室借上げ",
+    "amount": 347000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      4618
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "一般財団法人ＡＶＣＣほか",
+    "role": "随意契約（少額）",
+    "blockTotal": null,
+    "name": "株式会社プロダクト・カラー",
+    "corporateNumber": "5011101018925",
+    "isOther": false,
+    "recipientTotal": 999000,
+    "contractSummary": "個人情報保護法関係資料集の調製",
+    "amount": 999000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      4619
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "一般財団法人ＡＶＣＣほか",
+    "role": "随意契約（少額）",
+    "blockTotal": null,
+    "name": "レクシスネクシス・ジャパン株式会社",
+    "corporateNumber": "8010901016185",
+    "isOther": false,
+    "recipientTotal": 990000,
+    "contractSummary": "「ＭＬｅｘ」の利用",
+    "amount": 990000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      4620
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "一般財団法人ＡＶＣＣほか",
+    "role": "随意契約（少額）",
+    "blockTotal": null,
+    "name": "株式会社三省堂書店",
+    "corporateNumber": "7010001016830",
+    "isOther": false,
+    "recipientTotal": 744000,
+    "contractSummary": "その他",
+    "amount": 744000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      4621
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "一般財団法人ＡＶＣＣほか",
+    "role": "随意契約（少額）",
+    "blockTotal": null,
+    "name": "株式会社ＴＣフォーラム",
+    "corporateNumber": "2120001077610",
+    "isOther": false,
+    "recipientTotal": 738000,
+    "contractSummary": "「個人情報保護法の３年ごと見直しに関する検討会（１０／１１実施分）」実施に係る会議室借上げ",
+    "amount": 738000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      4622
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "一般財団法人ＡＶＣＣほか",
+    "role": "随意契約（少額）",
+    "blockTotal": null,
+    "name": "株式会社第一文眞堂",
+    "corporateNumber": "5010401017488",
+    "isOther": false,
+    "recipientTotal": 452000,
+    "contractSummary": "その他",
+    "amount": 452000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      4623
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "一般財団法人ＡＶＣＣほか",
+    "role": "随意契約（少額）",
+    "blockTotal": null,
+    "name": "株式会社ぎょうせい",
+    "corporateNumber": "1010001100425",
+    "isOther": false,
+    "recipientTotal": 396000,
+    "contractSummary": "「現行法令電子版　Ｓｕｐｅｒ法令Ｗｅｂ」の利用",
+    "amount": 396000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      4624
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "一般財団法人ＡＶＣＣほか",
+    "role": "随意契約（少額）",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 229000,
+    "contractSummary": "その他",
+    "amount": 229000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      4625
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "一般財団法人ＡＶＣＣほか",
+    "role": "随意契約（少額）",
+    "blockTotal": null,
+    "name": "株式会社東邦プラン",
+    "corporateNumber": "6020001071256",
+    "isOther": false,
+    "recipientTotal": 55000,
+    "contractSummary": "中小企業等向けリーフレットデータ制作業務",
+    "amount": 55000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      4626
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "一般財団法人ＡＶＣＣほか",
+    "role": "随意契約（少額）",
+    "blockTotal": null,
+    "name": "株式会社商事法務",
+    "corporateNumber": "7010001074218",
+    "isOther": false,
+    "recipientTotal": 49000,
+    "contractSummary": "「ＮＢＬ」の利用",
+    "amount": 49000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      4627
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "一般財団法人ＡＶＣＣほか",
+    "role": "随意契約（少額）",
+    "blockTotal": null,
+    "name": "ＴＥＴＥＴＡＲＩＴＯ株式会社",
+    "corporateNumber": "8030001124713",
+    "isOther": false,
+    "recipientTotal": 49000,
+    "contractSummary": "その他",
+    "amount": 49000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      4628
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "一般財団法人ＡＶＣＣほか",
+    "role": "随意契約（少額）",
+    "blockTotal": null,
+    "name": "東日本電信電話株式会社",
+    "corporateNumber": "8011101028104",
+    "isOther": false,
+    "recipientTotal": 36000,
+    "contractSummary": "その他",
+    "amount": 36000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      4629
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "一般財団法人ＡＶＣＣほか",
+    "role": "随意契約（少額）",
+    "blockTotal": null,
+    "name": "株式会社中央経済グループパブリッシング",
+    "corporateNumber": "4010001171521",
+    "isOther": false,
+    "recipientTotal": 19000,
+    "contractSummary": "ビジネス法務の定期購読",
+    "amount": 19000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      4630
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "個人Ａほか",
+    "role": "旅費",
+    "blockTotal": 4265000,
+    "name": "個人Ａほか",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 4265000,
+    "contractSummary": "その他",
+    "amount": 4265000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      4631
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "扶桑速記印刷株式会社",
+    "role": "共同調達等",
+    "blockTotal": 1004000,
+    "name": "扶桑速記印刷株式会社",
+    "corporateNumber": "9010001027784",
+    "isOther": false,
+    "recipientTotal": 1004000,
+    "contractSummary": "その他",
+    "amount": 1004000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      4632
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "個人Ｂほか",
+    "role": "諸謝金",
+    "blockTotal": 896000,
+    "name": "個人Ｂほか",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 896000,
+    "contractSummary": "その他",
+    "amount": 896000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      4633
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "個人Ｃ",
+    "role": "立替払等",
+    "blockTotal": 8000,
+    "name": "個人Ｃ",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 8000,
+    "contractSummary": "その他",
+    "amount": 8000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      4634
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "block": "A",
+    "blockName": "株式会社野村総合研究所ほか",
+    "role": "一般競争契約（総合評価）",
+    "blockTotal": 91783000,
+    "name": "株式会社野村総合研究所",
+    "corporateNumber": "4010001054032",
+    "isOther": false,
+    "recipientTotal": 67045000,
+    "contractSummary": "諸外国における子供の個人情報等の取扱いに係る規律の運用実態に関する調査",
+    "amount": 25553000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 94.7,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      4777
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社野村総合研究所ほか",
+    "role": "一般競争契約（総合評価）",
+    "blockTotal": null,
+    "name": "株式会社野村総合研究所",
+    "corporateNumber": "4010001054032",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "個人情報保護に関する民間の自主的取組の在り方に関する調査",
+    "amount": 22308000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 4,
+    "winRate": 98.7,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      4778
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社野村総合研究所ほか",
+    "role": "一般競争契約（総合評価）",
+    "blockTotal": null,
+    "name": "株式会社野村総合研究所",
+    "corporateNumber": "4010001054032",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "生体データの利用に関する動向調査",
+    "amount": 19184000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 95.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      4779
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社野村総合研究所ほか",
+    "role": "一般競争契約（総合評価）",
+    "blockTotal": null,
+    "name": "合同会社デロイトトーマツ",
+    "corporateNumber": "3010001076738",
+    "isOther": false,
+    "recipientTotal": 14256000,
+    "contractSummary": "個人情報を用いたAI開発に関する動向調査",
+    "amount": 14256000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 91.1,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      4780
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "株式会社野村総合研究所ほか",
+    "role": "一般競争契約（総合評価）",
+    "blockTotal": null,
+    "name": "株式会社ファイブドライブ",
+    "corporateNumber": "4010001095076",
+    "isOther": false,
+    "recipientTotal": 10482000,
+    "contractSummary": "個人データ等の漏えい等事案への対応等に関する後方支援業務",
+    "amount": 10482000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 2,
+    "winRate": 758.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      4781
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社情報通信総合研究所ほか",
+    "role": "一般競争契約（最低価格）",
+    "blockTotal": 46963000,
+    "name": "株式会社情報通信総合研究所",
+    "corporateNumber": "5010001075515",
+    "isOther": false,
+    "recipientTotal": 11990000,
+    "contractSummary": "地方公共団体における行政機関等匿名加工情報に関する提案の審査等の事務に係る調査研究",
+    "amount": 11990000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 58.9,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      4782
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社情報通信総合研究所ほか",
+    "role": "一般競争契約（最低価格）",
+    "blockTotal": null,
+    "name": "株式会社プロセスユニーク",
+    "corporateNumber": "7180001043511",
+    "isOther": false,
+    "recipientTotal": 11791000,
+    "contractSummary": "個人情報保護制度に関する地方公共団体担当者研修会の運営等業務",
+    "amount": 11791000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 4,
+    "winRate": 65.5,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      4783
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社情報通信総合研究所ほか",
+    "role": "一般競争契約（最低価格）",
+    "blockTotal": null,
+    "name": "株式会社アズコムデータセキュリティ",
+    "corporateNumber": "6030001066131",
+    "isOther": false,
+    "recipientTotal": 9130000,
+    "contractSummary": "令和７年度中小規模事業者における個人情報等の安全管理措置に関する実態調査",
+    "amount": 9130000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 61.3,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      4784
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社情報通信総合研究所ほか",
+    "role": "一般競争契約（最低価格）",
+    "blockTotal": null,
+    "name": "一般財団法人行政管理研究センター",
+    "corporateNumber": "9010005018937",
+    "isOther": false,
+    "recipientTotal": 5499000,
+    "contractSummary": "行政機関等における保有個人情報を含めたデータ連携・利活用の取組事例等に関する調査",
+    "amount": 5499000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 64.9,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      4785
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社情報通信総合研究所ほか",
+    "role": "一般競争契約（最低価格）",
+    "blockTotal": null,
+    "name": "株式会社ＩＴグローバルブレイン",
+    "corporateNumber": "1010701039459",
+    "isOther": false,
+    "recipientTotal": 2915000,
+    "contractSummary": "令和７年度「認定個人情報保護団体　対象事業者向け実務研修会」開催に伴う運営業務",
+    "amount": 2915000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": 62.8,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      4786
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社情報通信総合研究所ほか",
+    "role": "一般競争契約（最低価格）",
+    "blockTotal": null,
+    "name": "株式会社ゴートップ",
+    "corporateNumber": "7190001010262",
+    "isOther": false,
+    "recipientTotal": 2318000,
+    "contractSummary": "「安全管理措置等に関する地方公共団体等向け説明会」の運営支援業務",
+    "amount": 2318000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": 60.1,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      4787
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社情報通信総合研究所ほか",
+    "role": "一般競争契約（最低価格）",
+    "blockTotal": null,
+    "name": "ＩＴｂｏｏｋ株式会社",
+    "corporateNumber": "2010001089484",
+    "isOther": false,
+    "recipientTotal": 2000000,
+    "contractSummary": "ＤＸ推進支援業務",
+    "amount": 2000000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 36.7,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      4788
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社情報通信総合研究所ほか",
+    "role": "一般競争契約（最低価格）",
+    "blockTotal": null,
+    "name": "株式会社日本廣告社",
+    "corporateNumber": "1011101048439",
+    "isOther": false,
+    "recipientTotal": 1320000,
+    "contractSummary": "令和７年度　個人情報保護制度に関する地方公共団体等向けの教育コンテンツ制作業務",
+    "amount": 1320000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 7,
+    "winRate": 13.4,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      4789
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社ホープンほか",
+    "role": "随意契約（少額）",
+    "blockTotal": 22846000,
+    "name": "株式会社ホープン",
+    "corporateNumber": "6010901010859",
+    "isOther": false,
+    "recipientTotal": 3974000,
+    "contractSummary": "認定個人情報保護団体対象事業者向け実務研修会に関する動画コンテンツ等制作業務",
+    "amount": 1990000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      4790
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社ホープンほか",
+    "role": "随意契約（少額）",
+    "blockTotal": null,
+    "name": "株式会社ホープン",
+    "corporateNumber": "6010901010859",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "教育委員会等向け研修用動画コンテンツ等制作業務",
+    "amount": 1984000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      4791
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社ホープンほか",
+    "role": "随意契約（少額）",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 3837000,
+    "contractSummary": "その他",
+    "amount": 3837000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      4792
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社ホープンほか",
+    "role": "随意契約（少額）",
+    "blockTotal": null,
+    "name": "株式会社粂川印刷",
+    "corporateNumber": "9010001002250",
+    "isOther": false,
+    "recipientTotal": 2802000,
+    "contractSummary": "個人情報の保護に関する法律等の一部を改正する法律案の説明資料の調製",
+    "amount": 1461000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      4793
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社ホープンほか",
+    "role": "随意契約（少額）",
+    "blockTotal": null,
+    "name": "株式会社粂川印刷",
+    "corporateNumber": "9010001002250",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "「個人情報の保護に関する法律の一部を改正する法律案」の閣議決定に向けた関係資料の調製",
+    "amount": 1267000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      4794
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社ホープンほか",
+    "role": "随意契約（少額）",
+    "blockTotal": null,
+    "name": "株式会社粂川印刷",
+    "corporateNumber": "9010001002250",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "「個人情報の保護に関する法律等の一部を改正する法律案」説明資料配布用封筒作成",
+    "amount": 74000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      4795
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社ホープンほか",
+    "role": "随意契約（少額）",
+    "blockTotal": null,
+    "name": "一般社団法人中央調査社",
+    "corporateNumber": "9010005018193",
+    "isOther": false,
+    "recipientTotal": 1999000,
+    "contractSummary": "オプトアウト届出事業者に対する実態調査",
+    "amount": 1999000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      4796
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社ホープンほか",
+    "role": "随意契約（少額）",
+    "blockTotal": null,
+    "name": "パーソルマーケティング株式会社",
+    "corporateNumber": "8011101017783",
+    "isOther": false,
+    "recipientTotal": 1990000,
+    "contractSummary": "特定個人情報保護評価指針の再検討に係る評価実施機関に対する新様式移行督促業務",
+    "amount": 1990000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      4797
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社ホープンほか",
+    "role": "随意契約（少額）",
+    "blockTotal": null,
+    "name": "株式会社データセレクト",
+    "corporateNumber": "6180001069391",
+    "isOther": false,
+    "recipientTotal": 1904000,
+    "contractSummary": "「Ｊ－ＬＩＳ研修のアンケート集計・分析業務」の調達について",
+    "amount": 1904000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      4798
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社ホープンほか",
+    "role": "随意契約（少額）",
+    "blockTotal": null,
+    "name": "株式会社ワコー",
+    "corporateNumber": "2010001032733",
+    "isOther": false,
+    "recipientTotal": 1747000,
+    "contractSummary": "「特殊詐欺事案における個人情報の保護」の啓発ポスター印刷業務",
+    "amount": 1747000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      4799
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社ホープンほか",
+    "role": "随意契約（少額）",
+    "blockTotal": null,
+    "name": "株式会社ネットラーニング",
+    "corporateNumber": "6011101029509",
+    "isOther": false,
+    "recipientTotal": 1375000,
+    "contractSummary": "安全管理措置に関する研修用動画コンテンツ等制作業務",
+    "amount": 1375000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      4800
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社ホープンほか",
+    "role": "随意契約（少額）",
+    "blockTotal": null,
+    "name": "株式会社プロセスユニーク",
+    "corporateNumber": "7180001043511",
+    "isOther": false,
+    "recipientTotal": 1333000,
+    "contractSummary": "「個人情報保護法 いわゆる３年ごと見直しの制度改正方針」に関する地方公共団体向け説明会の運用支援業務",
+    "amount": 969000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      4801
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社ホープンほか",
+    "role": "随意契約（少額）",
+    "blockTotal": null,
+    "name": "株式会社プロセスユニーク",
+    "corporateNumber": "7180001043511",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "個人情報保護制度に関する地方公共団体担当者研修会（オンライン開催）の運営等業務",
+    "amount": 364000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      4802
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社ホープンほか",
+    "role": "随意契約（少額）",
+    "blockTotal": null,
+    "name": "レクシスネクシス・ジャパン株式会社",
+    "corporateNumber": "8010901016185",
+    "isOther": false,
+    "recipientTotal": 990000,
+    "contractSummary": "「ＭＬｅｘ」の利用",
+    "amount": 990000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      4803
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社ホープンほか",
+    "role": "随意契約（少額）",
+    "blockTotal": null,
+    "name": "ファイナンスプリント株式会社",
+    "corporateNumber": "4021001041770",
+    "isOther": false,
+    "recipientTotal": 895000,
+    "contractSummary": "個人情報保護法関係資料集の調製について（令和７年度）",
+    "amount": 895000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      4804
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社ＩＡＣＥトラベルほか",
+    "role": "旅費",
+    "blockTotal": 4772000,
+    "name": "個人Ａほか",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 4618000,
+    "contractSummary": "旅費",
+    "amount": 4618000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      4805
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社ＩＡＣＥトラベルほか",
+    "role": "旅費",
+    "blockTotal": null,
+    "name": "株式会社ＩＡＣＥトラベル",
+    "corporateNumber": "7010001128717",
+    "isOther": false,
+    "recipientTotal": 154000,
+    "contractSummary": "旅費",
+    "amount": 154000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      4806
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "個人Ｂほか",
+    "role": "諸謝金",
+    "blockTotal": 676000,
+    "name": "個人Ｂほか",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 676000,
+    "contractSummary": "諸謝金",
+    "amount": 676000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      4807
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "個人Ｃほか",
+    "role": "立替払等",
+    "blockTotal": 257000,
+    "name": "個人Ｃほか",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 257000,
+    "contractSummary": "個人Ｃほか",
+    "amount": 257000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      4808
+     ]
+    }
+   }
+  ]
+ },
+ "inspection": {
+  "2024": {
+   "selfCheck": "アクティビティ①について、研修会のアンケート項目に設定している難易度により、参加者からは一定水準にて理解を得られている旨把握を行っている。具体的には、内容・参加者の熟練度も毎回同一では無いため、バラツキは見られるものの、難易度を「適切～易しい」と一定割合の事業者が考えており、令和４年度から５年度にかけて、その割合は概ね横ばい傾向にある。このことから、研修内容は一定の理解を得られているものと考えている。また、認定個人情報保護団体の新規勧誘において特定分野型認定団体制度を含めて紹介を行う等対応している。アクティビティ②について、おおむね当初見込みどおりの実地調査等の実施件数となっており、国の行政機関等、地方公共団体等における安全管理措置の底上げに資する監視・監督活動を行っている。長期アウトカムについては、2022年度は、漏えい等報告義務の対象が、国の行政機関等のみであったが、2023年度から、地方公共団体等に個人情報保護法の規律が適用されるようになったことに伴い、地方公共団体等も報告義務の対象となった。国の行政機関等、地方公共団体等における漏えい等報告1,159件のうち、地方公共団体等における漏えい等報告の件数が997件であり、漏えい等報告の件数増加の主因は、当該報告義務の対象拡大によるものである。",
+   "improvementDirection": "アクティビティ①については、認定個人情報保護団体との意見交換や、同制度の周知、事業者の意見に基づき研修内容の充実を図る等、成果目標の達成について引き続き取り組む。アクティビティ②については、実地調査等の対象とした機関名、指摘事項の概要等について、2023年度から「個人情報保護委員会年次報告」等に記載し、公表したほか、具体的な指摘事項を、国の行政機関等、地方公共団体等に対して通知し、安全管理措置の確実な実施を求めた。また、実地調査等の結果等を踏まえ作成した研修資料に基づき、国の行政機関等、地方公共団体の職員に対する研修を実施している。さらに、実地調査等に当たっては、地方公共団体等の規模・所在を踏まえ、必要に応じて、調査体制を柔軟に編成するとともに、デジタル技術の活用により、効率化を図っている。これらの取組を通じて、引き続き国の行政機関等、地方公共団体等における安全管理措置の底上げを図る。なお、個人情報保護法に基づく地方公共団体等に対する施行状況調査を2024年度より実施しており、2024年度以降の行政事業レビューについては、施行状況調査によって把握した国の各行政機関等及び地方公共団体等の状況を基に、定量的な成果指標を設定することを引き続き検討する。",
+   "externalReviewTarget": "書面点検",
+   "externalReviewFinding": "・認定個人情報保護団体の数を増やしていくだけでなく、苦情処理等の具体的な活動状況を見るなど、活動の質を高めていくことが重要。・実地調査等については、長期アウトカムの漏えい等件数の目標値をゼロ件とするのは現実的ではなく、評価が難しくなることが懸念される。例えば、対前年度減少率など、適切な目標の立て方が求められる。また、漏えいにも、一人分の漏えいなのか、数万人分の漏えいなのか、要配慮個人情報、かどうかなど、軽重があるのではないか。例えば、重点的に取り組むべきことを目標に設定しても良いのではないか。",
+   "teamFinding": "事業内容の一部改善",
+   "teamFindingDetail": "・個々の認定個人情報保護団体の活動内容を分析するなどして、当該団体の活動の質を高める方策を検討すること。・重点的に取り組むべきことを成果目標に設定することも含め、より実態を踏まえた目標の設定について検討すること。",
+   "reflection": "執行等改善",
+   "reflectionDetail": "・認定個人情報保護団体を通じて業界における自主的な取組が進むことが重要と考えており、そのためにも、認定個人情報保護団体が適切な情報を提供し対象事業者に取組を促すことができるよう、研修事業等の内容充実について引き続き検討する。・国の行政機関等、地方公共団体等における安全管理措置の底上げの状況について適切に評価することができる成果指標を検討する。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2024-4-1",
+    "sha256": "73aa5512b664cb78499c381e6fa3bc786e95500c166bc94f1f3def07f9f388db",
+    "records": [
+     212
+    ]
+   }
+  },
+  "2025": {
+   "selfCheck": "アクティビティ①について、研修会のアンケート項目に設定している難易度により、参加者からは一定水準にて理解を得られている旨把握を行っている。具体的には、内容・参加者の熟練度も毎回同一ではないため、バラツキは見られるものの、一定割合の事業者が難易度を「適切～易しい」と考えており、2023年度から2024年度にかけて、その割合は概ね横ばい傾向にある。このことから、研修内容は一定の理解を得られているものと考えているところ。認定個人情報保護団体として認定されている団体数については、2023年度は44団体であったが、2024年度は３団体が団体そのものの解散等の理由により認定業務の廃止を行ったことから、41団体となった。また、認定個人情報保護団体数のみならず、苦情受付等の件数や対象事業者向けの指導及び研修といった活動内容の把握を行った。なお、認定個人情報保護団体の新規勧誘においては特定分野型認定団体制度を含めて紹介を行う等対応している。アクティビティ②について、おおむね当初見込みどおりの実地調査等の実施件数となっており、国の行政機関等、地方公共団体等における安全管理措置の底上げに資する監視・監督活動を行っている。長期アウトカムについては、施行状況調査の対象が、2023年度から、これまで、国の行政機関等のみであったのが、地方公共団体等も対象に含まれるようになった。国の行政機関等においては、安全管理措置に必要な規定がおおむね整備されていることが確認された一方、地方公共団体等においては、約４割の団体等が一部の項目に係る規定を整備していないと回答しており、その要因として、規定を作成するためのノウハウ不足等を挙げる団体等が認められた。",
+   "improvementDirection": "アクティビティ①については、認定個人情報保護団体との意見交換や、同制度の周知、事業者の意見に基づき研修内容の充実を図る等、成果目標の達成について引き続き取り組む。アクティビティ②については、実地調査等の対象とした機関名、指摘事項の概要等について、「個人情報保護委員会年次報告」等に記載し、公表しているほか、具体的な指摘事項を、国の行政機関等、地方公共団体等に対して通知し、安全管理措置の確実な実施を求めている。また、実地調査等の結果等を踏まえ作成した研修資料に基づき、国の行政機関等、地方公共団体の職員に対する研修を実施している。さらに、施行状況調査の結果を踏まえ、安全管理措置に必要な規定のひな形を盛り込んだ「地方公共団体等における保有個人情報等取扱要領等」を委員会ホームページに公表し、各地方公共団体等に周知を行った。これらの取組を通じて、引き続き国の行政機関等、地方公共団体等における安全管理措置の底上げを図る。",
+   "externalReviewTarget": "書面点検",
+   "externalReviewFinding": "国の行政機関等、地方公共団体等に対する実地調査等の実施に係る成果指標に、安全管理措置の規定に未整備項目がない機関の割合を設定したことは良いと思う。他方で、漏えい等報告の件数は、状況によって増減するとは思うが、引き続き把握しておいた方が良い。",
+   "teamFinding": "事業内容の一部改善",
+   "teamFindingDetail": "漏えい等報告の件数の増減についても、引き続き把握すること。",
+   "reflection": "執行等改善",
+   "reflectionDetail": "御指摘を踏まえ、来年度のレビューシートでは、「国の行政機関等、地方公共団体等における漏えい等報告の件数（法令上報告が義務づけられているもの）」については、成果目標「国の行政機関等、地方公共団体等における安全管理措置の底上げ」の参考指標として記載することとする。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2025-4-1",
+    "sha256": "93248128997ba9cef4ada8f49c4d012dcb5f6fbb72a9a3148e9c07d1ae98184d",
+    "records": [
+     203
+    ]
+   }
+  },
+  "2026": {
+   "selfCheck": "アクティビティ①について、研修会のアンケート項目に設定している難易度により、参加者からは一定水準にて理解を得られている旨把握を行っている。具体的には、参加者の熟練度も毎回同一ではないため、バラツキは見られるものの、一定割合の事業者が難易度を「適切〜易しい」と考えており、2024年度から2025年度にかけて、その割合は概ね横ばい傾向にある。このことから、研修内容は一定の理解を得られているものと考えているところ。\n認定個人情報保護団体として認定されている団体数については、2024年度は41団体であったが、2025年度は認定個人情報保護団体の合併に伴う解散により39団体となった。\n\nアクティビティ②について、おおむね当初見込みどおりの実地調査等の実施件数となっており、国の行政機関等、地方公共団体等における安全管理措置の底上げに資する監視・監督活動を行っている。短期アウトカムについては、2023年度と比較して、安全管理措置の規定に未整備項目がない国の行政機関等、地方公共団体等の割合が増加している。要因としては、国の行政機関等のみならず、地方公共団体等においても、規定の整備が進んでいることが挙げられる。その背景には、施行状況調査の結果を踏まえ、2025年３月に、安全管理措置に必要な規定のひな形を盛り込んだ「地方公共団体等における保有個人情報等取扱要領等」を委員会ウェブサイトに公表し、各地方公共団体等に周知を行ったことが考えられる。長期アウトカムについては、実地調査を踏まえたフィードバックや研修の実施、短期アウトカムの取組等を通じて、各団体における安全管理措置の底上げに資する取組が進展していると考えられる。",
+   "improvementDirection": "アクティビティ①については、認定個人情報保護団体との意見交換や、同制度の周知、事業者の意見に基づき研修内容の充実を図る等、成果目標の達成について引き続き取り組む。\n\nアクティビティ②については、実地調査等の対象とした機関名、指摘事項の概要等について、「個人情報保護委員会年次報告」等に記載し、公表しているほか、具体的な指摘事項を、国の行政機関等、地方公共団体等に対して通知し、安全管理措置の確実な実施を求めている。また、実地調査等の結果等を踏まえ作成した研修資料に基づき、国の行政機関等、地方公共団体の職員に対する研修を実施している。さらに、施行状況調査の結果を踏まえ、安全管理措置の規定が未整備である地方公共団体等に対し、上記の「地方公共団体等における保有個人情報等取扱要領等」の活用について周知を行った。これらの取組を通じて、 引き続き国の行政機関等、地方公共団体等における安全管理措置の底上げを図る。",
+   "externalReviewTarget": "書面点検",
+   "externalReviewFinding": "・中期アウトカム（401）の成果指標で「認定個人情報保護団体として認定されている団体数」を設定しているものの、団体同士の合併により未達成となっている。委員会の落ち度ではないため、実態に合わせて目標値を調整すべきであったのではないか。\n・短期アウトカム（302）の成果指標の「施行状況調査の結果における、安全管理措置の規定に未整備項目がない国の行政機関等、地方公共団体等の割合」で改善傾向が示されているにもかかわらず、長期アウトカム（502）の参考指標の「国の行政機関等、地方公共団体等における漏えい等報告の件数（法令上報告が義務付けられているもの）」は大幅に増加しており、ロジックとして腑（ふ）に落ちない。\n・安全管理措置の規定に未整備項目がない国の行政機関・地方公共団体は情報の漏えい率が低いという傾向があれば、短期アウトカムと長期アウトカムの結び付きを確認できるのではないか。",
+   "teamFinding": "事業内容の一部改善",
+   "teamFindingDetail": "・中期アウトカム（401）の目標値の修正を検討すること。また、認定個人情報保護団体同士の合併の影響を受けにくい新たな指標の設定を検討すること。\n・「国の行政機関等、地方公共団体等における漏えい等報告の件数」について、長期アウトカム（502）の成果指標としてではなく「参考指標」として設定している理由を明記すること。\n・安全管理措置の規定における未整備項目の有無と情報漏えい事案の発生との相関関係について分析を行うこと。",
+   "reflection": "執行等改善",
+   "reflectionDetail": "・御指摘を踏まえ、2026年度の中期アウトカム（401）の目標値を「40」に修正する。また、参考指標として「認定個人情報保護団体の対象事業者数※」を追加し、実績評価に際しては、団体数と対象事業者数の両方で確認することとする。\n※対象事業者数も、団体数と同様に、合併等の他律的な影響を受けるものの、例えば、団体数が増えなくとも対象事業者が増える場合、団体数と対象事業者数がともに増える場合等は、充実した研修等の効果として参照し得ると考えられる。このため、目標値ではなく、実績評価に際しての参考指標として、対象事業者数を追加することとする。\n・長期アウトカム（502）の「定性的なアウトカムに関する成果実績」欄に、参考指標の設定理由について記載する。\n・行政機関等において漏えい等が発生した場合、当該行政機関等の安全管理措置について確認を行っているところ、その結果について分析を行い、必要に応じて注意喚起等を実施してまいりたい。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2026-4-1",
+    "sha256": "6abc32bdc32f8e658d1c040d4bbb4ac0aaaf7c6589000292090a63b58877e242",
+    "records": [
+     196
+    ]
+   }
+  }
+ }
+}

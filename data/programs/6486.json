@@ -1,0 +1,3290 @@
+{
+ "id": "6486",
+ "name": "子どものための教育・保育給付に必要な経費",
+ "ministry": "こども家庭庁",
+ "policyMinistry": "こども家庭庁",
+ "selection": {
+  "rankInMinistry": 1,
+  "metric": 1877406762000
+ },
+ "reviewYears": [
+  2024,
+  2025,
+  2026
+ ],
+ "sheets": {
+  "2024": {
+   "name": "子どものための教育・保育給付に必要な経費",
+   "ministry": "こども家庭庁",
+   "policyMinistry": "こども家庭庁",
+   "bureau": "成育局 / 保育政策課 / 公定価格担当室",
+   "purpose": "子ども・子育て支援法第68条第１項及び第２項の規定に基づき、市町村（特別区を含む。以下同じ。）が支弁する施設型給付費等及び施設等利用費の支給に要する費用の一部を負担することにより、こどもが健やかに成長するように支援することを目的とする。／　また、同法附則第14条第３項の規定に基づき、市町村が「認可化移行運営費支援事業」及び「幼稚園における長時間預かり保育運営費支援事業」の実施に要する経費に対し補助することにより、もって待機児童の解消を図るとともに、こどもを安心して育てることができる環境の整備を行うことを目的とする。",
+   "issues": "安心してこどもを育てることができる環境の整備や待機児童を解消するため、新子育て安心プランに基づき保育の受け皿整備を進める必要がある。／また、こども未来戦略において、待機児童対策の推進により量の拡大は進んだものの、一方で、昨今、幼児教育・保育の現場でのこどもをめぐる事故や不適切な対応事案などにより子育て世帯が不安を抱えており、安心してこどもを預けられる体制整備を急ぐ必要があり、具体的には、「社会保障と税の一体改革」以降積み残された１歳児及び４・５歳児の職員配置基準については、① 2024 年度から、制度発足以来 75 年間一度も改善されてこなかった４・５歳児について、30 対１から 25 対１への改善を図り、それに対応する加算措置を設ける。また、これと併せて最低基準の改正を行う（経過措置として当分の間は従前の基準により運営することも妨げない。）。② 2025 年度以降、１歳児について、保育人材の確保等の関連する施策との関係も踏まえつつ、加速化プラン期間中の早期に６対１から５対１への改善を進める。また、保育士等の処遇改善については、令和５年人事院勧告を踏まえた対応を実施するとともに、民間給与動向等を踏まえた更なる処遇改善を進める。としている。",
+   "overview": "子ども・子育て支援法に基づき、／・市町村が支弁する特定教育・保育施設に係る施設型給付費等の支給に要する費用の一部／・市町村が支弁する特定子ども・子育て支援施設等に係る施設等利用費の支給に要する費用の一部／を交付するものである。／　また、認可保育所等への移行を希望する認可外保育施設及び認定こども園への移行を希望して長時間預かり保育を行う幼稚園の運営に要する経費の一部を補助するものである。／　令和６年能登半島地震よる災害の被災者に対し、市町村が特定教育・保育施設等の利用者負担額の減免を実施した場合の減免相当額について補助を行う。",
+   "overviewUrl": "https://www.cfa.go.jp/policies/kokoseido/",
+   "category": "前年度事業",
+   "startYear": 2023,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "少子化対策費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     4357,
+     4358
+    ]
+   }
+  },
+  "2025": {
+   "name": "子どものための教育・保育給付に必要な経費",
+   "ministry": "こども家庭庁",
+   "policyMinistry": "こども家庭庁",
+   "bureau": "成育局 / 保育政策課 / 公定価格担当室",
+   "purpose": "子ども・子育て支援法第68条第２項及び第３項の規定に基づき、市町村（特別区を含む。以下同じ。）が支弁する施設型給付費等及び施設等利用費の支給に要する費用の一部を負担することにより、こどもが健やかに成長するように支援することを目的とする。／また、同法附則第14条第３項の規定に基づき、市町村が「認可化移行運営費支援事業」及び「幼稚園における長時間預かり保育運営費支援事業」の実施に要する経費に対し補助することにより、もって待機児童の解消を図るとともに、こどもを安心して育てることができる環境の整備を行うことを目的とする。",
+   "issues": "安心して子育てできる環境の確保が実現されるよう、保育政策の新たな方向性に基づき、地域のニーズに対応した質の高い保育の確保・充実や保育人材の確保を進める必要がある。／また、こども未来戦略において、待機児童対策の推進により量の拡大は進んだものの、一方で、昨今、幼児教育・保育の現場でのこどもをめぐる事故や不適切な対応事案などにより子育て世帯が不安を抱えており、安心してこどもを預けられる体制整備を急ぐ必要があり、具体的には、「社会保障と税の一体改革」以降積み残された１歳児及び４・５歳児の職員配置基準については、① 2024 年度から、制度発足以来 75 年間一度も改善されてこなかった４・５歳児について、30 対１から 25 対１への改善を図り、それに対応する加算措置を設ける。また、これと併せて最低基準の改正を行う（経過措置として当分の間は従前の基準により運営することも妨げない。）。② 2025 年度以降、１歳児について、保育人材の確保等の関連する施策との関係も踏まえつつ、加速化プラン期間中の早期に６対１から５対１への改善を進める。また、保育士等の処遇改善については、令和５年人事院勧告を踏まえた対応を実施するとともに、民間給与動向等を踏まえた更なる処遇改善を進める。としている。",
+   "overview": "子ども・子育て支援法に基づき、／・市町村が支弁する特定教育・保育施設に係る施設型給付費等の支給に要する費用の一部／・市町村が支弁する特定子ども・子育て支援施設等に係る施設等利用費の支給に要する費用の一部／を交付するものである。／また、認可保育所等への移行を希望する認可外保育施設及び認定こども園への移行を希望して長時間預かり保育を行う幼稚園の運営に要する経費の一部を補助するものである。／令和６年能登半島地震による災害の被災者に対し、市町村が特定教育・保育施設等の利用者負担額の減免を実施した場合の減免相当額について補助を行う。",
+   "overviewUrl": "https://www.cfa.go.jp/policies/kokoseido/",
+   "category": "前年度事業",
+   "startYear": 2023,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "少子化対策費",
+   "methods": [],
+   "note": "令和７年度補正事業（令和７年12月26 日更新）／・保育士等の処遇改善（84,377,847千円）／・公定価格における運営継続支援臨時加算（仮称）の創設（1,635,590千円）／・保育所等の利用者負担減免事業（70,843千円）",
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     4070,
+     4071
+    ]
+   }
+  },
+  "2026": {
+   "name": "子どものための教育・保育給付に必要な経費",
+   "ministry": "こども家庭庁",
+   "policyMinistry": "こども家庭庁",
+   "bureau": "成育局 / 保育政策課 / 公定価格担当室",
+   "purpose": "子ども・子育て支援法第68条第２項及び第３項の規定に基づき、市町村（特別区を含む。以下同じ。）が支弁する施設型給付費等及び施設等利用費の支給に要する費用の一部を負担することにより、こどもが健やかに成長するように支援することを目的とする。\nまた、同法附則第14条第３項の規定に基づき、市町村が「認可化移行運営費支援事業」及び「幼稚園における長時間預かり保育運営費支援事業」の実施に要する経費に対し補助することにより、もって待機児童の解消を図るとともに、こどもを安心して育てることができる環境の整備を行うことを目的とする。",
+   "issues": "安心して子育てできる環境の確保が実現されるよう、保育政策の新たな方向性に基づき、地域のニーズに対応した質の高い保育の確保・充実や保育人材の確保を進める必要がある。\nまた、こども未来戦略において、待機児童対策の推進により量の拡大は進んだものの、一方で、昨今、幼児教育・保育の現場でのこどもをめぐる事故や不適切な対応事案などにより子育て世帯が不安を抱えており、安心してこどもを預けられる体制整備を急ぐ必要があり、具体的には、「社会保障と税の一体改革」以降積み残された１歳児及び４・５歳児の職員配置基準については、① 2024 年度から、制度発足以来 75 年間一度も改善されてこなかった４・５歳児について、30 対１から 25 対１への改善を図り、それに対応する加算措置を設ける。また、これと併せて最低基準の改正を行う（経過措置として当分の間は従前の基準により運営することも妨げない。）。② 2025 年度以降、１歳児について、保育人材の確保等の関連する施策との関係も踏まえつつ、加速化プラン期間中の早期に６対１から５対１への改善を進める。また、保育士等の処遇改善については、令和５年人事院勧告を踏まえた対応を実施するとともに、民間給与動向等を踏まえた更なる処遇改善を進める。としている。",
+   "overview": "子ども・子育て支援法に基づき、\n・市町村が支弁する特定教育・保育施設に係る施設型給付費等の支給に要する費用の一部\n・市町村が支弁する特定子ども・子育て支援施設等に係る施設等利用費の支給に要する費用の一部\nを交付するものである。\nまた、認可保育所等への移行を希望する認可外保育施設及び認定こども園への移行を希望して長時間預かり保育を行う幼稚園の運営に要する経費の一部を補助するものである。\n令和６年能登半島地震による災害の被災者に対し、市町村が特定教育・保育施設等の利用者負担額の減免を実施した場合の減免相当額について補助を行う。",
+   "overviewUrl": "https://www.cfa.go.jp/policies/kokoseido/",
+   "category": "前年度事業",
+   "startYear": 2023,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "少子化対策費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     3828,
+     3829
+    ]
+   }
+  }
+ },
+ "financials": {
+  "2024": [
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 1700841000000,
+    "supplementaryBudget": 62031000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 1762872000000,
+    "expenditure": 1674299863000,
+    "nextYearRequest": 1745817000000,
+    "executionRateReported": 95.0,
+    "changeReason": "令和6年度概算要求は一部事項要求あり：具体的な内容は予算編成過程で検討する。",
+    "remarks": null,
+    "accounts": [
+     "年金 子ども・子育て支援勘定"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      17035
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 1762298133000,
+    "supplementaryBudget": 115108629000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 1877406762000,
+    "expenditure": null,
+    "nextYearRequest": 1794140905000,
+    "executionRateReported": null,
+    "changeReason": "子どものための教育・保育給付交付金については、旧制度幼稚園から新制度幼稚園への移行分等の額を反映している。\n\n令和7年度概算要求は一部事項要求：具体的な内容は予算編成過程で検討する。",
+    "remarks": null,
+    "accounts": [
+     "子ども・子育て支援 子ども・子育て支援勘定",
+     "年金 子ども・子育て支援勘定"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      17033,
+      17034
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 1700841000000,
+    "supplementaryBudget": 62031000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 1762872000000,
+    "expenditure": 1674299863000,
+    "nextYearRequest": 1745817000000,
+    "executionRateReported": 95.0,
+    "changeReason": "令和6年度概算要求は一部事項要求あり：具体的な内容は予算編成過程で検討する。",
+    "remarks": null,
+    "accounts": [
+     "年金 子ども・子育て支援勘定"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      19947
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 1762298133000,
+    "supplementaryBudget": 115108629000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 1877406762000,
+    "expenditure": 1807623950669,
+    "nextYearRequest": 1794140905000,
+    "executionRateReported": 96.3,
+    "changeReason": "子どものための教育・保育給付交付金については、旧制度幼稚園から新制度幼稚園への移行分等の額を反映している。\n\n令和7年度概算要求は一部事項要求：具体的な内容は予算編成過程で検討する。",
+    "remarks": null,
+    "accounts": [
+     "子ども・子育て支援 子ども・子育て支援勘定",
+     "年金 子ども・子育て支援勘定"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      19945,
+      19946
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 1893408794000,
+    "supplementaryBudget": 86084280000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 1979493074000,
+    "expenditure": null,
+    "nextYearRequest": 1929160269000,
+    "executionRateReported": null,
+    "changeReason": "子どものための教育・保育給付交付金については、旧制度幼稚園から新制度幼稚園への移行分等の額を反映している。\n\n令和８年度概算要求は一部事項要求：具体的な内容は予算編成過程で検討する。",
+    "remarks": null,
+    "accounts": [
+     "子ども・子育て支援 子ども・子育て支援勘定",
+     "年金 子ども・子育て支援勘定"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      19943,
+      19944
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 1700841118000,
+    "supplementaryBudget": 62031306000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 1762872424000,
+    "expenditure": 1674299863000,
+    "nextYearRequest": 1745817000000,
+    "executionRateReported": 95.0,
+    "changeReason": "令和6年度概算要求は一部事項要求あり：具体的な内容は予算編成過程で検討する。",
+    "remarks": null,
+    "accounts": [
+     "年金 子ども・子育て支援勘定"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      22455
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 1762298133000,
+    "supplementaryBudget": 115108629000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 1877406762000,
+    "expenditure": 1807623950669,
+    "nextYearRequest": 1794140905000,
+    "executionRateReported": 96.3,
+    "changeReason": "子どものための教育・保育給付交付金については、旧制度幼稚園から新制度幼稚園への移行分等の額を反映している。\n\n令和7年度概算要求は一部事項要求：具体的な内容は予算編成過程で検討する。",
+    "remarks": null,
+    "accounts": [
+     "子ども・子育て支援 子ども・子育て支援勘定",
+     "年金 子ども・子育て支援勘定"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      22453,
+      22454
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 1893408794000,
+    "supplementaryBudget": 86084280000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 1979493074000,
+    "expenditure": 1898965032041,
+    "nextYearRequest": 1929160269000,
+    "executionRateReported": 95.9,
+    "changeReason": "子どものための教育・保育給付交付金については、旧制度幼稚園から新制度幼稚園への移行分等の額を反映している。\n\n令和８年度概算要求は一部事項要求：具体的な内容は予算編成過程で検討する。",
+    "remarks": null,
+    "accounts": [
+     "子ども・子育て支援 子ども・子育て支援勘定",
+     "年金 子ども・子育て支援勘定"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      22451,
+      22452
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2026,
+    "initialBudget": 1963977925000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 1963977925000,
+    "expenditure": null,
+    "nextYearRequest": 2002734681000,
+    "executionRateReported": null,
+    "changeReason": "子どものための教育・保育給付交付金については、旧制度幼稚園から新制度幼稚園への移行分等の額を反映している。\n\n令和９年度概算要求は一部事項要求：具体的な内容は予算編成過程で検討する。",
+    "remarks": null,
+    "accounts": [
+     "子ども・子育て支援 子ども・子育て支援勘定"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      22450
+     ]
+    }
+   }
+  ]
+ },
+ "kpis": {
+  "2024": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "市町村が支弁する施設型給付費等及び施設等利用費の支給に要する費用の一部を負担することにより、こどもが健やかに成長するように支援する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      88002,
+      88003,
+      88004,
+      88005,
+      88006,
+      88015,
+      88016,
+      88017,
+      88018,
+      88019,
+      88020,
+      88021,
+      88022
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "保育所等の配置基準の改善",
+    "indicator": "保育士等の職員配置基準の改善実施施設の割合",
+    "unit": "％",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": "調査中",
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      88007,
+      88008,
+      88009,
+      88010
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "人事院勧告を踏まえた対応の実施",
+    "indicator": "処遇改善の改善率（概ねの数値を記載）",
+    "unit": "％",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      88011,
+      88012,
+      88013,
+      88014,
+      88023,
+      88024,
+      88025,
+      88026
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "市町村が支弁する施設型給付費等及び施設等利用費の支給に要する費用の一部を負担することにより、こどもが健やかに成長するように支援する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      87429
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "保育士等の処遇改善の実施",
+    "indicator": "処遇改善の改善率（概ねの数値を記載）",
+    "unit": "％",
+    "direction": null,
+    "dataSource": "こども家庭庁調べ【アウトプット変更理由】「新子育て安心プラン」が令和６年度末で終了し、今後の保育政策の在り方については「保育政策の新たな方向性」に基づいて行うことからアウトプットを見直した。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      87430,
+      87431,
+      87432,
+      87433
+     ]
+    }
+   },
+   {
+    "number": "202",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "【旧アウトプット】令和３年度から令和６年度末までの４年間で保育の受け皿を整備（補助数）",
+    "indicator": "子どものための教育・保育給付交付金の交付申請市町村数",
+    "unit": "件数",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      87434,
+      87435,
+      87436,
+      87437
+     ]
+    }
+   },
+   {
+    "number": "203",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "【旧アウトプット】保育所等の配置基準の改善",
+    "indicator": "保育士等の職員配置基準の改善実施施設の割合",
+    "unit": "％",
+    "direction": null,
+    "dataSource": "配置改善実態調査において、令和６年７月１日時点で、３歳児１５：１を満たしている施設の割合は96.2％、４・５歳児２５：１を満たしている施設の割合は94.4％。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      87438,
+      87439,
+      87440,
+      87441
+     ]
+    }
+   },
+   {
+    "number": "204",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "【旧アウトプット】人事院勧告を踏まえた対応の実施",
+    "indicator": "処遇改善の改善率（概ねの数値を記載）",
+    "unit": "％",
+    "direction": null,
+    "dataSource": "こども家庭庁調べ",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      87442,
+      87443,
+      87444,
+      87445
+     ]
+    }
+   },
+   {
+    "number": "301",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "保育士等の平均給与の上昇",
+    "indicator": "保育士等の平均給与",
+    "unit": null,
+    "direction": null,
+    "dataSource": "賃金構造基本統計調査【アウトカム変更理由】アウトプットを変更したことに伴い、活動目標／成果目標を見直した。",
+    "qualitativeReason": "子ども・子育て支援法第58条に基づき、毎事業年度終了後に特定教育・保育設置者等から報告される経営情報について調査及び分析を行い、保育士等の平均給与を成果指標として算出する予定であるが、成果目標については、保育士の人材確保の観点からは平均給与が上がることが重要であるものの、それがどの程度であれば十分かは他産業の給与の動向との関連も踏まえて検討する必要があるため、定量的な目標値等の設定が難しいことから、「保育士等の処遇を改善する」としているもの。",
+    "qualitativeResult": "「賃金構造基本統計調査」職種別平均賃金（役職者除く）（月収換算）・保育士　令和６年度：32.9万円　令和５年度：32.1万円　令和４年度：31.9万円",
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      87446,
+      87447,
+      87448,
+      87449
+     ]
+    }
+   },
+   {
+    "number": "302",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "保育士等の職員配置基準の改善実施施設の割合の増加",
+    "indicator": "保育士等の職員配置基準の改善実施施設の割合",
+    "unit": null,
+    "direction": null,
+    "dataSource": "【アウトカム変更理由】アウトプットを変更したことに伴い、活動目標／成果目標を見直した。",
+    "qualitativeReason": "成果目標については、保育士等の職員配置基準の改善実施施設の割合が昨年度よりも増加することを目指すため、定量的な目標値を設定していない。",
+    "qualitativeResult": "-",
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      87450,
+      87451,
+      87452,
+      87453
+     ]
+    }
+   },
+   {
+    "number": "303",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "【旧アウトカム】令和６年度末までに約14万人分",
+    "indicator": "保育の受け皿の整備数",
+    "unit": "万人",
+    "direction": "上がると良い指標",
+    "dataSource": "こども家庭庁「新子育て安心プラン」集計結果※新子育て安心プランによる2021（令和３）年度から2024（令和６）年度までの４か年の保育の受け皿拡大量は、約0.6万人。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      87454,
+      87455,
+      87456,
+      87457
+     ]
+    }
+   },
+   {
+    "number": "304",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "【旧アウトカム】保育士等の処遇を改善する",
+    "indicator": "保育士等の平均給与",
+    "unit": null,
+    "direction": null,
+    "dataSource": "賃金構造基本統計調査",
+    "qualitativeReason": "令和７年４月１日以降に報告が義務付けられる特定教育・保育施設設置者等経営情報について調査及び分析を行い、保育士等の平均給与を成果指標として算出する予定であるが、成果目標については、保育士の人材確保の観点からは平均給与が上がることが重要であるものの、それがどの程度であれば十分かは他産業の給与の動向との関連も踏まえて検討する必要があるため、定量的な目標値等の設定が難しいことから、「保育士等の処遇を改善する」としているもの。",
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      87458,
+      87459,
+      87460,
+      87461
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "「保育政策の新たな方向性」による政策の推進",
+    "indicator": "地域でひとりひとりのこどもの育ちと子育てが応援・支援されていると思う人の割合",
+    "unit": null,
+    "direction": null,
+    "dataSource": "「こども政策の推進に関する意識調査」（こども家庭庁調べ）※今年度調査からデータを収集するため、現時点で数値の具体的目標を掲げることができない。【アウトカム変更理由】今年度調査からデータを収集することを踏まえ、より適切な活動指標／成果指標へ変更を行った。",
+    "qualitativeReason": "今年度調査からデータを収集するため、現時点で数値の具体的目標を掲げることができない。",
+    "qualitativeResult": "保護者が安心してこどもを育てることができる環境の整備を実施した。",
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      87462,
+      87463,
+      87464,
+      87465
+     ]
+    }
+   },
+   {
+    "number": "502",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "【旧アウトカム】安心してこどもを育てることができる環境の整備",
+    "indicator": "「こどもの世話や看病について頼れる人がいる」と思う子育て当事者の割合",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": "新経済・財政再生計画　改革工程表2023（その他分野・分野横断的な取組　４．次元の異なる少子化対策の推進　KPI第２階層）※直近の調査が令和５年度であるため、昨年度の実績は不明。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      87466,
+      87467,
+      87468,
+      87469
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "市町村が支弁する施設型給付費等及び施設等利用費の支給に要する費用の一部を負担することにより、こどもが健やかに成長するように支援する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      86711
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "保育士等の処遇改善の実施",
+    "indicator": "処遇改善の改善率（概ねの数値を記載）",
+    "unit": "％",
+    "direction": null,
+    "dataSource": "こども家庭庁調べ",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2021": 0.0,
+      "2022": 17.0,
+      "2023": 18.0,
+      "2024": 23.0,
+      "2025": 34.0,
+      "2026": 39.0
+     },
+     "actual": {
+      "2021": 17.0,
+      "2022": 18.0,
+      "2023": 23.0,
+      "2024": 34.0,
+      "2025": 39.0
+     },
+     "achievement": {
+      "2022": 105.9,
+      "2023": 127.8,
+      "2024": 147.8,
+      "2025": 114.7
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      86712,
+      86713,
+      86714,
+      86715
+     ]
+    }
+   },
+   {
+    "number": "202",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "【旧アウトプット】\n令和3年度から令和６年度末までの４年間で保育の受け皿を整備（補助数）",
+    "indicator": "子どものための教育・保育給付交付金の交付申請市町村数",
+    "unit": "件数",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2025": 1611.0,
+      "2026": 1602.0
+     },
+     "actual": {
+      "2025": 1602.0
+     },
+     "achievement": {
+      "2025": 99.4
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      86716,
+      86717,
+      86718,
+      86719
+     ]
+    }
+   },
+   {
+    "number": "301",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "保育士等の平均給与の上昇",
+    "indicator": "保育士等の平均給与",
+    "unit": null,
+    "direction": null,
+    "dataSource": "賃金構造基本統計調査",
+    "qualitativeReason": "成果目標については、保育士の人材確保の観点からは平均給与が上がることが重要であるものの、それがどの程度であれば十分かは他産業の給与の動向との関連も踏まえて検討する必要があるため、定量的な目標値等の設定が難しいことから、「保育士等の処遇を改善する」としているもの。",
+    "qualitativeResult": "「賃金構造基本統計調査」職種別平均賃金（役職者除く）（月収換算）\n・保育士\n　令和７年度：34.3万円\n　令和６年度：32.9万円\n　令和５年度：32.1万円",
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      86720,
+      86721,
+      86722,
+      86723
+     ]
+    }
+   },
+   {
+    "number": "302",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "保育士等の職員配置基準の改善実施施設の割合の増加",
+    "indicator": "保育士等の職員配置基準の改善実施施設の割合",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "成果目標については、保育士等の職員配置基準の改善実施施設の割合が昨年度よりも増加することを目指すため、定量的な目標値を設定していない。",
+    "qualitativeResult": "-",
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      86724,
+      86725,
+      86726,
+      86727
+     ]
+    }
+   },
+   {
+    "number": "303",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "【旧アウトカム】\n令和６年度末までに約14万人分",
+    "indicator": "保育の受け皿の整備数",
+    "unit": "万人",
+    "direction": "上がると良い指標",
+    "dataSource": "「新子育て安心プラン」",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2025": 1.0
+     },
+     "target": {
+      "2025": 4.572
+     },
+     "actual": {
+      "2025": -0.789
+     },
+     "achievement": {
+      "2025": -17.3
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      86728,
+      86729,
+      86730,
+      86731
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "「保育政策の新たな方向性」による政策の推進",
+    "indicator": "地域でひとりひとりのこどもの育ちと子育てが応援・支援されていると思う人の割合",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": "「こども政策の推進に関する意識調査」（こども家庭庁調べ）",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2026": 1.0
+     },
+     "target": {
+      "2026": 43.0
+     },
+     "actual": {
+      "2025": 40.5
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      86732,
+      86733,
+      86734,
+      86735
+     ]
+    }
+   }
+  ]
+ },
+ "recipients": {
+  "2024": [
+   {
+    "block": "A",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": 1580748466000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 1302101369000,
+    "contractSummary": "子どものための教育・保育給付交付金",
+    "amount": 1302101369000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87899
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "横浜市",
+    "corporateNumber": "3000020141003",
+    "isOther": false,
+    "recipientTotal": 55747340000,
+    "contractSummary": "子どものための教育・保育給付交付金",
+    "amount": 55747340000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87900
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "大阪市",
+    "corporateNumber": "6000020271004",
+    "isOther": false,
+    "recipientTotal": 38117615000,
+    "contractSummary": "子どものための教育・保育給付交付金",
+    "amount": 38117615000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87901
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "名古屋市",
+    "corporateNumber": "3000020231002",
+    "isOther": false,
+    "recipientTotal": 30964086000,
+    "contractSummary": "子どものための教育・保育給付交付金",
+    "amount": 30964086000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87902
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "札幌市",
+    "corporateNumber": "9000020011002",
+    "isOther": false,
+    "recipientTotal": 27524555000,
+    "contractSummary": "子どものための教育・保育給付交付金",
+    "amount": 27524555000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87903
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "福岡市",
+    "corporateNumber": "3000020401307",
+    "isOther": false,
+    "recipientTotal": 25637616000,
+    "contractSummary": "子どものための教育・保育給付交付金",
+    "amount": 25637616000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87904
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "川崎市",
+    "corporateNumber": "7000020141305",
+    "isOther": false,
+    "recipientTotal": 24855877000,
+    "contractSummary": "子どものための教育・保育給付交付金",
+    "amount": 24855877000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87905
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "神戸市",
+    "corporateNumber": "9000020281000",
+    "isOther": false,
+    "recipientTotal": 20704888000,
+    "contractSummary": "子どものための教育・保育給付交付金",
+    "amount": 20704888000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87906
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "京都市",
+    "corporateNumber": "2000020261009",
+    "isOther": false,
+    "recipientTotal": 19882057000,
+    "contractSummary": "子どものための教育・保育給付交付金",
+    "amount": 19882057000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87907
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "さいたま市",
+    "corporateNumber": "2000020111007",
+    "isOther": false,
+    "recipientTotal": 18693834000,
+    "contractSummary": "子どものための教育・保育給付交付金",
+    "amount": 18693834000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87908
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "仙台市",
+    "corporateNumber": "8000020041009",
+    "isOther": false,
+    "recipientTotal": 16519229000,
+    "contractSummary": "子どものための教育・保育給付交付金",
+    "amount": 16519229000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87909
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": 93012521000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 72571787000,
+    "contractSummary": "子育てのための施設等利用給付交付金",
+    "amount": 72571787000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87910
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "横浜市",
+    "corporateNumber": "3000020141003",
+    "isOther": false,
+    "recipientTotal": 3594621000,
+    "contractSummary": "子育てのための施設等利用給付交付金",
+    "amount": 3594621000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87911
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "名古屋市",
+    "corporateNumber": "3000020231002",
+    "isOther": false,
+    "recipientTotal": 2748970000,
+    "contractSummary": "子育てのための施設等利用給付交付金",
+    "amount": 2748970000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87912
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "さいたま市",
+    "corporateNumber": "2000020111007",
+    "isOther": false,
+    "recipientTotal": 2363879000,
+    "contractSummary": "子育てのための施設等利用給付交付金",
+    "amount": 2363879000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87913
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "福岡市",
+    "corporateNumber": "3000020401307",
+    "isOther": false,
+    "recipientTotal": 2226811000,
+    "contractSummary": "子育てのための施設等利用給付交付金",
+    "amount": 2226811000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87914
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "川崎市",
+    "corporateNumber": "7000020141305",
+    "isOther": false,
+    "recipientTotal": 2057353000,
+    "contractSummary": "子育てのための施設等利用給付交付金",
+    "amount": 2057353000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87915
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "大阪市",
+    "corporateNumber": "6000020271004",
+    "isOther": false,
+    "recipientTotal": 2007461000,
+    "contractSummary": "子育てのための施設等利用給付交付金",
+    "amount": 2007461000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87916
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "京都市",
+    "corporateNumber": "2000020261009",
+    "isOther": false,
+    "recipientTotal": 1550780000,
+    "contractSummary": "子育てのための施設等利用給付交付金",
+    "amount": 1550780000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87917
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "仙台市",
+    "corporateNumber": "8000020041009",
+    "isOther": false,
+    "recipientTotal": 1357262000,
+    "contractSummary": "子育てのための施設等利用給付交付金",
+    "amount": 1357262000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87918
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "世田谷区",
+    "corporateNumber": "1000020131121",
+    "isOther": false,
+    "recipientTotal": 1344276000,
+    "contractSummary": "子育てのための施設等利用給付交付金",
+    "amount": 1344276000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87919
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "千葉市",
+    "corporateNumber": "6000020121002",
+    "isOther": false,
+    "recipientTotal": 1189321000,
+    "contractSummary": "子育てのための施設等利用給付交付金",
+    "amount": 1189321000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87920
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "指定都市",
+    "role": "事業の実施",
+    "blockTotal": 524641000,
+    "name": "横浜市",
+    "corporateNumber": "3000020141003",
+    "isOther": false,
+    "recipientTotal": 326308000,
+    "contractSummary": "子どものための教育・保育給付費補助金",
+    "amount": 326308000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87921
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "指定都市",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "川崎市",
+    "corporateNumber": "7000020141305",
+    "isOther": false,
+    "recipientTotal": 131189000,
+    "contractSummary": "子どものための教育・保育給付費補助金",
+    "amount": 131189000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87922
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "指定都市",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "千葉市",
+    "corporateNumber": "6000020121002",
+    "isOther": false,
+    "recipientTotal": 67144000,
+    "contractSummary": "子どものための教育・保育給付費補助金",
+    "amount": 67144000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87923
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "市町",
+    "role": "事業の実施",
+    "blockTotal": 14235000,
+    "name": "基山町",
+    "corporateNumber": "1000020413411",
+    "isOther": false,
+    "recipientTotal": 7889000,
+    "contractSummary": "子どものための教育・保育給付費補助金",
+    "amount": 7889000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87924
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "市町",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "大和市",
+    "corporateNumber": "5000020142131",
+    "isOther": false,
+    "recipientTotal": 4157000,
+    "contractSummary": "子どものための教育・保育給付費補助金",
+    "amount": 4157000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87925
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "市町",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "平塚市",
+    "corporateNumber": "3000020142034",
+    "isOther": false,
+    "recipientTotal": 2189000,
+    "contractSummary": "子どものための教育・保育給付費補助金",
+    "amount": 2189000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87926
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "block": "A",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": 1726301583713,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 1479763307100,
+    "contractSummary": "子どものための教育・保育給付交付金",
+    "amount": 1479763307100,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84418
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "大阪市",
+    "corporateNumber": "6000020271004",
+    "isOther": false,
+    "recipientTotal": 43141596539,
+    "contractSummary": "子どものための教育・保育給付交付金",
+    "amount": 43141596539,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84419
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "横浜市",
+    "corporateNumber": "3000020141003",
+    "isOther": false,
+    "recipientTotal": 40851796227,
+    "contractSummary": "子どものための教育・保育給付交付金",
+    "amount": 40851796227,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84420
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "川崎市",
+    "corporateNumber": "7000020141305",
+    "isOther": false,
+    "recipientTotal": 28745496543,
+    "contractSummary": "子どものための教育・保育給付交付金",
+    "amount": 28745496543,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84421
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "名古屋市",
+    "corporateNumber": "3000020231002",
+    "isOther": false,
+    "recipientTotal": 22734503499,
+    "contractSummary": "子どものための教育・保育給付交付金",
+    "amount": 22734503499,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84422
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "さいたま市",
+    "corporateNumber": "2000020111007",
+    "isOther": false,
+    "recipientTotal": 22253461567,
+    "contractSummary": "子どものための教育・保育給付交付金",
+    "amount": 22253461567,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84423
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "札幌市",
+    "corporateNumber": "9000020011002",
+    "isOther": false,
+    "recipientTotal": 19506365619,
+    "contractSummary": "子どものための教育・保育給付交付金",
+    "amount": 19506365619,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84424
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "仙台市",
+    "corporateNumber": "8000020041009",
+    "isOther": false,
+    "recipientTotal": 18489260313,
+    "contractSummary": "子どものための教育・保育給付交付金",
+    "amount": 18489260313,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84425
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "福岡市",
+    "corporateNumber": "3000020401307",
+    "isOther": false,
+    "recipientTotal": 18277101614,
+    "contractSummary": "子どものための教育・保育給付交付金",
+    "amount": 18277101614,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84426
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "熊本市",
+    "corporateNumber": "9000020431001",
+    "isOther": false,
+    "recipientTotal": 16637322842,
+    "contractSummary": "子どものための教育・保育給付交付金",
+    "amount": 16637322842,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84427
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "広島市",
+    "corporateNumber": "9000020341002",
+    "isOther": false,
+    "recipientTotal": 15901371850,
+    "contractSummary": "子どものための教育・保育給付交付金",
+    "amount": 15901371850,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84428
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": 80671551956,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 63294930732,
+    "contractSummary": "子育てのための施設等利用給付交付金",
+    "amount": 63294930732,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84429
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "横浜市",
+    "corporateNumber": "3000020141003",
+    "isOther": false,
+    "recipientTotal": 3442778335,
+    "contractSummary": "子育てのための施設等利用給付交付金",
+    "amount": 3442778335,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84430
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "名古屋市",
+    "corporateNumber": "3000020231002",
+    "isOther": false,
+    "recipientTotal": 2374038406,
+    "contractSummary": "子育てのための施設等利用給付交付金",
+    "amount": 2374038406,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84431
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "さいたま市",
+    "corporateNumber": "2000020111007",
+    "isOther": false,
+    "recipientTotal": 1981686064,
+    "contractSummary": "子育てのための施設等利用給付交付金",
+    "amount": 1981686064,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84432
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "福岡市",
+    "corporateNumber": "3000020401307",
+    "isOther": false,
+    "recipientTotal": 1695406500,
+    "contractSummary": "子育てのための施設等利用給付交付金",
+    "amount": 1695406500,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84433
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "大阪市",
+    "corporateNumber": "6000020271004",
+    "isOther": false,
+    "recipientTotal": 1628399149,
+    "contractSummary": "子育てのための施設等利用給付交付金",
+    "amount": 1628399149,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84434
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "川崎市",
+    "corporateNumber": "7000020141305",
+    "isOther": false,
+    "recipientTotal": 1546958546,
+    "contractSummary": "子育てのための施設等利用給付交付金",
+    "amount": 1546958546,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84435
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "京都市",
+    "corporateNumber": "2000020261009",
+    "isOther": false,
+    "recipientTotal": 1424175371,
+    "contractSummary": "子育てのための施設等利用給付交付金",
+    "amount": 1424175371,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84436
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "世田谷区",
+    "corporateNumber": "1000020131121",
+    "isOther": false,
+    "recipientTotal": 1260840565,
+    "contractSummary": "子育てのための施設等利用給付交付金",
+    "amount": 1260840565,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84437
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "千葉市",
+    "corporateNumber": "6000020121002",
+    "isOther": false,
+    "recipientTotal": 1012675011,
+    "contractSummary": "子育てのための施設等利用給付交付金",
+    "amount": 1012675011,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84438
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "仙台市",
+    "corporateNumber": "8000020041009",
+    "isOther": false,
+    "recipientTotal": 1009663277,
+    "contractSummary": "子育てのための施設等利用給付交付金",
+    "amount": 1009663277,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84439
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "政令都市",
+    "role": "事業の実施",
+    "blockTotal": 533673000,
+    "name": "横浜市",
+    "corporateNumber": "3000020141003",
+    "isOther": false,
+    "recipientTotal": 313192000,
+    "contractSummary": "子どものための教育・保育給付費補助金",
+    "amount": 313192000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84440
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "政令都市",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "川崎市",
+    "corporateNumber": "7000020141305",
+    "isOther": false,
+    "recipientTotal": 151157000,
+    "contractSummary": "子どものための教育・保育給付費補助金",
+    "amount": 151157000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84441
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "政令都市",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "千葉市",
+    "corporateNumber": "6000020121002",
+    "isOther": false,
+    "recipientTotal": 65576000,
+    "contractSummary": "子どものための教育・保育給付費補助金",
+    "amount": 65576000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84442
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "政令都市",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "横須賀市",
+    "corporateNumber": "3000020142018",
+    "isOther": false,
+    "recipientTotal": 3748000,
+    "contractSummary": "子どものための教育・保育給付費補助金",
+    "amount": 3748000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84443
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "市",
+    "role": "事業の実施",
+    "blockTotal": 3826000,
+    "name": "厚木市",
+    "corporateNumber": "5000020142123",
+    "isOther": false,
+    "recipientTotal": 1960000,
+    "contractSummary": "子どものための教育・保育給付費補助金",
+    "amount": 1960000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84444
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "市",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "平塚市",
+    "corporateNumber": "3000020142034",
+    "isOther": false,
+    "recipientTotal": 1866000,
+    "contractSummary": "子どものための教育・保育給付費補助金",
+    "amount": 1866000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84445
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "市町",
+    "role": "事業の実施",
+    "blockTotal": 113316000,
+    "name": "七尾市",
+    "corporateNumber": "4000020172022",
+    "isOther": false,
+    "recipientTotal": 48024000,
+    "contractSummary": "令和６年度子どものための教育・保育給付災害臨時特例補助金",
+    "amount": 48024000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84446
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "市町",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "輪島市",
+    "corporateNumber": "2000020172049",
+    "isOther": false,
+    "recipientTotal": 21942000,
+    "contractSummary": "令和６年度子どものための教育・保育給付災害臨時特例補助金",
+    "amount": 21942000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84447
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "市町",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "能登町",
+    "corporateNumber": "5000020174637",
+    "isOther": false,
+    "recipientTotal": 14519000,
+    "contractSummary": "令和６年度子どものための教育・保育給付災害臨時特例補助金",
+    "amount": 14519000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84448
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "市町",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "珠洲市",
+    "corporateNumber": "2000020172057",
+    "isOther": false,
+    "recipientTotal": 10677000,
+    "contractSummary": "令和６年度子どものための教育・保育給付災害臨時特例補助金",
+    "amount": 10677000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84449
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "市町",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "志賀町",
+    "corporateNumber": "7000020173843",
+    "isOther": false,
+    "recipientTotal": 5165000,
+    "contractSummary": "令和６年度子どものための教育・保育給付災害臨時特例補助金",
+    "amount": 5165000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84450
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "市町",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "新潟市",
+    "corporateNumber": "5000020151009",
+    "isOther": false,
+    "recipientTotal": 4968000,
+    "contractSummary": "令和６年度子どものための教育・保育給付災害臨時特例補助金",
+    "amount": 4968000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84451
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "市町",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "金沢市",
+    "corporateNumber": "4000020172014",
+    "isOther": false,
+    "recipientTotal": 2189000,
+    "contractSummary": "令和６年度子どものための教育・保育給付災害臨時特例補助金",
+    "amount": 2189000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84452
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "市町",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "内灘町",
+    "corporateNumber": "3000020173657",
+    "isOther": false,
+    "recipientTotal": 2008000,
+    "contractSummary": "令和６年度子どものための教育・保育給付災害臨時特例補助金",
+    "amount": 2008000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84453
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "市町",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 1582000,
+    "contractSummary": "令和６年度子どものための教育・保育給付災害臨時特例補助金",
+    "amount": 1582000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84454
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "市町",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "かほく市",
+    "corporateNumber": "1000020172090",
+    "isOther": false,
+    "recipientTotal": 1278000,
+    "contractSummary": "令和６年度子どものための教育・保育給付災害臨時特例補助金",
+    "amount": 1278000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84455
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "市町",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "野々市市",
+    "corporateNumber": "5000020172120",
+    "isOther": false,
+    "recipientTotal": 964000,
+    "contractSummary": "令和６年度子どものための教育・保育給付災害臨時特例補助金",
+    "amount": 964000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84456
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "block": "A",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": 1829958274253,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 1501638220964,
+    "contractSummary": "子どものための教育・保育給付交付金",
+    "amount": 1501638220964,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82773
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "横浜市",
+    "corporateNumber": "3000020141003",
+    "isOther": false,
+    "recipientTotal": 66541413750,
+    "contractSummary": "子どものための教育・保育給付交付金",
+    "amount": 66541413750,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82774
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "大阪市",
+    "corporateNumber": "6000020271004",
+    "isOther": false,
+    "recipientTotal": 44683504788,
+    "contractSummary": "子どものための教育・保育給付交付金",
+    "amount": 44683504788,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82775
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "名古屋市",
+    "corporateNumber": "3000020231002",
+    "isOther": false,
+    "recipientTotal": 36578421983,
+    "contractSummary": "子どものための教育・保育給付交付金",
+    "amount": 36578421983,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82776
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "札幌市",
+    "corporateNumber": "9000020011002",
+    "isOther": false,
+    "recipientTotal": 33334910857,
+    "contractSummary": "子どものための教育・保育給付交付金",
+    "amount": 33334910857,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82777
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "福岡市",
+    "corporateNumber": "3000020401307",
+    "isOther": false,
+    "recipientTotal": 30640291535,
+    "contractSummary": "子どものための教育・保育給付交付金",
+    "amount": 30640291535,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82778
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "川崎市",
+    "corporateNumber": "7000020141305",
+    "isOther": false,
+    "recipientTotal": 29300568741,
+    "contractSummary": "子どものための教育・保育給付交付金",
+    "amount": 29300568741,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82779
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "さいたま市",
+    "corporateNumber": "2000020111007",
+    "isOther": false,
+    "recipientTotal": 23995484555,
+    "contractSummary": "子どものための教育・保育給付交付金",
+    "amount": 23995484555,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82780
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "神戸市",
+    "corporateNumber": "9000020281000",
+    "isOther": false,
+    "recipientTotal": 23650283748,
+    "contractSummary": "子どものための教育・保育給付交付金",
+    "amount": 23650283748,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82781
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "京都市",
+    "corporateNumber": "2000020261009",
+    "isOther": false,
+    "recipientTotal": 22824902452,
+    "contractSummary": "子どものための教育・保育給付交付金",
+    "amount": 22824902452,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82782
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "広島市",
+    "corporateNumber": "9000020341002",
+    "isOther": false,
+    "recipientTotal": 16770270880,
+    "contractSummary": "子どものための教育・保育給付交付金",
+    "amount": 16770270880,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82783
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": 68495159293,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 54482886293,
+    "contractSummary": "子育てのための施設等利用給付交付金",
+    "amount": 54482886293,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82784
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "横浜市",
+    "corporateNumber": "3000020141003",
+    "isOther": false,
+    "recipientTotal": 2547782000,
+    "contractSummary": "子育てのための施設等利用給付交付金",
+    "amount": 2547782000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82785
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "名古屋市",
+    "corporateNumber": "3000020231002",
+    "isOther": false,
+    "recipientTotal": 2051963787,
+    "contractSummary": "子育てのための施設等利用給付交付金",
+    "amount": 2051963787,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82786
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "さいたま市",
+    "corporateNumber": "2000020111007",
+    "isOther": false,
+    "recipientTotal": 1538846819,
+    "contractSummary": "子育てのための施設等利用給付交付金",
+    "amount": 1538846819,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82787
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "大阪市",
+    "corporateNumber": "6000020271004",
+    "isOther": false,
+    "recipientTotal": 1347903810,
+    "contractSummary": "子育てのための施設等利用給付交付金",
+    "amount": 1347903810,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82788
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "福岡市",
+    "corporateNumber": "3000020401307",
+    "isOther": false,
+    "recipientTotal": 1315628000,
+    "contractSummary": "子育てのための施設等利用給付交付金",
+    "amount": 1315628000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82789
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "川崎市",
+    "corporateNumber": "7000020141305",
+    "isOther": false,
+    "recipientTotal": 1249580138,
+    "contractSummary": "子育てのための施設等利用給付交付金",
+    "amount": 1249580138,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82790
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "京都市",
+    "corporateNumber": "2000020261009",
+    "isOther": false,
+    "recipientTotal": 1212040139,
+    "contractSummary": "子育てのための施設等利用給付交付金",
+    "amount": 1212040139,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82791
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "世田谷区",
+    "corporateNumber": "1000020131121",
+    "isOther": false,
+    "recipientTotal": 1165829512,
+    "contractSummary": "子育てのための施設等利用給付交付金",
+    "amount": 1165829512,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82792
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "松戸市",
+    "corporateNumber": "4000020122076",
+    "isOther": false,
+    "recipientTotal": 795596882,
+    "contractSummary": "子育てのための施設等利用給付交付金",
+    "amount": 795596882,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82793
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "市区町村",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "千葉市",
+    "corporateNumber": "6000020121002",
+    "isOther": false,
+    "recipientTotal": 787101913,
+    "contractSummary": "子育てのための施設等利用給付交付金",
+    "amount": 787101913,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82794
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "政令都市",
+    "role": "事業の実施",
+    "blockTotal": 437793000,
+    "name": "横浜市",
+    "corporateNumber": "3000020141003",
+    "isOther": false,
+    "recipientTotal": 292709000,
+    "contractSummary": "子どものための教育・保育給付費補助金",
+    "amount": 292709000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82795
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "政令都市",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "川崎市",
+    "corporateNumber": "7000020141305",
+    "isOther": false,
+    "recipientTotal": 98987000,
+    "contractSummary": "子どものための教育・保育給付費補助金",
+    "amount": 98987000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82796
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "政令都市",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "千葉市",
+    "corporateNumber": "6000020121002",
+    "isOther": false,
+    "recipientTotal": 46097000,
+    "contractSummary": "子どものための教育・保育給付費補助金",
+    "amount": 46097000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82797
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "市",
+    "role": "事業の実施",
+    "blockTotal": 4862000,
+    "name": "厚木市",
+    "corporateNumber": "5000020142123",
+    "isOther": false,
+    "recipientTotal": 2958000,
+    "contractSummary": "子どものための教育・保育給付費補助金",
+    "amount": 2958000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82798
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "市",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "平塚市",
+    "corporateNumber": "3000020142034",
+    "isOther": false,
+    "recipientTotal": 1904000,
+    "contractSummary": "子どものための教育・保育給付費補助金",
+    "amount": 1904000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82799
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "市町",
+    "role": "事業の実施",
+    "blockTotal": 68976000,
+    "name": "七尾市",
+    "corporateNumber": "4000020172022",
+    "isOther": false,
+    "recipientTotal": 27699000,
+    "contractSummary": "令和7年度子どものための教育・保育給付災害臨時特例補助金",
+    "amount": 27699000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82800
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "市町",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "輪島市",
+    "corporateNumber": "2000020172049",
+    "isOther": false,
+    "recipientTotal": 22140000,
+    "contractSummary": "令和7年度子どものための教育・保育給付災害臨時特例補助金",
+    "amount": 22140000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82801
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "市町",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "能登町",
+    "corporateNumber": "5000020174637",
+    "isOther": false,
+    "recipientTotal": 8329000,
+    "contractSummary": "令和7年度子どものための教育・保育災害臨時特例補助金",
+    "amount": 8329000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82802
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "市町",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "珠洲市",
+    "corporateNumber": "2000020172057",
+    "isOther": false,
+    "recipientTotal": 5497000,
+    "contractSummary": "令和7年度子どものための教育・保育給付災害倫z特例補助金",
+    "amount": 5497000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82803
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "市町",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "内灘町",
+    "corporateNumber": "3000020173657",
+    "isOther": false,
+    "recipientTotal": 2161000,
+    "contractSummary": "令和7年度子どものための教育・保育災害臨時特例補助金",
+    "amount": 2161000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82804
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "市町",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "金沢市",
+    "corporateNumber": "4000020172014",
+    "isOther": false,
+    "recipientTotal": 1579000,
+    "contractSummary": "令和７年度子どものための教育・保育給付災害臨時特例補助金",
+    "amount": 1579000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82805
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "市町",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "かほく市",
+    "corporateNumber": "1000020172090",
+    "isOther": false,
+    "recipientTotal": 799000,
+    "contractSummary": "令和7年度子どものための教育・保育給付災害臨時特例補助金",
+    "amount": 799000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82806
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "市町",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "野々市市",
+    "corporateNumber": "5000020172120",
+    "isOther": false,
+    "recipientTotal": 378000,
+    "contractSummary": "令和7年度子どものための教育・保育給付災害臨時特例補助金",
+    "amount": 378000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82807
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "市町",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "備前市",
+    "corporateNumber": "7000020332119",
+    "isOther": false,
+    "recipientTotal": 195000,
+    "contractSummary": "令和7年度子どものための教育・保育災害臨時特例補助金",
+    "amount": 195000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82808
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "市町",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "坂井市",
+    "corporateNumber": "8000020182109",
+    "isOther": false,
+    "recipientTotal": 192000,
+    "contractSummary": "令和7年度子どものための教育・保育災害臨時特例補助金",
+    "amount": 192000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82809
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "市町",
+    "role": "事業の実施",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 7000,
+    "contractSummary": "令和7年度子どものための教育・保育給付災害臨時特例補助金",
+    "amount": 7000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82810
+     ]
+    }
+   }
+  ]
+ },
+ "inspection": {
+  "2024": {
+   "selfCheck": "子ども・子育て支援法において、子どもの健やかな成長のために市町村が実施する子どものための教育・保育給付等の円滑な実施に必要な各般の措置を講じることは、国の責務とされおり、同法の第６８条第１項及び第２項並びに附則第１４条第３項の規定に基づき、負担又は補助することとされている事業である。また、子どものための教育・保育給付等に必要な経費を負担（補助）しており、地域や施設の定員等に応じて公定価格として妥当な水準を設定し、適切に執行されている。なお、こども未来戦略における４・５歳児の配置基準の改善、令和５年人事院勧告を踏まえた対応を行っており、引き続き取り組みを進める必要がある。",
+   "improvementDirection": "こども未来戦略に基づき、保育所・幼稚園・認定こども園の運営費の基準となる公定価格の改善について、公的価格評価検討委員会中間整理（2021 年 12 月）を踏まえた費用の使途の見える化を進め、保育人材確保、待機児童解消その他関連する施策との関係を整理しつつ、取り組みを進める。具体的には、４・５歳児、１歳児の配置基準の改善、民間給与動向等を踏まえた処遇改善を進めるとともに、引き続き必要な予算を確保しつつ適正な執行に努めてまいりたい。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "引き続き、必要な予算額を確保し、適正な執行に努めること。",
+   "reflection": "現状通り",
+   "reflectionDetail": "事業の適切な進捗管理、予算の効率的執行に努める",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2024-4-1",
+    "sha256": "73aa5512b664cb78499c381e6fa3bc786e95500c166bc94f1f3def07f9f388db",
+    "records": [
+     4158
+    ]
+   }
+  },
+  "2025": {
+   "selfCheck": "子ども・子育て支援法において、子どもの健やかな成長のために市町村が実施する子どものための教育・保育給付等の円滑な実施に必要な各般の措置を講じることは、国の責務とされおり、同法の第68条第２項及び第３項並びに附則第14条第３項の規定に基づき、負担又は補助することとされている事業である。また、子どものための教育・保育給付等に必要な経費を負担（補助）しており、地域や施設の定員等に応じて公定価格として妥当な水準を設定し、適切に執行されている。 なお、こども未来戦略における４・５歳児の配置基準の改善、令和５年人事院勧告を踏まえた対応を行っており、引き続き取り組みを進める必要がある。",
+   "improvementDirection": "こども未来戦略に基づき、保育所・幼稚園・認定こども園の運営費の基準となる公定価格の改善について、子ども・子育て支援法第58条に基づき、毎事業年度終了後に特定教育・保育設置者等から報告される経営情報について調査及び分析を行い、保育人材確保、待機児童解消その他関連する施策との関係を整理しつつ、取り組みを進める。具体的には、職員配置基準の改善実施施設の割合の増加、民間給与動向等を踏まえた処遇改善を進めるとともに、引き続き必要な予算を確保しつつ適正な執行に努めてまいりたい。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "引き続き、必要な予算額を確保し、適正な執行に努めること。",
+   "reflection": "現状通り",
+   "reflectionDetail": "事業の適切な進捗管理、予算の効率的執行に努める",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2025-4-1",
+    "sha256": "93248128997ba9cef4ada8f49c4d012dcb5f6fbb72a9a3148e9c07d1ae98184d",
+    "records": [
+     3887
+    ]
+   }
+  },
+  "2026": {
+   "selfCheck": "子ども・子育て支援法において、子どもの健やかな成長のために市町村が実施する子どものための教育・保育給付等の円滑な実施に必要な各般の措置を講じることは、国の責務とされおり、同法の第68条第２項及び第３項並びに附則第14条第３項の規定に基づき、負担又は補助することとされている事業である。また、子どものための教育・保育給付等に必要な経費を負担（補助）しており、地域や施設の定員等に応じて公定価格として妥当な水準を設定し、適切に執行されている。 なお、こども未来戦略における４・５歳児の配置基準の改善、令和７年人事院勧告を踏まえた対応を行っており、引き続き取り組みを進める必要がある。",
+   "improvementDirection": "こども未来戦略に基づき、保育所・幼稚園・認定こども園の運営費の基準となる公定価格の改善について、子ども・子育て支援法第58条に基づき、毎事業年度終了後に特定教育・保育設置者等から報告される経営情報について調査及び分析を行い、保育人材確保、待機児童解消その他関連する施策との関係を整理しつつ、取り組みを進める。具体的には、職員配置基準の改善実施施設の割合の増加、民間給与動向等を踏まえた処遇改善を進めるとともに、引き続き必要な予算を確保しつつ適正な執行に努めてまいりたい。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "引き続き、必要な予算額を確保し、適正な執行に努めること。",
+   "reflection": "現状通り",
+   "reflectionDetail": "事業の適切な進捗管理、予算の効率的執行に努める。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2026-4-1",
+    "sha256": "6abc32bdc32f8e658d1c040d4bbb4ac0aaaf7c6589000292090a63b58877e242",
+    "records": [
+     3649
+    ]
+   }
+  }
+ }
+}

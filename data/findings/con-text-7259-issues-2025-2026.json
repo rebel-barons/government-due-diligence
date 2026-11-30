@@ -1,0 +1,72 @@
+{
+  "id": "con-text-7259-issues-2025-2026",
+  "programId": "7259",
+  "programName": "電気・ガス価格激変緩和対策等事業",
+  "ministry": "経済産業省",
+  "rule": "CON-TEXT",
+  "category": "consistency",
+  "subcategory": "現状・課題の変更 (Narrative Change)",
+  "title": "現状・課題から１～３月の期間限定が削除",
+  "summary": "「寒さの厳しい冬への対応として、１～３月の」という期間の限定が消え、「電気・ガス料金を支援する対策が必要」となった。",
+  "fiscalYears": [
+    2025,
+    2026
+  ],
+  "evidence": [
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/1-2_RS_2025_%E5%9F%BA%E6%9C%AC%E6%83%85%E5%A0%B1_%E4%BA%8B%E6%A5%AD%E6%A6%82%E8%A6%81%E7%AD%89.zip",
+      "documentId": "rs-2025-1-2",
+      "documentTitle": "行政事業レビュー 2025年度 1-2 基本情報_事業概要等（CSV）",
+      "documentSha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "1-2_RS_2025_基本情報_事業概要等.csv 第4456行（ヘッダー除くデータ行） 項目「現状・課題」",
+      "records": [
+        4456
+      ],
+      "field": "現状・課題",
+      "excerpt": "物価高により厳しい状況にある生活者を支援するため、寒さの厳しい冬への対応として、１～３月の電気・ガス料金を支援する対策が必要。",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2026/rs/1-2_RS_2026_%E5%9F%BA%E6%9C%AC%E6%83%85%E5%A0%B1_%E4%BA%8B%E6%A5%AD%E6%A6%82%E8%A6%81%E7%AD%89.zip",
+      "documentId": "rs-2026-1-2",
+      "documentTitle": "行政事業レビュー 2026年度 1-2 基本情報_事業概要等（CSV）",
+      "documentSha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+      "reviewYear": 2026,
+      "fiscalYear": 2026,
+      "location": "1-2_RS_2026_基本情報_事業概要等.csv 第4147行（ヘッダー除くデータ行） 項目「現状・課題」",
+      "records": [
+        4147
+      ],
+      "field": "現状・課題",
+      "excerpt": "物価高により厳しい状況にある生活者を支援するため、電気・ガス料金を支援する対策が必要。",
+      "comparison": "文字列類似度 0.8113（difflib.SequenceMatcher）",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    }
+  ],
+  "factStatus": "analysis",
+  "whyItMatters": "支援の対象期間に関する記述が変わっている。",
+  "question": "１～３月の限定を外したことで、支援期間はどう変わったか。",
+  "possibleExplanations": [
+    "期間限定の記載を外した",
+    "別期間の対策を含む"
+  ],
+  "ai": {
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00",
+    "changeType": "scope_expanded"
+  },
+  "detection": {
+    "method": "deterministic-diff + ai-semantic-review",
+    "script": "scripts/analyze.py"
+  },
+  "status": "unreviewed",
+  "createdAt": "2026-11-30T08:19:54+00:00",
+  "updatedAt": "2026-11-30T08:38:36+00:00",
+  "contentHash": "505010142e65fe3ba1dc99f55224fcb74cb082fe79701f5dceeaef1f12bbcbdc"
+}

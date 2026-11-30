@@ -1,0 +1,70 @@
+{
+  "id": "trn-actual-missing-4",
+  "programId": "4",
+  "programName": "情報システムの整備（情報通信技術調達等適正・効率化推進費）",
+  "ministry": "デジタル庁",
+  "rule": "TRN-ACTUAL-MISSING",
+  "category": "transparency",
+  "subcategory": "実績値の欠落 (Missing Actuals)",
+  "title": "目標年度を過ぎた定量的成果指標2件で実績値が空欄",
+  "summary": "2026年度シートで、2024年度以前に目標値がある定量的成果指標のうち2件に、その年度の実績値が記載されていない。",
+  "fiscalYears": [
+    2024
+  ],
+  "evidence": [
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2026/rs/3-1_RS_2026_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2026-3-1",
+      "documentTitle": "行政事業レビュー 2026年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "reviewYear": 2026,
+      "fiscalYear": 2024,
+      "location": "3-1_RS_2026_効果発現経路_目標・実績.csv 第95〜98行（ヘッダー除くデータ行） 項目「目標値 / 実績値」",
+      "records": [
+        95,
+        96,
+        97,
+        98
+      ],
+      "field": "目標値 / 実績値",
+      "excerpt": "整備経費の金額: 目標あり（2024年度）・実績値空欄",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2026/rs/3-1_RS_2026_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2026-3-1",
+      "documentTitle": "行政事業レビュー 2026年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "reviewYear": 2026,
+      "fiscalYear": 2024,
+      "location": "3-1_RS_2026_効果発現経路_目標・実績.csv 第103〜106行（ヘッダー除くデータ行） 項目「目標値 / 実績値」",
+      "records": [
+        103,
+        104,
+        105,
+        106
+      ],
+      "field": "目標値 / 実績値",
+      "excerpt": "整備経費の割合: 目標あり（2024年度）・実績値空欄",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    }
+  ],
+  "factStatus": "fact",
+  "question": "実績値が未記載の理由（統計の公表時期など）と、判明している最新の実績を示してください。",
+  "possibleExplanations": [
+    "根拠統計の公表がシート作成時点より後である可能性",
+    "長期アウトカムで中間年の実績を測定していない可能性"
+  ],
+  "detection": {
+    "method": "deterministic-rule",
+    "script": "scripts/analyze.py"
+  },
+  "status": "unreviewed",
+  "createdAt": "2026-11-30T08:17:02+00:00",
+  "updatedAt": "2026-11-30T08:38:36+00:00",
+  "contentHash": "1c803180f57cde65c2a71476c82a7b577b45a6de9e19e30b2571d57dd4eb4e25"
+}

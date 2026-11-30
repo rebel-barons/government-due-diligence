@@ -1,0 +1,1568 @@
+{
+ "id": "6494",
+ "name": "児童手当等交付金に必要な経費",
+ "ministry": "こども家庭庁",
+ "policyMinistry": "こども家庭庁",
+ "selection": {
+  "rankInMinistry": 2,
+  "metric": 1524556760000
+ },
+ "reviewYears": [
+  2024,
+  2025,
+  2026
+ ],
+ "sheets": {
+  "2024": {
+   "name": "児童手当等交付金に必要な経費",
+   "ministry": "こども家庭庁",
+   "policyMinistry": "こども家庭庁",
+   "bureau": "成育局 / 成育環境課 / 児童手当管理室",
+   "purpose": "家庭等における生活の安定に寄与するとともに、次代の社会を担う児童の健やかな成長に資することを目的とする。",
+   "issues": "こども未来戦略（令和５年12月22日閣議決定）に基づき、次代を担う全てのこどもの育ちを支える基礎的な経済支援としての位置付けを明確化するため、令和６年10月より、児童手当の抜本的拡充（①～④）を実施することとしている。／① 所得制限の撤廃／② 高校生年代までの支給期間の延長／③ 多子加算について第３子以降３万円とする （＊）／④ 支払月を年３回から隔月（偶数月）の年６回とし、拡充後の初回支給を令和６年12月とする／（＊）多子加算のカウント方法は、18歳年度末の翌日から22歳年度末までの間にある子で親等に経済的負担がある場合にはカウントするよう見直し。",
+   "overview": "○拡充前（令和６年９月分まで）／【支給対象】／中学校修了までの国内に住所を有する児童（15歳に到達後の最初の年度末まで）／【受給資格者】　／監護生計要件を満たす父母等（児童が施設に入所している場合は施設の設置者等）／【所得制限】　／夫婦とこども2人の場合　／所得限度額（年収ベース） 960万円未満　／※年収1,200万円以上の者は支給対象外／【手当月額】／０～３歳未満：一律15,000円／３歳～小学校修了まで：第１子・第２子10,000円、第３子以降15,000円　／中学生：一律10,000円／所得制限以上：一律 5,000円（当分の間の特例給付）／【支払期月】　／毎年2月、6月及び10月（各前月までの4ヶ月分を支払）／／○拡充後（令和６年10月分以降）／【支給対象】　／高校生年代までの国内に住所を有する児童（18歳に到達後の最初の年度末まで）／【受給資格者】　／監護生計要件を満たす父母等（児童が施設に入所している場合は施設の設置者等）／【所得制限】　／所得制限なし／【手当月額】　／０～３歳未満：第１子・第２子15,000円、第３子以降30,000円／３歳～高校生年代まで：第１子・第２子10,000円、第３子以降30,000円／【支払期月】　／偶数月（各前月までの2ヶ月分を支払）／／※本事業は平成26年度末まで厚生労働省において実施し、平成27年度から令和4年度末まで内閣府において実施していた。令和５年度よりこども家庭庁において実施している。",
+   "overviewUrl": null,
+   "category": "前年度事業",
+   "startYear": 2023,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "少子化対策費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     4367,
+     4368
+    ]
+   }
+  },
+  "2025": {
+   "name": "児童手当等交付金に必要な経費",
+   "ministry": "こども家庭庁",
+   "policyMinistry": "こども家庭庁",
+   "bureau": "成育局 / 成育環境課 / 児童手当管理室",
+   "purpose": "家庭等における生活の安定に寄与するとともに、次代の社会を担う児童の健やかな成長に資することを目的とする。",
+   "issues": "こども未来戦略（令和５年12月22日閣議決定）に基づき、次代を担う全てのこどもの育ちを支える基礎的な経済支援としての位置付けを明確化するため、令和６年10月より、児童手当の抜本的拡充（①～④）を実施している。／① 所得制限の撤廃／② 高校生年代までの支給期間の延長／③ 多子加算について第３子以降３万円とする （＊）／④ 支払月を年３回から隔月（偶数月）の年６回とし、拡充後の初回支給を令和６年12月とする／（＊）多子加算のカウント方法は、18歳年度末の翌日から22歳年度末までの間にある子で親等に経済的負担がある場合にはカウント対象とする。",
+   "overview": "○拡充前（令和６年９月分まで）／【支給対象】／中学校修了までの国内に住所を有する児童（15歳に到達後の最初の年度末まで）／【受給資格者】　／監護生計要件を満たす父母等（児童が施設に入所している場合は施設の設置者等）／【所得制限】　／夫婦とこども2人の場合　／所得限度額（年収ベース） 960万円未満　／※年収1,200万円以上の者は支給対象外／【手当月額】／０～３歳未満：一律15,000円／３歳～小学校修了まで：第１子・第２子10,000円、第３子以降15,000円　／中学生：一律10,000円／所得制限以上：一律 5,000円（当分の間の特例給付）／【支払期月】　／毎年2月、6月及び10月（各前月までの4ヶ月分を支払）／／○拡充後（令和６年10月分以降）／【支給対象】　／高校生年代までの国内に住所を有する児童（18歳に到達後の最初の年度末まで）／【受給資格者】　／監護生計要件を満たす父母等（児童が施設に入所している場合は施設の設置者等）／【所得制限】　／所得制限なし／【手当月額】　／０～３歳未満：第１子・第２子15,000円、第３子以降30,000円／３歳～高校生年代まで：第１子・第２子10,000円、第３子以降30,000円／【支払期月】　／偶数月（各前月までの2ヶ月分を支払）／／※本事業は平成26年度末まで厚生労働省において実施し、平成27年度から令和4年度末まで内閣府において実施していた。令和５年度よりこども家庭庁において実施している。",
+   "overviewUrl": "https://www.cfa.go.jp/policies/kokoseido/jidouteate/annai/#",
+   "category": "前年度事業",
+   "startYear": 2023,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "少子化対策費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     4078,
+     4079
+    ]
+   }
+  },
+  "2026": {
+   "name": "児童手当等交付金に必要な経費",
+   "ministry": "こども家庭庁",
+   "policyMinistry": "こども家庭庁",
+   "bureau": "成育局 / 成育環境課 / 児童手当管理室",
+   "purpose": "家庭等における生活の安定に寄与するとともに、次代の社会を担う児童の健やかな成長に資することを目的とする。",
+   "issues": "こども未来戦略（令和５年12月22日閣議決定）に基づき、次代を担う全てのこどもの育ちを支える基礎的な経済支援としての位置付けを明確化するため、令和６年10月より、児童手当の抜本的拡充（①～④）を実施している。\n① 所得制限の撤廃\n② 高校生年代までの支給期間の延長\n③ 多子加算について第３子以降３万円とする （＊）\n④ 支払月を年３回から隔月（偶数月）の年６回とし、拡充後の初回支給を令和６年12月とする\n（＊）多子加算のカウント方法は、18歳年度末の翌日から22歳年度末までの間にある子で親等に経済的負担がある場合にはカウント対象とする。",
+   "overview": "○拡充前（令和６年９月分まで）\n【支給対象】\n中学校修了までの国内に住所を有する児童（15歳に到達後の最初の年度末まで）\n【受給資格者】　\n監護生計要件を満たす父母等（児童が施設に入所している場合は施設の設置者等）\n【所得制限】　\n夫婦とこども2人の場合　\n所得限度額（年収ベース） 960万円未満　\n※年収1,200万円以上の者は支給対象外\n【手当月額】\n０～３歳未満：一律15,000円\n３歳～小学校修了まで：第１子・第２子10,000円、第３子以降15,000円　\n中学生：一律10,000円\n所得制限以上：一律 5,000円（当分の間の特例給付）\n【支払期月】　\n毎年2月、6月及び10月（各前月までの4ヶ月分を支払）\n\n○拡充後（令和６年10月分以降）\n【支給対象】　\n高校生年代までの国内に住所を有する児童（18歳に到達後の最初の年度末まで）\n【受給資格者】　\n監護生計要件を満たす父母等（児童が施設に入所している場合は施設の設置者等）\n【所得制限】　\n所得制限なし\n【手当月額】　\n０～３歳未満：第１子・第２子15,000円、第３子以降30,000円\n３歳～高校生年代まで：第１子・第２子10,000円、第３子以降30,000円\n【支払期月】　\n偶数月（各前月までの2ヶ月分を支払）\n\n※本事業は平成26年度末まで厚生労働省において実施し、平成27年度から令和4年度末まで内閣府において実施していた。令和５年度よりこども家庭庁において実施している。",
+   "overviewUrl": "https://www.cfa.go.jp/policies/kokoseido/jidouteate/annai/#",
+   "category": "前年度事業",
+   "startYear": 2023,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "少子化対策費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     3836,
+     3837
+    ]
+   }
+  }
+ },
+ "financials": {
+  "2024": [
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 1219879031000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 1219879031000,
+    "expenditure": 1148251791000,
+    "nextYearRequest": 1191133897000,
+    "executionRateReported": 94.1,
+    "changeReason": "令和6年度概算要求は一部事項要求：具体的な内容は予算編成過程で検討する。",
+    "remarks": null,
+    "accounts": [
+     "年金 子ども・子育て支援勘定"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      17053
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 1524556760000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 1524556760000,
+    "expenditure": null,
+    "nextYearRequest": 1454130611000,
+    "executionRateReported": null,
+    "changeReason": "令和７年度概算要求は一部事項要求：「こども未来戦略」に基づく児童手当拡充の平年度化増の所要額については、予算編成過程で検討。",
+    "remarks": null,
+    "accounts": [
+     "子ども・子育て支援 子ども・子育て支援勘定",
+     "年金 子ども・子育て支援勘定"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      17051,
+      17052
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 1219879031000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 1219879031000,
+    "expenditure": 1148251791000,
+    "nextYearRequest": 1191133897000,
+    "executionRateReported": 94.1,
+    "changeReason": "令和6年度概算要求は一部事項要求：具体的な内容は予算編成過程で検討する。",
+    "remarks": null,
+    "accounts": [
+     "年金 子ども・子育て支援勘定"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      19972
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 1524556760000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 1524556760000,
+    "expenditure": 1401293745413,
+    "nextYearRequest": 1454130611000,
+    "executionRateReported": 91.9,
+    "changeReason": "令和７年度概算要求は一部事項要求：「こども未来戦略」に基づく児童手当拡充の平年度化増の所要額については、予算編成過程で検討。",
+    "remarks": null,
+    "accounts": [
+     "子ども・子育て支援 子ども・子育て支援勘定",
+     "年金 子ども・子育て支援勘定"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      19970,
+      19971
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 2166584734000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 2166584734000,
+    "expenditure": null,
+    "nextYearRequest": 2115620759000,
+    "executionRateReported": null,
+    "changeReason": "支給対象児童数の減少により減額し要求するもの。",
+    "remarks": null,
+    "accounts": [
+     "子ども・子育て支援 子ども・子育て支援勘定",
+     "年金 子ども・子育て支援勘定"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      19968,
+      19969
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 1219879031000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 1219879031000,
+    "expenditure": 1148251791000,
+    "nextYearRequest": 1191133897000,
+    "executionRateReported": 94.1,
+    "changeReason": "令和6年度概算要求は一部事項要求：具体的な内容は予算編成過程で検討する。",
+    "remarks": null,
+    "accounts": [
+     "年金 子ども・子育て支援勘定"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      22489
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 1524556760000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 1524556760000,
+    "expenditure": 1401293745413,
+    "nextYearRequest": 1454130611000,
+    "executionRateReported": 91.9,
+    "changeReason": "令和７年度概算要求は一部事項要求：「こども未来戦略」に基づく児童手当拡充の平年度化増の所要額については、予算編成過程で検討。",
+    "remarks": null,
+    "accounts": [
+     "子ども・子育て支援 子ども・子育て支援勘定",
+     "年金 子ども・子育て支援勘定"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      22487,
+      22488
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 2166584734000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 2166584734000,
+    "expenditure": 2002319121000,
+    "nextYearRequest": 2115620759000,
+    "executionRateReported": 92.4,
+    "changeReason": "支給対象児童数の減少により減額し要求するもの。",
+    "remarks": null,
+    "accounts": [
+     "子ども・子育て支援 子ども・子育て支援勘定",
+     "年金 子ども・子育て支援勘定"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      22485,
+      22486
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2026,
+    "initialBudget": 2097344349000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 2097344349000,
+    "expenditure": null,
+    "nextYearRequest": 2066287143000,
+    "executionRateReported": null,
+    "changeReason": "支給対象児童数の減少により減額し要求するもの。",
+    "remarks": null,
+    "accounts": [
+     "子ども・子育て支援 子ども・子育て支援勘定",
+     "年金 子ども・子育て支援勘定"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      22483,
+      22484
+     ]
+    }
+   }
+  ]
+ },
+ "kpis": {
+  "2024": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "｢児童手当法｣に基づき、中学校修了まで（※）の児童を養育している方に対して、市町村が児童手当等の支給に要する費用の一部を交付する。（※）令和６年10月分以降は、高校生年代まで（予定）",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      88229,
+      88230,
+      88231,
+      88232,
+      88233,
+      88234,
+      88235,
+      88236,
+      88237
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "｢児童手当法｣に基づき、児童（18歳に達する日以降の最初の３月31日までの間にある子）を養育している方に対して、市町村が児童手当の支給に要する費用の一部を交付する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      87668
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "児童手当の支給要件を満たす者に対して児童手当を適正に支給する",
+    "indicator": "児童手当の支給要件を満たす者に対する支給率",
+    "unit": "％",
+    "direction": null,
+    "dataSource": "2024年度実績については集計中のため記載できない。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      87669,
+      87670,
+      87671,
+      87672
+     ]
+    }
+   },
+   {
+    "number": "301",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "家計の経済的安定",
+    "indicator": "可処分所得-家計支出の増加",
+    "unit": null,
+    "direction": null,
+    "dataSource": "家計動向調査",
+    "qualitativeReason": "現時点では効果測定のための適切なデータを特定できないため。令和７年度中を目途に設定するよう努める。",
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      87673,
+      87674,
+      87675,
+      87676
+     ]
+    }
+   },
+   {
+    "number": "401",
+    "type": "アウトカム",
+    "period": "中期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "こどもがいる世帯の暮らし向きの安定",
+    "indicator": "こどもがいる世帯のうち、暮らし向きが苦しいと感じる割合の減少",
+    "unit": "％",
+    "direction": "下がると良い指標",
+    "dataSource": "生活と支えあいに関する調査実績",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      87677,
+      87678,
+      87679,
+      87680,
+      87681,
+      87682,
+      87683,
+      87684
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "こどもの幸福",
+    "indicator": "幸福だと思うこどもの割合の増加",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": "こども・若者のの意識と生活に関する調査",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      87685,
+      87686,
+      87687,
+      87688,
+      87689,
+      87690,
+      87691,
+      87692
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "｢児童手当法｣に基づき、児童（18歳に達する日以降の最初の３月31日までの間にある子）を養育している方に対して、市町村が児童手当の支給に要する費用の一部を交付する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      86942
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "児童手当の支給要件を満たす者に対して児童手当を適正に支給する",
+    "indicator": "児童手当の支給要件を満たす者に対する支給率",
+    "unit": "％",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2024": 100.0,
+      "2025": 100.0,
+      "2026": 100.0
+     },
+     "actual": {
+      "2024": 100.0,
+      "2025": 100.0
+     },
+     "achievement": {
+      "2024": 100.0,
+      "2025": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      86943,
+      86944,
+      86945,
+      86946
+     ]
+    }
+   },
+   {
+    "number": "301",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "家計の経済的安定",
+    "indicator": "可処分所得-家計支出の増加",
+    "unit": null,
+    "direction": null,
+    "dataSource": "家計動向調査\n現時点では効果測定のための適切なデータを特定できず、令和８年度実施予定の調査研究において、引き続き検討を進める。",
+    "qualitativeReason": "現時点では効果測定のための適切なデータを特定できず、令和８年度実施予定の調査研究において、引き続き検討を進める。",
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      86947,
+      86948,
+      86949,
+      86950
+     ]
+    }
+   },
+   {
+    "number": "401",
+    "type": "アウトカム",
+    "period": "中期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "こどもがいる世帯の暮らし向きの安定",
+    "indicator": "こどもがいる世帯のうち、暮らし向きが苦しいと感じる割合の減少",
+    "unit": "％",
+    "direction": "下がると良い指標",
+    "dataSource": "生活と支えあいに関する調査実績\n2025年度調査が実施されなかったため記載できない",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2025": 1.0,
+      "2026": 1.0
+     },
+     "target": {
+      "2025": 25.7,
+      "2026": 25.7
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      86951,
+      86952,
+      86953,
+      86954
+     ]
+    }
+   },
+   {
+    "number": "402",
+    "type": "アウトカム",
+    "period": "中期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "こどもがお金について心配や悩みを抱えていない状態",
+    "indicator": "「お金」について心配や悩みを抱えている子どもの割合の減少",
+    "unit": "％",
+    "direction": "下がると良い指標",
+    "dataSource": "我が国と諸外国の若者の意識に関する調査\n2025年度調査が実施されなかったため記載できない",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2025": 1.0,
+      "2026": 1.0
+     },
+     "target": {
+      "2025": 67.9,
+      "2026": 67.9
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      86955,
+      86956,
+      86957,
+      86958
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "理想のこども数のこどもを持つ",
+    "indicator": "理想のこども数を持たない理由として「子育てや教育にお金がかかりすぎるから」を挙げる夫婦の割合の減少",
+    "unit": "％",
+    "direction": "下がると良い指標",
+    "dataSource": "出生動向基本調査\n2025年度実績については未公表のため記載できない",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2025": 1.0,
+      "2026": 1.0
+     },
+     "target": {
+      "2025": 52.6,
+      "2026": 52.6
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      86959,
+      86960,
+      86961,
+      86962
+     ]
+    }
+   },
+   {
+    "number": "502",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "こどもの幸福",
+    "indicator": "幸福だと思うこどもの割合の増加",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": "こども・若者の意識と生活に関する調査\n（こども・若者総合調査）\n2025年度実績については集計中のため記載できない",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2025": 1.0,
+      "2026": 1.0
+     },
+     "target": {
+      "2025": 92.6,
+      "2026": 92.6
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      86963,
+      86964,
+      86965,
+      86966
+     ]
+    }
+   }
+  ]
+ },
+ "recipients": {
+  "2024": [
+   {
+    "block": "A",
+    "blockName": "市町村",
+    "role": "・児童手当の支給事務",
+    "blockTotal": 1148251791000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 975711523000,
+    "contractSummary": "児童手当等交付金",
+    "amount": 975711523000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87959
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市町村",
+    "role": "・児童手当の支給事務",
+    "blockTotal": null,
+    "name": "横浜市",
+    "corporateNumber": "3000020141003",
+    "isOther": false,
+    "recipientTotal": 31346103000,
+    "contractSummary": "児童手当等交付金",
+    "amount": 31346103000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87960
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市町村",
+    "role": "・児童手当の支給事務",
+    "blockTotal": null,
+    "name": "大阪市",
+    "corporateNumber": "6000020271004",
+    "isOther": false,
+    "recipientTotal": 24256524000,
+    "contractSummary": "児童手当等交付金",
+    "amount": 24256524000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87961
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市町村",
+    "role": "・児童手当の支給事務",
+    "blockTotal": null,
+    "name": "名古屋市",
+    "corporateNumber": "3000020231002",
+    "isOther": false,
+    "recipientTotal": 21090023000,
+    "contractSummary": "児童手当等交付金",
+    "amount": 21090023000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87962
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市町村",
+    "role": "・児童手当の支給事務",
+    "blockTotal": null,
+    "name": "福岡市",
+    "corporateNumber": "3000020401307",
+    "isOther": false,
+    "recipientTotal": 16573198000,
+    "contractSummary": "児童手当等交付金",
+    "amount": 16573198000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87963
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市町村",
+    "role": "・児童手当の支給事務",
+    "blockTotal": null,
+    "name": "札幌市",
+    "corporateNumber": "9000020011002",
+    "isOther": false,
+    "recipientTotal": 16266646000,
+    "contractSummary": "児童手当等交付金",
+    "amount": 16266646000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87964
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市町村",
+    "role": "・児童手当の支給事務",
+    "blockTotal": null,
+    "name": "川崎市",
+    "corporateNumber": "7000020141305",
+    "isOther": false,
+    "recipientTotal": 13585550000,
+    "contractSummary": "児童手当等交付金",
+    "amount": 13585550000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87965
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市町村",
+    "role": "・児童手当の支給事務",
+    "blockTotal": null,
+    "name": "神戸市",
+    "corporateNumber": "9000020281000",
+    "isOther": false,
+    "recipientTotal": 13231960000,
+    "contractSummary": "児童手当等交付金",
+    "amount": 13231960000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87966
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市町村",
+    "role": "・児童手当の支給事務",
+    "blockTotal": null,
+    "name": "さいたま市",
+    "corporateNumber": "2000020111007",
+    "isOther": false,
+    "recipientTotal": 12681232000,
+    "contractSummary": "児童手当等交付金",
+    "amount": 12681232000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87967
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市町村",
+    "role": "・児童手当の支給事務",
+    "blockTotal": null,
+    "name": "広島市",
+    "corporateNumber": "9000020341002",
+    "isOther": false,
+    "recipientTotal": 12161634000,
+    "contractSummary": "児童手当等交付金",
+    "amount": 12161634000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87968
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市町村",
+    "role": "・児童手当の支給事務",
+    "blockTotal": null,
+    "name": "京都市",
+    "corporateNumber": "2000020261009",
+    "isOther": false,
+    "recipientTotal": 11347398000,
+    "contractSummary": "児童手当等交付金",
+    "amount": 11347398000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87969
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "児童手当受給者",
+    "role": "児童手当の受給",
+    "blockTotal": 1148251791000,
+    "name": "児童手当の受給者",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 1148251791000,
+    "contractSummary": "児童手当として（給付）",
+    "amount": 1148251791000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      87970
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "block": "A",
+    "blockName": "市町村",
+    "role": "児童手当の支給事務",
+    "blockTotal": 1401293745413,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 1198680120561,
+    "contractSummary": "児童手当",
+    "amount": 1198680120561,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84521
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市町村",
+    "role": "児童手当の支給事務",
+    "blockTotal": null,
+    "name": "横浜市",
+    "corporateNumber": "3000020141003",
+    "isOther": false,
+    "recipientTotal": 32726136666,
+    "contractSummary": "児童手当交付金",
+    "amount": 32726136666,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84522
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市町村",
+    "role": "児童手当の支給事務",
+    "blockTotal": null,
+    "name": "大阪市",
+    "corporateNumber": "6000020271004",
+    "isOther": false,
+    "recipientTotal": 29638960662,
+    "contractSummary": "児童手当交付金",
+    "amount": 29638960662,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84523
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市町村",
+    "role": "児童手当の支給事務",
+    "blockTotal": null,
+    "name": "名古屋市",
+    "corporateNumber": "3000020231002",
+    "isOther": false,
+    "recipientTotal": 26019666773,
+    "contractSummary": "児童手当交付金",
+    "amount": 26019666773,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84524
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市町村",
+    "role": "児童手当の支給事務",
+    "blockTotal": null,
+    "name": "福岡市",
+    "corporateNumber": "3000020401307",
+    "isOther": false,
+    "recipientTotal": 20542925662,
+    "contractSummary": "児童手当交付金",
+    "amount": 20542925662,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84525
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市町村",
+    "role": "児童手当の支給事務",
+    "blockTotal": null,
+    "name": "札幌市",
+    "corporateNumber": "9000020011002",
+    "isOther": false,
+    "recipientTotal": 20200066329,
+    "contractSummary": "児童手当交付金",
+    "amount": 20200066329,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84526
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市町村",
+    "role": "児童手当の支給事務",
+    "blockTotal": null,
+    "name": "川崎市",
+    "corporateNumber": "7000020141305",
+    "isOther": false,
+    "recipientTotal": 16449226107,
+    "contractSummary": "児童手当交付金",
+    "amount": 16449226107,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84527
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市町村",
+    "role": "児童手当の支給事務",
+    "blockTotal": null,
+    "name": "神戸市",
+    "corporateNumber": "9000020281000",
+    "isOther": false,
+    "recipientTotal": 16162476330,
+    "contractSummary": "児童手当交付金",
+    "amount": 16162476330,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84528
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市町村",
+    "role": "児童手当の支給事務",
+    "blockTotal": null,
+    "name": "広島市",
+    "corporateNumber": "9000020341002",
+    "isOther": false,
+    "recipientTotal": 14822242219,
+    "contractSummary": "児童手当交付金",
+    "amount": 14822242219,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84529
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市町村",
+    "role": "児童手当の支給事務",
+    "blockTotal": null,
+    "name": "さいたま市",
+    "corporateNumber": "2000020111007",
+    "isOther": false,
+    "recipientTotal": 13080219552,
+    "contractSummary": "児童手当交付金",
+    "amount": 13080219552,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84530
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市町村",
+    "role": "児童手当の支給事務",
+    "blockTotal": null,
+    "name": "京都市",
+    "corporateNumber": "2000020261009",
+    "isOther": false,
+    "recipientTotal": 12971704552,
+    "contractSummary": "児童手当交付金",
+    "amount": 12971704552,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84531
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "児童手当受給者",
+    "role": "児童手当の受給",
+    "blockTotal": 1401293745413,
+    "name": "児童手当の受給者",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 1401293745413,
+    "contractSummary": "児童手当として（給付）",
+    "amount": 1401293745413,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      84532
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "block": "A",
+    "blockName": "市町村名",
+    "role": "児童手当の支給事務",
+    "blockTotal": 2002319121000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 1686310583000,
+    "contractSummary": "児童手当",
+    "amount": 1686310583000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82873
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市町村名",
+    "role": "児童手当の支給事務",
+    "blockTotal": null,
+    "name": "横浜市",
+    "corporateNumber": "3000020141003",
+    "isOther": false,
+    "recipientTotal": 64375963000,
+    "contractSummary": "児童手当交付金",
+    "amount": 64375963000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82874
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市町村名",
+    "role": "児童手当の支給事務",
+    "blockTotal": null,
+    "name": "大阪市",
+    "corporateNumber": "6000020271004",
+    "isOther": false,
+    "recipientTotal": 41916117000,
+    "contractSummary": "児童手当交付金",
+    "amount": 41916117000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82875
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市町村名",
+    "role": "児童手当の支給事務",
+    "blockTotal": null,
+    "name": "名古屋市",
+    "corporateNumber": "3000020231002",
+    "isOther": false,
+    "recipientTotal": 37461782000,
+    "contractSummary": "児童手当交付金",
+    "amount": 37461782000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82876
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市町村名",
+    "role": "児童手当の支給事務",
+    "blockTotal": null,
+    "name": "福岡市",
+    "corporateNumber": "3000020401307",
+    "isOther": false,
+    "recipientTotal": 29837886000,
+    "contractSummary": "児童手当交付金",
+    "amount": 29837886000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82877
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市町村名",
+    "role": "児童手当の支給事務",
+    "blockTotal": null,
+    "name": "札幌市",
+    "corporateNumber": "9000020011002",
+    "isOther": false,
+    "recipientTotal": 26541814000,
+    "contractSummary": "児童手当交付金",
+    "amount": 26541814000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82878
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市町村名",
+    "role": "児童手当の支給事務",
+    "blockTotal": null,
+    "name": "さいたま市",
+    "corporateNumber": "2000020111007",
+    "isOther": false,
+    "recipientTotal": 25439851000,
+    "contractSummary": "児童手当交付金",
+    "amount": 25439851000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82879
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市町村名",
+    "role": "児童手当の支給事務",
+    "blockTotal": null,
+    "name": "川崎市",
+    "corporateNumber": "7000020141305",
+    "isOther": false,
+    "recipientTotal": 25139995000,
+    "contractSummary": "児童手当交付金",
+    "amount": 25139995000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82880
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市町村名",
+    "role": "児童手当の支給事務",
+    "blockTotal": null,
+    "name": "神戸市",
+    "corporateNumber": "9000020281000",
+    "isOther": false,
+    "recipientTotal": 23261872000,
+    "contractSummary": "児童手当交付金",
+    "amount": 23261872000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82881
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市町村名",
+    "role": "児童手当の支給事務",
+    "blockTotal": null,
+    "name": "京都市",
+    "corporateNumber": "2000020261009",
+    "isOther": false,
+    "recipientTotal": 21158882000,
+    "contractSummary": "児童手当交付金",
+    "amount": 21158882000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82882
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "市町村名",
+    "role": "児童手当の支給事務",
+    "blockTotal": null,
+    "name": "広島市",
+    "corporateNumber": "9000020341002",
+    "isOther": false,
+    "recipientTotal": 20874376000,
+    "contractSummary": "児童手当交付金",
+    "amount": 20874376000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82883
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "児童手当受給者",
+    "role": "児童手当の受給",
+    "blockTotal": 2002319121000,
+    "name": "児童手当の受給者",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 2002319121000,
+    "contractSummary": "児童手当として（給付）",
+    "amount": 2002319121000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      82884
+     ]
+    }
+   }
+  ]
+ },
+ "inspection": {
+  "2024": {
+   "selfCheck": "本事業は、市町村が児童手当の支給に要する費用の一部を交付するものである。交付申請を行った全市町村に対し、交付金を交付しており、安定した制度の運用を行っている。",
+   "improvementDirection": "引き続き、児童手当支給対象者に確実に手当を支給できるよう努めてまいりたい。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "引き続き、必要な予算額を確保し、適正な執行に努めること。",
+   "reflection": "現状通り",
+   "reflectionDetail": "引き続き、必要な予算額を確保し、適正な執行に努めることとする。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2024-4-1",
+    "sha256": "73aa5512b664cb78499c381e6fa3bc786e95500c166bc94f1f3def07f9f388db",
+    "records": [
+     4166
+    ]
+   }
+  },
+  "2025": {
+   "selfCheck": "本事業は、市町村が児童手当の支給に要する費用の一部を交付するものである。交付申請を行った全市町村に対し、交付金を交付しており、安定した制度の運用を行っている。",
+   "improvementDirection": "令和６年10月より抜本的拡充を実施しているところであり、制度を適切に運用し、児童手当支給対象者に確実に手当を支給できるよう努めてまいりたい。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "引き続き、必要な予算額を確保し、適正な執行に努めること。",
+   "reflection": "現状通り",
+   "reflectionDetail": "引き続き、必要な予算額を確保し、適正な執行に努めることとする。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2025-4-1",
+    "sha256": "93248128997ba9cef4ada8f49c4d012dcb5f6fbb72a9a3148e9c07d1ae98184d",
+    "records": [
+     3894
+    ]
+   }
+  },
+  "2026": {
+   "selfCheck": "本事業は、市町村が児童手当の支給に要する費用の一部を交付するものである。\n交付申請を行った全自治体に対し、交付金を交付しており、安定した制度の運用を行っている。\nまた、令和６年１０月より開始した児童手当の拡充について令和７年度より満年度化したものである。",
+   "improvementDirection": "令和７年度より抜本的拡充が満年度化したところであり、引き続き制度を適切に運用し、児童手当支給対象者に確実に手当を支給できるよう努めてまいりたい。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "引き続き、必要な予算額を確保し、適正な執行に努めること。",
+   "reflection": "現状通り",
+   "reflectionDetail": "引き続き、必要な予算額を確保し、適正な執行に努めることとする。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2026-4-1",
+    "sha256": "6abc32bdc32f8e658d1c040d4bbb4ac0aaaf7c6589000292090a63b58877e242",
+    "records": [
+     3656
+    ]
+   }
+  }
+ }
+}

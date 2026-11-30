@@ -1,0 +1,474 @@
+{
+ "id": "1411",
+ "financialSeries": [
+  {
+   "initialBudget": 107341000000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": 69216000000,
+   "totalBudget": 176557000000,
+   "expenditure": 128948000000,
+   "nextYearRequest": 109028000000,
+   "fiscalYear": 2021,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 73.0,
+   "executionRateReported": 73.0,
+   "unexecuted": 47609000000,
+   "changeReason": "再保険金は、歳入合計（再保険料収入、預託金利子収入、雑入）から、事務取扱費等を差し引いた額を計上している。\n　契約件数の増等により再保険料収入が増加したことに伴い、再保険金も増加傾向で推移してきたが、令和2年度においては、「地震保険制度等研究会における議論のとりまとめ」（令和元年8月1日）（以下、「研究会におけるとりまとめ」という。）を踏まえ、近年の地震災害により民間危険準備金残高が減少し、民間の負担力が減少している状況に対して、民間危険準備金残高の回復を図る方策を実施。一時的に官民の保険料配分を変更（国の歳入には令和2年7月から計上）することから、政府の再保険料収入が減少したため、再保険金も減少している。\n　令和2年7月より行われている官民の保険料配分の見直しが、令和3年度予算では平年度化されることにより、政府の再保険料収入が減少するため、再保険金も減少している。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     5842
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": 109941000000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 109941000000,
+   "expenditure": 74508000000,
+   "nextYearRequest": 108739000000,
+   "fiscalYear": 2022,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 67.8,
+   "executionRateReported": 67.8,
+   "unexecuted": 35433000000,
+   "changeReason": "再保険金は、歳入合計（再保険料収入、預託金利子収入等）から、事務取扱費等を差し引いた額を計上している。\n  近年の契約件数の増加を踏まえた令和４年度当初予算における再保険料収入の見込みに比して、その後の実績を踏まえた直近の見込みにおいては、契約件数の増加率が緩やかなものとなったため、令和５年度概算要求における再保険料収入は、対前年度比減少となった。\n　なお、「地震保険制度等研究会における議論のとりまとめ」（令和元年8月1日）を踏まえ、令和2年度から民間危険準備金残高の回復を図る方策を実施し、一時的に官民の保険料配分を変更している。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     5841
+    ]
+   },
+   "initialBudgetChangePct": 2.4
+  },
+  {
+   "initialBudget": 108890915000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 108890915000,
+   "expenditure": 9228865086,
+   "nextYearRequest": 112212204000,
+   "fiscalYear": 2023,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 8.5,
+   "executionRateReported": 8.5,
+   "unexecuted": 99662049914,
+   "changeReason": "再保険金は、歳入合計（再保険料収入、預託金利子収入等）から、事務取扱費等を差し引いた額を計上している。\n  令和５年度当初予算における再保険料収入の見込みに比して、その後の実績を踏まえた直近の見込みにおいては、契約件数が増加していることから、令和６年度概算要求における再保険料収入は、対前年度比増加となった。\n　なお、「地震保険制度等研究会における議論のとりまとめ」（令和元年8月1日）を踏まえ、令和2年度から民間危険準備金残高の回復を図る方策を実施し、一時的に官民の保険料配分を変更している。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     5839,
+     5840
+    ]
+   },
+   "initialBudgetChangePct": -1.0
+  },
+  {
+   "initialBudget": 113241096000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 113241096000,
+   "expenditure": 4298713890,
+   "nextYearRequest": 116404946000,
+   "fiscalYear": 2024,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 3.8,
+   "executionRateReported": 3.8,
+   "unexecuted": 108942382110,
+   "changeReason": "再保険金は、歳入合計（再保険料収入、預託金利子収入等）から、事務取扱費等を差し引いた額を計上している。\n  令和６年度当初予算における再保険料収入の見込みに比して、その後の実績を踏まえた直近の見込みにおいては、契約件数が増加していることから、令和７年度概算要求における再保険料収入は、対前年度比増加となった。\n　なお、「地震保険制度等研究会における議論のとりまとめ」（令和元年8月1日）を踏まえ、令和2年度から民間危険準備金残高の回復を図る方策を実施し、一時的に官民の保険料配分を変更している。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     5838
+    ]
+   },
+   "initialBudgetChangePct": 4.0
+  },
+  {
+   "initialBudget": 117332856000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 117332856000,
+   "expenditure": 2239208688,
+   "nextYearRequest": 124783089000,
+   "fiscalYear": 2025,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 1.9,
+   "executionRateReported": 1.9,
+   "unexecuted": 115093647312,
+   "changeReason": "再保険金は、歳入合計（再保険料収入、預託金利子収入等）から、事務取扱費等を差し引いた額を計上している。\n令和７年度当初予算における再保険料収入の見込みに比して、その後の実績を踏まえた直近の見込みにおいては、契約件数が増加していること等から、令和８年度概算要求における再保険料収入は、対前年度比増加となった。\nなお、「地震保険制度等研究会における議論のとりまとめ」（令和元年８月１日）を踏まえ、令和２年度から民間危険準備金残高の回復を図る方策を実施し、一時的に官民の保険料配分を変更している。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     5837
+    ]
+   },
+   "initialBudgetChangePct": 3.6
+  },
+  {
+   "initialBudget": 126238147000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 126238147000,
+   "expenditure": null,
+   "nextYearRequest": 133127738000,
+   "fiscalYear": 2026,
+   "reportedIn": 2026,
+   "completed": false,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": "再保険金は、歳入合計（再保険料収入、預託金利子収入等）から、事務取扱費等を差し引いた額を計上している。\n令和８年度当初予算における再保険料収入の見込みに比して、その後の実績を踏まえた直近の見込みにおいては、契約件数が増加していること等から、令和９年度概算要求における再保険料収入は、対前年度比増加となった。\nなお、「地震保険制度等研究会における議論のとりまとめ」（令和元年８月１日）を踏まえ、令和２年度から民間危険準備金残高の回復を図る方策を実施し、一時的に官民の保険料配分を変更している。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     5836
+    ]
+   },
+   "initialBudgetChangePct": 7.6
+  }
+ ],
+ "restatements": [],
+ "textChanges": [
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "一定規模以上の保険金支払が生じた場合、政府がその一部を支払うよう、再保険を引き受けることを内容とした地震再保険事業の実施により、地震等による被災者の生活の安定に寄与することを目的としている。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     1045
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     1002
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "巨大地震等が発生し、地震保険の支払金が一定の額を超過した場合、その超過した部分について国が損害保険会社に再保険金の支払を行っている。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     1045
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     1002
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2024,
+   "to": 2025,
+   "changed": true,
+   "similarity": 0.9942,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "損害保険会社が負う地震保険責任のうち、日本地震再保険株式会社を通じて、民間の負担力を超えるところを政府が再保険し、再保険料の受入れ、管理・運用のほか、民間の負担力を超える規模の地震損害が発生した際には、再保険金の支払を行う。"
+    },
+    {
+     "op": "+",
+     "text": "損害保険会社が負う地震保険責任のうち、日本地震再保険株式会社を通じて、民間の負担力を超えるところを政府が再保険し、再保険料の受入れ・管理・運用のほか、民間の負担力を超える規模の地震損害が発生した際には、再保険金の支払を行う。"
+    },
+    {
+     "op": " ",
+     "text": "また、地震再保険事業の健全な運営の観点から、地震保険制度の企画立案・運営や地震保険の普及促進のための取組を実施している。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     1045
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     1002
+    ]
+   }
+  },
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "一定規模以上の保険金支払が生じた場合、政府がその一部を支払うよう、再保険を引き受けることを内容とした地震再保険事業の実施により、地震等による被災者の生活の安定に寄与することを目的としている。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     1002
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     966
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "巨大地震等が発生し、地震保険の支払金が一定の額を超過した場合、その超過した部分について国が損害保険会社に再保険金の支払を行っている。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     1002
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     966
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "損害保険会社が負う地震保険責任のうち、日本地震再保険株式会社を通じて、民間の負担力を超えるところを政府が再保険し、再保険料の受入れ・管理・運用のほか、民間の負担力を超える規模の地震損害が発生した際には、再保険金の支払を行う。"
+    },
+    {
+     "op": " ",
+     "text": "また、地震再保険事業の健全な運営の観点から、地震保険制度の企画立案・運営や地震保険の普及促進のための取組を実施している。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     1002
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     966
+    ]
+   }
+  }
+ ],
+ "schedule": [
+  {
+   "reviewYear": 2024,
+   "startYear": 1966,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     1045
+    ]
+   }
+  },
+  {
+   "reviewYear": 2025,
+   "startYear": 1966,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     1002
+    ]
+   }
+  },
+  {
+   "reviewYear": 2026,
+   "startYear": 1966,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     966
+    ]
+   }
+  }
+ ],
+ "kpiChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "removed": [],
+   "added": [
+    {
+     "type": "アウトプット",
+     "indicator": "日本地震再保険株式会社からの再保険金支払請求に対して、請求日から２週間以内に支払う再保険金の額の割合",
+     "goal": "日本地震再保険株式会社に対する迅速な再保険金の支払",
+     "unit": "％",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       21252,
+       21253,
+       21254,
+       21255
+      ]
+     }
+    }
+   ],
+   "targetChanges": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "removed": [],
+   "added": [],
+   "targetChanges": []
+  }
+ ],
+ "recipients": {
+  "2024": {
+   "recipientCount": 1,
+   "total": 9228865086,
+   "hhi": 10000,
+   "top": [
+    {
+     "name": "日本地震再保険株式会社",
+     "amount": 9228865086,
+     "share": 100.0
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2025": {
+   "recipientCount": 1,
+   "total": 4298713000,
+   "hhi": 10000,
+   "top": [
+    {
+     "name": "日本地震再保険株式会社",
+     "amount": 4298713000,
+     "share": 100.0
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2026": {
+   "recipientCount": 1,
+   "total": 2239208688,
+   "hhi": 10000,
+   "top": [
+    {
+     "name": "日本地震再保険株式会社",
+     "amount": 2239208688,
+     "share": 100.0
+    }
+   ],
+   "rowsWithoutName": 1
+  }
+ },
+ "recipientChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "enteredTop5": [],
+   "leftTop5": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "enteredTop5": [],
+   "leftTop5": []
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "con-end-year-500-2024-2025",
+  "programId": "500",
+  "programName": "福島再生加速化交付金",
+  "ministry": "復興庁",
+  "rule": "CON-END-YEAR",
+  "category": "consistency",
+  "subcategory": "事業終了予定年度の変更 (Sunset Change)",
+  "title": "事業終了（予定）年度が2025年度から2030年度に延長",
+  "summary": "2024年度シートでは事業終了（予定）年度が2025年度、2025年度シートでは2030年度。",
+  "fiscalYears": [
+    2024,
+    2025
+  ],
+  "evidence": [
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2024/rs/1-2_RS_2024_%E5%9F%BA%E6%9C%AC%E6%83%85%E5%A0%B1_%E4%BA%8B%E6%A5%AD%E6%A6%82%E8%A6%81%E7%AD%89.zip",
+      "documentId": "rs-2024-1-2",
+      "documentTitle": "行政事業レビュー 2024年度 1-2 基本情報_事業概要等（CSV）",
+      "documentSha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+      "reviewYear": 2024,
+      "fiscalYear": 2024,
+      "location": "1-2_RS_2024_基本情報_事業概要等.csv 第344行（ヘッダー除くデータ行） 項目「事業終了（予定）年度 / 終了予定なし」",
+      "records": [
+        344
+      ],
+      "field": "事業終了（予定）年度 / 終了予定なし",
+      "excerpt": "2024年度シート: 2025年度",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/1-2_RS_2025_%E5%9F%BA%E6%9C%AC%E6%83%85%E5%A0%B1_%E4%BA%8B%E6%A5%AD%E6%A6%82%E8%A6%81%E7%AD%89.zip",
+      "documentId": "rs-2025-1-2",
+      "documentTitle": "行政事業レビュー 2025年度 1-2 基本情報_事業概要等（CSV）",
+      "documentSha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "1-2_RS_2025_基本情報_事業概要等.csv 第327行（ヘッダー除くデータ行） 項目「事業終了（予定）年度 / 終了予定なし」",
+      "records": [
+        327
+      ],
+      "field": "事業終了（予定）年度 / 終了予定なし",
+      "excerpt": "2025年度シート: 2030年度",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    }
+  ],
+  "factStatus": "fact",
+  "question": "終了予定年度を変更した判断の根拠（当初の終了条件、効果検証の結果、延長の必要性）を示してください。",
+  "possibleExplanations": [
+    "政策判断による事業期間の延長・短縮",
+    "制度改正・経済情勢の変化への対応",
+    "記載方法の統一（空欄→明示など）"
+  ],
+  "detection": {
+    "method": "deterministic-rule",
+    "script": "scripts/analyze.py"
+  },
+  "status": "unreviewed",
+  "createdAt": "2026-11-30T08:17:02+00:00",
+  "updatedAt": "2026-11-30T08:38:36+00:00",
+  "contentHash": "2ef4f3aca00bde95475e52482d51fdd154b4a95993b1c1f87f48dcb90639ee2b"
+}

@@ -1,0 +1,2367 @@
+{
+ "id": "7463",
+ "name": "断熱窓への改修促進等による住宅の省エネ・省CO2加速化支援事業（経済産業省・国土交通省連携事業）",
+ "ministry": "環境省",
+ "policyMinistry": "環境省",
+ "selection": {
+  "rankInMinistry": 1,
+  "metric": 269301984000
+ },
+ "reviewYears": [
+  2024,
+  2025,
+  2026
+ ],
+ "sheets": {
+  "2024": {
+   "name": "断熱窓への改修促進等による住宅の省エネ・省CO2加速化支援事業（経済産業省・国土交通省連携事業）",
+   "ministry": "環境省",
+   "policyMinistry": "環境省",
+   "bureau": "地球環境局 / 地球温暖化対策課 / 地球温暖化対策事業室",
+   "purpose": "2050年ネットゼロ及び2030年度温室効果ガス46％削減（2013年度比）の実現のため、温対計画に定められた家庭部門の削減目標（2030年度に2013年度比66％削減）達成を目指す。具体的には、住宅における熱損失の多くは窓等の開口部で発生していることに鑑み、窓等の断熱改修に係る費用に対する補助を通じ、既存住宅の高断熱化及び省エネルギー化を促進する。また、先進的な高断熱窓の導入の促進を通じた産業競争力の強化と経済成長を実現する。",
+   "issues": "既存住宅（約5,000万戸）のうち、現行の省エネ基準を満たしている住宅の割合は約18 %という状況にも関わらず、平成26年から平成30年までの5年弱における住宅ストックの断熱改修実績は、約72万戸（年間平均約16万戸）と低水準にとどまっている（※１）。／住宅では冷暖房由来のCO2排出が多く（※２）、また、熱損失の多くは窓等の開口部で起きていることから、窓等の断熱改修を促し、冷暖房のための消費電力を押さえることが重要。／断熱改修を実施しない理由として、過半数の消費者が「予算が合わなかったため」と回答しており（※３）、窓の断熱改修に係る費用に対して補助することで、断熱改修の促進につながる。また、先進的な高断熱窓が普及することで、高断熱窓の価格が低下し、補助事業終了後も自走的な改修が継続すると期待される。／※１･･･総務省\"平成30年度住宅・土地統計調査\"（平成30年）等を基に推計／※２･･･環境省\"令和4年度家庭部門のCO2排出実態統計調査（令和4年度確報値）\"（令和6年3月）／※３･･･LIXIL\"住まいに関する調査\"（令和4年3月）",
+   "overview": "本事業は、既存住宅の窓等の断熱改修事業について、改修に係る費用の一部の補助等を実施する事業である。／実施内容は、①既存住宅の窓の断熱改修に係る費用の一部の補助及び②補助事業の運営に必要なデータ管理・分析等の２つである（2023年補正予算事業までは①を補助事業、②を委託事業として実施）／／※2022年度補正予算事業については、戸建住宅分は経済産業省、集合住宅分は環境省で実施。2023年度補正予算事業以降は、環境省のみで実施。",
+   "overviewUrl": "https://www.env.go.jp/content/000182719.pdf",
+   "category": "前年度事業",
+   "startYear": 2022,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "エネルギー対策費",
+   "methods": [],
+   "note": "作成責任者: 室長　塚田　源一郎／／政策: ---／施策: １．地球温暖化対策の推進／URL: https://www.env.go.jp/guide/seisaku/index.html",
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     4932
+    ]
+   }
+  },
+  "2025": {
+   "name": "断熱窓への改修促進等による住宅の省エネ・省CO2加速化支援事業（経済産業省・国土交通省連携事業）",
+   "ministry": "環境省",
+   "policyMinistry": "環境省",
+   "bureau": "地球環境局 / 地球温暖化対策課 / 地球温暖化対策事業室",
+   "purpose": "2050年ネットゼロ及び2030年度温室効果ガス46％削減（2013年度比）の実現に向け、家庭部門の削減目標（2030年度に2013年比66％削減）の達成を目指すとともに、「ウェルビーイング／高い生活の質」の実現に貢献する。具体的には、住宅における熱損失の多くは窓等の開口部で発生していることに鑑み、窓等の断熱改修に係る費用に対する補助を通じ、既存住宅の高断熱化を図り、省エネルギー化による温室効果ガスの削減、ひいては住まいの快適性の向上や光熱費の削減を促進する。また、先進的な高断熱窓の導入の促進を通じた産業競争力の強化と経済成長を実現する。",
+   "issues": "既存住宅（約5,400万戸）のうち、現行の省エネ基準を満たしている住宅の割合は約18 %という状況にも関わらず、令和元年から令和5年までの5年弱における住宅ストックの断熱改修実績は、約86万戸（年間平均約18万戸）と低水準にとどまっている（※１）。／住宅では冷暖房由来のCO2排出が多く（※２）、また、熱損失の多くは窓等の開口部で起きていることから、窓等の断熱改修を促し、冷暖房のための消費電力を抑えることが重要である。／断熱改修を実施しない理由として、過半数の消費者が「予算が合わなかったため」と回答しており（※３）、窓の断熱改修に係る費用に対して補助することで、断熱改修の促進につながる。また、先進的な高断熱窓が普及することで、高断熱窓の価格が低下し、補助事業終了後も自走的な改修が継続すると期待される。／※１･･･総務省\"令和5年住宅・土地統計調査\"（令和5年）等を基に推計／※２･･･環境省\"令和5年度家庭部門のCO2排出実態統計調査（令和5年度確報値）\"（令和7年6月）／※３･･･LIXIL\"住まいに関する調査\"（令和4年3月）",
+   "overview": "本事業は、既存住宅の窓等の断熱改修事業について、改修に係る費用の一部の補助等を実施する事業である。／実施内容は、①既存住宅の窓の断熱改修に係る費用の一部の補助及び②補助事業の運営に必要なデータ管理・分析等の２つである（2023年補正予算事業までは①を補助事業、②を委託事業として実施）／／※2022年度補正予算事業については、戸建住宅分は経済産業省、集合住宅分は環境省で実施。2023年度補正予算事業以降は、環境省のみで実施。",
+   "overviewUrl": "https://www.env.go.jp/content/000356370.pdf",
+   "category": "前年度事業",
+   "startYear": 2022,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "エネルギー対策費",
+   "methods": [],
+   "note": "更新概要：2025年度補正予算額の追加等／更新理由：補正予算成立に伴う2025年度補正予算額の追加等／更新日：2025年12月25日",
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     4565
+    ]
+   }
+  },
+  "2026": {
+   "name": "断熱窓への改修促進等による住宅の省エネ・省CO2加速化支援事業（経済産業省・国土交通省連携事業）",
+   "ministry": "環境省",
+   "policyMinistry": "環境省",
+   "bureau": "地球環境局 / 地球温暖化対策課 / 地球温暖化対策事業室",
+   "purpose": "2050年ネット・ゼロ、2035年度に60％、2040年度に73％削減の各目標の達成に向け、断熱性能の高い窓の導入を支援し、住宅の脱炭素化と「ウェルビーイング／高い生活の質」の実現に貢献する。また、先進的な断熱窓の導入加速により、価格低減による産業競争力強化・経済成長と温室効果ガスの排出削減を共に実現する。",
+   "issues": "これまで本事業では、３年間で合計約93万戸の住宅における高断熱窓への改修を支援してきた。一方、2023年時点で、既存住宅約5,400万戸のうち約3,600万戸（67％）の住宅が、断熱性能の低い単板ガラス・一重サッシの窓のみで構成されており（※１）、これまでの支援戸数を考慮しても、断熱性能の低い窓のみで構成される住宅は依然として大きな割合を占めている。\n住宅では冷暖房由来のCO2排出が多く（※２）、また、熱損失の多くは窓等の開口部で起きていることから、引き続き窓等の断熱改修を促し、冷暖房のための消費電力を抑えることが重要である。\n民間企業の調査によると、「窓リフォーム」を知っているが「金額が高そう」と考えている者は約53％を占めており（※３）、経済的な理由がボトルネックになっているため、窓の断熱改修に係る費用に対して補助することで、断熱改修の促進につなげる。また、先進的な高断熱窓が普及することにより、高断熱窓の価格が低下するとともに、高断熱窓に対する消費者の支払意思額が増加し、補助事業終了後も自走的な改修が継続すると期待される。\n※１･･･総務省\"令和5年住宅・土地統計調査\"（令和5年）等を基に推計\n※２･･･環境省\"令和5年度家庭部門のCO2排出実態統計調査（令和5年度確報値）\"（令和7年6月）\n※３･･･YKKAP株式会社\"住まいに関するアンケート\"（令和7年3月）",
+   "overview": "本事業は、既存住宅の窓等の断熱改修事業について、改修に係る費用の一部の補助等を実施する事業である。\n実施内容は、①既存住宅の窓等の断熱改修に係る費用の一部の補助及び②補助事業の運営に必要なデータ管理・分析等の２つである（2023年補正予算事業までは①を補助事業、②を委託事業として実施）\n\n※2022年度補正予算事業については、戸建住宅分は経済産業省、集合住宅分は環境省で実施。2023年度補正予算事業以降は、環境省のみで実施。",
+   "overviewUrl": "https://www.env.go.jp/content/000356370.pdf",
+   "category": "前年度事業",
+   "startYear": 2022,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "エネルギー対策費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     4238
+    ]
+   }
+  }
+ },
+ "financials": {
+  "2024": [
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 0,
+    "supplementaryBudget": 135000000000,
+    "carryoverFromPrevious": 9895280000,
+    "reserveFunds": null,
+    "totalBudget": 144895280000,
+    "expenditure": 10323613000,
+    "nextYearRequest": 117001969000,
+    "executionRateReported": 7.1,
+    "changeReason": "令和６年度新規要求",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策 エネルギー需給勘定",
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      18175,
+      18176
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": null,
+    "supplementaryBudget": 135000000000,
+    "carryoverFromPrevious": 134301984000,
+    "reserveFunds": null,
+    "totalBudget": 269301984000,
+    "expenditure": null,
+    "nextYearRequest": 130000000000,
+    "executionRateReported": null,
+    "changeReason": "補助単価（断熱窓の性能や工法等ごとに設定）を実勢価格を踏まえ更新したため。",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策 エネルギー需給勘定",
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      18173,
+      18174
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 0,
+    "supplementaryBudget": 135000000000,
+    "carryoverFromPrevious": 9895280000,
+    "reserveFunds": null,
+    "totalBudget": 144895280000,
+    "expenditure": 10323613000,
+    "nextYearRequest": 117001969000,
+    "executionRateReported": 7.1,
+    "changeReason": "令和６年度新規要求",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策 エネルギー需給勘定",
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      21418,
+      21419
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": null,
+    "supplementaryBudget": 135000000000,
+    "carryoverFromPrevious": 134301984000,
+    "reserveFunds": null,
+    "totalBudget": 269301984000,
+    "expenditure": 98072302369,
+    "nextYearRequest": 130000000000,
+    "executionRateReported": 36.4,
+    "changeReason": "補助単価（断熱窓の性能や工法等ごとに設定）を実勢価格を踏まえ更新したため。",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策 エネルギー需給勘定",
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      21416,
+      21417
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": null,
+    "supplementaryBudget": 112500000000,
+    "carryoverFromPrevious": 134881932000,
+    "reserveFunds": null,
+    "totalBudget": 247381932000,
+    "expenditure": null,
+    "nextYearRequest": null,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策 エネルギー需給勘定"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      21415
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 0,
+    "supplementaryBudget": 135000000000,
+    "carryoverFromPrevious": 9895280000,
+    "reserveFunds": null,
+    "totalBudget": 144895280000,
+    "expenditure": 10323613000,
+    "nextYearRequest": 117001969000,
+    "executionRateReported": 7.1,
+    "changeReason": "令和６年度新規要求",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策 エネルギー需給勘定",
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      24086,
+      24087
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": null,
+    "supplementaryBudget": 135000000000,
+    "carryoverFromPrevious": 134301984000,
+    "reserveFunds": null,
+    "totalBudget": 269301984000,
+    "expenditure": 98072302369,
+    "nextYearRequest": 130000000000,
+    "executionRateReported": 36.4,
+    "changeReason": "補助単価（断熱窓の性能や工法等ごとに設定）を実勢価格を踏まえ更新したため。",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策 エネルギー需給勘定",
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      24084,
+      24085
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": null,
+    "supplementaryBudget": 112500000000,
+    "carryoverFromPrevious": 134881932000,
+    "reserveFunds": null,
+    "totalBudget": 247381932000,
+    "expenditure": 105918579662,
+    "nextYearRequest": null,
+    "executionRateReported": 42.8,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策 エネルギー需給勘定"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      24083
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2026,
+    "initialBudget": null,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 112374930000,
+    "reserveFunds": null,
+    "totalBudget": 112374930000,
+    "expenditure": null,
+    "nextYearRequest": 98000000000,
+    "executionRateReported": null,
+    "changeReason": "■(R9当初)\n既存住宅等において、断熱性能の高い窓の導入にかかる支援を増額することにより、先進的な断熱窓の導入を加速させ、価格低減による産業競争力強化・経済成長と温室効果ガスの排出削減を実現するため。",
+    "remarks": null,
+    "accounts": [
+     "エネルギー対策 エネルギー需給勘定"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      24082
+     ]
+    }
+   }
+  ]
+ },
+ "kpis": {
+  "2024": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "既存住宅の窓断熱改修に対する補助",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      99392,
+      99393,
+      99394,
+      99395,
+      99396,
+      99397,
+      99398,
+      99399,
+      99400,
+      99401,
+      99402,
+      99403,
+      99404
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "既存住宅の窓断熱改修に対する補助",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      98246,
+      98247,
+      98248,
+      98249,
+      98250,
+      98251,
+      98252,
+      98253,
+      98254,
+      98255,
+      98256,
+      98257,
+      98258,
+      98259,
+      98260,
+      98261,
+      98262
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "補助事業を通じた断熱窓の市場規模拡大",
+    "indicator": "断熱窓改修における国内市場規模（2025年からの累積）",
+    "unit": "億円",
+    "direction": "上がると良い指標",
+    "dataSource": "成果指標：補助事業実績より推計し、メーカーに対してヒアリングを実施し推計目標値：2050年までに改修が必要な住宅の戸数と1戸当たりの改修費用（補助事業実績）から推計【2040年までの累積市場規模】=【2040年までの要改修戸数】×【1戸当たりの平均の窓の数】×【１窓当たりの単価】",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      98263,
+      98264,
+      98265,
+      98266
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "既存住宅の窓断熱改修に対する補助",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2040": 1.0
+     },
+     "target": {
+      "2023": 208000.0,
+      "2024": 2569646.0,
+      "2025": 2574640.0,
+      "2026": 2764000.0
+     },
+     "actual": {
+      "2023": 143959.0,
+      "2024": 1742688.0,
+      "2025": 1868982.0
+     },
+     "achievement": {
+      "2023": 69.2,
+      "2024": 67.8,
+      "2025": 72.6
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      96481,
+      96482,
+      96483,
+      96484,
+      96485,
+      96486,
+      96487,
+      96488,
+      96489,
+      96490,
+      96491,
+      96492,
+      96493,
+      96494,
+      96495,
+      96496,
+      96497
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "補助事業を通じた断熱窓の市場規模拡大",
+    "indicator": "断熱窓改修における国内市場規模（2023年度からの累積）",
+    "unit": "億円",
+    "direction": "上がると良い指標",
+    "dataSource": "成果実績：補助事業実績より推計し、メーカーに対してヒアリングを実施し推計\n目標値：2050年までに改修が必要な住宅の戸数と１戸当たりの改修費用（補助事業実績）から推計【2040年までの累積市場規模】=【2040年までの要改修戸数】×【１戸当たりの平均の窓の数】×【１窓当たりの単価】\n※中期アウトカムの要改修戸数を修正したため、連動して目標値を修正し、2023年度からの累積としている。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2035": 1.0,
+      "2040": 1.0
+     },
+     "target": {
+      "2035": 24813.0,
+      "2040": 34356.0
+     },
+     "actual": {
+      "2023": 1745.0,
+      "2024": 3637.0,
+      "2025": 5787.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      96498,
+      96499,
+      96500,
+      96501
+     ]
+    }
+   }
+  ]
+ },
+ "recipients": {
+  "2024": [
+   {
+    "block": "A",
+    "blockName": "株式会社野村総合研究所",
+    "role": "補助事業の運営に必要なデータ管理・分析等の支援",
+    "blockTotal": 196297000,
+    "name": "株式会社野村総合研究所",
+    "corporateNumber": "4010001054032",
+    "isOther": false,
+    "recipientTotal": 196297000,
+    "contractSummary": "令和4年度断熱窓への改修促進等による家庭部門の省エネ・省CO2加速化支援事業に係る事業運営支援委託業務",
+    "amount": 196297000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 97.6,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      93259
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "一般社団法人環境共創イニシアチブ",
+    "role": "補助金の交付",
+    "blockTotal": 10127316000,
+    "name": "一般社団法人環境共創イニシアチブ",
+    "corporateNumber": "1010005016502",
+    "isOther": false,
+    "recipientTotal": 10127316000,
+    "contractSummary": "令和4年度脱炭素化産業成長促進対策費補助金\n（断熱窓への改修促進等による家庭部門の省エネ・省CO2加速化支援事業）",
+    "amount": 9431900000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      93260
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "一般社団法人環境共創イニシアチブ",
+    "role": "補助金の交付",
+    "blockTotal": null,
+    "name": "一般社団法人環境共創イニシアチブ",
+    "corporateNumber": "1010005016502",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和５年度脱炭素化産業成長促進対策費補助金（断熱窓への改修促進等による家庭部門の省エネ・省CO2加速化支援事業）",
+    "amount": 695416000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      93261
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "YKKAP株式会社ほか",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": 8776248000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 7499585000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 7499585000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      93262
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "YKKAP株式会社ほか",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": null,
+    "name": "ＹＫＫＡＰ株式会社",
+    "corporateNumber": "9010001032685",
+    "isOther": false,
+    "recipientTotal": 249399000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 249399000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      93263
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "YKKAP株式会社ほか",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": null,
+    "name": "株式会社ＬＩＸＩＬリニューアル",
+    "corporateNumber": "8011801024798",
+    "isOther": false,
+    "recipientTotal": 194228000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 194228000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      93264
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "YKKAP株式会社ほか",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": null,
+    "name": "住友不動産株式会社",
+    "corporateNumber": "8011101010739",
+    "isOther": false,
+    "recipientTotal": 139314000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 139314000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      93265
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "YKKAP株式会社ほか",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": null,
+    "name": "ニッカホーム株式会社",
+    "corporateNumber": "6180001043470",
+    "isOther": false,
+    "recipientTotal": 111916000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 111916000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      93266
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "YKKAP株式会社ほか",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": null,
+    "name": "株式会社エクスショップ",
+    "corporateNumber": "5140001097538",
+    "isOther": false,
+    "recipientTotal": 105397000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 105397000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      93267
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "YKKAP株式会社ほか",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": null,
+    "name": "大和ハウス賃貸リフォーム株式会社",
+    "corporateNumber": "5120001233152",
+    "isOther": false,
+    "recipientTotal": 103095000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 103095000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      93268
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "YKKAP株式会社ほか",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": null,
+    "name": "株式会社ＬＩＸＩＬトータルサービス",
+    "corporateNumber": "6010601024176",
+    "isOther": false,
+    "recipientTotal": 101528000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 101528000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      93269
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "YKKAP株式会社ほか",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": null,
+    "name": "アイ・ホーム北海道株式会社",
+    "corporateNumber": "7430001029798",
+    "isOther": false,
+    "recipientTotal": 95993000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 95993000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      93270
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "YKKAP株式会社ほか",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": null,
+    "name": "株式会社カインズ",
+    "corporateNumber": "3070001006474",
+    "isOther": false,
+    "recipientTotal": 95820000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 95820000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      93271
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "YKKAP株式会社ほか",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": null,
+    "name": "株式会社プラスト",
+    "corporateNumber": "9430001033179",
+    "isOther": false,
+    "recipientTotal": 79973000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 79973000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      93272
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社トッパンコミュニケーションプロダクツほか",
+    "role": "申請受付/審査等",
+    "blockTotal": 535671000,
+    "name": "株式会社トッパンコミュニケーションプロダクツ",
+    "corporateNumber": "4010501029335",
+    "isOther": false,
+    "recipientTotal": 286084000,
+    "contractSummary": "申請受付/審査",
+    "amount": 286084000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      93273
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社トッパンコミュニケーションプロダクツほか",
+    "role": "申請受付/審査等",
+    "blockTotal": null,
+    "name": "株式会社トッパングラフィックコミュニケーションズ",
+    "corporateNumber": "3010501030830",
+    "isOther": false,
+    "recipientTotal": 165563000,
+    "contractSummary": "申請受付/審査",
+    "amount": 165563000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      93274
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社トッパンコミュニケーションプロダクツほか",
+    "role": "申請受付/審査等",
+    "blockTotal": null,
+    "name": "トランスコスモス株式会社",
+    "corporateNumber": "3011001041302",
+    "isOther": false,
+    "recipientTotal": 58313000,
+    "contractSummary": "コールセンター業務",
+    "amount": 58313000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      93275
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社トッパンコミュニケーションプロダクツほか",
+    "role": "申請受付/審査等",
+    "blockTotal": null,
+    "name": "株式会社ブロアジャパン",
+    "corporateNumber": "6010001135136",
+    "isOther": false,
+    "recipientTotal": 13641000,
+    "contractSummary": "審査イレギュレーション対応支援、ＨP",
+    "amount": 13641000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      93276
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社トッパンコミュニケーションプロダクツほか",
+    "role": "申請受付/審査等",
+    "blockTotal": null,
+    "name": "一般社団法人ビジネス・エンジニアリング・センター",
+    "corporateNumber": "1010005024166",
+    "isOther": false,
+    "recipientTotal": 9712000,
+    "contractSummary": "制度設計・運用設計の支援業務、イレギュラー要件の整理",
+    "amount": 9712000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      93277
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社トッパンコミュニケーションプロダクツほか",
+    "role": "申請受付/審査等",
+    "blockTotal": null,
+    "name": "株式会社ユー・シー・エル",
+    "corporateNumber": "7021001005186",
+    "isOther": false,
+    "recipientTotal": 1403000,
+    "contractSummary": "コールエスカレーション支援、マニュアル作成支援",
+    "amount": 1403000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      93278
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社トッパンコミュニケーションプロダクツほか",
+    "role": "申請受付/審査等",
+    "blockTotal": null,
+    "name": "株式会社アイテック",
+    "corporateNumber": "5010401000691",
+    "isOther": false,
+    "recipientTotal": 615000,
+    "contractSummary": "審査補助ツール開発",
+    "amount": 615000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      93279
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社トッパンコミュニケーションプロダクツほか",
+    "role": "申請受付/審査等",
+    "blockTotal": null,
+    "name": "弁護士法人西村あさひ法律事務所",
+    "corporateNumber": "7010405010909",
+    "isOther": false,
+    "recipientTotal": 340000,
+    "contractSummary": "事業全般相談先",
+    "amount": 340000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      93280
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社イズミコンサルティング",
+    "role": "地域別・住宅種類別・工事内容別その他の必要な条件別にモデルを仮定した改修効果の推計",
+    "blockTotal": 5940000,
+    "name": "株式会社イズミコンサルティング",
+    "corporateNumber": "9070001010801",
+    "isOther": false,
+    "recipientTotal": 5940000,
+    "contractSummary": "地域別・住宅種類別・工事内容別その他の必要な条件別にモデルを仮定した改修効果の推計",
+    "amount": 5940000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      93281
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社ベーシックユニット",
+    "role": "補助事業の運営に必要なデータ管理・分析等の支援",
+    "blockTotal": 93923000,
+    "name": "株式会社ベーシックユニット",
+    "corporateNumber": "3010401165396",
+    "isOther": false,
+    "recipientTotal": 93923000,
+    "contractSummary": "令和4年度断熱窓への改修促進等による家庭部門の省エネ・省CO2加速化支援事業に係る事業運営支援委託業務",
+    "amount": 93923000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      93282
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "株式会社ヒィズ",
+    "role": "問合せへの対応に係るWebページ開発・保守",
+    "blockTotal": 1408000,
+    "name": "株式会社ヒィズ",
+    "corporateNumber": "4011001054336",
+    "isOther": false,
+    "recipientTotal": 1408000,
+    "contractSummary": "問合せへの対応に係るWebページ開発・保守",
+    "amount": 1408000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      93283
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "共同実施事業者（消費者）",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": 8776248000,
+    "name": "共同実施事業者（消費者）",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 8776248000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 8776248000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      93284
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "block": "A",
+    "blockName": "株式会社野村総合研究所",
+    "role": "補助事業の運営に必要なデータ管理・分析等の支援",
+    "blockTotal": 238597000,
+    "name": "株式会社野村総合研究所",
+    "corporateNumber": "4010001054032",
+    "isOther": false,
+    "recipientTotal": 238597000,
+    "contractSummary": "令和5年度断熱窓への改修促進等による住宅の省エネ・省CO2加速化支援事業に係る事業運営支援委託業務",
+    "amount": 238597000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 1,
+    "winRate": 99.7,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      90622
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "一般社団法人環境共創イニシアチブ",
+    "role": "補助金の交付",
+    "blockTotal": 97833705000,
+    "name": "一般社団法人環境共創イニシアチブ",
+    "corporateNumber": "1010005016502",
+    "isOther": false,
+    "recipientTotal": 97833705000,
+    "contractSummary": "令和5年度脱炭素成長型経済構造移行推進対策費補助金（断熱窓への改修促進等による住宅の省エネ・省CO2加速化支援事業）",
+    "amount": 97715637000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      90623
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "一般社団法人環境共創イニシアチブ",
+    "role": "補助金の交付",
+    "blockTotal": null,
+    "name": "一般社団法人環境共創イニシアチブ",
+    "corporateNumber": "1010005016502",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和6年度脱炭素化産業成長促進対策費補助金（断熱窓への改修促進等による住宅の省エネ・省CO2加速化支援事業）",
+    "amount": 118068000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      90624
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社マクロミル",
+    "role": "調査分析（WEBアンケート調査票作成・実査等）",
+    "blockTotal": 4950000,
+    "name": "株式会社マクロミル",
+    "corporateNumber": "9010001157227",
+    "isOther": false,
+    "recipientTotal": 4950000,
+    "contractSummary": "調査分析（WEBアンケート調査票作成・実査等）",
+    "amount": 4950000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      90625
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社ベーシックユニット",
+    "role": "調査分析・運営支援・効果検証結果等の啓発業務",
+    "blockTotal": 96800000,
+    "name": "株式会社ベーシックユニット",
+    "corporateNumber": "3010401165396",
+    "isOther": false,
+    "recipientTotal": 96800000,
+    "contractSummary": "調査分析・運営支援・効果検証結果等の啓発業務",
+    "amount": 96800000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      90626
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社カインズほか",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": 91716812000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 80574224000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 80574224000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      90627
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社カインズほか",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": null,
+    "name": "株式会社カインズ",
+    "corporateNumber": "3070001006474",
+    "isOther": false,
+    "recipientTotal": 2850870000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 2850870000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      90628
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社カインズほか",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": null,
+    "name": "住友不動産株式会社",
+    "corporateNumber": "8011101010739",
+    "isOther": false,
+    "recipientTotal": 2217604000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 2217604000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      90629
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社カインズほか",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": null,
+    "name": "ＹＫＫ　ＡＰ株式会社",
+    "corporateNumber": "9010001032685",
+    "isOther": false,
+    "recipientTotal": 1813793000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 1813793000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      90630
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社カインズほか",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": null,
+    "name": "日昭株式会社",
+    "corporateNumber": "9013201004454",
+    "isOther": false,
+    "recipientTotal": 773804000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 773804000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      90631
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社カインズほか",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": null,
+    "name": "株式会社一条メンテナンス",
+    "corporateNumber": "1080401003650",
+    "isOther": false,
+    "recipientTotal": 742199000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 742199000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      90632
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社カインズほか",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": null,
+    "name": "株式会社エクスショップ",
+    "corporateNumber": "5140001097538",
+    "isOther": false,
+    "recipientTotal": 657763000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 657763000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      90633
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社カインズほか",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": null,
+    "name": "株式会社エディオン",
+    "corporateNumber": "3240001041231",
+    "isOther": false,
+    "recipientTotal": 634418000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 634418000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      90634
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社カインズほか",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": null,
+    "name": "住友林業ホームテック株式会社",
+    "corporateNumber": "8010001071387",
+    "isOther": false,
+    "recipientTotal": 513263000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 513263000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      90635
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社カインズほか",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": null,
+    "name": "三協テック株式会社",
+    "corporateNumber": "8230001010570",
+    "isOther": false,
+    "recipientTotal": 477981000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 477981000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      90636
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社カインズほか",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": null,
+    "name": "住友不動産建物サービス株式会社",
+    "corporateNumber": "4011101010742",
+    "isOther": false,
+    "recipientTotal": 460893000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 460893000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      90637
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社ＤＮＰコアライズほか",
+    "role": "申請受付／審査等",
+    "blockTotal": 5527304000,
+    "name": "株式会社ＤＮＰコアライズ",
+    "corporateNumber": "8011101101562",
+    "isOther": false,
+    "recipientTotal": 4619168000,
+    "contractSummary": "申請受付／審査",
+    "amount": 4619168000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      90638
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社ＤＮＰコアライズほか",
+    "role": "申請受付／審査等",
+    "blockTotal": null,
+    "name": "トランス・コスモス株式会社",
+    "corporateNumber": "3011001041302",
+    "isOther": false,
+    "recipientTotal": 452346000,
+    "contractSummary": "コールセンター業務",
+    "amount": 452346000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      90639
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社ＤＮＰコアライズほか",
+    "role": "申請受付／審査等",
+    "blockTotal": null,
+    "name": "キャリアリンク株式会社",
+    "corporateNumber": "2011101023151",
+    "isOther": false,
+    "recipientTotal": 147339000,
+    "contractSummary": "キャンペーン共通コールセンター業務",
+    "amount": 147339000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      90640
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社ＤＮＰコアライズほか",
+    "role": "申請受付／審査等",
+    "blockTotal": null,
+    "name": "株式会社ユー・シー・エル",
+    "corporateNumber": "7021001005186",
+    "isOther": false,
+    "recipientTotal": 118060000,
+    "contractSummary": "コールエスカレーション支援、マニュアル作成支援",
+    "amount": 118060000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      90641
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社ＤＮＰコアライズほか",
+    "role": "申請受付／審査等",
+    "blockTotal": null,
+    "name": "株式会社ビビッドソウル",
+    "corporateNumber": "4010001185422",
+    "isOther": false,
+    "recipientTotal": 49562000,
+    "contractSummary": "ワンストップ申請システムの作成・更新・運用",
+    "amount": 49562000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      90642
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社ＤＮＰコアライズほか",
+    "role": "申請受付／審査等",
+    "blockTotal": null,
+    "name": "株式会社ユートピアコースト",
+    "corporateNumber": "1010001087506",
+    "isOther": false,
+    "recipientTotal": 44237000,
+    "contractSummary": "各種レポート（日報・週報・月報等）支援",
+    "amount": 44237000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      90643
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社ＤＮＰコアライズほか",
+    "role": "申請受付／審査等",
+    "blockTotal": null,
+    "name": "一般社団法人ビジネス・エンジニアリング・センター",
+    "corporateNumber": "1010005024166",
+    "isOther": false,
+    "recipientTotal": 28962000,
+    "contractSummary": "設計業務に係るノウハウの提供・業界ヒアリング業務、イレギュラー案件に係る要件の整理・対応支援、報告書の作成及び各種データの分析業務支援",
+    "amount": 28962000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      90644
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社ＤＮＰコアライズほか",
+    "role": "申請受付／審査等",
+    "blockTotal": null,
+    "name": "株式会社ＤＮＰデータテクノ",
+    "corporateNumber": "1050001028118",
+    "isOther": false,
+    "recipientTotal": 24251000,
+    "contractSummary": "通知物・帳票類の製造発送",
+    "amount": 24251000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      90645
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社ＤＮＰコアライズほか",
+    "role": "申請受付／審査等",
+    "blockTotal": null,
+    "name": "株式会社ＮＳＰ‐Ｔｅｃｈ",
+    "corporateNumber": "5011301027486",
+    "isOther": false,
+    "recipientTotal": 16826000,
+    "contractSummary": "共通ポータルシステムの作成、更新・運用",
+    "amount": 16826000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      90646
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社ＤＮＰコアライズほか",
+    "role": "申請受付／審査等",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 13388000,
+    "contractSummary": "システム関係業務、広報業務等",
+    "amount": 13388000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      90647
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社ＤＮＰコアライズほか",
+    "role": "申請受付／審査等",
+    "blockTotal": null,
+    "name": "株式会社ＳＨＡＤＯ",
+    "corporateNumber": "2011101096098",
+    "isOther": false,
+    "recipientTotal": 13165000,
+    "contractSummary": "共通ポータル、ワンストップ申請システムのテスト、検証",
+    "amount": 13165000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      90648
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "株式会社ヒィズ",
+    "role": "運営支援・効果検証結果等の啓発業務",
+    "blockTotal": 10165000,
+    "name": "株式会社ヒィズ",
+    "corporateNumber": "4011001054336",
+    "isOther": false,
+    "recipientTotal": 10165000,
+    "contractSummary": "運営支援・効果検証結果等の啓発業務",
+    "amount": 10165000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      90649
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "株式会社利助オフィス",
+    "role": "効果検証結果等の啓発業務",
+    "blockTotal": 1757000,
+    "name": "株式会社利助オフィス",
+    "corporateNumber": "4290001011030",
+    "isOther": false,
+    "recipientTotal": 1757000,
+    "contractSummary": "効果検証結果等の啓発業務",
+    "amount": 1757000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      90650
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "共同実施事業者（消費者）",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": 91716812000,
+    "name": "共同実施事業者（消費者）",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 91716812000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 91716812000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      90651
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "block": "A",
+    "blockName": "一般社団法人環境共創イニシアチブ",
+    "role": "補助金の交付",
+    "blockTotal": 105918580000,
+    "name": "一般社団法人環境共創イニシアチブ",
+    "corporateNumber": "1010005016502",
+    "isOther": false,
+    "recipientTotal": 105918580000,
+    "contractSummary": "令和6年度度脱炭素成長型経済構造移行推進対策費補助金（断熱窓への改修促進等による住宅の省エネ・省CO2加速化支援事業）",
+    "amount": 105793510000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      88397
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "一般社団法人環境共創イニシアチブ",
+    "role": "補助金の交付",
+    "blockTotal": null,
+    "name": "一般社団法人環境共創イニシアチブ",
+    "corporateNumber": "1010005016502",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "令和7年度度脱炭素成長型経済構造移行推進対策費補助金（断熱窓への改修促進等による住宅の省エネ・省CO2加速化支援事業）",
+    "amount": 125070000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      88398
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社カインズほか",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": 98464759000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 87102735000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 87102735000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      88399
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社カインズほか",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": null,
+    "name": "株式会社カインズ",
+    "corporateNumber": "3070001006474",
+    "isOther": false,
+    "recipientTotal": 2835018000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 2835018000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      88400
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社カインズほか",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": null,
+    "name": "住友不動産ハウジング株式会社",
+    "corporateNumber": "8011101109242",
+    "isOther": false,
+    "recipientTotal": 1992884000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 1992884000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      88401
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社カインズほか",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": null,
+    "name": "ＹＫＫ　ＡＰ株式会社",
+    "corporateNumber": "9010001032685",
+    "isOther": false,
+    "recipientTotal": 1439917000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 1439917000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      88402
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社カインズほか",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": null,
+    "name": "日昭株式会社",
+    "corporateNumber": "9120901001613",
+    "isOther": false,
+    "recipientTotal": 936303000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 936303000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      88403
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社カインズほか",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": null,
+    "name": "ニッカホーム株式会社",
+    "corporateNumber": "6180001043470",
+    "isOther": false,
+    "recipientTotal": 799303000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 799303000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      88404
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社カインズほか",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": null,
+    "name": "株式会社ヤマダデンキ",
+    "corporateNumber": "2070001036729",
+    "isOther": false,
+    "recipientTotal": 786317000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 786317000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      88405
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社カインズほか",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": null,
+    "name": "株式会社ＬＩＸＩＬリニューアル",
+    "corporateNumber": "8011801024798",
+    "isOther": false,
+    "recipientTotal": 708300000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 708300000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      88406
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社カインズほか",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": null,
+    "name": "三協テック株式会社",
+    "corporateNumber": "8230001010570",
+    "isOther": false,
+    "recipientTotal": 683821000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 683821000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      88407
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社カインズほか",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": null,
+    "name": "株式会社エディオン",
+    "corporateNumber": "3240001041231",
+    "isOther": false,
+    "recipientTotal": 600907000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 600907000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      88408
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "株式会社カインズほか",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": null,
+    "name": "株式会社エクスショップ",
+    "corporateNumber": "5140001097538",
+    "isOther": false,
+    "recipientTotal": 579254000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 579254000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      88409
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社ＤＮＰコアライズほか",
+    "role": "申請受付／審査等",
+    "blockTotal": 6376141000,
+    "name": "株式会社ＤＮＰコアライズ",
+    "corporateNumber": "8011101101562",
+    "isOther": false,
+    "recipientTotal": 5510844000,
+    "contractSummary": "申請受付／審査",
+    "amount": 5510844000,
+    "contractMethod": "その他",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      88410
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社ＤＮＰコアライズほか",
+    "role": "申請受付／審査等",
+    "blockTotal": null,
+    "name": "トランス・コスモス株式会社",
+    "corporateNumber": "3011001041302",
+    "isOther": false,
+    "recipientTotal": 518262000,
+    "contractSummary": "コールセンター業務",
+    "amount": 518262000,
+    "contractMethod": "その他",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      88411
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社ＤＮＰコアライズほか",
+    "role": "申請受付／審査等",
+    "blockTotal": null,
+    "name": "株式会社野村総合研究所",
+    "corporateNumber": "4010001054032",
+    "isOther": false,
+    "recipientTotal": 218000000,
+    "contractSummary": "調査分析、アンケート業務",
+    "amount": 218000000,
+    "contractMethod": "その他",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      88412
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社ＤＮＰコアライズほか",
+    "role": "申請受付／審査等",
+    "blockTotal": null,
+    "name": "一般社団法人ビジネス・エンジニアリング・センター",
+    "corporateNumber": "1010005024166",
+    "isOther": false,
+    "recipientTotal": 31508000,
+    "contractSummary": "設計業務に係るノウハウの提供・業界ヒアリング業務、イレギュラー案件に係る要件の整理・対応支援、報告書の作成及び各種データの分析業務支援",
+    "amount": 31508000,
+    "contractMethod": "その他",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      88413
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社ＤＮＰコアライズほか",
+    "role": "申請受付／審査等",
+    "blockTotal": null,
+    "name": "株式会社ＤＮＰデータテクノ",
+    "corporateNumber": "1050001028118",
+    "isOther": false,
+    "recipientTotal": 25912000,
+    "contractSummary": "通知物・帳票類の製造発送",
+    "amount": 25912000,
+    "contractMethod": "その他",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      88414
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社ＤＮＰコアライズほか",
+    "role": "申請受付／審査等",
+    "blockTotal": null,
+    "name": "株式会社ユー・シー・エル",
+    "corporateNumber": "7021001005186",
+    "isOther": false,
+    "recipientTotal": 25613000,
+    "contractSummary": "コールエスカレーション支援、マニュアル作成支援",
+    "amount": 25613000,
+    "contractMethod": "その他",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      88415
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社ＤＮＰコアライズほか",
+    "role": "申請受付／審査等",
+    "blockTotal": null,
+    "name": "株式会社ＤＮＰデジタルソリューションズ",
+    "corporateNumber": "2011101079615",
+    "isOther": false,
+    "recipientTotal": 16162000,
+    "contractSummary": "審査業務に関わるシステム設計開発",
+    "amount": 16162000,
+    "contractMethod": "その他",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      88416
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社ＤＮＰコアライズほか",
+    "role": "申請受付／審査等",
+    "blockTotal": null,
+    "name": "株式会社ユートピアコースト",
+    "corporateNumber": "1010001087506",
+    "isOther": false,
+    "recipientTotal": 14691000,
+    "contractSummary": "各種レポート（日報・週報・月報等）支援",
+    "amount": 14691000,
+    "contractMethod": "その他",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      88417
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社ＤＮＰコアライズほか",
+    "role": "申請受付／審査等",
+    "blockTotal": null,
+    "name": "株式会社ステージ",
+    "corporateNumber": "3013301015869",
+    "isOther": false,
+    "recipientTotal": 11582000,
+    "contractSummary": "重複申請審査、イレギュラー審査支援",
+    "amount": 11582000,
+    "contractMethod": "その他",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      88418
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社ＤＮＰコアライズほか",
+    "role": "申請受付／審査等",
+    "blockTotal": null,
+    "name": "弁護士法人西村あさひ法律事務所",
+    "corporateNumber": "7010405010909",
+    "isOther": false,
+    "recipientTotal": 2455000,
+    "contractSummary": "事業全般相談先",
+    "amount": 2455000,
+    "contractMethod": "その他",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      88419
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社ＤＮＰコアライズほか",
+    "role": "申請受付／審査等",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 1112000,
+    "contractSummary": "各種マニュアル制作支援、通知物・告知物のデザイン制作等",
+    "amount": 1112000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      88420
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "共同事業実施者（消費者）",
+    "role": "既存住宅の高断熱窓への改修",
+    "blockTotal": 98464759000,
+    "name": "共同事業実施者（消費者）",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 98464759000,
+    "contractSummary": "既存住宅の高断熱窓への改修",
+    "amount": 98464759000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      88421
+     ]
+    }
+   }
+  ]
+ },
+ "inspection": {
+  "2024": {
+   "selfCheck": "改修戸数について、2023年度は目標値と比べて８割程度の実績となった。これは、高性能（Sグレード）かつ高価格な窓が予算要求当時の想定よりも多く普及した結果、1戸当たりの補助額が想定を上回ったことによる。一方で、当初想定より断熱効果の高い窓が導入されたため、CO2削減量については、2023年度は改修戸数の達成度（８割程度）に比べて高い達成度（９割程度）となった。改修戸数は当初の想定より少なくなったものの、より性能が高い断熱窓の導入が進んだことは望ましいと考えられる。",
+   "improvementDirection": "関係業界・団体に向けては断熱改修の推進について働きかけるとともに、消費者に対してはデコ活等を通じた広報を実施するなどして、断熱窓への改修を促進する。",
+   "externalReviewTarget": "書面点検",
+   "externalReviewFinding": "・\t家庭部門からの温室効果ガスの削減を図るために実施する本事業の必要性は十分理解できる。ただし、本事業の終了年度が「終了予定なし」と設定されている点については、今後、一定の見直し年度を定め、その時点で補助事業の成果等を検証し、補助事業内容の再検討をすべきである。・\t長期アウトカムとして「年度当たりのCO２ 削減量の増加」としている点は理解できるが、更に本事業を推進することにより住宅ストックの断熱改修率がどの程度上昇したかなどの指標を設定することも検討すべきである。",
+   "teamFinding": "事業内容の一部改善",
+   "teamFindingDetail": "外部有識者の所見を踏まえて、本事業の見直し時期の設定について検討するとともに、アウトカムのさらなる適正化を図ること。",
+   "reflection": "年度内に改善を検討",
+   "reflectionDetail": "外部有識者の所見を踏まえて、住宅ストックの断熱改修の進捗を踏まえつつ、アウトカムの適正化及び見直し年度の設定を含め、事業内容の再検討を行う。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2024-4-1",
+    "sha256": "73aa5512b664cb78499c381e6fa3bc786e95500c166bc94f1f3def07f9f388db",
+    "records": [
+     4708
+    ]
+   }
+  },
+  "2025": {
+   "selfCheck": "先進的窓リノベ2024事業では、申請戸数は先進的窓リノベ2023事業を大きく上回った（2023事業：約24万戸、2024事業：約32万戸）ものの、予算額が1.35倍に増額したこと及び主要な改修メニューである内窓の補助額が2023事業に比べて15％程度下がったことなどから、予算総額に占める執行額は、結果として73％となった。（※2023事業：戸建住宅分は経済産業省、集合住宅分は環境省で実施。合計を2024事業と比較）また、住宅ストックの断熱改修の実施状況は低水準にとどまっているため、ネット・ゼロの実現に向け、高断熱窓のさらなる導入を促進する必要がある。",
+   "improvementDirection": "デコ活等と連携した広報活動を強化するなど、関係業界・団体及び消費者に対する積極的な働きかけを行うほか、セミナーの実施や地方自治体との連携を通じ、高断熱窓のさらなる普及を図る。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "引き続き、成果目標の達成に向けて効果的かつ効率的な事業実施に努めること。",
+   "reflection": "現状通り",
+   "reflectionDetail": "推進チームの所見を踏まえ、詳細に事業の進捗管理を行い、予算の効率的な執行に努める。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2025-4-1",
+    "sha256": "93248128997ba9cef4ada8f49c4d012dcb5f6fbb72a9a3148e9c07d1ae98184d",
+    "records": [
+     4360
+    ]
+   }
+  },
+  "2026": {
+   "selfCheck": "先進的窓リノベ2025事業における申請戸数は約36万戸、執行率は約79％となり、前年度を上回る結果となった（2024事業：申請戸数 約32万戸、執行率 約73％）。特に申請戸数については、過去３カ年度で最も高い数字となり、普及が進んでいる。\n一方、断熱性能の低い窓のみで構成される住宅は依然として多く存在しており、補助事業終了後も自走的な改修が継続するまでには至っていない。",
+   "improvementDirection": "2050年ネット・ゼロの実現に向け、継続して高断熱窓の導入を促進する必要がある。その際、特に高断熱窓の導入が進まない集合住宅において本事業の利便性を向上させるため、新たに追加したリース制度の活用を促すなどの工夫を図る。また、製品登録事業者やデコ活と連携した広報活動を継続して行い、高断熱窓に対する消費者の認知度向上及び支払意思額の増加に努めていく。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "引き続き、成果目標の達成に向けて効果的かつ効率的な事業実施に努めること。\nまた、補助金見直しの点検の視点を踏まえながら、事業の効率化に努めること。",
+   "reflection": "現状通り",
+   "reflectionDetail": "補助金見直しの点検の視点等を踏まえ、補助金に頼らない自立した政策目的の達成に向けて、今後も補助額の見直し等を適時適切に行うなど必要な改善を図っていく。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2026-4-1",
+    "sha256": "6abc32bdc32f8e658d1c040d4bbb4ac0aaaf7c6589000292090a63b58877e242",
+    "records": [
+     4045
+    ]
+   }
+  }
+ }
+}

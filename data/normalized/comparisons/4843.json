@@ -1,0 +1,919 @@
+{
+ "id": "4843",
+ "financialSeries": [
+  {
+   "initialBudget": 35745663000,
+   "supplementaryBudget": 45500000000,
+   "carryoverFromPrevious": 74227778000,
+   "reserveFunds": null,
+   "totalBudget": 155473441000,
+   "expenditure": 78429000000,
+   "nextYearRequest": 0,
+   "fiscalYear": 2021,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 50.4,
+   "executionRateReported": 50.4,
+   "unexecuted": 77044441000,
+   "changeReason": "「防災・減災、国土強靱化のための5か年加速化対策」に係る経費など、来年度の必要な経費を正確に見積もることが難しい事業の一部については、　今回の概算要求の時点では金額を示さず事項のみの要求としている。（※本事業におけるR4要求額は54,139百万円（うち新たな成長推進枠：31,351百万円）＋事項要求としているところ。）\n　なお、具体的な金額については、今後予算編成過程において検討を行うこととなる。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     19286
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": 35879663000,
+   "supplementaryBudget": 44730000000,
+   "carryoverFromPrevious": 74123031000,
+   "reserveFunds": null,
+   "totalBudget": 154732694000,
+   "expenditure": 74894028000,
+   "nextYearRequest": 0,
+   "fiscalYear": 2022,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 48.4,
+   "executionRateReported": 48.4,
+   "unexecuted": 79838666000,
+   "changeReason": "・防災・減災、国土強靱化のための５か年加速化対策については、今回の概算要求の時点では金額を示さず事項のみの要求としている。\n（※本事業におけるR5要求額は54,822百万円（うち要望額32,067百万円）＋事項要求としているところ。）\n　なお、具体的な金額については、今後予算編成過程において検討を行うこととなる。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     19285
+    ]
+   },
+   "initialBudgetChangePct": 0.4
+  },
+  {
+   "initialBudget": 35968187000,
+   "supplementaryBudget": 52615000000,
+   "carryoverFromPrevious": 75046989000,
+   "reserveFunds": null,
+   "totalBudget": 163630176000,
+   "expenditure": 99395153000,
+   "nextYearRequest": 0,
+   "fiscalYear": 2023,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 60.7,
+   "executionRateReported": 60.7,
+   "unexecuted": 64235023000,
+   "changeReason": "・防災・減災、国土強靱化のための５か年加速化対策については、今回の概算要求の時点では金額を示さず事項のみの要求としている。\n（※本事業におけるR6要求額は54,363百万円（うち重要政策推進枠28,101百万円）＋事項要求としているところ。）\n　なお、具体的な金額については、今後予算編成過程において検討を行うこととなる。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     19284
+    ]
+   },
+   "initialBudgetChangePct": 0.2
+  },
+  {
+   "initialBudget": 36059541000,
+   "supplementaryBudget": 65921000000,
+   "carryoverFromPrevious": 61790619000,
+   "reserveFunds": null,
+   "totalBudget": 163771160000,
+   "expenditure": 91716490000,
+   "nextYearRequest": 35958916000,
+   "fiscalYear": 2024,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 56.0,
+   "executionRateReported": 56.0,
+   "unexecuted": 72054670000,
+   "changeReason": "防災・減災、国土強靱化のための５か年加速化対策については、今回の概算要求の時点では事項要求としている。\n（※本事業におけるR7要求額は35,959百万円＋事項要求としているところ。）\nなお、具体的な金額については、今後予算編成過程において検討を行うこととなる。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     19283
+    ]
+   },
+   "initialBudgetChangePct": 0.3
+  },
+  {
+   "initialBudget": 36011916000,
+   "supplementaryBudget": 65846000000,
+   "carryoverFromPrevious": 69791347000,
+   "reserveFunds": null,
+   "totalBudget": 171649263000,
+   "expenditure": 95386327000,
+   "nextYearRequest": 37011990000,
+   "fiscalYear": 2025,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 55.6,
+   "executionRateReported": 55.6,
+   "unexecuted": 76262936000,
+   "changeReason": "第１次国土強靭化実施中期計画における「推進が特に必要となる施策」に係る経費については、今回の概算要求の時点では事項要求としている。\n（※本事業におけるR８要求額は37,012百万円＋事項要求としているところ。）\nなお、具体的な金額については、今後予算編成過程において検討を行うこととなる。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     19282
+    ]
+   },
+   "initialBudgetChangePct": -0.1
+  },
+  {
+   "initialBudget": 37150213000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": 73062260000,
+   "reserveFunds": null,
+   "totalBudget": 110212473000,
+   "expenditure": null,
+   "nextYearRequest": 103025402000,
+   "fiscalYear": 2026,
+   "reportedIn": 2026,
+   "completed": false,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": "資材価格や労務単価の増加により所要額の変動が見込まれることから、要求額について予算編成過程において精査が必要であるため一部事項要求とする。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     19281
+    ]
+   },
+   "initialBudgetChangePct": 3.2
+  }
+ ],
+ "restatements": [],
+ "textChanges": [
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "市町村の自主性と創意工夫を活かして広域的･総合的に廃棄物処理･リサイクル施設を整備し、３Ｒ（リデュース、リユース、リサイクル）を総合的に推進することで、循環型社会形成を図ることを目的とする。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     3646
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     3446
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2024,
+   "to": 2025,
+   "changed": true,
+   "similarity": 0.9452,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": " ",
+     "text": "一般廃棄物処理施設は、市民生活に必要不可欠かつ一時も止めることのできない施設であるが、地域住民から迷惑施設と捉えられることも多いため、施設の整備等に際しては地域住民の理解醸成が必要不可欠。"
+    },
+    {
+     "op": "-",
+     "text": "／そのため、市町村等の施設整備予定時期を踏まえた支援を適切に実施することが必要だが、現在、ダイオキシン類対策のために整備した廃棄物処理施設の老朽化等により、多くの廃棄物処理施設が更新時期を迎え、施設整備を予定している市町村等が急激に増加しているため、この増加している更新需要に対し、適切に対応していくことが必要。"
+    },
+    {
+     "op": "+",
+     "text": "／そのため、市町村等の施設整備予定時期を踏まえた支援を適切に実施することが必要だが、現在、ダイオキシン類対策のために整備した廃棄物処理施設の老朽化等により、竣工後25年を経過した一般廃棄物焼却施設が525施設など、多くの廃棄物処理施設が更新時期を迎え、施設整備を予定している市町村等が急激に増加しているため、この増加している更新需要に対し、適切に対応していくことが必要。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     3646
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     3446
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "市町村等が作成する循環型社会形成推進地域計画において必要とされた一般廃棄物処理施設（廃棄物の資源化を行うマテリアルリサイクル推進施設、発電や熱回収等を行うエネルギー回収型廃棄物処理施設、最終処分場、し尿と生活雑排水を併せて処理する個別分散型汚水処理施設である浄化槽等）の整備費用等について、交付金を交付する。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     3646
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     3446
+    ]
+   }
+  },
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.7724,
+   "added": 1,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "市町村の自主性と創意工夫を活かして広域的･総合的に廃棄物処理･リサイクル施設を整備し、３Ｒ（リデュース、リユース、リサイクル）を総合的に推進することで、循環型社会形成を図ることを目的とする。"
+    },
+    {
+     "op": "+",
+     "text": "また、市町村における浄化槽の整備を推進することで、生活環境の保全及び公衆衛生の向上に寄与することを目的とする。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     3446
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     3252
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.7459,
+   "added": 3,
+   "removed": 1,
+   "lines": [
+    {
+     "op": " ",
+     "text": "一般廃棄物処理施設は、市民生活に必要不可欠かつ一時も止めることのできない施設であるが、地域住民から迷惑施設と捉えられることも多いため、施設の整備等に際しては地域住民の理解醸成が必要不可欠。"
+    },
+    {
+     "op": "-",
+     "text": "／そのため、市町村等の施設整備予定時期を踏まえた支援を適切に実施することが必要だが、現在、ダイオキシン類対策のために整備した廃棄物処理施設の老朽化等により、竣工後25年を経過した一般廃棄物焼却施設が525施設など、多くの廃棄物処理施設が更新時期を迎え、施設整備を予定している市町村等が急激に増加しているため、この増加している更新需要に対し、適切に対応していくことが必要。"
+    },
+    {
+     "op": "+",
+     "text": "そのため、市町村等の施設整備予定時期を踏まえた支援を適切に実施することが必要だが、現在、ダイオキシン類対策のために整備した廃棄物処理施設の老朽化等により、竣工後25年を経過した一般廃棄物焼却施設が549施設など、多くの廃棄物処理施設が更新時期を迎え、施設整備を予定している市町村等が急激に増加しているため、この増加している更新需要に対し、適切に対応していくことが必要。"
+    },
+    {
+     "op": "+",
+     "text": "浄化槽については、令和６年度末時点の全国の汚水処理人口普及率は93.7%であり、未だに約780万人が単独処理浄化槽やくみ取り槽を使用しており、生活排水が未処理となっている状況にある。"
+    },
+    {
+     "op": "+",
+     "text": "単独処理浄化槽等から合併処理浄化槽への転換の促進や、人口減少等の社会情勢の変化を踏まえ、既整備地区における集合処理施設から浄化槽への転換に関する検討や取組みを進めていくことが必要。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     3446
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     3252
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "市町村等が作成する循環型社会形成推進地域計画において必要とされた一般廃棄物処理施設（廃棄物の資源化を行うマテリアルリサイクル推進施設、発電や熱回収等を行うエネルギー回収型廃棄物処理施設、最終処分場、し尿と生活雑排水を併せて処理する個別分散型汚水処理施設である浄化槽等）の整備費用等について、交付金を交付する。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     3446
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     3252
+    ]
+   }
+  }
+ ],
+ "schedule": [
+  {
+   "reviewYear": 2024,
+   "startYear": 2005,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     3646
+    ]
+   }
+  },
+  {
+   "reviewYear": 2025,
+   "startYear": 2005,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     3446
+    ]
+   }
+  },
+  {
+   "reviewYear": 2026,
+   "startYear": 2005,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     3252
+    ]
+   }
+  }
+ ],
+ "kpiChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "removed": [
+    {
+     "type": "アウトカム",
+     "indicator": "ごみリサイクル率（％）（令和５年度調査中）",
+     "goal": "令和９年度までにごみのリサイクル率を28%とする。",
+     "unit": "％",
+     "source": {
+      "documentId": "rs-2024-3-1",
+      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+      "records": [
+       72557,
+       72558,
+       72559,
+       72560
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "最終処分場残余年数（年）（令和５年度調査中）",
+     "goal": "2030年度まで最終処分場残余年数を22年分を維持する。",
+     "unit": "年",
+     "source": {
+      "documentId": "rs-2024-3-1",
+      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+      "records": [
+       72561,
+       72562,
+       72563,
+       72564
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "ごみ焼却施設発電効率（％）（令和５年度調査中）",
+     "goal": "令和５年度から令和９年度に整備されたごみ焼却施設の発電効率の平均値を22%とする。",
+     "unit": "MW%",
+     "source": {
+      "documentId": "rs-2024-3-1",
+      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+      "records": [
+       72565,
+       72566,
+       72567,
+       72568
+      ]
+     }
+    }
+   ],
+   "added": [
+    {
+     "type": "アウトカム",
+     "indicator": "ごみリサイクル率（％）（令和６年度調査中）",
+     "goal": "令和９年度までにごみのリサイクル率を28%とする。",
+     "unit": "％",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       72295,
+       72296,
+       72297,
+       72298
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "最終処分場残余年数（年）（令和６年度調査中）",
+     "goal": "2030年度まで最終処分場残余年数を22年分を維持する。",
+     "unit": "年",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       72299,
+       72300,
+       72301,
+       72302
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "ごみ焼却施設発電効率（％）（令和６年度調査中）",
+     "goal": "令和５年度から令和９年度に整備されたごみ焼却施設の発電効率の平均値を22%とする。",
+     "unit": "%",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       72303,
+       72304,
+       72305,
+       72306
+      ]
+     }
+    }
+   ],
+   "targetChanges": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "removed": [
+    {
+     "type": "アウトカム",
+     "indicator": "ごみリサイクル率（％）（令和６年度調査中）",
+     "goal": "令和９年度までにごみのリサイクル率を28%とする。",
+     "unit": "％",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       72295,
+       72296,
+       72297,
+       72298
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "最終処分場残余年数（年）（令和６年度調査中）",
+     "goal": "2030年度まで最終処分場残余年数を22年分を維持する。",
+     "unit": "年",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       72299,
+       72300,
+       72301,
+       72302
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "ごみ焼却施設発電効率（％）（令和６年度調査中）",
+     "goal": "令和５年度から令和９年度に整備されたごみ焼却施設の発電効率の平均値を22%とする。",
+     "unit": "%",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       72303,
+       72304,
+       72305,
+       72306
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "浄化槽サイト（「交付金」「マニュアル」）のアクセス件数",
+     "goal": "交付金による浄化槽整備の促進に向けた、補助金関係の情報やマニュアルが掲載された浄化槽サイト(HP)ページアクセス件数の増加",
+     "unit": "件",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       72319,
+       72320,
+       72321,
+       72322
+      ]
+     }
+    }
+   ],
+   "added": [
+    {
+     "type": "アウトプット",
+     "indicator": "廃棄物の資源化を行うマテリアルリサイクル推進施設の整備への支援の実施箇所数",
+     "goal": "交付金の活用による廃棄物の資源化を行うマテリアルリサイクル推進施設の整備の着実な実施",
+     "unit": "箇所",
+     "source": {
+      "documentId": "rs-2026-3-1",
+      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "records": [
+       71456,
+       71457,
+       71458,
+       71459
+      ]
+     }
+    },
+    {
+     "type": "アウトプット",
+     "indicator": "最終処分場の整備への支援の実施箇所数",
+     "goal": "交付金の活用による最終処分場の整備の着実な実施",
+     "unit": "箇所",
+     "source": {
+      "documentId": "rs-2026-3-1",
+      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "records": [
+       71460,
+       71461,
+       71462,
+       71463
+      ]
+     }
+    },
+    {
+     "type": "アウトプット",
+     "indicator": "廃棄物の発電や熱回収を行うエネルギー回収型廃棄物処理施設の整備への支援の実施箇所数",
+     "goal": "交付金の活用による廃棄物の発電や熱回収を行うエネルギー回収型廃棄物処理施設の整備の着実な実施",
+     "unit": "箇所",
+     "source": {
+      "documentId": "rs-2026-3-1",
+      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "records": [
+       71464,
+       71465,
+       71466,
+       71467
+      ]
+     }
+    },
+    {
+     "type": "アウトプット",
+     "indicator": "し尿と生活雑排水を併せて処理する個別分散型汚水処理施設である浄化槽の整備への支援の実施箇所数",
+     "goal": "交付金の活用によるし尿と生活雑排水を併せて処理する個別分散型汚水処理施設である浄化槽の整備の着実な実施",
+     "unit": "箇所",
+     "source": {
+      "documentId": "rs-2026-3-1",
+      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "records": [
+       71468,
+       71469,
+       71470,
+       71471
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "ごみリサイクル率（％）",
+     "goal": "令和９年度までにごみのリサイクル率を28%とする。",
+     "unit": "％",
+     "source": {
+      "documentId": "rs-2026-3-1",
+      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "records": [
+       71472,
+       71473,
+       71474,
+       71475
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "ごみ焼却施設発電効率（％）",
+     "goal": "令和５年度から令和９年度に整備されたごみ焼却施設の発電効率の平均値を22%とする。",
+     "unit": "%",
+     "source": {
+      "documentId": "rs-2026-3-1",
+      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "records": [
+       71476,
+       71477,
+       71478,
+       71479
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "交付金による浄化槽整備事業を当該年度において新規に開始した市町村数",
+     "goal": "交付金による浄化槽整備の促進に向けた、市町村実施件数の増加",
+     "unit": "箇所",
+     "source": {
+      "documentId": "rs-2026-3-1",
+      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "records": [
+       71480,
+       71481,
+       71482,
+       71483
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "最終処分場残余年数（年）",
+     "goal": "2030年度まで最終処分場残余年数を22年分を維持する。",
+     "unit": "年",
+     "source": {
+      "documentId": "rs-2026-3-1",
+      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "records": [
+       71488,
+       71489,
+       71490,
+       71491
+      ]
+     }
+    }
+   ],
+   "targetChanges": []
+  }
+ ],
+ "recipients": {
+  "2024": {
+   "recipientCount": 20,
+   "total": 99533578000,
+   "hhi": 3134,
+   "top": [
+    {
+     "name": "その他",
+     "amount": 53132137000,
+     "share": 53.4
+    },
+    {
+     "name": "浜松市",
+     "amount": 11342755000,
+     "share": 11.4
+    },
+    {
+     "name": "福山市",
+     "amount": 7494252000,
+     "share": 7.5
+    },
+    {
+     "name": "倉敷市",
+     "amount": 4363035000,
+     "share": 4.4
+    },
+    {
+     "name": "高崎市",
+     "amount": 4105149000,
+     "share": 4.1
+    },
+    {
+     "name": "大任町",
+     "amount": 4105077000,
+     "share": 4.1
+    },
+    {
+     "name": "南薩地区衛生管理組合",
+     "amount": 3553422000,
+     "share": 3.6
+    },
+    {
+     "name": "さいたま市",
+     "amount": 3245957000,
+     "share": 3.3
+    },
+    {
+     "name": "西知多医療厚生組合",
+     "amount": 2699333000,
+     "share": 2.7
+    },
+    {
+     "name": "北九州市",
+     "amount": 2672381000,
+     "share": 2.7
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2025": {
+   "recipientCount": 19,
+   "total": 91859755000,
+   "hhi": 2377,
+   "top": [
+    {
+     "name": "その他",
+     "amount": 41189958000,
+     "share": 44.8
+    },
+    {
+     "name": "さいたま市",
+     "amount": 10102439000,
+     "share": 11.0
+    },
+    {
+     "name": "北九州市",
+     "amount": 7583132000,
+     "share": 8.3
+    },
+    {
+     "name": "山辺・県北西部広域環境衛生組合",
+     "amount": 6856898000,
+     "share": 7.5
+    },
+    {
+     "name": "厚木愛甲環境施設組合",
+     "amount": 5209234000,
+     "share": 5.7
+    },
+    {
+     "name": "小平・村山・大和衛生組合",
+     "amount": 5147695000,
+     "share": 5.6
+    },
+    {
+     "name": "千葉市",
+     "amount": 3898056000,
+     "share": 4.2
+    },
+    {
+     "name": "五泉地域衛生施設組合",
+     "amount": 3434372000,
+     "share": 3.7
+    },
+    {
+     "name": "名古屋市",
+     "amount": 2900565000,
+     "share": 3.2
+    },
+    {
+     "name": "会津若松地方広域市町村圏整備組合",
+     "amount": 2621377000,
+     "share": 2.9
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2026": {
+   "recipientCount": 18,
+   "total": 95553283472,
+   "hhi": 3183,
+   "top": [
+    {
+     "name": "その他",
+     "amount": 51917038000,
+     "share": 54.3
+    },
+    {
+     "name": "県央県南広域環境組合",
+     "amount": 8345070000,
+     "share": 8.7
+    },
+    {
+     "name": "東京二十三区清掃一部事務組合　江戸川清掃工場",
+     "amount": 5182900000,
+     "share": 5.4
+    },
+    {
+     "name": "名古屋市",
+     "amount": 4964757000,
+     "share": 5.2
+    },
+    {
+     "name": "小山広域保健衛生組合",
+     "amount": 4344356000,
+     "share": 4.5
+    },
+    {
+     "name": "長崎市",
+     "amount": 3902620000,
+     "share": 4.1
+    },
+    {
+     "name": "志太広域事務組合",
+     "amount": 3691263000,
+     "share": 3.9
+    },
+    {
+     "name": "会津若松地方広域市町村圏整備組合",
+     "amount": 3499835000,
+     "share": 3.7
+    },
+    {
+     "name": "霧島市",
+     "amount": 3433450000,
+     "share": 3.6
+    },
+    {
+     "name": "福井市",
+     "amount": 3036756000,
+     "share": 3.2
+    }
+   ],
+   "rowsWithoutName": 0
+  }
+ },
+ "recipientChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "enteredTop5": [
+    "さいたま市",
+    "北九州市",
+    "厚木愛甲環境施設組合",
+    "山辺・県北西部広域環境衛生組合"
+   ],
+   "leftTop5": [
+    "倉敷市",
+    "浜松市",
+    "福山市",
+    "高崎市"
+   ]
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "enteredTop5": [
+    "名古屋市",
+    "小山広域保健衛生組合",
+    "東京二十三区清掃一部事務組合　江戸川清掃工場",
+    "県央県南広域環境組合"
+   ],
+   "leftTop5": [
+    "さいたま市",
+    "北九州市",
+    "厚木愛甲環境施設組合",
+    "山辺・県北西部広域環境衛生組合"
+   ]
+  }
+ ]
+}

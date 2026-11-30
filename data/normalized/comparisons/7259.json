@@ -1,0 +1,585 @@
+{
+ "id": "7259",
+ "financialSeries": [
+  {
+   "initialBudget": null,
+   "supplementaryBudget": 641631000000,
+   "carryoverFromPrevious": 2534654000000,
+   "reserveFunds": 100000000000,
+   "totalBudget": 3276285000000,
+   "expenditure": 2681240189398,
+   "nextYearRequest": null,
+   "fiscalYear": 2023,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 81.8,
+   "executionRateReported": 81.8,
+   "unexecuted": 595044810602,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     23696
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": null,
+   "supplementaryBudget": 319357187000,
+   "carryoverFromPrevious": 595044872909,
+   "reserveFunds": 220326792000,
+   "totalBudget": 1134728851909,
+   "expenditure": 976649041211,
+   "nextYearRequest": null,
+   "fiscalYear": 2024,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 86.1,
+   "executionRateReported": 86.1,
+   "unexecuted": 158079810698,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     23695
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": null,
+   "supplementaryBudget": 529598424000,
+   "carryoverFromPrevious": 135156273487,
+   "reserveFunds": 288060924000,
+   "totalBudget": 952815621487,
+   "expenditure": 761599992000,
+   "nextYearRequest": null,
+   "fiscalYear": 2025,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 79.9,
+   "executionRateReported": 79.9,
+   "unexecuted": 191215629487,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     23694
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": null,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": 133270655000,
+   "reserveFunds": 513504625000,
+   "totalBudget": 646775280000,
+   "expenditure": null,
+   "nextYearRequest": null,
+   "fiscalYear": 2026,
+   "reportedIn": 2026,
+   "completed": false,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     23693
+    ]
+   },
+   "initialBudgetChangePct": null
+  }
+ ],
+ "restatements": [],
+ "textChanges": [
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "電気・ガス料金の激変緩和対策等により、家計・企業等の負担を軽減することを目的とする。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     4811
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     4456
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2024,
+   "to": 2025,
+   "changed": true,
+   "similarity": 0.6267,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "現下の経済・物価の状況において、物価高により厳しい状況にある生活者を支援するため、家庭の電力使用量の最も大きい時期である１月から３月の冬期の電気・ガス代を支援する対策が必要。"
+    },
+    {
+     "op": "+",
+     "text": "物価高により厳しい状況にある生活者を支援するため、寒さの厳しい冬への対応として、１～３月の電気・ガス料金を支援する対策が必要。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     4811
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     4456
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "以下の支援を実施。"
+    },
+    {
+     "op": " ",
+     "text": "／（１）電気料金値引き原資の支援／　国が指定する値引き単価により需要家の使用量に応じた電気料金の値引きを行った小売電気事業者等に対して、その値引き原資を支援。"
+    },
+    {
+     "op": " ",
+     "text": "／（２）都市ガス料金値引き原資の支援／　国が指定する値引き単価により需要家の使用量に応じた都市ガス料金の値引きを行ったガス小売事業者等に対して、その値引き原資を支援。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     4811
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     4456
+    ]
+   }
+  },
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "電気・ガス料金の激変緩和対策等により、家計・企業等の負担を軽減することを目的とする。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     4456
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     4147
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.8113,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "物価高により厳しい状況にある生活者を支援するため、寒さの厳しい冬への対応として、１～３月の電気・ガス料金を支援する対策が必要。"
+    },
+    {
+     "op": "+",
+     "text": "物価高により厳しい状況にある生活者を支援するため、電気・ガス料金を支援する対策が必要。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     4456
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     4147
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.9767,
+   "added": 4,
+   "removed": 2,
+   "lines": [
+    {
+     "op": " ",
+     "text": "以下の支援を実施。"
+    },
+    {
+     "op": "-",
+     "text": "／（１）電気料金値引き原資の支援／　国が指定する値引き単価により需要家の使用量に応じた電気料金の値引きを行った小売電気事業者等に対して、その値引き原資を支援。"
+    },
+    {
+     "op": "-",
+     "text": "／（２）都市ガス料金値引き原資の支援／　国が指定する値引き単価により需要家の使用量に応じた都市ガス料金の値引きを行ったガス小売事業者等に対して、その値引き原資を支援。"
+    },
+    {
+     "op": "+",
+     "text": "（１）電気料金値引き原資の支援"
+    },
+    {
+     "op": "+",
+     "text": "国が指定する値引き単価により需要家の使用量に応じた電気料金の値引きを行った小売電気事業者等に対して、その値引き原資を支援。"
+    },
+    {
+     "op": "+",
+     "text": "（２）都市ガス料金値引き原資の支援"
+    },
+    {
+     "op": "+",
+     "text": "国が指定する値引き単価により需要家の使用量に応じた都市ガス料金の値引きを行ったガス小売事業者等に対して、その値引き原資を支援。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     4456
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     4147
+    ]
+   }
+  }
+ ],
+ "schedule": [
+  {
+   "reviewYear": 2024,
+   "startYear": 2022,
+   "endYear": 2024,
+   "noEndPlanned": false,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     4811
+    ]
+   }
+  },
+  {
+   "reviewYear": 2025,
+   "startYear": 2022,
+   "endYear": 2026,
+   "noEndPlanned": false,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     4456
+    ]
+   }
+  },
+  {
+   "reviewYear": 2026,
+   "startYear": 2022,
+   "endYear": 2026,
+   "noEndPlanned": false,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     4147
+    ]
+   }
+  }
+ ],
+ "kpiChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "removed": [],
+   "added": [],
+   "targetChanges": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "removed": [],
+   "added": [],
+   "targetChanges": []
+  }
+ ],
+ "recipients": {
+  "2024": {
+   "recipientCount": 36,
+   "total": 5042899129000,
+   "hhi": 2557,
+   "top": [
+    {
+     "name": "株式会社博報堂",
+     "amount": 2366654344000,
+     "share": 46.9
+    },
+    {
+     "name": "その他事業者",
+     "amount": 628469228000,
+     "share": 12.5
+    },
+    {
+     "name": "東京電力エナジーパートナー株式会社",
+     "amount": 489233919000,
+     "share": 9.7
+    },
+    {
+     "name": "関西電力株式会社",
+     "amount": 292604122000,
+     "share": 5.8
+    },
+    {
+     "name": "中部電力ミライズ株式会社",
+     "amount": 228828356000,
+     "share": 4.5
+    },
+    {
+     "name": "東京瓦斯株式会社",
+     "amount": 188582632000,
+     "share": 3.7
+    },
+    {
+     "name": "九州電力株式会社",
+     "amount": 179844685000,
+     "share": 3.6
+    },
+    {
+     "name": "東北電力株式会社",
+     "amount": 166053052000,
+     "share": 3.3
+    },
+    {
+     "name": "中国電力株式会社",
+     "amount": 107338385000,
+     "share": 2.1
+    },
+    {
+     "name": "大阪瓦斯株式会社",
+     "amount": 87129054000,
+     "share": 1.7
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2025": {
+   "recipientCount": 18,
+   "total": 979009118412,
+   "hhi": 1291,
+   "top": [
+    {
+     "name": "その他",
+     "amount": 214026481273,
+     "share": 21.9
+    },
+    {
+     "name": "東京電力エネジーパートナー株式会社",
+     "amount": 191431142361,
+     "share": 19.6
+    },
+    {
+     "name": "関西電力株式会社",
+     "amount": 103944661582,
+     "share": 10.6
+    },
+    {
+     "name": "中部電力ミライズ株式会社",
+     "amount": 92359712467,
+     "share": 9.4
+    },
+    {
+     "name": "東京瓦斯株式会社",
+     "amount": 87752357650,
+     "share": 9.0
+    },
+    {
+     "name": "九州電力株式会社",
+     "amount": 70430659863,
+     "share": 7.2
+    },
+    {
+     "name": "東北電力株式会社",
+     "amount": 61033992578,
+     "share": 6.2
+    },
+    {
+     "name": "大阪瓦斯株式会社",
+     "amount": 45066540406,
+     "share": 4.6
+    },
+    {
+     "name": "中国電力株式会社",
+     "amount": 41784814502,
+     "share": 4.3
+    },
+    {
+     "name": "北海道電力株式会社",
+     "amount": 32704228525,
+     "share": 3.3
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2026": {
+   "recipientCount": 15,
+   "total": 761655804000,
+   "hhi": 1438,
+   "top": [
+    {
+     "name": "その他",
+     "amount": 203145859000,
+     "share": 26.7
+    },
+    {
+     "name": "東京電力エナジーパートナー株式会社",
+     "amount": 131709781000,
+     "share": 17.3
+    },
+    {
+     "name": "関西電力株式会社",
+     "amount": 88616900000,
+     "share": 11.6
+    },
+    {
+     "name": "中部電力ミライズ株式会社",
+     "amount": 76717090000,
+     "share": 10.1
+    },
+    {
+     "name": "九州電力株式会社",
+     "amount": 56378639000,
+     "share": 7.4
+    },
+    {
+     "name": "東京瓦斯株式会社",
+     "amount": 49623941000,
+     "share": 6.5
+    },
+    {
+     "name": "東北電力株式会社",
+     "amount": 47646201000,
+     "share": 6.3
+    },
+    {
+     "name": "中国電力株式会社",
+     "amount": 36270320000,
+     "share": 4.8
+    },
+    {
+     "name": "大阪瓦斯株式会社",
+     "amount": 34350846000,
+     "share": 4.5
+    },
+    {
+     "name": "北陸電力株式会社",
+     "amount": 18556129000,
+     "share": 2.4
+    }
+   ],
+   "rowsWithoutName": 0
+  }
+ },
+ "recipientChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "enteredTop5": [
+    "その他",
+    "東京瓦斯株式会社",
+    "東京電力エネジーパートナー株式会社"
+   ],
+   "leftTop5": [
+    "その他事業者",
+    "東京電力エナジーパートナー株式会社",
+    "株式会社博報堂"
+   ]
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "enteredTop5": [
+    "九州電力株式会社",
+    "東京電力エナジーパートナー株式会社"
+   ],
+   "leftTop5": [
+    "東京瓦斯株式会社",
+    "東京電力エネジーパートナー株式会社"
+   ]
+  }
+ ]
+}

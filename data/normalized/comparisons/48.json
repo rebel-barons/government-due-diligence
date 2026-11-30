@@ -1,0 +1,727 @@
+{
+ "id": "48",
+ "financialSeries": [
+  {
+   "initialBudget": 692000000,
+   "supplementaryBudget": 1700000000,
+   "carryoverFromPrevious": 2190000000,
+   "reserveFunds": null,
+   "totalBudget": 4582000000,
+   "expenditure": 2509000000,
+   "nextYearRequest": 1321000000,
+   "fiscalYear": 2021,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 54.8,
+   "executionRateReported": 54.8,
+   "unexecuted": 2073000000,
+   "changeReason": "【新たな成長推進枠】928.2\n\n【主な増減理由】\n　各府省庁等の情報システムに対するマネジメント監査及びペネトレーションテスト、独立行政法人及び指定法人におけるサイバーセキュリティ施策の評価委託、サプライチェーンリスク対応のための技術検証体制構築に関する調査のための経費を計上したこと等によるもの。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     141
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": 408000000,
+   "supplementaryBudget": 1521000000,
+   "carryoverFromPrevious": 1700000000,
+   "reserveFunds": null,
+   "totalBudget": 3629000000,
+   "expenditure": 1730000000,
+   "nextYearRequest": 1711000000,
+   "fiscalYear": 2022,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 47.7,
+   "executionRateReported": 47.7,
+   "unexecuted": 1899000000,
+   "changeReason": "【重要政策推進枠】1,313.5\n\n【主な増減理由】\n　各府省庁等の情報システムに対するマネジメント監査及びペネトレーションテスト、独立行政法人及び指定法人におけるサイバーセキュリティ施策の評価委託、サプライチェーンリスク対応のための技術検証体制構築に関する調査のための経費を計上したこと等によるもの。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     140
+    ]
+   },
+   "initialBudgetChangePct": -41.0
+  },
+  {
+   "initialBudget": 416000000,
+   "supplementaryBudget": 8545000000,
+   "carryoverFromPrevious": 1521000000,
+   "reserveFunds": null,
+   "totalBudget": 10482000000,
+   "expenditure": 1654001000,
+   "nextYearRequest": 1355000000,
+   "fiscalYear": 2023,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 15.8,
+   "executionRateReported": 15.8,
+   "unexecuted": 8827999000,
+   "changeReason": "【重要施策推進枠】\n1,012.851\n【主な増減理由】\nサプライチェーンリスク対応のための技術検証体制構築に関する調査費、各府省庁等の情報システムに対するマネジメント監査及びペネトレーションテスト及び独立行政法人及び指定法人におけるサイバーセキュリティ施策の評価委託の経費を計上したことに伴う増",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     139
+    ]
+   },
+   "initialBudgetChangePct": 2.0
+  },
+  {
+   "initialBudget": 2380267000,
+   "supplementaryBudget": 2499004000,
+   "carryoverFromPrevious": 8545299000,
+   "reserveFunds": null,
+   "totalBudget": 13424570000,
+   "expenditure": 2249466000,
+   "nextYearRequest": 6155902000,
+   "fiscalYear": 2024,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 16.8,
+   "executionRateReported": 16.8,
+   "unexecuted": 11175104000,
+   "changeReason": "政府機関等におけるサプライチェーン・リスク対策の実効性強化に係る経費、重要インフラのサイバーセキュリティの基準整備に必要な経費等の要求額増及びサイバーセキュリティ関係法令の動向調査等の実施、民間事業者等の自立的な対応能力強化に向けた調査研究、政府機関等に対するサイバーセキュリティの実践的検証の実施に必要な経費等の新規要求に伴う増",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     138
+    ]
+   },
+   "initialBudgetChangePct": 472.2
+  },
+  {
+   "initialBudget": 2904659000,
+   "supplementaryBudget": 1540300000,
+   "carryoverFromPrevious": 530004000,
+   "reserveFunds": null,
+   "totalBudget": 4974963000,
+   "expenditure": 1959756000,
+   "nextYearRequest": 3415263000,
+   "fiscalYear": 2025,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 39.4,
+   "executionRateReported": 39.4,
+   "unexecuted": 3015207000,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     137
+    ]
+   },
+   "initialBudgetChangePct": 22.0
+  },
+  {
+   "initialBudget": 3580887000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": 1540300000,
+   "reserveFunds": null,
+   "totalBudget": 5121187000,
+   "expenditure": null,
+   "nextYearRequest": 5727055000,
+   "fiscalYear": 2026,
+   "reportedIn": 2026,
+   "completed": false,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": "独立行政法人及び指定法人に対するマネジメント監査及びペネトレーションテストを新たに実施するとともに、サイバーセキュリティ人材の確保・育成並びに脅威ハンティングに係るリスク評価、侵入試験、脅威探索及び研修等の取組を拡充する。\n\n一方、独立行政法人等におけるサイバーセキュリティ施策の評価委託については、事業内容及び所要額を精査して減額した。これらの増減を反映した結果、前年度に比べ増額となった。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     136
+    ]
+   },
+   "initialBudgetChangePct": 23.3
+  }
+ ],
+ "restatements": [],
+ "textChanges": [
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "本事業は、サイバーセキュリティ戦略（令和３年９月２８日閣議決定。"
+    },
+    {
+     "op": " ",
+     "text": "以下、「戦略」という。"
+    },
+    {
+     "op": " ",
+     "text": "）において定められている基本的な理念を元に、サイバー空間を「自由、公正、かつ安全なサイバー空間」とすることにより、サイバーセキュリティ基本法（平成二十六年法律第百四号）に掲げた目標に資するべく、従来のサイバーセキュリティ戦略で掲げた５つの原則、⑴情報の自由な流通の確保、⑵法の支配、⑶開放性、⑷自立性、⑸多様な主体の連携、を堅持し、国民の自由な経済社会活動を保障し国民の権利や利便性の確保を図り、適時、適切な法執行・制度により悪意ある者の行動を抑制することによって国民を保護することを目的としたものである。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     27
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     25
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "不確実性が日々増大する現下の情勢変化や昨今の状況は、⑴サイバー空間における脅威の高まりに対応するためのインシデントの未然防止、⑵「公共空間化」によるリスクの広がりに対応するための地域・中小企業等のセキュリティ強化・支援、サイバー犯罪への対応強化による安全・安心の確保、⑶厳しさを増す安全保障環境の中での国際協力・連携の強化、を必要とするようなサイバー空間における様々な課題やリスクを顕在化させており、戦略に掲げる「自由、公正、かつ安全なサイバー空間」の実現のためには、これらに適切に対応していくことが重要な政策課題となっている。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     27
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     25
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "上記課題を解決するとともに、目的を達成するため、政府機関、重要インフラ分野、企業・個人等サイバーセキュリティを確保すべき主体ごとに、それぞれを対象として、問題となり得るサイバーセキュリティに関する情勢についての情報の収集や分析を行うとともに、緊急事態における対処に資する訓練、海外のサイバーセキュリティ関係機関との情報交換等のための国際会合の開催、サイバーセキュリティ対処調整センター及び情報共有システムの運用等を行う。"
+    },
+    {
+     "op": " ",
+     "text": "／『情報セキュリティ対策業務支援システム及び情報共有システムの経費については、令和４年度概算要求からデジタル庁にて予算計上』"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     27
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     25
+    ]
+   }
+  },
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.9848,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": "-",
+     "text": "本事業は、サイバーセキュリティ戦略（令和３年９月２８日閣議決定。"
+    },
+    {
+     "op": "+",
+     "text": "本事業は、サイバーセキュリティ戦略（令和７年12月23日閣議決定。"
+    },
+    {
+     "op": " ",
+     "text": "以下、「戦略」という。"
+    },
+    {
+     "op": " ",
+     "text": "）において定められている基本的な理念を元に、サイバー空間を「自由、公正、かつ安全なサイバー空間」とすることにより、サイバーセキュリティ基本法（平成二十六年法律第百四号）に掲げた目標に資するべく、従来のサイバーセキュリティ戦略で掲げた５つの原則、⑴情報の自由な流通の確保、⑵法の支配、⑶開放性、⑷自立性、⑸多様な主体の連携、を堅持し、国民の自由な経済社会活動を保障し国民の権利や利便性の確保を図り、適時、適切な法執行・制度により悪意ある者の行動を抑制することによって国民を保護することを目的としたものである。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     25
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     24
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "不確実性が日々増大する現下の情勢変化や昨今の状況は、⑴サイバー空間における脅威の高まりに対応するためのインシデントの未然防止、⑵「公共空間化」によるリスクの広がりに対応するための地域・中小企業等のセキュリティ強化・支援、サイバー犯罪への対応強化による安全・安心の確保、⑶厳しさを増す安全保障環境の中での国際協力・連携の強化、を必要とするようなサイバー空間における様々な課題やリスクを顕在化させており、戦略に掲げる「自由、公正、かつ安全なサイバー空間」の実現のためには、これらに適切に対応していくことが重要な政策課題となっている。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     25
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     24
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.9336,
+   "added": 2,
+   "removed": 2,
+   "lines": [
+    {
+     "op": "-",
+     "text": "上記課題を解決するとともに、目的を達成するため、政府機関、重要インフラ分野、企業・個人等サイバーセキュリティを確保すべき主体ごとに、それぞれを対象として、問題となり得るサイバーセキュリティに関する情勢についての情報の収集や分析を行うとともに、緊急事態における対処に資する訓練、海外のサイバーセキュリティ関係機関との情報交換等のための国際会合の開催、サイバーセキュリティ対処調整センター及び情報共有システムの運用等を行う。"
+    },
+    {
+     "op": "-",
+     "text": "／『情報セキュリティ対策業務支援システム及び情報共有システムの経費については、令和４年度概算要求からデジタル庁にて予算計上』"
+    },
+    {
+     "op": "+",
+     "text": "上記課題を解決するとともに、目的を達成するため、政府機関、重要インフラ分野、企業・個人等サイバーセキュリティを確保すべき主体ごとに、それぞれを対象として、問題となり得るサイバーセキュリティに関する情勢についての情報の収集や分析を行うとともに、緊急事態における対処に資する訓練、海外のサイバーセキュリティ関係機関との情報交換等のための国際会合の開催等を行う。"
+    },
+    {
+     "op": "+",
+     "text": "『情報セキュリティ対策業務支援システム及び情報共有システムの経費については、令和４年度概算要求からデジタル庁にて予算計上』"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     25
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     24
+    ]
+   }
+  }
+ ],
+ "schedule": [
+  {
+   "reviewYear": 2024,
+   "startYear": 2006,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     27
+    ]
+   }
+  },
+  {
+   "reviewYear": 2025,
+   "startYear": 2006,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     25
+    ]
+   }
+  },
+  {
+   "reviewYear": 2026,
+   "startYear": 2006,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     24
+    ]
+   }
+  }
+ ],
+ "kpiChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "removed": [],
+   "added": [
+    {
+     "type": "アウトプット",
+     "indicator": "実施府省庁、法人数",
+     "goal": "マネジメント監査及びペネトレーションテストの実施",
+     "unit": "実施府省庁等数",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       583,
+       584,
+       585,
+       586
+      ]
+     }
+    },
+    {
+     "type": "アウトプット",
+     "indicator": "会合・イベント等の開催回数",
+     "goal": "能力構築支援のために実施する会合・イベント等の開催",
+     "unit": "回数",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       587,
+       588,
+       589,
+       590
+      ]
+     }
+    },
+    {
+     "type": "アウトプット",
+     "indicator": "事業実施数",
+     "goal": "当該知識拡充に係る普及啓発活動や、NISCウェブサイトにおける当該知識に係るコンテンツの拡充等",
+     "unit": "回数",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       591,
+       592,
+       593,
+       594
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "－",
+     "goal": "プラス・セキュリティ知識の拡充を確実に継続して実施する等により、サイバーセキュリティの確保に資する。",
+     "unit": null,
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       603,
+       604,
+       605,
+       606
+      ]
+     }
+    }
+   ],
+   "targetChanges": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "removed": [
+    {
+     "type": "アウトプット",
+     "indicator": "会合・イベント等の開催回数",
+     "goal": "能力構築支援のために実施する会合・イベント等の開催",
+     "unit": "回数",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       587,
+       588,
+       589,
+       590
+      ]
+     }
+    },
+    {
+     "type": "アウトプット",
+     "indicator": "事業実施数",
+     "goal": "当該知識拡充に係る普及啓発活動や、NISCウェブサイトにおける当該知識に係るコンテンツの拡充等",
+     "unit": "回数",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       591,
+       592,
+       593,
+       594
+      ]
+     }
+    }
+   ],
+   "added": [],
+   "targetChanges": []
+  }
+ ],
+ "recipients": {
+  "2024": {
+   "recipientCount": 44,
+   "total": 1654000617,
+   "hhi": 1138,
+   "top": [
+    {
+     "name": "独立行政法人　情報処理推進機構",
+     "amount": 400452901,
+     "share": 24.2
+    },
+    {
+     "name": "株式会社三菱総合研究所",
+     "amount": 270138000,
+     "share": 16.3
+    },
+    {
+     "name": "ＫＰＭＧコンサルティング株式会社",
+     "amount": 141350000,
+     "share": 8.5
+    },
+    {
+     "name": "株式会社日立製作所",
+     "amount": 111446720,
+     "share": 6.7
+    },
+    {
+     "name": "ＰｗＣあらた有限責任監査法人",
+     "amount": 96360000,
+     "share": 5.8
+    },
+    {
+     "name": "ニュートン・コンサルティング株式会社",
+     "amount": 92814480,
+     "share": 5.6
+    },
+    {
+     "name": "株式会社サイバーディフェンス研究所",
+     "amount": 90200000,
+     "share": 5.5
+    },
+    {
+     "name": "株式会社ファイブドライブ",
+     "amount": 80960000,
+     "share": 4.9
+    },
+    {
+     "name": "一般社団法人ＪＰＣＥＲＴコーディネーションセンター",
+     "amount": 72968806,
+     "share": 4.4
+    },
+    {
+     "name": "一般財団法人　海外通信・放送コンサルティング協力",
+     "amount": 37389000,
+     "share": 2.3
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2025": {
+   "recipientCount": 70,
+   "total": 2020386000,
+   "hhi": 807,
+   "top": [
+    {
+     "name": "独立行政法人情報処理推進機構",
+     "amount": 437721000,
+     "share": 21.7
+    },
+    {
+     "name": "株式会社三菱総合研究所",
+     "amount": 152700000,
+     "share": 7.6
+    },
+    {
+     "name": "有限責任監査法人トーマツ",
+     "amount": 145925000,
+     "share": 7.2
+    },
+    {
+     "name": "ＫＰＭＧコンサルティング株式会社",
+     "amount": 143000000,
+     "share": 7.1
+    },
+    {
+     "name": "ＴＩＳ株式会社",
+     "amount": 133650000,
+     "share": 6.6
+    },
+    {
+     "name": "ニュートン・コンサルティング株式会社",
+     "amount": 98776000,
+     "share": 4.9
+    },
+    {
+     "name": "有限責任あずさ監査法人",
+     "amount": 89988000,
+     "share": 4.5
+    },
+    {
+     "name": "株式会社サイバーディフェンス研究所",
+     "amount": 86900000,
+     "share": 4.3
+    },
+    {
+     "name": "株式会社ファイブドライブ",
+     "amount": 78430000,
+     "share": 3.9
+    },
+    {
+     "name": "一般社団法人ＪＰＣＥＲＴコーディネーションセンター",
+     "amount": 63101000,
+     "share": 3.1
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2026": {
+   "recipientCount": 42,
+   "total": 2316067000,
+   "hhi": 1224,
+   "top": [
+    {
+     "name": "一般社団法人ＪＰＣＥＲＴコーディネーションセンター",
+     "amount": 511126000,
+     "share": 22.1
+    },
+    {
+     "name": "独立行政法人情報処理推進機構",
+     "amount": 432079000,
+     "share": 18.7
+    },
+    {
+     "name": "ＫＰＭＧコンサルティング株式会社",
+     "amount": 295900000,
+     "share": 12.8
+    },
+    {
+     "name": "株式会社野村総合研究所",
+     "amount": 227700000,
+     "share": 9.8
+    },
+    {
+     "name": "有限責任監査法人トーマツ",
+     "amount": 139700000,
+     "share": 6.0
+    },
+    {
+     "name": "株式会社ファイブドライブ",
+     "amount": 122502000,
+     "share": 5.3
+    },
+    {
+     "name": "株式会社エスピー・リング東京",
+     "amount": 104500000,
+     "share": 4.5
+    },
+    {
+     "name": "一般財団法人海外通信・放送コンサルティング協力",
+     "amount": 93446000,
+     "share": 4.0
+    },
+    {
+     "name": "株式会社日立製作所",
+     "amount": 82500000,
+     "share": 3.6
+    },
+    {
+     "name": "デロイトトーマツサイバー合同会社",
+     "amount": 45265000,
+     "share": 2.0
+    }
+   ],
+   "rowsWithoutName": 0
+  }
+ },
+ "recipientChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "enteredTop5": [
+    "有限責任監査法人トーマツ",
+    "独立行政法人情報処理推進機構",
+    "ＴＩＳ株式会社"
+   ],
+   "leftTop5": [
+    "株式会社日立製作所",
+    "独立行政法人　情報処理推進機構",
+    "ＰｗＣあらた有限責任監査法人"
+   ]
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "enteredTop5": [
+    "一般社団法人ＪＰＣＥＲＴコーディネーションセンター",
+    "株式会社野村総合研究所"
+   ],
+   "leftTop5": [
+    "株式会社三菱総合研究所",
+    "ＴＩＳ株式会社"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,6340 @@
+{
+ "id": "349",
+ "name": "都道府県警察費補助金（都道府県警察における一般の捜査活動等に要する経費）",
+ "ministry": "警察庁",
+ "policyMinistry": "警察庁",
+ "selection": {
+  "rankInMinistry": 1,
+  "metric": 30177599000
+ },
+ "reviewYears": [
+  2024,
+  2025,
+  2026
+ ],
+ "sheets": {
+  "2024": {
+   "name": "都道府県警察費補助金（都道府県警察における一般の捜査活動等に要する経費）",
+   "ministry": "警察庁",
+   "policyMinistry": "警察庁",
+   "bureau": "警察庁 / 長官官房 / 会計課",
+   "purpose": "警察事務は、国家的性格と地方的性格を共に有することから、国として治安責任を応分に負担し、また、全国的な治安の均質性を維持するとの考え方に基づき、一般の捜査活動等に要する経費を補助しているもの。",
+   "issues": "様々な社会情勢を背景として、近年の犯罪情勢は、総数に占める割合の大きい罪種・手口を中心に刑法犯認知件数の総数が増加しているほか、必ずしもこうした指標では捉えられない情勢もあり、依然として厳しい状況にあることから、引き続き都道府県警察における一般の捜査活動等に要する経費を補助する必要がある。",
+   "overview": "都道府県の支弁する経費のうち、警視以下の階級の警察官その他の警察職員の人件費等警察職員の設置に伴い必要となる経費以外のものについて補助（一般行政費補助金（10分の５））するものであり、具体的には、一般の犯罪捜査、防犯活動、交通取締り、車両の維持費等に要する経費を補助している。また、大規模な災害等における警備のための出動に係る機動隊の超過勤務手当について補助（機動隊超過勤務手当補助金（10分の10））しているほか、首都における警察の任務の遂行に関する特殊事情を参酌し、警視庁警察官の超過勤務手当について補助（首都警察特別補助金（定額））している。",
+   "overviewUrl": null,
+   "category": "前年度事業",
+   "startYear": 1954,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     241
+    ]
+   }
+  },
+  "2025": {
+   "name": "都道府県警察費補助金（都道府県警察における一般の捜査活動等に要する経費）",
+   "ministry": "警察庁",
+   "policyMinistry": "警察庁",
+   "bureau": "警察庁 / 長官官房 / 会計課",
+   "purpose": "警察事務は、国家的性格と地方的性格を共に有することから、国として治安責任を応分に負担し、また、全国的な治安の均質性を維持するとの考え方に基づき、一般の捜査活動等に要する経費を補助しているもの。",
+   "issues": "様々な社会情勢を背景として、近年の犯罪情勢は、総数に占める割合の大きい罪種・手口を中心に刑法犯認知件数の総数が増加しているほか、必ずしもこうした指標では捉えられない情勢もあり、依然として厳しい状況にあることから、引き続き都道府県警察における一般の捜査活動等に要する経費を補助する必要がある。",
+   "overview": "都道府県の支弁する経費のうち、警視以下の階級の警察官その他の警察職員の人件費等警察職員の設置に伴い必要となる経費以外のものについて補助（一般行政費補助金（10分の５））するものであり、具体的には、一般の犯罪捜査、防犯活動、交通取締り、車両の維持費等に要する経費を補助している。また、大規模な災害等における警備のための出動に係る機動隊の超過勤務手当について補助（機動隊超過勤務手当補助金（10分の10））しているほか、首都における警察の任務の遂行に関する特殊事情を参酌し、警視庁警察官の超過勤務手当について補助（首都警察特別補助金（定額））している。",
+   "overviewUrl": null,
+   "category": "前年度事業",
+   "startYear": 1954,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     231
+    ]
+   }
+  },
+  "2026": {
+   "name": "都道府県警察費補助金（都道府県警察における一般の捜査活動等に要する経費）",
+   "ministry": "警察庁",
+   "policyMinistry": "警察庁",
+   "bureau": "警察庁 / 長官官房 / 会計課",
+   "purpose": "警察事務は、国家的性格と地方的性格を共に有することから、国として治安責任を応分に負担し、また、全国的な治安の均質性を維持するとの考え方に基づき、一般の捜査活動等に要する経費を補助しているもの。",
+   "issues": "様々な社会情勢を背景として、近年の犯罪情勢は、総数に占める割合の大きい罪種・手口を中心に刑法犯認知件数の総数が増加しているほか、必ずしもこうした指標では捉えられない情勢もあり、依然として厳しい状況にあることから、引き続き都道府県警察における一般の捜査活動等に要する経費を補助する必要がある。",
+   "overview": "都道府県の支弁する経費のうち、警視以下の階級の警察官その他の警察職員の人件費等警察職員の設置に伴い必要となる経費以外のものについて補助（一般行政費補助金（10分の５））するものであり、具体的には、一般の犯罪捜査、防犯活動、交通取締り、車両の維持費等に要する経費を補助している。また、大規模な災害等における警備のための出動に係る機動隊の超過勤務手当について補助（機動隊超過勤務手当補助金（10分の10））しているほか、首都における警察の任務の遂行に関する特殊事情を参酌し、警視庁警察官の超過勤務手当について補助（首都警察特別補助金（定額））している。",
+   "overviewUrl": null,
+   "category": "前年度事業",
+   "startYear": 1954,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": "https://www.cao.go.jp/yosan/soshiki/zaimu/cao-r06-database.xlsx",
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     223
+    ]
+   }
+  }
+ },
+ "financials": {
+  "2024": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 33454000000,
+    "supplementaryBudget": -963000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 32491000000,
+    "expenditure": 31385000000,
+    "nextYearRequest": 30269000000,
+    "executionRateReported": 96.6,
+    "changeReason": "2020年東京オリンピック・パラリンピック競技大会終了に伴う警戒警備関係経費の減",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      951
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 29727000000,
+    "supplementaryBudget": 812000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 30539000000,
+    "expenditure": 30006000000,
+    "nextYearRequest": 31009000000,
+    "executionRateReported": 98.3,
+    "changeReason": "主要国首脳会議における警戒警備に関する人件費等の増",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      950
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 30903000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": 193405000,
+    "totalBudget": 31096405000,
+    "expenditure": 30811649573,
+    "nextYearRequest": 30018000000,
+    "executionRateReported": 99.1,
+    "changeReason": "主要国首脳会議における警戒警備の終了に伴う人件費等の減",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      949
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 30177599000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 30177599000,
+    "expenditure": null,
+    "nextYearRequest": 30507422000,
+    "executionRateReported": null,
+    "changeReason": "2025年日本国際博覧会（大阪・関西万博）における警戒警備に関する人件費の増",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      948
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 33454000000,
+    "supplementaryBudget": -963000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 32491000000,
+    "expenditure": 31385000000,
+    "nextYearRequest": 30269000000,
+    "executionRateReported": 96.6,
+    "changeReason": "2020年東京オリンピック・パラリンピック競技大会終了に伴う警戒警備関係経費の減",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1143
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 29727000000,
+    "supplementaryBudget": 812000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 30539000000,
+    "expenditure": 30006000000,
+    "nextYearRequest": 31009000000,
+    "executionRateReported": 98.3,
+    "changeReason": "主要国首脳会議における警戒警備に関する人件費等の増",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1142
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 30903000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": 193405000,
+    "totalBudget": 31096405000,
+    "expenditure": 30811649573,
+    "nextYearRequest": 30018000000,
+    "executionRateReported": 99.1,
+    "changeReason": "主要国首脳会議における警戒警備の終了に伴う人件費等の減",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1141
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 30177599000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 30177599000,
+    "expenditure": 29645787421,
+    "nextYearRequest": 30507422000,
+    "executionRateReported": 98.2,
+    "changeReason": "2025年日本国際博覧会（大阪・関西万博）における警戒警備に関する人件費の増",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1140
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 30802723000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 30802723000,
+    "expenditure": null,
+    "nextYearRequest": 30613877000,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      1139
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 33454000000,
+    "supplementaryBudget": -963000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 32491000000,
+    "expenditure": 31385000000,
+    "nextYearRequest": 30269000000,
+    "executionRateReported": 96.6,
+    "changeReason": "2020年東京オリンピック・パラリンピック競技大会終了に伴う警戒警備関係経費の減",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1326
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 29727000000,
+    "supplementaryBudget": 812000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 30539000000,
+    "expenditure": 30006000000,
+    "nextYearRequest": 31009000000,
+    "executionRateReported": 98.3,
+    "changeReason": "主要国首脳会議における警戒警備に関する人件費等の増",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1325
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 30903000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": 193405000,
+    "totalBudget": 31096405000,
+    "expenditure": 30811649573,
+    "nextYearRequest": 30018000000,
+    "executionRateReported": 99.1,
+    "changeReason": "主要国首脳会議における警戒警備の終了に伴う人件費等の減",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1324
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 30177599000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 30177599000,
+    "expenditure": 29645787421,
+    "nextYearRequest": 30507422000,
+    "executionRateReported": 98.2,
+    "changeReason": "2025年日本国際博覧会（大阪・関西万博）における警戒警備に関する人件費の増",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1323
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 30802723000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 30802723000,
+    "expenditure": 29707512524,
+    "nextYearRequest": 30613877000,
+    "executionRateReported": 96.4,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1322
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2026,
+    "initialBudget": 30574200000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 30574200000,
+    "expenditure": null,
+    "nextYearRequest": 31744961000,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      1321
+     ]
+    }
+   }
+  ]
+ },
+ "kpis": {
+  "2024": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "都道府県の支弁する一般の犯罪捜査、防犯活動、交通取締り、車両の維持費等に要する経費並びに大規模な災害等における警備のための出動に係る機動隊の超過勤務手当について補助",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      4922,
+      4923,
+      4924,
+      4925,
+      4926,
+      4927,
+      4928,
+      4929,
+      4930,
+      4931,
+      4932,
+      4933,
+      4934
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "都道府県の支弁する一般の犯罪捜査、防犯活動、交通取締り、車両の維持費等に要する経費並びに大規模な災害等における警備のための出動に係る機動隊の超過勤務手当について補助",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      4979,
+      4980,
+      4981,
+      4982,
+      4983,
+      4984,
+      4985,
+      4986,
+      4987,
+      4988,
+      4989,
+      4990,
+      4991
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "都道府県の支弁する一般の犯罪捜査、防犯活動、交通取締り、車両の維持費等に要する経費並びに大規模な災害等における警備のための出動に係る機動隊の超過勤務手当について補助",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2026": 1.0
+     },
+     "target": {
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0,
+      "2026": 100.0
+     },
+     "actual": {
+      "2022": 99.3,
+      "2023": 99.7,
+      "2024": 98.4,
+      "2025": 98.3
+     },
+     "achievement": {
+      "2022": 99.3,
+      "2023": 99.7,
+      "2024": 98.4,
+      "2025": 98.3
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      5043,
+      5044,
+      5045,
+      5046,
+      5047,
+      5048,
+      5049,
+      5050,
+      5051,
+      5052,
+      5053,
+      5054,
+      5055
+     ]
+    }
+   }
+  ]
+ },
+ "recipients": {
+  "2024": [
+   {
+    "block": "A",
+    "blockName": "警視庁",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": 5494150000,
+    "name": "警視庁",
+    "corporateNumber": "8000020130001",
+    "isOther": false,
+    "recipientTotal": 5494150000,
+    "contractSummary": "補助金交付",
+    "amount": 5494150000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5603
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "都道府県警察",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": 25317500000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 13030482000,
+    "contractSummary": "補助金交付",
+    "amount": 13030482000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5604
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "都道府県警察",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "大阪府警察",
+    "corporateNumber": "4000020270008",
+    "isOther": false,
+    "recipientTotal": 2070642000,
+    "contractSummary": "補助金交付",
+    "amount": 2070642000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5605
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "都道府県警察",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "北海道警察",
+    "corporateNumber": "7000020010006",
+    "isOther": false,
+    "recipientTotal": 1591615000,
+    "contractSummary": "補助金交付",
+    "amount": 1591615000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5606
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "都道府県警察",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "神奈川県警察",
+    "corporateNumber": "1000020140007",
+    "isOther": false,
+    "recipientTotal": 1440714000,
+    "contractSummary": "補助金交付",
+    "amount": 1440714000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5607
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "都道府県警察",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "愛知県警察",
+    "corporateNumber": "1000020230006",
+    "isOther": false,
+    "recipientTotal": 1339051000,
+    "contractSummary": "補助金交付",
+    "amount": 1339051000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5608
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "都道府県警察",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "兵庫県警察",
+    "corporateNumber": "8000020280003",
+    "isOther": false,
+    "recipientTotal": 1252144000,
+    "contractSummary": "補助金交付",
+    "amount": 1252144000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5609
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "都道府県警察",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "千葉県警察",
+    "corporateNumber": "4000020120006",
+    "isOther": false,
+    "recipientTotal": 1152946000,
+    "contractSummary": "補助金交付",
+    "amount": 1152946000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5610
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "都道府県警察",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "福岡県警察",
+    "corporateNumber": "6000020400009",
+    "isOther": false,
+    "recipientTotal": 1091332000,
+    "contractSummary": "補助金交付",
+    "amount": 1091332000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5611
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "都道府県警察",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "埼玉県警察",
+    "corporateNumber": "1000020110001",
+    "isOther": false,
+    "recipientTotal": 1017142000,
+    "contractSummary": "補助金交付",
+    "amount": 1017142000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5612
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "都道府県警察",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "静岡県警察",
+    "corporateNumber": "7000020220001",
+    "isOther": false,
+    "recipientTotal": 693394000,
+    "contractSummary": "補助金交付",
+    "amount": 693394000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5613
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "都道府県警察",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "新潟県警察",
+    "corporateNumber": "5000020150002",
+    "isOther": false,
+    "recipientTotal": 638038000,
+    "contractSummary": "補助金交付",
+    "amount": 638038000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5614
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": 780322000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 425183000,
+    "contractSummary": "その他",
+    "amount": 425183000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5615
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "株式会社池田理化",
+    "corporateNumber": "3010001010696",
+    "isOther": false,
+    "recipientTotal": 84474000,
+    "contractSummary": "DNA型検査試薬外179種の買入れ単価契約ほか",
+    "amount": 26013000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5616
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "株式会社池田理化",
+    "corporateNumber": "3010001010696",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "DNA型検査試薬外177種の買入れ単価契約",
+    "amount": 20204000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5617
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "株式会社池田理化",
+    "corporateNumber": "3010001010696",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "DNA型検査試薬外165種の買入れ単価契約",
+    "amount": 19698000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5618
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "株式会社池田理化",
+    "corporateNumber": "3010001010696",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "DNA型検査試薬外175種の買入れ単価契約",
+    "amount": 18559000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5619
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＢＵ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 62280000,
+    "contractSummary": "ガソリンの買入れ単価契約ほか",
+    "amount": 53908000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5620
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＢＵ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ガソリンの買入れ単価契約",
+    "amount": 4379000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5621
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＢＵ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ガソリンの買入れ単価契約",
+    "amount": 3993000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5622
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＶ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 47628000,
+    "contractSummary": "航空燃料の買入れ単価契約ほか",
+    "amount": 43553000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5623
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＶ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "航空燃料の買入れ単価契約",
+    "amount": 2197000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5624
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＶ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "航空燃料の買入れ単価契約",
+    "amount": 1878000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5625
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＢＶ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 42858000,
+    "contractSummary": "ガソリンの買入れ単価契約ほか",
+    "amount": 33440000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5626
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＢＶ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ガソリンの買入れ単価契約",
+    "amount": 4709000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5627
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＢＶ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ガソリンの買入れ単価契約",
+    "amount": 4709000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5628
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＢＤ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 27468000,
+    "contractSummary": "耐刃防護板（小型）外５種の買入れ単価契約",
+    "amount": 16517000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5629
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＢＤ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "防弾楯の買入れ",
+    "amount": 10951000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5630
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社Ｉ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 21212000,
+    "contractSummary": "ガソリン外２種買入れ単価契約ほか",
+    "amount": 17485000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5631
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社Ｉ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ガソリン外２種の買入れ単価契約",
+    "amount": 1868000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 7,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5632
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社Ｉ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ガソリン外２種の買入れ単価契約",
+    "amount": 1859000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 7,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5633
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "和泉ビジネス・マシン株式会社",
+    "corporateNumber": "5011301000633",
+    "isOther": false,
+    "recipientTotal": 20308000,
+    "contractSummary": "インクカートリッジ外23種の買入れ単価契約",
+    "amount": 12712000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5634
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "和泉ビジネス・マシン株式会社",
+    "corporateNumber": "5011301000633",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "インクカートリッジ外11種の買入れ",
+    "amount": 5053000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5635
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "和泉ビジネス・マシン株式会社",
+    "corporateNumber": "5011301000633",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "DVD-ROMの買入れほか",
+    "amount": 2543000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5636
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "株式会社山田商会",
+    "corporateNumber": "2010001059314",
+    "isOther": false,
+    "recipientTotal": 17479000,
+    "contractSummary": "印画用紙外２種の買入れ年間単価契約",
+    "amount": 13228000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5637
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "株式会社山田商会",
+    "corporateNumber": "2010001059314",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "写真機（デジタルカメラ）外７種の買入れ",
+    "amount": 2521000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5638
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "株式会社山田商会",
+    "corporateNumber": "2010001059314",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "記録メディア外３種の買入れほか",
+    "amount": 1730000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5639
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＢＱ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 15762000,
+    "contractSummary": "防弾帽（ライナー付）の買入れ",
+    "amount": 15682000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5640
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＢＱ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "個人被ばく線量計外１種の買入れ",
+    "amount": 57000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5641
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＢＱ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "多機能工具の買入れほか",
+    "amount": 23000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5642
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＢＮ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 15670000,
+    "contractSummary": "ガソリン外２種の買入れ単価契約ほか",
+    "amount": 12996000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5643
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＢＮ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ガソリン外２種の買入れ単価契約",
+    "amount": 1340000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 7,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5644
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＢＮ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ガソリン外２種の買入れ単価契約",
+    "amount": 1334000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 7,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5645
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": 1677025000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 613751000,
+    "contractSummary": "その他",
+    "amount": 613751000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5646
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "三井住友トラスト・パナソニックファイナンス株式会社",
+    "corporateNumber": "1010001146146",
+    "isOther": false,
+    "recipientTotal": 311982000,
+    "contractSummary": "車両捜査支援システムの借入れほか",
+    "amount": 182100000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5647
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "三井住友トラスト・パナソニックファイナンス株式会社",
+    "corporateNumber": "1010001146146",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "車両捜査支援システムの借入れ",
+    "amount": 43354000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5648
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "三井住友トラスト・パナソニックファイナンス株式会社",
+    "corporateNumber": "1010001146146",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "車両捜査支援システムの借入れ",
+    "amount": 43275000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5649
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "三井住友トラスト・パナソニックファイナンス株式会社",
+    "corporateNumber": "1010001146146",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "車両捜査支援システムの借入れ",
+    "amount": 43253000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5650
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＢＴ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 124364000,
+    "contractSummary": "車両捜査支援システムの借入れ",
+    "amount": 63915000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5651
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＢＴ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "捜査支援用端末装置の借入れほか",
+    "amount": 46724000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5652
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＢＴ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "サーバ機器等一式の借入れ（Y-2）",
+    "amount": 13725000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5653
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "応用リソースマネージメント株式会社",
+    "corporateNumber": "3010001078949",
+    "isOther": false,
+    "recipientTotal": 91290000,
+    "contractSummary": "指定薬物分析システムの借入れほか",
+    "amount": 66204000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5654
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "応用リソースマネージメント株式会社",
+    "corporateNumber": "3010001078949",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "サーバ機器等一式の借入れ（GSR５－１）",
+    "amount": 14174000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5655
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "応用リソースマネージメント株式会社",
+    "corporateNumber": "3010001078949",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "鑑定管理システムの借入れ",
+    "amount": 10912000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5656
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＢＸ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 87093000,
+    "contractSummary": "情報検索システムの改修委託",
+    "amount": 55256000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5657
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＢＸ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "解析システムの改修委託",
+    "amount": 24132000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5658
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＢＸ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "情報検索システムに係る保守委託年間契約ほか",
+    "amount": 7705000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5659
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社Ｑ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 83699000,
+    "contractSummary": "携帯電話解析装置の借入れほか",
+    "amount": 45514000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5660
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社Ｑ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "街頭防犯カメラシステムの借入れ",
+    "amount": 26792000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5661
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社Ｑ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "飲酒検知器（アルコールメーター）の借入れ",
+    "amount": 11393000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5662
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＢＫ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 79579000,
+    "contractSummary": "システム運用支援業務の委託年間契約",
+    "amount": 75767000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5663
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＢＫ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "許可等事務管理システムに関する運用支援委託年間契約",
+    "amount": 2358000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5664
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＢＫ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "許可等事務管理システム改修委託",
+    "amount": 1454000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5665
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社Ｋ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 76809000,
+    "contractSummary": "新捜査管理システムの開発委託",
+    "amount": 46274000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5666
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社Ｋ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "情報照会システムの開発委託",
+    "amount": 30102000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5667
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社Ｋ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "情報照会システムの保守委託",
+    "amount": 433000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5668
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＢＺ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 70599000,
+    "contractSummary": "生活安全統合システムの構築委託",
+    "amount": 60457000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5669
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＢＺ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "インターネット利用に係る年間契約",
+    "amount": 8097000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5670
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＢＺ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "サイバーセキュリティ脅威情報の調査・研究委託ほか",
+    "amount": 2045000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5671
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "ＮＥＣキャピタルソリューション株式会社",
+    "corporateNumber": "8010401021784",
+    "isOther": false,
+    "recipientTotal": 69667000,
+    "contractSummary": "サーバ等の借入れほか",
+    "amount": 47278000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5672
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "ＮＥＣキャピタルソリューション株式会社",
+    "corporateNumber": "8010401021784",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "三次元画像撮影装置の借入れ",
+    "amount": 15317000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5673
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "ＮＥＣキャピタルソリューション株式会社",
+    "corporateNumber": "8010401021784",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "解析支援システム機器の借入れ",
+    "amount": 7072000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5674
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社Ｂ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 68192000,
+    "contractSummary": "組織犯罪対策部関連システム最適化構築委託",
+    "amount": 62235000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5675
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社Ｂ",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "盗品等照会登録システムの開発委託",
+    "amount": 5957000,
+    "contractMethod": "指名競争契約（総合評価）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5676
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社光洋ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": 8061000,
+    "name": "株式会社光洋",
+    "corporateNumber": "4013301003815",
+    "isOther": false,
+    "recipientTotal": 6621000,
+    "contractSummary": "交通事故自動記録装置更新・撤去工事",
+    "amount": 6621000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5677
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社光洋ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "三球電機株式会社",
+    "corporateNumber": "2011601002605",
+    "isOther": false,
+    "recipientTotal": 1440000,
+    "contractSummary": "スタンドアロン街頭防犯カメラ交換工事",
+    "amount": 1440000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 8,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5678
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "活動経費等",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": 195765000,
+    "name": "警察職員、部外講師等",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 195765000,
+    "contractSummary": "警察職員に対する旅費、部外講師に対する\n謝金等",
+    "amount": 195765000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5679
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "首都警察特別補助",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": 1500000000,
+    "name": "警察職員",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 1500000000,
+    "contractSummary": "警察官に対する超過勤務手当",
+    "amount": 1500000000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5680
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "超過勤務手当",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": 1332977000,
+    "name": "警察職員",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 1332977000,
+    "contractSummary": "機動隊員に対する超過勤務手当",
+    "amount": 1332977000,
+    "contractMethod": null,
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      5681
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "block": "A",
+    "blockName": "警視庁",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": 4997402000,
+    "name": "警視庁",
+    "corporateNumber": "8000020130001",
+    "isOther": false,
+    "recipientTotal": 4997402000,
+    "contractSummary": "補助金交付",
+    "amount": 4997402000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5549
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "都道府県警察",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": 24648385000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 13290923000,
+    "contractSummary": "補助金交付",
+    "amount": 13290923000,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5550
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "都道府県警察",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "大阪府警察",
+    "corporateNumber": "4000020270008",
+    "isOther": false,
+    "recipientTotal": 1978041000,
+    "contractSummary": "補助金交付",
+    "amount": 1978041000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5551
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "都道府県警察",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "北海道警察",
+    "corporateNumber": "7000020010006",
+    "isOther": false,
+    "recipientTotal": 1576085000,
+    "contractSummary": "補助金交付",
+    "amount": 1576085000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5552
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "都道府県警察",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "神奈川県警察",
+    "corporateNumber": "1000020140007",
+    "isOther": false,
+    "recipientTotal": 1400051000,
+    "contractSummary": "補助金交付",
+    "amount": 1400051000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5553
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "都道府県警察",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "兵庫県警察",
+    "corporateNumber": "8000020280003",
+    "isOther": false,
+    "recipientTotal": 1275940000,
+    "contractSummary": "補助金交付",
+    "amount": 1275940000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5554
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "都道府県警察",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "愛知県警察",
+    "corporateNumber": "1000020230006",
+    "isOther": false,
+    "recipientTotal": 1250681000,
+    "contractSummary": "補助金交付",
+    "amount": 1250681000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5555
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "都道府県警察",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "千葉県警察",
+    "corporateNumber": "4000020120006",
+    "isOther": false,
+    "recipientTotal": 1017851000,
+    "contractSummary": "補助金交付",
+    "amount": 1017851000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5556
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "都道府県警察",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "広島県警察",
+    "corporateNumber": "7000020340006",
+    "isOther": false,
+    "recipientTotal": 958607000,
+    "contractSummary": "補助金交付",
+    "amount": 958607000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5557
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "都道府県警察",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "福岡県警察",
+    "corporateNumber": "6000020400009",
+    "isOther": false,
+    "recipientTotal": 951713000,
+    "contractSummary": "補助金交付",
+    "amount": 951713000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5558
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "都道府県警察",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "埼玉県警察",
+    "corporateNumber": "1000020110001",
+    "isOther": false,
+    "recipientTotal": 948493000,
+    "contractSummary": "補助金交付",
+    "amount": 948493000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5559
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": 7075208000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 3878543000,
+    "contractSummary": "物品購入等",
+    "amount": 3878543000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5560
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "株式会社池田理化",
+    "corporateNumber": "3010001010696",
+    "isOther": false,
+    "recipientTotal": 732749000,
+    "contractSummary": "ＤＮＡ調整試薬外240種の買入れ単価契約ほか",
+    "amount": 242729000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5561
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "株式会社池田理化",
+    "corporateNumber": "3010001010696",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＤＮＡ調整試薬外218種の買入れ単価契約",
+    "amount": 166155000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5562
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "株式会社池田理化",
+    "corporateNumber": "3010001010696",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＤＮＡ型検査試薬外162種の買入れ単価契約",
+    "amount": 164751000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5563
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "株式会社池田理化",
+    "corporateNumber": "3010001010696",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＤＮＡ型検査試薬外177種の買入れ単価契約",
+    "amount": 159114000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5564
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＡ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 628455000,
+    "contractSummary": "ガソリンの買入れ単価契約ほか",
+    "amount": 522947000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5565
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＡ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ガソリンの買入れ単価契約",
+    "amount": 36442000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 9,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5566
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＡ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ガソリンの買入れ単価契約",
+    "amount": 35598000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 9,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5567
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＡ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ガソリンの買入れ単価契約",
+    "amount": 33468000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 9,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5568
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＢ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 396799000,
+    "contractSummary": "ガソリン外２種の買入れ単価契約ほか",
+    "amount": 317976000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5569
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＢ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ガソリンの買入れ単価契約",
+    "amount": 38095000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 8,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5570
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＢ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ガソリン外2種の買入れ単価契約",
+    "amount": 28327000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 8,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5571
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＢ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ガソリン外２種の買入単価契約",
+    "amount": 12401000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 7,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5572
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "朝日航洋",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 348769000,
+    "contractSummary": "おおとり６号定期整備",
+    "amount": 141680000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5573
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "朝日航洋",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "おおとり３号定期整備（追加）",
+    "amount": 102328000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5574
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "朝日航洋",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "おおとり３号定期整備",
+    "amount": 97350000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5575
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "朝日航洋",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "おおとり６号定期整備（追加）",
+    "amount": 7411000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5576
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＣ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 223661000,
+    "contractSummary": "制服用拳銃入れ（Ⅱ型）の買入れ",
+    "amount": 73818000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5577
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＣ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "警棒（2016型）の買入れ",
+    "amount": 73507000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5578
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＣ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "拳銃つりひも（2021型）の買入れ",
+    "amount": 64295000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5579
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＣ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "耐刃ジャンパーほか１種の買入れほか",
+    "amount": 12041000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5580
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＤ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 183667000,
+    "contractSummary": "耐刃防護板（小型）外５種の買入れ",
+    "amount": 99265000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5581
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＤ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "制服員用防弾衣の買入れ",
+    "amount": 84402000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5582
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＥ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 181868000,
+    "contractSummary": "ガソリンの買入れ単価契約ほか",
+    "amount": 84559000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5583
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＥ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ガソリンの買入れ単価契約",
+    "amount": 36748000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 10,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5584
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＥ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ガソリンの買入れ単価契約",
+    "amount": 30624000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 10,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5585
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＥ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ガソリンの買入れ単価契約",
+    "amount": 29937000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 9,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5586
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "ソニックガード株式会社",
+    "corporateNumber": "4020001039809",
+    "isOther": false,
+    "recipientTotal": 176132000,
+    "contractSummary": "録音録画装置（設置型）の買入れ",
+    "amount": 103950000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5587
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "ソニックガード株式会社",
+    "corporateNumber": "4020001039809",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "録音録画装置２種の買入れ",
+    "amount": 35442000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5588
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "ソニックガード株式会社",
+    "corporateNumber": "4020001039809",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "録音録画装置２種の買入れ",
+    "amount": 29524000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5589
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "ソニックガード株式会社",
+    "corporateNumber": "4020001039809",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "録音録画装置（小型可搬型）の買入れ",
+    "amount": 7216000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5590
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＦ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 168404000,
+    "contractSummary": "ガソリン外２種の買入れ単価契約ほか",
+    "amount": 123359000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5591
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＦ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ガソリン外２種の買入れ単価契約",
+    "amount": 15527000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 7,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5592
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＦ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ガソリン外２種の買入れ単価契約",
+    "amount": 14779000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 7,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5593
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＦ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ガソリン外２種の買入れ単価契約",
+    "amount": 14739000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 7,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5594
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＧ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 156161000,
+    "contractSummary": "ガソリン外２種の買入れ単価契約ほか",
+    "amount": 124002000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5595
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＧ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ガソリン外２種の買入れ単価契約",
+    "amount": 11303000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 7,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5596
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＧ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ガソリン外２種の買入れ単価契約",
+    "amount": 10496000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 7,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5597
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "株式会社池田理化ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＧ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ガソリン外２種の買入れ単価契約",
+    "amount": 10360000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 7,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5598
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "民間会社ＡＨほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": 13592296000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 7001690000,
+    "contractSummary": "その他",
+    "amount": 7001690000,
+    "contractMethod": "その他",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5599
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "民間会社ＡＨほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＨ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 2721155000,
+    "contractSummary": "車両捜査支援システムの借入れ",
+    "amount": 1392905000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5600
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "民間会社ＡＨほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＨ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "車両捜査支援システムの借入れ",
+    "amount": 577988000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5601
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "民間会社ＡＨほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＨ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "車両捜査支援システムの借入れ",
+    "amount": 375474000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5602
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "民間会社ＡＨほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＨ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "車両捜査支援システムの借入れ",
+    "amount": 374788000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5603
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "民間会社ＡＨほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＪ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 814287000,
+    "contractSummary": "システム運用支援業務の委託年間契約",
+    "amount": 716189000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5604
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "民間会社ＡＨほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＪ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "システムの機能追加に係る設計委託",
+    "amount": 51072000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5605
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "民間会社ＡＨほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＪ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "許認可等事務管理システム改修委託",
+    "amount": 47026000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5606
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "民間会社ＡＨほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＩ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 731003000,
+    "contractSummary": "車両捜査支援システムの借入れ",
+    "amount": 553548000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5607
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "民間会社ＡＨほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＩ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＤＮＡ型個人識別自動化システム機器の借入れ",
+    "amount": 89271000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5608
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "民間会社ＡＨほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＩ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "車両捜査支援システムの借入れ",
+    "amount": 88184000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5609
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "民間会社ＡＨほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＮ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 577308000,
+    "contractSummary": "組織犯罪対策部関連システム最適化構築委託",
+    "amount": 573100000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5610
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "民間会社ＡＨほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＮ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "盗品等紹会登録システム改修委託",
+    "amount": 4208000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5611
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "民間会社ＡＨほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＬ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 399807000,
+    "contractSummary": "街頭防犯カメラステムの借入れ（長期継続契約）",
+    "amount": 212697000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5612
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "民間会社ＡＨほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＬ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "飲酒検知器（アルコールメーター）の借入れ",
+    "amount": 98670000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5613
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "民間会社ＡＨほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＬ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "携帯電話解析装置の借入れ",
+    "amount": 88440000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5614
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "民間会社ＡＨほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＭ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 365817000,
+    "contractSummary": "サーバ機器等一式の借入れ（ＧＫＲ５－１）",
+    "amount": 194245000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5615
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "民間会社ＡＨほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＭ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "携帯型撮影装置の借入れ",
+    "amount": 133710000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5616
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "民間会社ＡＨほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＭ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "携帯型撮影装置の借入れ",
+    "amount": 37862000,
+    "contractMethod": "指名競争契約（総合評価）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5617
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "民間会社ＡＨほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＱ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 326750000,
+    "contractSummary": "生活安全統合システムの構築委託",
+    "amount": 215600000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5618
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "民間会社ＡＨほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＱ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "インターネット利用に係る年間契約",
+    "amount": 69597000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5619
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "民間会社ＡＨほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＱ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "高度解析システム機器の借入れ",
+    "amount": 41553000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5620
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "民間会社ＡＨほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＫ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 261127000,
+    "contractSummary": "鑑定管理システムの借入れ",
+    "amount": 94504000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5621
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "民間会社ＡＨほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＫ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ビデオ撮影システム装置の借入れ",
+    "amount": 92406000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5622
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "民間会社ＡＨほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＫ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "指定薬物分析システムの借入れ",
+    "amount": 74217000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5623
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "民間会社ＡＨほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＯ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 251479000,
+    "contractSummary": "三次元画像撮影装置の借入れ",
+    "amount": 132658000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5624
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "民間会社ＡＨほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＯ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "システムサーバ等の借入れ",
+    "amount": 59700000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5625
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "民間会社ＡＨほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＯ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "財務解析用装置の借入れ",
+    "amount": 59121000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5626
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "民間会社ＡＨほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＰ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 141873000,
+    "contractSummary": "ＤＮＡ型個人識別自動化システム機器の借入れ",
+    "amount": 56562000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5627
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "民間会社ＡＨほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＰ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "高精度化学成分分析装置の借入れ",
+    "amount": 43758000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5628
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "民間会社ＡＨほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＰ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "高度解析システム機器の借入れ",
+    "amount": 41553000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5629
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "昱株式会社",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": 957000,
+    "name": "昱株式会社",
+    "corporateNumber": "7010001036564",
+    "isOther": false,
+    "recipientTotal": 957000,
+    "contractSummary": "街頭防犯カメラシステム機器類の撤去工事（上野二丁目地区６番カメラ）",
+    "amount": 957000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5630
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "活動経費等",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": 1995763000,
+    "name": "警察職員、外部講師等",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1995763000,
+    "contractSummary": "警察職員に対する旅費、部外講師に対する謝金等",
+    "amount": 1995763000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5631
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "首都警察特別補助",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": 1500000000,
+    "name": "警察職員",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1500000000,
+    "contractSummary": "警察官に対する超過勤務手当",
+    "amount": 1500000000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5632
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "超過勤務手当",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": 837825000,
+    "name": "警察職員",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 837825000,
+    "contractSummary": "機動隊員に対する超過勤務手当",
+    "amount": 837825000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      5633
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "block": "A",
+    "blockName": "警視庁",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": 5290150000,
+    "name": "警視庁",
+    "corporateNumber": "8000020130001",
+    "isOther": false,
+    "recipientTotal": 5290150000,
+    "contractSummary": "補助金交付",
+    "amount": 5290150000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5734
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "都道府県警察",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": 24417362524,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 12364353523,
+    "contractSummary": "補助金交付",
+    "amount": 12364353523,
+    "contractMethod": "補助金等交付",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5735
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "都道府県警察",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "大阪府警察",
+    "corporateNumber": "4000020270008",
+    "isOther": false,
+    "recipientTotal": 2356575705,
+    "contractSummary": "補助金交付",
+    "amount": 2356575705,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5736
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "都道府県警察",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "北海道警察",
+    "corporateNumber": "7000020010006",
+    "isOther": false,
+    "recipientTotal": 1490427913,
+    "contractSummary": "補助金交付",
+    "amount": 1490427913,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5737
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "都道府県警察",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "神奈川県警察",
+    "corporateNumber": "1000020140007",
+    "isOther": false,
+    "recipientTotal": 1420679492,
+    "contractSummary": "補助金交付",
+    "amount": 1420679492,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5738
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "都道府県警察",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "兵庫県警察",
+    "corporateNumber": "8000020280003",
+    "isOther": false,
+    "recipientTotal": 1201819044,
+    "contractSummary": "補助金交付",
+    "amount": 1201819044,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5739
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "都道府県警察",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "愛知県警察",
+    "corporateNumber": "1000020230006",
+    "isOther": false,
+    "recipientTotal": 1192652560,
+    "contractSummary": "補助金交付",
+    "amount": 1192652560,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5740
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "都道府県警察",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "福岡県警察",
+    "corporateNumber": "6000020400009",
+    "isOther": false,
+    "recipientTotal": 1029330629,
+    "contractSummary": "補助金交付",
+    "amount": 1029330629,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5741
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "都道府県警察",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "千葉県警察",
+    "corporateNumber": "4000020120006",
+    "isOther": false,
+    "recipientTotal": 1021881773,
+    "contractSummary": "補助金交付",
+    "amount": 1021881773,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5742
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "都道府県警察",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "埼玉県警察",
+    "corporateNumber": "1000020110001",
+    "isOther": false,
+    "recipientTotal": 976388162,
+    "contractSummary": "補助金交付",
+    "amount": 976388162,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5743
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "都道府県警察",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "静岡県警察",
+    "corporateNumber": "7000020220001",
+    "isOther": false,
+    "recipientTotal": 695097945,
+    "contractSummary": "補助金交付",
+    "amount": 695097945,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5744
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "都道府県警察",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "広島県警察",
+    "corporateNumber": "7000020340006",
+    "isOther": false,
+    "recipientTotal": 668155778,
+    "contractSummary": "補助金交付",
+    "amount": 668155778,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5745
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": 7581118591,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 3774554763,
+    "contractSummary": "その他",
+    "amount": 3774554763,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5746
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "エアバス・ヘリコプターズ・ジャパン株式会社",
+    "corporateNumber": "6010401055438",
+    "isOther": false,
+    "recipientTotal": 912674598,
+    "contractSummary": "おおぞら２号　定期整備（追加）",
+    "amount": 401720000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5747
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "エアバス・ヘリコプターズ・ジャパン株式会社",
+    "corporateNumber": "6010401055438",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "はやぶさ２号　定期整備",
+    "amount": 392700000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5748
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "エアバス・ヘリコプターズ・ジャパン株式会社",
+    "corporateNumber": "6010401055438",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "おおぞら２号　定期整備",
+    "amount": 85767000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5749
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "エアバス・ヘリコプターズ・ジャパン株式会社",
+    "corporateNumber": "6010401055438",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ナット外１１種の買い入れ",
+    "amount": 18017098,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5750
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "エアバス・ヘリコプターズ・ジャパン株式会社",
+    "corporateNumber": "6010401055438",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 14470500,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5751
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社Ｖ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 658443748,
+    "contractSummary": "その他",
+    "amount": 487918668,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5752
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社Ｖ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ガソリンの買入れ単価契約",
+    "amount": 58988160,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 9,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5753
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社Ｖ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ガソリンの買入れ単価契約",
+    "amount": 57381720,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 9,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5754
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社Ｖ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ガソリンの買入れ単価契約",
+    "amount": 54155200,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 9,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5755
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "株式会社池田理化",
+    "corporateNumber": "3010001010696",
+    "isOther": false,
+    "recipientTotal": 562649334,
+    "contractSummary": "ＤＮＡ型検査試薬外２０４種の買入れ単価契約",
+    "amount": 155099653,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5756
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "株式会社池田理化",
+    "corporateNumber": "3010001010696",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＤＮＡ型調整試薬外２２２種の買入れ単価契約",
+    "amount": 145518032,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5757
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "株式会社池田理化",
+    "corporateNumber": "3010001010696",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＤＮＡ型検査試薬外２２０種の買入れ単価契約",
+    "amount": 145465958,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5758
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "株式会社池田理化",
+    "corporateNumber": "3010001010696",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 116565691,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5759
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社Ｗ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 386523248,
+    "contractSummary": "その他",
+    "amount": 289811173,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5760
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社Ｗ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ガソリンの買入れ単価契約",
+    "amount": 49156800,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 9,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5761
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社Ｗ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ガソリン外２種の買入れ単価契約",
+    "amount": 24367474,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 7,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5762
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社Ｗ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ガソリンの買入れ単価契約",
+    "amount": 23187801,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 7,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5763
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "株式会社山田商会",
+    "corporateNumber": "2010001059314",
+    "isOther": false,
+    "recipientTotal": 277454265,
+    "contractSummary": "ＳＤカード外１４種の買入れ単価契約",
+    "amount": 186549880,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5764
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "株式会社山田商会",
+    "corporateNumber": "2010001059314",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 43230385,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5765
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "株式会社山田商会",
+    "corporateNumber": "2010001059314",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "デジタルカメラ外２種の買入れ",
+    "amount": 25839000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5766
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "株式会社山田商会",
+    "corporateNumber": "2010001059314",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "電磁的記録媒体７種の買入れ",
+    "amount": 21835000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5767
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "クオリティネット株式会社",
+    "corporateNumber": "7011101029722",
+    "isOther": false,
+    "recipientTotal": 236060000,
+    "contractSummary": "ソフトウェア３種の買入れ",
+    "amount": 127930000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5768
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "クオリティネット株式会社",
+    "corporateNumber": "7011101029722",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ソフトウェア２種の買入れ",
+    "amount": 89980000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5769
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "クオリティネット株式会社",
+    "corporateNumber": "7011101029722",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ソフトウェアの買入れ",
+    "amount": 18150000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5770
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社Ｘ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 229153639,
+    "contractSummary": "耐刃防護板（小型）外５種の買入れ",
+    "amount": 124163490,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5771
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社Ｘ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "耐刃ジャンパー外１種の買入れ",
+    "amount": 85654800,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5772
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社Ｘ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "制服用拳銃入れ（Ⅱ型）の買入れ",
+    "amount": 19335349,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5773
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社Ｙ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 206651830,
+    "contractSummary": "チョッキ外３種の買入れ",
+    "amount": 108647330,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5774
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社Ｙ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "制服用防弾衣の買入れ",
+    "amount": 98004500,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5775
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社Ｚ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 169527660,
+    "contractSummary": "ガソリンの買入れ単価契約",
+    "amount": 59716800,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 9,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5776
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社Ｚ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ガソリンの買入れ単価契約",
+    "amount": 51596160,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 9,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5777
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社Ｚ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 42187000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5778
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社Ｚ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "軽油の買入れ単価契約",
+    "amount": 16027700,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 9,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5779
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＡ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 167425506,
+    "contractSummary": "その他",
+    "amount": 76411928,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5780
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＡ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ガソリン外２種の買入れ単価契約",
+    "amount": 31946520,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 7,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5781
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＡ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ガソリン外２種の買入れ単価契約",
+    "amount": 29859173,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 7,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5782
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "エアバス・ヘリコプターズ・ジャパン株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＡ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ガソリン外２種の買入れ単価契約",
+    "amount": 29207885,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 7,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5783
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": 14593976798,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 5164587952,
+    "contractSummary": "その他",
+    "amount": 5164587952,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5784
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "三井住友トラスト・パナソニックファイナンス株式会社",
+    "corporateNumber": "1010001146146",
+    "isOther": false,
+    "recipientTotal": 2197714332,
+    "contractSummary": "その他",
+    "amount": 869463012,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5785
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "三井住友トラスト・パナソニックファイナンス株式会社",
+    "corporateNumber": "1010001146146",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "車両捜査支援システムの借入れ",
+    "amount": 577988400,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5786
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "三井住友トラスト・パナソニックファイナンス株式会社",
+    "corporateNumber": "1010001146146",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "車両捜査支援システムの借入れ",
+    "amount": 375474000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5787
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "三井住友トラスト・パナソニックファイナンス株式会社",
+    "corporateNumber": "1010001146146",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "車両捜査支援システムの借入れ",
+    "amount": 374788920,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5788
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＢ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1619593472,
+    "contractSummary": "車両捜査支援システムの借入れ",
+    "amount": 599200800,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5789
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＢ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "車両捜査支援システムの借入れ",
+    "amount": 553548600,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5790
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＢ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 370941892,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5791
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＢ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "サーバ機器等一式の借入れ（Ｙ－２）",
+    "amount": 95902180,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5792
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＣ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1026841673,
+    "contractSummary": "システム運用支援業務の委託年間契約",
+    "amount": 768122124,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5793
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＣ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "システム機能追加に係る構築委託",
+    "amount": 192755200,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5794
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＣ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "許可等事務管理システム改修委託",
+    "amount": 39631680,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5795
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＣ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 26332669,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5796
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "応用リソースマネージメント株式会社",
+    "corporateNumber": "3010001078949",
+    "isOther": false,
+    "recipientTotal": 858540771,
+    "contractSummary": "その他",
+    "amount": 570194691,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5797
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "応用リソースマネージメント株式会社",
+    "corporateNumber": "3010001078949",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ビデオ撮影システム装置の借入れ",
+    "amount": 101435400,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5798
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "応用リソースマネージメント株式会社",
+    "corporateNumber": "3010001078949",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "鑑定管理システムの借入れ",
+    "amount": 94504080,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5799
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "応用リソースマネージメント株式会社",
+    "corporateNumber": "3010001078949",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ビデオ撮影システム装置の借入れ",
+    "amount": 92406600,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5800
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "日本電気株式会社",
+    "corporateNumber": "7010401022916",
+    "isOther": false,
+    "recipientTotal": 720776760,
+    "contractSummary": "刑事手続きＩＴシステムの構築委託",
+    "amount": 272800000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5801
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "日本電気株式会社",
+    "corporateNumber": "7010401022916",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 194839260,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5802
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "日本電気株式会社",
+    "corporateNumber": "7010401022916",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "捜文システムの構築委託",
+    "amount": 152570000,
+    "contractMethod": "随意契約（企画競争）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5803
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "日本電気株式会社",
+    "corporateNumber": "7010401022916",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "解析システムの改修委託",
+    "amount": 100567500,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5804
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "ＮＥＣソリューションイノベータ株式会社",
+    "corporateNumber": "7010601022674",
+    "isOther": false,
+    "recipientTotal": 681414580,
+    "contractSummary": "組織犯罪対策統合システム改修業務委託",
+    "amount": 460335920,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5805
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "ＮＥＣソリューションイノベータ株式会社",
+    "corporateNumber": "7010601022674",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "組織犯罪対策統合システム運用保守委託年間契約",
+    "amount": 103496580,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5806
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "ＮＥＣソリューションイノベータ株式会社",
+    "corporateNumber": "7010601022674",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "組織整備に伴う組織犯罪対策統合システム改修業務委託",
+    "amount": 99623920,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5807
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "ＮＥＣソリューションイノベータ株式会社",
+    "corporateNumber": "7010601022674",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 17958160,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5808
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＤ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 673708273,
+    "contractSummary": "その他",
+    "amount": 368176079,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5809
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＤ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "三次元画像撮影装置の借入れ",
+    "amount": 124227444,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5810
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＤ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "三次元画像撮影装置の借入れ",
+    "amount": 121603790,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5811
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＤ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "サーバ等の借入れ",
+    "amount": 59700960,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5812
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＥ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 661374078,
+    "contractSummary": "その他",
+    "amount": 314892118,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5813
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＥ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "サーバ機器等一式の借入れ（ＧＫＲ５－１）",
+    "amount": 194245920,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5814
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＥ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "携帯型撮影装置の借入れ",
+    "amount": 111425600,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5815
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "民間会社ＡＥ",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "携帯電話用解析機材の借入れ",
+    "amount": 40810440,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5816
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "ＮＸ・ＴＣリース＆ファイナンス株式会社",
+    "corporateNumber": "7010401157737",
+    "isOther": false,
+    "recipientTotal": 506362340,
+    "contractSummary": "その他",
+    "amount": 355836140,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5817
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "ＮＸ・ＴＣリース＆ファイナンス株式会社",
+    "corporateNumber": "7010401157737",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "ＤＮＡ型個人識別自動化システム機器の借入れ",
+    "amount": 65214600,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5818
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "ＮＸ・ＴＣリース＆ファイナンス株式会社",
+    "corporateNumber": "7010401157737",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "高精度化学成分分析装置の借入れ",
+    "amount": 43758000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5819
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "ＮＸ・ＴＣリース＆ファイナンス株式会社",
+    "corporateNumber": "7010401157737",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "高度解析システムの借入れ",
+    "amount": 41553600,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 5,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5820
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "トヨタモビリティサービス株式会社",
+    "corporateNumber": "9010001024708",
+    "isOther": false,
+    "recipientTotal": 483062567,
+    "contractSummary": "レンタカーの借入れ年間単価契約",
+    "amount": 234561848,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5821
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "トヨタモビリティサービス株式会社",
+    "corporateNumber": "9010001024708",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "レンタカーの借入れ年間単価契約",
+    "amount": 196302287,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5822
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "トヨタモビリティサービス株式会社",
+    "corporateNumber": "9010001024708",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "レンタカーの借入れ年間単価契約",
+    "amount": 30094717,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5823
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "三井住友トラスト・パナソニックファイナンス株式会社ほか",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": null,
+    "name": "トヨタモビリティサービス株式会社",
+    "corporateNumber": "9010001024708",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "その他",
+    "amount": 22103715,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5824
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社光洋",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": 9869200,
+    "name": "株式会社光洋",
+    "corporateNumber": "4013301003815",
+    "isOther": false,
+    "recipientTotal": 9869200,
+    "contractSummary": "交通事故自動記録装置撤去工事",
+    "amount": 9869200,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": 88.2,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5825
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "活動経費等",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": 2671315181000,
+    "name": "警察職員、外部講師等",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 2671315181000,
+    "contractSummary": "警察職員に対する旅費、部外講師に対する謝金等",
+    "amount": 2671315181000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5826
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "首都警察特別補助",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": 1500000000,
+    "name": "警察職員",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1500000000,
+    "contractSummary": "警察官に対する超過勤務手当",
+    "amount": 1500000000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5827
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "超過勤務手当",
+    "role": "犯罪捜査、防犯活動等、各種警察活動に必要な経費を執行",
+    "blockTotal": 1124940000,
+    "name": "警察職員",
+    "corporateNumber": "9999999999999",
+    "isOther": false,
+    "recipientTotal": 1124940000,
+    "contractSummary": "機動隊員に対する超過勤務手当",
+    "amount": 1124940000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      5828
+     ]
+    }
+   }
+  ]
+ },
+ "inspection": {
+  "2024": {
+   "selfCheck": "補助金等に係る予算の執行の適正化に関する法律に基づき、年度終了後に実績報告を受け、当該年度における執行状況を確認している。また、毎年度、警察庁及び管区警察局において、全部局を対象に会計監査を実施していることに加え、各都道府県警察においても内部監査を計画的に実施し、支出内容を確認している。",
+   "improvementDirection": "全国的な治安の均質性を確保するため、引き続き継続した事業の実施が不可欠である。本事業に対する補助金の積算に当たっては、都道府県警察の活動実態に合わせて内容の見直しを行っているほか、実績単価を反映させるなどしている。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "引き続き、適切かつ効率的な事業実施に努めること。",
+   "reflection": "現状通り",
+   "reflectionDetail": "引き続き、都道府県警察の活動実態に合わせた適切かつ効率的な補助金交付に努める。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2024-4-1",
+    "sha256": "73aa5512b664cb78499c381e6fa3bc786e95500c166bc94f1f3def07f9f388db",
+    "records": [
+     234
+    ]
+   }
+  },
+  "2025": {
+   "selfCheck": "補助金等に係る予算の執行の適正化に関する法律に基づき、年度終了後に実績報告を受け、当該年度における執行状況を確認している。また、毎年度、警察庁及び管区警察局において、全部局を対象に会計監査を実施していることに加え、各都道府県警察においても内部監査を計画的に実施し、支出内容を確認している。",
+   "improvementDirection": "全国的な治安の均質性を確保するため、引き続き継続した事業の実施が不可欠である。本事業に対する補助金の積算に当たっては、都道府県警察の活動実態に合わせて内容の見直しを行っているほか、実績単価を反映させるなどしている。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "引き続き、適切かつ効率的な事業実施に努めること。",
+   "reflection": "現状通り",
+   "reflectionDetail": "引き続き、都道府県警察の活動実態に合わせた適切かつ効率的な補助金交付に努める。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2025-4-1",
+    "sha256": "93248128997ba9cef4ada8f49c4d012dcb5f6fbb72a9a3148e9c07d1ae98184d",
+    "records": [
+     224
+    ]
+   }
+  },
+  "2026": {
+   "selfCheck": "補助金等に係る予算の執行の適正化に関する法律に基づき、年度終了後に実績報告を受け、当該年度における執行状況を確認している。\nまた、毎年度、警察庁及び管区警察局において、全部局を対象に会計監査を実施していることに加え、各都道府県警察においても内部監査を計画的に実施し、支出内容を確認している。",
+   "improvementDirection": "全国的な治安の均質性を確保するため、引き続き継続した事業の実施が不可欠である。\n本事業に対する補助金の積算に当たっては、都道府県警察の活動実態に合わせて内容の見直しを行っているほか、実績単価を反映させるなどしている。",
+   "externalReviewTarget": "書面点検",
+   "externalReviewFinding": "本事業は、全国的な治安の均質性を維持する観点から、継続して実施する必要があるものと思われるところ、各都道府県警察における警察活動の高度化・効率化・合理化の実態も踏まえ、引き続き、適切かつ効率的な補助金交付に努めること。",
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "引き続き、適切かつ効率的な事業実施に努めること。",
+   "reflection": "現状通り",
+   "reflectionDetail": "引き続き、都道府県警察の活動実態に合わせた適切かつ効率的な補助金交付に努める。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2026-4-1",
+    "sha256": "6abc32bdc32f8e658d1c040d4bbb4ac0aaaf7c6589000292090a63b58877e242",
+    "records": [
+     217
+    ]
+   }
+  }
+ }
+}

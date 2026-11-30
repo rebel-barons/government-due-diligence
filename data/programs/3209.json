@@ -1,0 +1,5818 @@
+{
+ "id": "3209",
+ "name": "麦管理経費（食糧麦買入費、麦管理費）",
+ "ministry": "農林水産省",
+ "policyMinistry": "農林水産省",
+ "selection": {
+  "rankInMinistry": 1,
+  "metric": 465073204000
+ },
+ "reviewYears": [
+  2024,
+  2025,
+  2026
+ ],
+ "sheets": {
+  "2024": {
+   "name": "麦管理経費（食糧麦買入費、麦管理費）",
+   "ministry": "農林水産省",
+   "policyMinistry": "農林水産省",
+   "bureau": "農産局 / 農産政策部 / 貿易業務課",
+   "purpose": "主要食糧の需給及び価格の安定に関する法律（以下、「法」という。）に基づき、主要な食糧である麦が、主食としての役割を果たし、かつ、北海道の畑作輪作体系、都府県の水田営農における重要な農産物としての地位を占めていることにかんがみ、国家貿易による輸入・売渡し・備蓄に係る措置を総合的に講ずることにより、麦の需給及び価格の安定を図り、もって国民生活と国民経済の安定に資する。",
+   "issues": "食糧用麦については、国内産麦では量的又は質的に満たせない需要分（需要量の８割以上、約500万トン）を安定的に供給するため、国家貿易により外国産麦を輸入。／主要輸出国における不作、港湾ストライキ等の輸送障害等により、主要な食糧である小麦について、必要量の輸入が困難な事態となった場合、需給がひっ迫し、国民の食生活に重大な影響が生じる可能性があり、国民・市場の不安を払拭するため、備蓄を行う必要。",
+   "overview": "我が国は、麦の需要の約８割を輸入で賄っており、そのうち、汎用性が高く輸入ロットが大きい主要５銘柄の小麦（年間約400万トン）は、主にアメリカ、カナダ、オーストラリアから競争入札により輸入する(一般輸入）。また、食糧用大麦や輸入ロットが小さい食糧用小麦（年間約90万トン）は、輸入業者と実需者が結びついて申込むＳＢＳ方式により輸入を行う。／　また、麦の供給が不足する事態に備え、食糧用輸入小麦の買受資格者が食糧用輸入小麦の年間需要量の2.3か月分を備蓄する場合、1.8か月分の備蓄に要する費用を助成するとともに、不測の事態が生じた場合において、新たな輸入先国から安全な小麦の輸入を確保できるよう、安全性検査を実施する。さらに、我が国未承認の遺伝子組換え小麦の混入の疑義が生じた場合の確認検査等を行う。",
+   "overviewUrl": "https://www.maff.go.jp/j/seisan/boueki/mugi_zyukyuu/attach/pdf/index-100.pdf",
+   "category": "前年度事業",
+   "startYear": 1945,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "食料安定供給関係費",
+   "methods": [],
+   "note": "URL: https://www.maff.go.jp/j/assess/r05/r05jizen/05jizen.html",
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     2550
+    ]
+   }
+  },
+  "2025": {
+   "name": "麦管理経費（食糧麦買入費、麦管理費）",
+   "ministry": "農林水産省",
+   "policyMinistry": "農林水産省",
+   "bureau": "農産局 / 農産政策部 / 貿易業務課",
+   "purpose": "主要食糧の需給及び価格の安定に関する法律（以下、「法」という。）に基づき、主要な食糧である麦が、主食としての役割を果たし、かつ、北海道の畑作輪作体系、都府県の水田営農における重要な農産物としての地位を占めていることにかんがみ、国家貿易による輸入・売渡し・備蓄に係る措置を総合的に講ずることにより、麦の需給及び価格の安定を図り、もって国民生活と国民経済の安定に資する。",
+   "issues": "食糧用麦については、国内産麦では量的又は質的に満たせない需要分（需要量の８割以上、約500万トン）を安定的に供給するため、国家貿易により外国産麦を輸入。／主要輸出国における不作、港湾ストライキ等の輸送障害等により、主要な食糧である小麦について、必要量の輸入が困難な事態となった場合、需給がひっ迫し、国民の食生活に重大な影響が生じる可能性があり、国民・市場の不安を払拭するため、備蓄を行う必要。",
+   "overview": "我が国は、麦の需要の約８割を輸入で賄っており、そのうち、汎用性が高く輸入ロットが大きい主要５銘柄の小麦（年間約400万トン）は、主にアメリカ、カナダ、オーストラリアから競争入札により輸入する(一般輸入）。また、食糧用大麦や輸入ロットが小さい食糧用小麦（年間約90万トン）は、輸入業者と実需者が結びついて申込むＳＢＳ方式により輸入を行う。／　また、麦の供給が不足する事態に備え、食糧用輸入小麦の買受資格者が食糧用輸入小麦の年間需要量の2.3か月分を備蓄する場合、1.8か月分の備蓄に要する費用を助成するとともに、不測の事態が生じた場合において、新たな輸入先国から安全な小麦の輸入を確保できるよう、安全性検査を実施する。さらに、我が国未承認の遺伝子組換え小麦の混入の疑義が生じた場合の確認検査等を行う。",
+   "overviewUrl": "https://www.maff.go.jp/j/seisan/boueki/mugi_zyukyuu/attach/pdf/index-100.pdf",
+   "category": "前年度事業",
+   "startYear": 1945,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "食料安定供給関係費",
+   "methods": [],
+   "note": "URL: https://www.maff.go.jp/j/assess/r05/r05jizen/05jizen.html",
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2460
+    ]
+   }
+  },
+  "2026": {
+   "name": "麦管理経費（食糧麦買入費、麦管理費）",
+   "ministry": "農林水産省",
+   "policyMinistry": "農林水産省",
+   "bureau": "農産局 / 農産政策部 / 貿易業務課",
+   "purpose": "主要食糧の需給及び価格の安定に関する法律（以下、「法」という。）に基づき、主要な食糧である麦が、主食としての役割を果たし、かつ、北海道の畑作輪作体系、都府県の水田営農における重要な農産物としての地位を占めていることにかんがみ、国家貿易による輸入・売渡し・備蓄に係る措置を総合的に講ずることにより、麦の需給及び価格の安定を図り、もって国民生活と国民経済の安定に資する。",
+   "issues": "食糧用麦については、国内産麦では量的又は質的に満たせない需要分（需要量の８割以上、約500万トン）を安定的に供給するため、国家貿易により外国産麦を輸入。\n主要輸出国における不作、港湾ストライキ等の輸送障害等により、主要な食糧である小麦について、必要量の輸入が困難な事態となった場合、需給がひっ迫し、国民の食生活に重大な影響が生じる可能性があり、国民・市場の不安を払拭するため、備蓄を行う必要。",
+   "overview": "我が国は、麦の需要の約８割を輸入で賄っており、そのうち、汎用性が高く輸入ロットが大きい主要５銘柄の小麦（年間約400万トン）は、主にアメリカ、カナダ、オーストラリアから競争入札により輸入する(一般輸入）。また、食糧用大麦や輸入ロットが小さい食糧用小麦（年間約90万トン）は、輸入業者と実需者が結びついて申込むＳＢＳ方式により輸入を行う。\nまた、麦の供給が不足する事態に備え、食糧用輸入小麦の買受資格者が食糧用輸入小麦の年間需要量の2.3か月分を備蓄する場合、1.8か月分の備蓄に要する費用を助成するとともに、不測の事態が生じた場合において、新たな輸入先国から安全な小麦の輸入を確保できるよう、安全性検査を実施する。さらに、我が国未承認の遺伝子組換え小麦の混入の疑義が生じた場合の確認検査等を行う。",
+   "overviewUrl": "https://www.maff.go.jp/j/seisan/boueki/mugi_zyukyuu/attach/pdf/index-156.pdf",
+   "category": "前年度事業",
+   "startYear": 1945,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "食料安定供給関係費",
+   "methods": [],
+   "note": "URL: https://www.maff.go.jp/j/assess/r05/r05jizen/05jizen.html",
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     2363
+    ]
+   }
+  }
+ },
+ "financials": {
+  "2024": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 316015000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 2133000000,
+    "reserveFunds": null,
+    "totalBudget": 318148000000,
+    "expenditure": 249250000000,
+    "nextYearRequest": 356419000000,
+    "executionRateReported": 78.3,
+    "changeReason": "食糧買入費及び食糧管理費については、その年々の需給や穀物相場等の動向に基づき、予算額に増減が生じるところである。",
+    "remarks": null,
+    "accounts": [
+     "食料安定供給特別会計食糧管理勘定"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      10110
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 307657000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 4645000000,
+    "reserveFunds": 68273000000,
+    "totalBudget": 380575000000,
+    "expenditure": 331688000000,
+    "nextYearRequest": 624429000000,
+    "executionRateReported": 87.2,
+    "changeReason": "食糧買入費及び食糧管理費については、その年々の需給や穀物相場等の動向に基づき、予算額に増減が生じるところである。",
+    "remarks": null,
+    "accounts": [
+     "食料安定供給特別会計食糧管理勘定"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      10109
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 490137000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 6915000000,
+    "reserveFunds": null,
+    "totalBudget": 497052000000,
+    "expenditure": 268004990000,
+    "nextYearRequest": 490669000000,
+    "executionRateReported": 53.9,
+    "changeReason": "食糧買入費及び食糧管理費については、その年々の需給や穀物相場等の動向に基づき、予算額に増減が生じるところである。",
+    "remarks": null,
+    "accounts": [
+     "食料安定供給 食糧管理勘定",
+     "食料安定供給特別会計食糧管理勘定"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      10107,
+      10108
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 457328520000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 7744684000,
+    "reserveFunds": null,
+    "totalBudget": 465073204000,
+    "expenditure": null,
+    "nextYearRequest": 453203756000,
+    "executionRateReported": null,
+    "changeReason": "食糧買入費及び食糧管理費については、その年々の需給や穀物相場等の動向に基づき、予算額に増減が生じるところである。",
+    "remarks": null,
+    "accounts": [
+     "食料安定供給 食糧管理勘定"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      10106
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 316015000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 2133000000,
+    "reserveFunds": null,
+    "totalBudget": 318148000000,
+    "expenditure": 249250000000,
+    "nextYearRequest": 356419000000,
+    "executionRateReported": 78.3,
+    "changeReason": "食糧買入費及び食糧管理費については、その年々の需給や穀物相場等の動向に基づき、予算額に増減が生じるところである。",
+    "remarks": null,
+    "accounts": [
+     "食料安定供給特別会計食糧管理勘定"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      12155
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 307657000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 4645000000,
+    "reserveFunds": 68273000000,
+    "totalBudget": 380575000000,
+    "expenditure": 331688000000,
+    "nextYearRequest": 624429000000,
+    "executionRateReported": 87.2,
+    "changeReason": "食糧買入費及び食糧管理費については、その年々の需給や穀物相場等の動向に基づき、予算額に増減が生じるところである。",
+    "remarks": null,
+    "accounts": [
+     "食料安定供給特別会計食糧管理勘定"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      12154
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 490137000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 6915000000,
+    "reserveFunds": null,
+    "totalBudget": 497052000000,
+    "expenditure": 268004990000,
+    "nextYearRequest": 490669000000,
+    "executionRateReported": 53.9,
+    "changeReason": "食糧買入費及び食糧管理費については、その年々の需給や穀物相場等の動向に基づき、予算額に増減が生じるところである。",
+    "remarks": null,
+    "accounts": [
+     "食料安定供給 食糧管理勘定",
+     "食料安定供給特別会計食糧管理勘定"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      12152,
+      12153
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 457328520000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 7744684000,
+    "reserveFunds": null,
+    "totalBudget": 465073204000,
+    "expenditure": 261432013763,
+    "nextYearRequest": 453203756000,
+    "executionRateReported": 56.2,
+    "changeReason": "食糧買入費及び食糧管理費については、その年々の需給や穀物相場等の動向に基づき、予算額に増減が生じるところである。",
+    "remarks": null,
+    "accounts": [
+     "食料安定供給 食糧管理勘定"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      12151
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 436046685000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 9732509938,
+    "reserveFunds": null,
+    "totalBudget": 445779194938,
+    "expenditure": null,
+    "nextYearRequest": 412555302000,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "食料安定供給 食糧管理勘定"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      12150
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 316015000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 2133000000,
+    "reserveFunds": null,
+    "totalBudget": 318148000000,
+    "expenditure": 249250000000,
+    "nextYearRequest": 356419000000,
+    "executionRateReported": 78.3,
+    "changeReason": "食糧買入費及び食糧管理費については、その年々の需給や穀物相場等の動向に基づき、予算額に増減が生じるところである。",
+    "remarks": null,
+    "accounts": [
+     "食料安定供給特別会計食糧管理勘定"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      13930
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 307657000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 4645000000,
+    "reserveFunds": 68273000000,
+    "totalBudget": 380575000000,
+    "expenditure": 331688000000,
+    "nextYearRequest": 624429000000,
+    "executionRateReported": 87.2,
+    "changeReason": "食糧買入費及び食糧管理費については、その年々の需給や穀物相場等の動向に基づき、予算額に増減が生じるところである。",
+    "remarks": null,
+    "accounts": [
+     "食料安定供給特別会計食糧管理勘定"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      13929
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 490137000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 6915000000,
+    "reserveFunds": null,
+    "totalBudget": 497052000000,
+    "expenditure": 268004990000,
+    "nextYearRequest": 490669000000,
+    "executionRateReported": 53.9,
+    "changeReason": "食糧買入費及び食糧管理費については、その年々の需給や穀物相場等の動向に基づき、予算額に増減が生じるところである。",
+    "remarks": null,
+    "accounts": [
+     "食料安定供給 食糧管理勘定",
+     "食料安定供給特別会計食糧管理勘定"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      13927,
+      13928
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 457328520000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 7744684000,
+    "reserveFunds": null,
+    "totalBudget": 465073204000,
+    "expenditure": 261432013763,
+    "nextYearRequest": 453203756000,
+    "executionRateReported": 56.2,
+    "changeReason": "食糧買入費及び食糧管理費については、その年々の需給や穀物相場等の動向に基づき、予算額に増減が生じるところである。",
+    "remarks": null,
+    "accounts": [
+     "食料安定供給 食糧管理勘定"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      13926
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 436046685000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 9732509938,
+    "reserveFunds": null,
+    "totalBudget": 445779194938,
+    "expenditure": 259984851000,
+    "nextYearRequest": 412555302000,
+    "executionRateReported": 58.3,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "食料安定供給 食糧管理勘定"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      13925
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2026,
+    "initialBudget": 398256452000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 8405075000,
+    "reserveFunds": null,
+    "totalBudget": 406661527000,
+    "expenditure": null,
+    "nextYearRequest": 490045099000,
+    "executionRateReported": null,
+    "changeReason": "麦の需給表を踏まえた輸入食糧麦の輸入数量の増加及び輸入食糧麦買入費における、ドル・円換算レートの上昇等により、昨年度よりも要求額が増加。",
+    "remarks": null,
+    "accounts": [
+     "食料安定供給 食糧管理勘定"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      13924
+     ]
+    }
+   }
+  ]
+ },
+ "kpis": {
+  "2024": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "「麦の需給に関する見通し」を踏まえ、国家貿易による食糧用麦の輸入・売渡しを行う。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      48301
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "食糧用輸入小麦の買受資格者が食糧用輸入小麦の年間需要量2.3か月分を備蓄する場合、1.8か月分の備蓄に要する費用を助成する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      48302
+     ]
+    }
+   },
+   {
+    "number": "10",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "「麦の需給に関する見通し」を踏まえ、国家貿易による食糧用麦の輸入・売渡しを行う。",
+    "indicator": "食糧用麦の輸入数量",
+    "unit": "千トン",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      48303,
+      48304,
+      48305,
+      48306
+     ]
+    }
+   },
+   {
+    "number": "20",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "食糧用輸入小麦の買受資格者が食糧用輸入小麦の年間需要量2.3か月分を備蓄する。",
+    "indicator": "備蓄事業実施主体の公募、選定数",
+    "unit": "社",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      48307,
+      48308,
+      48309,
+      48310
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "国家貿易による輸入・売渡し・備蓄に係る措置を総合的に講ずることにより、麦の需給を継続的に安定させるとともに、不測時にも迅速に備蓄小麦を放出できる体制を維持することで、国民生活と国民経済の安定を実現",
+    "indicator": "外国産食糧用麦の安定的な輸入及び外国産食糧用麦が適切に備蓄されている状態の実現（アクティビティ１及び２の短期アウトカム達成率の5カ年平均）",
+    "unit": "％",
+    "direction": null,
+    "dataSource": "麦の需給に関する見通し（農林水産省）",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      48311,
+      48312,
+      48313,
+      48314
+     ]
+    }
+   },
+   {
+    "number": "11",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "令和５年度において、製粉企業等の実需者の需要に応じた外国産食糧用麦482万トンの計画的な輸入・売渡しを通じて、需給が安定している状態の実現。",
+    "indicator": "・成果実績は食糧用麦の輸入数量（売渡数量）。・達成度は「麦の需給に関する見通し」における外国産食糧用麦の輸入量に対する輸入実績数量の割合。",
+    "unit": "千トン",
+    "direction": null,
+    "dataSource": "麦の需給に関する見通し（農林水産省）",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      48315,
+      48316,
+      48317,
+      48318
+     ]
+    }
+   },
+   {
+    "number": "21",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "令和５年度において、麦の供給が不足する事態に備え、輸入小麦の年間需要量2.3か月分に相当する89万トンが適切に備蓄されている状態の実現",
+    "indicator": "・成果実績は外国産食糧用小麦の備蓄数量。・達成度は「麦の需給に関する見通し」における外国産食糧用小麦の備蓄目標数量に対する備蓄実績数量の割合。",
+    "unit": "万トン",
+    "direction": null,
+    "dataSource": "麦の需給に関する見通し（農林水産省）",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      48319,
+      48320,
+      48321,
+      48322
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "「麦の需給に関する見通し」を踏まえ、国家貿易による食糧用麦の輸入・売渡しを行う。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      49185
+     ]
+    }
+   },
+   {
+    "number": "102",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "食糧用輸入小麦の買受資格者が食糧用輸入小麦の年間需要量2.3か月分を備蓄する場合、1.8か月分の備蓄に要する費用を助成する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      49186
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "「麦の需給に関する見通し」を踏まえ、国家貿易による食糧用麦の輸入・売渡しを行う。",
+    "indicator": "食糧用麦の輸入数量",
+    "unit": "千トン",
+    "direction": null,
+    "dataSource": "麦の需給に関する見通し(農林水産省)",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      49187,
+      49188,
+      49189,
+      49190
+     ]
+    }
+   },
+   {
+    "number": "202",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "食糧用輸入小麦の買受資格者が食糧用輸入小麦の年間需要量2.3か月分を備蓄する。",
+    "indicator": "備蓄事業実施主体の公募、選定数",
+    "unit": "社",
+    "direction": null,
+    "dataSource": "麦の需給に関する見通し(農林水産省)",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      49191,
+      49192,
+      49193,
+      49194
+     ]
+    }
+   },
+   {
+    "number": "301",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "令和６年度において、製粉企業等の実需者の需要に応じた外国産食糧用麦466万トンの計画的な輸入・売渡しを通じて、需給が安定している状態の実現。",
+    "indicator": "・成果実績は食糧用麦の輸入数量（売渡数量）。・達成度は「麦の需給に関する見通し」における外国産食糧用麦の輸入量に対する輸入実績数量の割合。",
+    "unit": "千トン",
+    "direction": "上がると良い指標",
+    "dataSource": "麦の需給に関する見通し(農林水産省)",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      49195,
+      49196,
+      49197,
+      49198
+     ]
+    }
+   },
+   {
+    "number": "302",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "令和６年度において、麦の供給が不足する事態に備え、輸入小麦の年間需要量2.3か月分に相当する87万トンが適切に備蓄されている状態の実現",
+    "indicator": "・成果実績は外国産食糧用小麦の備蓄数量。・達成度は「麦の需給に関する見通し」における外国産食糧用小麦の備蓄目標数量に対する備蓄実績数量の割合。",
+    "unit": "万トン",
+    "direction": "上がると良い指標",
+    "dataSource": "麦の需給に関する見通し（農林水産省）",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      49199,
+      49200,
+      49201,
+      49202
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "国家貿易による輸入・売渡し・備蓄に係る措置を総合的に講ずることにより、麦の需給を継続的に安定させるとともに、不測時にも迅速に備蓄小麦を放出できる体制を維持することで、国民生活と国民経済の安定を実現",
+    "indicator": "外国産食糧用麦の安定的な輸入及び外国産食糧用麦が適切に備蓄されている状態の実現（アクティビティ101及び102の短期アウトカム達成率の5カ年平均）",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": "麦の需給に関する見通し（農林水産省）",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      49203,
+      49204,
+      49205,
+      49206
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "「麦の需給に関する見通し」を踏まえ、国家貿易による食糧用麦の輸入・売渡しを行う。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      49755
+     ]
+    }
+   },
+   {
+    "number": "102",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "食糧用輸入小麦の買受資格者が食糧用輸入小麦の年間需要量2.3か月分を備蓄する場合、1.8か月分の備蓄に要する費用を助成する。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      49756
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "「麦の需給に関する見通し」を踏まえ、国家貿易による食糧用麦の輸入・売渡しを行う。",
+    "indicator": "食糧用麦の輸入数量",
+    "unit": "千トン",
+    "direction": null,
+    "dataSource": "麦の需給に関する見通し(農林水産省)",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2021": 5009.0,
+      "2022": 4706.0,
+      "2023": 4819.0,
+      "2024": 4663.0,
+      "2025": 4703.0,
+      "2026": 4792.0
+     },
+     "actual": {
+      "2021": 4714.0,
+      "2022": 4833.0,
+      "2023": 4419.0,
+      "2024": 4626.0,
+      "2025": 4911.0
+     },
+     "achievement": {
+      "2021": 94.1,
+      "2022": 102.7,
+      "2023": 91.7,
+      "2024": 99.2,
+      "2025": 104.4
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      49757,
+      49758,
+      49759,
+      49760
+     ]
+    }
+   },
+   {
+    "number": "202",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "食糧用輸入小麦の買受資格者が食糧用輸入小麦の年間需要量2.3か月分を備蓄する。",
+    "indicator": "備蓄事業実施主体の公募、選定数",
+    "unit": "社",
+    "direction": null,
+    "dataSource": "麦の需給に関する見通し(農林水産省)",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2021": 52.0,
+      "2022": 53.0,
+      "2023": 53.0,
+      "2024": 54.0,
+      "2025": 53.0,
+      "2026": 52.0
+     },
+     "actual": {
+      "2021": 52.0,
+      "2022": 53.0,
+      "2023": 53.0,
+      "2024": 54.0,
+      "2025": 53.0
+     },
+     "achievement": {
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      49761,
+      49762,
+      49763,
+      49764
+     ]
+    }
+   },
+   {
+    "number": "301",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "令和７年度において、製粉企業等の実需者の需要に応じた外国産食糧用麦470万トンの計画的な輸入・売渡しを通じて、需給が安定している状態の実現。",
+    "indicator": "・成果実績は食糧用麦の輸入数量（売渡数量）。\n・達成度は「麦の需給に関する見通し」における外国産食糧用麦の輸入量に対する輸入実績数量の割合。",
+    "unit": "千トン",
+    "direction": "上がると良い指標",
+    "dataSource": "麦の需給に関する見通し(農林水産省)",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2026": 1.0
+     },
+     "target": {
+      "2021": 5009.0,
+      "2022": 4706.0,
+      "2023": 4819.0,
+      "2024": 4663.0,
+      "2025": 4703.0,
+      "2026": 4792.0
+     },
+     "actual": {
+      "2021": 4714.0,
+      "2022": 4833.0,
+      "2023": 4419.0,
+      "2024": 4626.0,
+      "2025": 4911.0
+     },
+     "achievement": {
+      "2021": 94.1,
+      "2022": 102.7,
+      "2023": 91.7,
+      "2024": 99.2,
+      "2025": 104.4
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      49765,
+      49766,
+      49767,
+      49768
+     ]
+    }
+   },
+   {
+    "number": "302",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "令和７年度において、麦の供給が不足する事態に備え、輸入小麦の年間需要量2.3か月分に相当する87万トンが適切に備蓄されている状態の実現",
+    "indicator": "・成果実績は外国産食糧用小麦の備蓄数量。\n・達成度は「麦の需給に関する見通し」における外国産食糧用小麦の備蓄目標数量に対する備蓄実績数量の割合。",
+    "unit": "万トン",
+    "direction": "上がると良い指標",
+    "dataSource": "麦の需給に関する見通し（農林水産省）",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2025": 1.0,
+      "2026": 1.0
+     },
+     "target": {
+      "2021": 93.0,
+      "2022": 88.0,
+      "2023": 89.0,
+      "2024": 87.0,
+      "2025": 87.0,
+      "2026": 88.0
+     },
+     "actual": {
+      "2021": 85.0,
+      "2022": 89.0,
+      "2023": 83.0,
+      "2024": 77.0,
+      "2025": 78.0
+     },
+     "achievement": {
+      "2021": 91.4,
+      "2022": 101.1,
+      "2023": 93.3,
+      "2024": 88.5,
+      "2025": 89.7
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      49769,
+      49770,
+      49771,
+      49772
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "国家貿易による輸入・売渡し・備蓄に係る措置を総合的に講ずることにより、麦の需給を継続的に安定させるとともに、不測時にも迅速に備蓄小麦を放出できる体制を維持することで、国民生活と国民経済の安定を実現",
+    "indicator": "外国産食糧用麦の安定的な輸入及び外国産食糧用麦が適切に備蓄されている状態の実現（アクティビティ101及び102の短期アウトカム達成率の5カ年平均）",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": "麦の需給に関する見通し（農林水産省）",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2025": 1.0
+     },
+     "target": {
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     },
+     "actual": {
+      "2021": 97.9,
+      "2022": 97.1,
+      "2023": 96.7,
+      "2024": 95.2,
+      "2025": 95.6
+     },
+     "achievement": {
+      "2021": 97.9,
+      "2022": 97.1,
+      "2023": 96.7,
+      "2024": 95.2,
+      "2025": 95.6
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      49773,
+      49774,
+      49775,
+      49776
+     ]
+    }
+   }
+  ]
+ },
+ "recipients": {
+  "2024": [
+   {
+    "block": "A",
+    "blockName": "輸入業者（CZL株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n➁本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": 263873639000,
+    "name": "ＣＺＬ株式会社",
+    "corporateNumber": "1010001038070",
+    "isOther": false,
+    "recipientTotal": 62966477000,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（一般輸入）",
+    "amount": 45195290000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 12,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46145
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（CZL株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n➁本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "ＣＺＬ株式会社",
+    "corporateNumber": "1010001038070",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（ＳＢＳ輸入）",
+    "amount": 17771187000,
+    "contractMethod": "その他",
+    "bidders": 18,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46146
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（CZL株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n➁本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "伊藤忠商事株式会社",
+    "corporateNumber": "7120001077358",
+    "isOther": false,
+    "recipientTotal": 51880042000,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（一般輸入）",
+    "amount": 35558711000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 12,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46147
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（CZL株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n➁本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "伊藤忠商事株式会社",
+    "corporateNumber": "7120001077358",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（ＳＢＳ輸入）",
+    "amount": 16321331000,
+    "contractMethod": "その他",
+    "bidders": 18,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46148
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（CZL株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n➁本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "三菱商事株式会社",
+    "corporateNumber": "5010001008771",
+    "isOther": false,
+    "recipientTotal": 49539118000,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（一般輸入）",
+    "amount": 35522906000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 12,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46149
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（CZL株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n➁本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "三菱商事株式会社",
+    "corporateNumber": "5010001008771",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（ＳＢＳ輸入）",
+    "amount": 14016212000,
+    "contractMethod": "その他",
+    "bidders": 18,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46150
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（CZL株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n➁本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "丸紅株式会社",
+    "corporateNumber": "9010001008776",
+    "isOther": false,
+    "recipientTotal": 43086892000,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（一般輸入）",
+    "amount": 29827322000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 12,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46151
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（CZL株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n➁本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "丸紅株式会社",
+    "corporateNumber": "9010001008776",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（ＳＢＳ輸入）",
+    "amount": 13259570000,
+    "contractMethod": "その他",
+    "bidders": 18,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46152
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（CZL株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n➁本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "三井物産株式会社",
+    "corporateNumber": "1010001008767",
+    "isOther": false,
+    "recipientTotal": 35338266000,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（一般輸入）",
+    "amount": 24560977000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 12,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46153
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（CZL株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n➁本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "三井物産株式会社",
+    "corporateNumber": "1010001008767",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（ＳＢＳ輸入）",
+    "amount": 10777289000,
+    "contractMethod": "その他",
+    "bidders": 18,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46154
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（CZL株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n➁本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "カーギルジャパン合同会社",
+    "corporateNumber": "7010001034873",
+    "isOther": false,
+    "recipientTotal": 13624746000,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（一般輸入）",
+    "amount": 8618578000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 12,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46155
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（CZL株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n➁本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "カーギルジャパン合同会社",
+    "corporateNumber": "7010001034873",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（ＳＢＳ輸入）",
+    "amount": 5006168000,
+    "contractMethod": "その他",
+    "bidders": 18,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46156
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（CZL株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n➁本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "シー・ビー・エイチ・グレイン・ジャパン株式会社",
+    "corporateNumber": "9010001121166",
+    "isOther": false,
+    "recipientTotal": 6466476000,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（一般輸入）",
+    "amount": 6466476000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 12,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46157
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（CZL株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n➁本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "双日株式会社",
+    "corporateNumber": "5010401049977",
+    "isOther": false,
+    "recipientTotal": 414094000,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（ＳＢＳ輸入）",
+    "amount": 414094000,
+    "contractMethod": "その他",
+    "bidders": 18,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46158
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（CZL株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n➁本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "住友商事株式会社",
+    "corporateNumber": "1010001008692",
+    "isOther": false,
+    "recipientTotal": 375373000,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（ＳＢＳ輸入）",
+    "amount": 375373000,
+    "contractMethod": "その他",
+    "bidders": 18,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46159
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（CZL株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n➁本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "株式会社むそう商事",
+    "corporateNumber": "5120001071115",
+    "isOther": false,
+    "recipientTotal": 136325000,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（ＳＢＳ輸入）",
+    "amount": 136325000,
+    "contractMethod": "その他",
+    "bidders": 18,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46160
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（CZL株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n➁本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 45830000,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（ＳＢＳ輸入）",
+    "amount": 45830000,
+    "contractMethod": "その他",
+    "bidders": 18,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46161
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "製粉企業等（日清製粉株式会社他52社）",
+    "role": "食糧用輸入小麦を一定水準以上備蓄した場合に補助",
+    "blockTotal": 4086285100,
+    "name": "日清製粉株式会社",
+    "corporateNumber": "2010001074767",
+    "isOther": false,
+    "recipientTotal": 1501102600,
+    "contractSummary": "食糧用輸入小麦の保管",
+    "amount": 1501102600,
+    "contractMethod": "補助金等交付",
+    "bidders": 53,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46162
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "製粉企業等（日清製粉株式会社他52社）",
+    "role": "食糧用輸入小麦を一定水準以上備蓄した場合に補助",
+    "blockTotal": null,
+    "name": "株式会社ニップン",
+    "corporateNumber": "9011001017684",
+    "isOther": false,
+    "recipientTotal": 1045006300,
+    "contractSummary": "食糧用輸入小麦の保管",
+    "amount": 1045006300,
+    "contractMethod": "補助金等交付",
+    "bidders": 53,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46163
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "製粉企業等（日清製粉株式会社他52社）",
+    "role": "食糧用輸入小麦を一定水準以上備蓄した場合に補助",
+    "blockTotal": null,
+    "name": "昭和産業株式会社",
+    "corporateNumber": "3010001008690",
+    "isOther": false,
+    "recipientTotal": 545302900,
+    "contractSummary": "食糧用輸入小麦の保管",
+    "amount": 545302900,
+    "contractMethod": "補助金等交付",
+    "bidders": 53,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46164
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "製粉企業等（日清製粉株式会社他52社）",
+    "role": "食糧用輸入小麦を一定水準以上備蓄した場合に補助",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 351137300,
+    "contractSummary": "食糧用輸入小麦の保管",
+    "amount": 351137300,
+    "contractMethod": "補助金等交付",
+    "bidders": 53,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46165
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "製粉企業等（日清製粉株式会社他52社）",
+    "role": "食糧用輸入小麦を一定水準以上備蓄した場合に補助",
+    "blockTotal": null,
+    "name": "日東富士製粉株式会社",
+    "corporateNumber": "3010001034893",
+    "isOther": false,
+    "recipientTotal": 283065400,
+    "contractSummary": "食糧用輸入小麦の保管",
+    "amount": 283065400,
+    "contractMethod": "補助金等交付",
+    "bidders": 53,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46166
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "製粉企業等（日清製粉株式会社他52社）",
+    "role": "食糧用輸入小麦を一定水準以上備蓄した場合に補助",
+    "blockTotal": null,
+    "name": "千葉製粉株式会社",
+    "corporateNumber": "7040001004683",
+    "isOther": false,
+    "recipientTotal": 124007900,
+    "contractSummary": "食糧用輸入小麦の保管",
+    "amount": 124007900,
+    "contractMethod": "補助金等交付",
+    "bidders": 53,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46167
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "製粉企業等（日清製粉株式会社他52社）",
+    "role": "食糧用輸入小麦を一定水準以上備蓄した場合に補助",
+    "blockTotal": null,
+    "name": "鳥越製粉株式会社",
+    "corporateNumber": "5290001055183",
+    "isOther": false,
+    "recipientTotal": 78066500,
+    "contractSummary": "食糧用輸入小麦の保管",
+    "amount": 78066500,
+    "contractMethod": "補助金等交付",
+    "bidders": 53,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46168
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "製粉企業等（日清製粉株式会社他52社）",
+    "role": "食糧用輸入小麦を一定水準以上備蓄した場合に補助",
+    "blockTotal": null,
+    "name": "熊本製粉株式会社",
+    "corporateNumber": "7330001001453",
+    "isOther": false,
+    "recipientTotal": 50981600,
+    "contractSummary": "食糧用輸入小麦の保管",
+    "amount": 50981600,
+    "contractMethod": "補助金等交付",
+    "bidders": 53,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46169
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "製粉企業等（日清製粉株式会社他52社）",
+    "role": "食糧用輸入小麦を一定水準以上備蓄した場合に補助",
+    "blockTotal": null,
+    "name": "株式会社増田製粉所",
+    "corporateNumber": "6140001016851",
+    "isOther": false,
+    "recipientTotal": 47166500,
+    "contractSummary": "食糧用輸入小麦の保管",
+    "amount": 47166500,
+    "contractMethod": "補助金等交付",
+    "bidders": 53,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46170
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "製粉企業等（日清製粉株式会社他52社）",
+    "role": "食糧用輸入小麦を一定水準以上備蓄した場合に補助",
+    "blockTotal": null,
+    "name": "キッコーマン食品株式会社",
+    "corporateNumber": "3040001072503",
+    "isOther": false,
+    "recipientTotal": 31168000,
+    "contractSummary": "食糧用輸入小麦の保管",
+    "amount": 31168000,
+    "contractMethod": "補助金等交付",
+    "bidders": 53,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46171
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "製粉企業等（日清製粉株式会社他52社）",
+    "role": "食糧用輸入小麦を一定水準以上備蓄した場合に補助",
+    "blockTotal": null,
+    "name": "柄木田製粉株式会社",
+    "corporateNumber": "3100001000688",
+    "isOther": false,
+    "recipientTotal": 29280100,
+    "contractSummary": "食糧用輸入小麦の保管",
+    "amount": 29280100,
+    "contractMethod": "補助金等交付",
+    "bidders": 53,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46172
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "検量人（一般財団法人日本穀物検定協会他１社）",
+    "role": "食糧用輸入小麦の備蓄数量の確認に要する経費",
+    "blockTotal": 18398300,
+    "name": "一般財団法人日本穀物検定協会",
+    "corporateNumber": "3010005018629",
+    "isOther": false,
+    "recipientTotal": 18161800,
+    "contractSummary": "食糧用輸入小麦の在庫確認",
+    "amount": 18161800,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46173
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "検量人（一般財団法人日本穀物検定協会他１社）",
+    "role": "食糧用輸入小麦の備蓄数量の確認に要する経費",
+    "blockTotal": null,
+    "name": "一般社団法人全沖縄検数協会",
+    "corporateNumber": "9360005004332",
+    "isOther": false,
+    "recipientTotal": 236500,
+    "contractSummary": "食糧用輸入小麦の在庫確認",
+    "amount": 236500,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46174
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "検査機関（一般財団法人日本穀物検定協会他１社）",
+    "role": "新たな輸入先国の小麦の安全性検査に要する経費",
+    "blockTotal": 13551100,
+    "name": "一般財団法人日本穀物検定協会",
+    "corporateNumber": "3010005018629",
+    "isOther": false,
+    "recipientTotal": 8751100,
+    "contractSummary": "輸入小麦に係る残留農薬等の安全性検査",
+    "amount": 8751100,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46175
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "検査機関（一般財団法人日本穀物検定協会他１社）",
+    "role": "新たな輸入先国の小麦の安全性検査に要する経費",
+    "blockTotal": null,
+    "name": "ＯＭＩＣ　ＵＳＡ　Ｉｎｃ．",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 4800000,
+    "contractSummary": "輸入小麦に係る残留農薬等の安全性検査",
+    "amount": 4800000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46176
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "検査機関（一般財団法人日本穀物検定協会ほか）",
+    "role": "小麦中の麦角アルカロイド分析法室間共同試験に要する経費",
+    "blockTotal": 13116000,
+    "name": "一般財団法人日本穀物検定協会",
+    "corporateNumber": "3010005018629",
+    "isOther": false,
+    "recipientTotal": 8486000,
+    "contractSummary": "小麦中の麦角アルカロイド分析法室間共同試験のための試料調製・配付業務",
+    "amount": 8486000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46177
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "検査機関（一般財団法人日本穀物検定協会ほか）",
+    "role": "小麦中の麦角アルカロイド分析法室間共同試験に要する経費",
+    "blockTotal": null,
+    "name": "一般財団法人三重県環境保全事業団",
+    "corporateNumber": "6190005000517",
+    "isOther": false,
+    "recipientTotal": 660000,
+    "contractSummary": "小麦中の麦角アルカロイド分析法室間共同試験のための分析業務",
+    "amount": 660000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46178
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "検査機関（一般財団法人日本穀物検定協会ほか）",
+    "role": "小麦中の麦角アルカロイド分析法室間共同試験に要する経費",
+    "blockTotal": null,
+    "name": "株式会社ファスマック",
+    "corporateNumber": "5021001021367",
+    "isOther": false,
+    "recipientTotal": 660000,
+    "contractSummary": "小麦中の麦角アルカロイド分析法室間共同試験のための分析業務",
+    "amount": 660000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46179
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "検査機関（一般財団法人日本穀物検定協会ほか）",
+    "role": "小麦中の麦角アルカロイド分析法室間共同試験に要する経費",
+    "blockTotal": null,
+    "name": "株式会社日吉",
+    "corporateNumber": "4160001010945",
+    "isOther": false,
+    "recipientTotal": 590000,
+    "contractSummary": "小麦中の麦角アルカロイド分析法室間共同試験のための分析業務",
+    "amount": 590000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46180
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "検査機関（一般財団法人日本穀物検定協会ほか）",
+    "role": "小麦中の麦角アルカロイド分析法室間共同試験に要する経費",
+    "blockTotal": null,
+    "name": "一般財団法人日本食品検査",
+    "corporateNumber": "7010405001908",
+    "isOther": false,
+    "recipientTotal": 584000,
+    "contractSummary": "小麦中の麦角アルカロイド分析法室間共同試験のための分析業務",
+    "amount": 584000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46181
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "検査機関（一般財団法人日本穀物検定協会ほか）",
+    "role": "小麦中の麦角アルカロイド分析法室間共同試験に要する経費",
+    "blockTotal": null,
+    "name": "一般社団法人日本貨物検数協会",
+    "corporateNumber": "4010005014759",
+    "isOther": false,
+    "recipientTotal": 540000,
+    "contractSummary": "小麦中の麦角アルカロイド分析法室間共同試験のための分析業務",
+    "amount": 540000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46182
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "検査機関（一般財団法人日本穀物検定協会ほか）",
+    "role": "小麦中の麦角アルカロイド分析法室間共同試験に要する経費",
+    "blockTotal": null,
+    "name": "公益社団法人日本食品衛生協会",
+    "corporateNumber": "3011005000122",
+    "isOther": false,
+    "recipientTotal": 411000,
+    "contractSummary": "小麦中の麦角アルカロイド分析法室間共同試験のための分析業務",
+    "amount": 411000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46183
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "検査機関（一般財団法人日本穀物検定協会ほか）",
+    "role": "小麦中の麦角アルカロイド分析法室間共同試験に要する経費",
+    "blockTotal": null,
+    "name": "一般財団法人食品分析開発センターＳＵＮＡＴＥＣ",
+    "corporateNumber": "3190005009908",
+    "isOther": false,
+    "recipientTotal": 361000,
+    "contractSummary": "小麦中の麦角アルカロイド分析法室間共同試験のための分析業務",
+    "amount": 361000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46184
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "検査機関（一般財団法人日本穀物検定協会ほか）",
+    "role": "小麦中の麦角アルカロイド分析法室間共同試験に要する経費",
+    "blockTotal": null,
+    "name": "株式会社食環境衛生研究所",
+    "corporateNumber": "6070001004467",
+    "isOther": false,
+    "recipientTotal": 360000,
+    "contractSummary": "小麦中の麦角アルカロイド分析法室間共同試験のための分析業務",
+    "amount": 360000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46185
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "検査機関（一般財団法人日本穀物検定協会ほか）",
+    "role": "小麦中の麦角アルカロイド分析法室間共同試験に要する経費",
+    "blockTotal": null,
+    "name": "一般財団法人日本食品分析センター",
+    "corporateNumber": "3011005000295",
+    "isOther": false,
+    "recipientTotal": 322000,
+    "contractSummary": "小麦中の麦角アルカロイド分析法室間共同試験のための分析業務",
+    "amount": 322000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46186
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "検査機関（一般財団法人日本穀物検定協会ほか）",
+    "role": "小麦中の麦角アルカロイド分析法室間共同試験に要する経費",
+    "blockTotal": null,
+    "name": "ユーロフィンＱＫＥＮ株式会社",
+    "corporateNumber": "6290001022802",
+    "isOther": false,
+    "recipientTotal": 142000,
+    "contractSummary": "小麦中の麦角アルカロイド分析法室間共同試験のための分析業務",
+    "amount": 142000,
+    "contractMethod": "随意契約（少額）",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46187
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "安全性検査経費（一般財団法人日本穀物検定協会他1社）",
+    "role": "輸入商社に義務付けている食品衛生法に基づく残留農薬等の検査に係る経費等",
+    "blockTotal": 736114000,
+    "name": "一般財団法人日本穀物検定協会",
+    "corporateNumber": "3010005018629",
+    "isOther": false,
+    "recipientTotal": 374247000,
+    "contractSummary": "その他",
+    "amount": 374247000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46188
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "安全性検査経費（一般財団法人日本穀物検定協会他1社）",
+    "role": "輸入商社に義務付けている食品衛生法に基づく残留農薬等の検査に係る経費等",
+    "blockTotal": null,
+    "name": "海外貨物検査株式会社",
+    "corporateNumber": "5010001040519",
+    "isOther": false,
+    "recipientTotal": 361867000,
+    "contractSummary": "その他",
+    "amount": 361867000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46189
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "港湾荷役経費（株式会社上組他71社）",
+    "role": "輸入した麦を船からサイロまで搬送するための荷役等",
+    "blockTotal": 5832882000,
+    "name": "株式会社上組",
+    "corporateNumber": "6140001006951",
+    "isOther": false,
+    "recipientTotal": 1737781000,
+    "contractSummary": "その他",
+    "amount": 1737781000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46190
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "港湾荷役経費（株式会社上組他71社）",
+    "role": "輸入した麦を船からサイロまで搬送するための荷役等",
+    "blockTotal": null,
+    "name": "日清サイロ株式会社",
+    "corporateNumber": "2010001073356",
+    "isOther": false,
+    "recipientTotal": 988498000,
+    "contractSummary": "その他",
+    "amount": 988498000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46191
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "港湾荷役経費（株式会社上組他71社）",
+    "role": "輸入した麦を船からサイロまで搬送するための荷役等",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 836322000,
+    "contractSummary": "その他",
+    "amount": 836322000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46192
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "港湾荷役経費（株式会社上組他71社）",
+    "role": "輸入した麦を船からサイロまで搬送するための荷役等",
+    "blockTotal": null,
+    "name": "株式会社ニップン",
+    "corporateNumber": "9011001017684",
+    "isOther": false,
+    "recipientTotal": 665983000,
+    "contractSummary": "その他",
+    "amount": 665983000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46193
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "港湾荷役経費（株式会社上組他71社）",
+    "role": "輸入した麦を船からサイロまで搬送するための荷役等",
+    "blockTotal": null,
+    "name": "千葉共同サイロ株式会社",
+    "corporateNumber": "4040001004645",
+    "isOther": false,
+    "recipientTotal": 559765000,
+    "contractSummary": "その他",
+    "amount": 559765000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46194
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "港湾荷役経費（株式会社上組他71社）",
+    "role": "輸入した麦を船からサイロまで搬送するための荷役等",
+    "blockTotal": null,
+    "name": "日本通運株式会社",
+    "corporateNumber": "4010401022860",
+    "isOther": false,
+    "recipientTotal": 275140000,
+    "contractSummary": "その他",
+    "amount": 275140000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46195
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "港湾荷役経費（株式会社上組他71社）",
+    "role": "輸入した麦を船からサイロまで搬送するための荷役等",
+    "blockTotal": null,
+    "name": "丸全昭和運輸株式会社",
+    "corporateNumber": "8020001028881",
+    "isOther": false,
+    "recipientTotal": 232662000,
+    "contractSummary": "その他",
+    "amount": 232662000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46196
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "港湾荷役経費（株式会社上組他71社）",
+    "role": "輸入した麦を船からサイロまで搬送するための荷役等",
+    "blockTotal": null,
+    "name": "一般社団法人日本貨物検数協会",
+    "corporateNumber": "4010005014759",
+    "isOther": false,
+    "recipientTotal": 173416000,
+    "contractSummary": "その他",
+    "amount": 173416000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46197
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "港湾荷役経費（株式会社上組他71社）",
+    "role": "輸入した麦を船からサイロまで搬送するための荷役等",
+    "blockTotal": null,
+    "name": "名港海運株式会社",
+    "corporateNumber": "6180001007509",
+    "isOther": false,
+    "recipientTotal": 132752000,
+    "contractSummary": "その他",
+    "amount": 132752000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46198
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "港湾荷役経費（株式会社上組他71社）",
+    "role": "輸入した麦を船からサイロまで搬送するための荷役等",
+    "blockTotal": null,
+    "name": "鈴与株式会社",
+    "corporateNumber": "2080001009460",
+    "isOther": false,
+    "recipientTotal": 124056000,
+    "contractSummary": "その他",
+    "amount": 124056000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46199
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "港湾荷役経費（株式会社上組他71社）",
+    "role": "輸入した麦を船からサイロまで搬送するための荷役等",
+    "blockTotal": null,
+    "name": "一般財団法人日本穀物検定協会",
+    "corporateNumber": "3010005018629",
+    "isOther": false,
+    "recipientTotal": 106507000,
+    "contractSummary": "その他",
+    "amount": 106507000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46200
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "品位等検査経費（一般財団法人日本穀物検定協会他1社）",
+    "role": "輸入麦の水分、タンパク質の含有量等の品位が契約規格を満たしているかを検査する経費",
+    "blockTotal": 248547000,
+    "name": "一般財団法人日本穀物検定協会",
+    "corporateNumber": "3010005018629",
+    "isOther": false,
+    "recipientTotal": 144457000,
+    "contractSummary": "その他",
+    "amount": 144457000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46201
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "品位等検査経費（一般財団法人日本穀物検定協会他1社）",
+    "role": "輸入麦の水分、タンパク質の含有量等の品位が契約規格を満たしているかを検査する経費",
+    "blockTotal": null,
+    "name": "一般社団法人日本貨物検数協会",
+    "corporateNumber": "4010005014759",
+    "isOther": false,
+    "recipientTotal": 104090000,
+    "contractSummary": "その他",
+    "amount": 104090000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46202
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "回送経費・くん蒸経費等（株式会社上組他27社）",
+    "role": "輸入麦を沖縄へ回送するための海上運賃等",
+    "blockTotal": 155402000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 26721000,
+    "contractSummary": "その他",
+    "amount": 26721000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46203
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "回送経費・くん蒸経費等（株式会社上組他27社）",
+    "role": "輸入麦を沖縄へ回送するための海上運賃等",
+    "blockTotal": null,
+    "name": "株式会社上組",
+    "corporateNumber": "6140001006951",
+    "isOther": false,
+    "recipientTotal": 22299000,
+    "contractSummary": "その他",
+    "amount": 22299000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46204
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "回送経費・くん蒸経費等（株式会社上組他27社）",
+    "role": "輸入麦を沖縄へ回送するための海上運賃等",
+    "blockTotal": null,
+    "name": "全農物流株式会社",
+    "corporateNumber": "3010001011918",
+    "isOther": false,
+    "recipientTotal": 20980000,
+    "contractSummary": "その他",
+    "amount": 20980000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46205
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "回送経費・くん蒸経費等（株式会社上組他27社）",
+    "role": "輸入麦を沖縄へ回送するための海上運賃等",
+    "blockTotal": null,
+    "name": "沖縄港運株式会社",
+    "corporateNumber": "6360001000255",
+    "isOther": false,
+    "recipientTotal": 18850000,
+    "contractSummary": "その他",
+    "amount": 18850000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46206
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "回送経費・くん蒸経費等（株式会社上組他27社）",
+    "role": "輸入麦を沖縄へ回送するための海上運賃等",
+    "blockTotal": null,
+    "name": "関東港業株式会社",
+    "corporateNumber": "7020001025871",
+    "isOther": false,
+    "recipientTotal": 11075000,
+    "contractSummary": "その他",
+    "amount": 11075000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46207
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "回送経費・くん蒸経費等（株式会社上組他27社）",
+    "role": "輸入麦を沖縄へ回送するための海上運賃等",
+    "blockTotal": null,
+    "name": "株式会社ニックン",
+    "corporateNumber": "7140001009920",
+    "isOther": false,
+    "recipientTotal": 9949000,
+    "contractSummary": "その他",
+    "amount": 9949000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46208
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "回送経費・くん蒸経費等（株式会社上組他27社）",
+    "role": "輸入麦を沖縄へ回送するための海上運賃等",
+    "blockTotal": null,
+    "name": "池田興業株式会社",
+    "corporateNumber": "9290801005094",
+    "isOther": false,
+    "recipientTotal": 9920000,
+    "contractSummary": "その他",
+    "amount": 9920000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46209
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "回送経費・くん蒸経費等（株式会社上組他27社）",
+    "role": "輸入麦を沖縄へ回送するための海上運賃等",
+    "blockTotal": null,
+    "name": "テクノ化成株式会社",
+    "corporateNumber": "5140001002027",
+    "isOther": false,
+    "recipientTotal": 9465000,
+    "contractSummary": "その他",
+    "amount": 9465000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46210
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "回送経費・くん蒸経費等（株式会社上組他27社）",
+    "role": "輸入麦を沖縄へ回送するための海上運賃等",
+    "blockTotal": null,
+    "name": "中部資材株式会社",
+    "corporateNumber": "1180001006837",
+    "isOther": false,
+    "recipientTotal": 9184000,
+    "contractSummary": "その他",
+    "amount": 9184000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46211
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "回送経費・くん蒸経費等（株式会社上組他27社）",
+    "role": "輸入麦を沖縄へ回送するための海上運賃等",
+    "blockTotal": null,
+    "name": "上組海運株式会社",
+    "corporateNumber": "8140001006958",
+    "isOther": false,
+    "recipientTotal": 8804000,
+    "contractSummary": "その他",
+    "amount": 8804000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46212
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "回送経費・くん蒸経費等（株式会社上組他27社）",
+    "role": "輸入麦を沖縄へ回送するための海上運賃等",
+    "blockTotal": null,
+    "name": "琉球海運株式会社",
+    "corporateNumber": "3360001002270",
+    "isOther": false,
+    "recipientTotal": 8155000,
+    "contractSummary": "その他",
+    "amount": 8155000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      46213
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社 他13社）",
+    "role": "①輸入国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": 257370477000,
+    "name": "丸紅株式会社",
+    "corporateNumber": "9010001008776",
+    "isOther": false,
+    "recipientTotal": 64948783000,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港にまでの輸送及び本邦輸入港における引渡等（一般輸入）",
+    "amount": 44257901000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 11,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44425
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社 他13社）",
+    "role": "①輸入国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "丸紅株式会社",
+    "corporateNumber": "9010001008776",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港にまでの輸送及び本邦輸入港における引渡等（SBS輸入）",
+    "amount": 10589659000,
+    "contractMethod": "その他",
+    "bidders": 17,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44426
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社 他13社）",
+    "role": "①輸入国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "丸紅株式会社",
+    "corporateNumber": "9010001008776",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港にまでの輸送及び本邦輸入港における引渡等（一般輸入・SBS輸入）",
+    "amount": 10101223000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44427
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社 他13社）",
+    "role": "①輸入国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "ＣＺＬ株式会社",
+    "corporateNumber": "1010001038070",
+    "isOther": false,
+    "recipientTotal": 57873325000,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港にまでの輸送及び本邦輸入港における引渡等（一般輸入）",
+    "amount": 33200305000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 11,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44428
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社 他13社）",
+    "role": "①輸入国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "ＣＺＬ株式会社",
+    "corporateNumber": "1010001038070",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港にまでの輸送及び本邦輸入港における引渡等（一般輸入・SBS輸入）",
+    "amount": 18467846000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44429
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社 他13社）",
+    "role": "①輸入国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "ＣＺＬ株式会社",
+    "corporateNumber": "1010001038070",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港にまでの輸送及び本邦輸入港における引渡等（SBS輸入）",
+    "amount": 6205174000,
+    "contractMethod": "その他",
+    "bidders": 17,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44430
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社 他13社）",
+    "role": "①輸入国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "三井物産株式会社",
+    "corporateNumber": "1010001008767",
+    "isOther": false,
+    "recipientTotal": 39663131000,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港にまでの輸送及び本邦輸入港における引渡等（一般輸入）",
+    "amount": 18158261000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 11,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44431
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社 他13社）",
+    "role": "①輸入国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "三井物産株式会社",
+    "corporateNumber": "1010001008767",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港にまでの輸送及び本邦輸入港における引渡等（一般輸入）",
+    "amount": 12757320000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44432
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社 他13社）",
+    "role": "①輸入国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "三井物産株式会社",
+    "corporateNumber": "1010001008767",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港にまでの輸送及び本邦輸入港における引渡等（SBS輸入）",
+    "amount": 8747550000,
+    "contractMethod": "その他",
+    "bidders": 17,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44433
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社 他13社）",
+    "role": "①輸入国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "三菱商事株式会社",
+    "corporateNumber": "5010001008771",
+    "isOther": false,
+    "recipientTotal": 38723211000,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港にまでの輸送及び本邦輸入港における引渡等（一般輸入）",
+    "amount": 19519102000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 11,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44434
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社 他13社）",
+    "role": "①輸入国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "三菱商事株式会社",
+    "corporateNumber": "5010001008771",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港にまでの輸送及び本邦輸入港における引渡等（SBS輸入）",
+    "amount": 10959539000,
+    "contractMethod": "その他",
+    "bidders": 17,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44435
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社 他13社）",
+    "role": "①輸入国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "三菱商事株式会社",
+    "corporateNumber": "5010001008771",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港にまでの輸送及び本邦輸入港における引渡等（一般輸入・SBS輸入）",
+    "amount": 8244570000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44436
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社 他13社）",
+    "role": "①輸入国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "伊藤忠商事株式会社",
+    "corporateNumber": "7120001077358",
+    "isOther": false,
+    "recipientTotal": 27982498000,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港にまでの輸送及び本邦輸入港における引渡等（SBS輸入）",
+    "amount": 11068075000,
+    "contractMethod": "その他",
+    "bidders": 17,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44437
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社 他13社）",
+    "role": "①輸入国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "伊藤忠商事株式会社",
+    "corporateNumber": "7120001077358",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港にまでの輸送及び本邦輸入港における引渡等（一般輸入）",
+    "amount": 8771977000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 11,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44438
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社 他13社）",
+    "role": "①輸入国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "伊藤忠商事株式会社",
+    "corporateNumber": "7120001077358",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港にまでの輸送及び本邦輸入港における引渡等（一般輸入・SBS輸入）",
+    "amount": 8142446000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44439
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社 他13社）",
+    "role": "①輸入国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "カーギルジャパン合同会社",
+    "corporateNumber": "7010001034873",
+    "isOther": false,
+    "recipientTotal": 15518142000,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港にまでの輸送及び本邦輸入港における引渡等（一般輸入）",
+    "amount": 8368284000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 11,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44440
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社 他13社）",
+    "role": "①輸入国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "カーギルジャパン合同会社",
+    "corporateNumber": "7010001034873",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港にまでの輸送及び本邦輸入港における引渡等（一般輸入・SBS輸入）",
+    "amount": 4247188000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44441
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社 他13社）",
+    "role": "①輸入国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "カーギルジャパン合同会社",
+    "corporateNumber": "7010001034873",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港にまでの輸送及び本邦輸入港における引渡等（SBS輸入）",
+    "amount": 2902670000,
+    "contractMethod": "その他",
+    "bidders": 17,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44442
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社 他13社）",
+    "role": "①輸入国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "シー・ビー・エイチ・グレイン・ジャパン株式会社",
+    "corporateNumber": "9010001121166",
+    "isOther": false,
+    "recipientTotal": 8746453000,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港にまでの輸送及び本邦輸入港における引渡等（一般輸入）",
+    "amount": 7150802000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 11,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44443
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社 他13社）",
+    "role": "①輸入国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "シー・ビー・エイチ・グレイン・ジャパン株式会社",
+    "corporateNumber": "9010001121166",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港にまでの輸送及び本邦輸入港における引渡等（一般輸入）",
+    "amount": 1595651000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44444
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社 他13社）",
+    "role": "①輸入国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "住友商事株式会社",
+    "corporateNumber": "1010001008692",
+    "isOther": false,
+    "recipientTotal": 2046306000,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港にまでの輸送及び本邦輸入港における引渡等（SBS輸入）",
+    "amount": 1053023000,
+    "contractMethod": "その他",
+    "bidders": 17,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44445
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社 他13社）",
+    "role": "①輸入国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "住友商事株式会社",
+    "corporateNumber": "1010001008692",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港にまでの輸送及び本邦輸入港における引渡等（SBS輸入）",
+    "amount": 993283000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44446
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社 他13社）",
+    "role": "①輸入国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "株式会社バイテラ・ジャパン",
+    "corporateNumber": "1010001180649",
+    "isOther": false,
+    "recipientTotal": 1476220000,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港にまでの輸送及び本邦輸入港における引渡等（一般輸入）",
+    "amount": 1476220000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 11,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44447
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社 他13社）",
+    "role": "①輸入国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "双日株式会社",
+    "corporateNumber": "5010401049977",
+    "isOther": false,
+    "recipientTotal": 340757000,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港にまでの輸送及び本邦輸入港における引渡等（SBS輸入）",
+    "amount": 340757000,
+    "contractMethod": "その他",
+    "bidders": 17,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44448
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社 他13社）",
+    "role": "①輸入国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入における引渡し等",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 51651000,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港にまでの輸送及び本邦輸入港における引渡等（SBS輸入）",
+    "amount": 51651000,
+    "contractMethod": "その他",
+    "bidders": 17,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44449
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "製粉企業等（日清製粉株式会社他53社）",
+    "role": "食糧用輸入小麦を一定水準以上備蓄した場合に補助",
+    "blockTotal": 4007461000,
+    "name": "日清製粉株式会社",
+    "corporateNumber": "2010001074767",
+    "isOther": false,
+    "recipientTotal": 1467231000,
+    "contractSummary": "食糧用輸入小麦の保管",
+    "amount": 1467231000,
+    "contractMethod": "補助金等交付",
+    "bidders": 54,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44450
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "製粉企業等（日清製粉株式会社他53社）",
+    "role": "食糧用輸入小麦を一定水準以上備蓄した場合に補助",
+    "blockTotal": null,
+    "name": "株式会社ニップン",
+    "corporateNumber": "9011001017684",
+    "isOther": false,
+    "recipientTotal": 993832000,
+    "contractSummary": "食糧用輸入小麦の保管",
+    "amount": 993832000,
+    "contractMethod": "補助金等交付",
+    "bidders": 54,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44451
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "製粉企業等（日清製粉株式会社他53社）",
+    "role": "食糧用輸入小麦を一定水準以上備蓄した場合に補助",
+    "blockTotal": null,
+    "name": "昭和産業株式会社",
+    "corporateNumber": "3010001008690",
+    "isOther": false,
+    "recipientTotal": 550537000,
+    "contractSummary": "食糧用輸入小麦の保管",
+    "amount": 550537000,
+    "contractMethod": "補助金等交付",
+    "bidders": 54,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44452
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "製粉企業等（日清製粉株式会社他53社）",
+    "role": "食糧用輸入小麦を一定水準以上備蓄した場合に補助",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 338812000,
+    "contractSummary": "食糧用輸入小麦の保管",
+    "amount": 338812000,
+    "contractMethod": "補助金等交付",
+    "bidders": 54,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44453
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "製粉企業等（日清製粉株式会社他53社）",
+    "role": "食糧用輸入小麦を一定水準以上備蓄した場合に補助",
+    "blockTotal": null,
+    "name": "日東富士製粉株式会社",
+    "corporateNumber": "3010001034893",
+    "isOther": false,
+    "recipientTotal": 302099000,
+    "contractSummary": "食糧用輸入小麦の保管",
+    "amount": 302099000,
+    "contractMethod": "補助金等交付",
+    "bidders": 54,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44454
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "製粉企業等（日清製粉株式会社他53社）",
+    "role": "食糧用輸入小麦を一定水準以上備蓄した場合に補助",
+    "blockTotal": null,
+    "name": "千葉製粉株式会社",
+    "corporateNumber": "7040001004683",
+    "isOther": false,
+    "recipientTotal": 125169000,
+    "contractSummary": "食糧用輸入小麦の保管",
+    "amount": 125169000,
+    "contractMethod": "補助金等交付",
+    "bidders": 54,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44455
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "製粉企業等（日清製粉株式会社他53社）",
+    "role": "食糧用輸入小麦を一定水準以上備蓄した場合に補助",
+    "blockTotal": null,
+    "name": "鳥越製粉株式会社",
+    "corporateNumber": "5290001055183",
+    "isOther": false,
+    "recipientTotal": 79698000,
+    "contractSummary": "食糧用輸入小麦の保管",
+    "amount": 79698000,
+    "contractMethod": "補助金等交付",
+    "bidders": 54,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44456
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "製粉企業等（日清製粉株式会社他53社）",
+    "role": "食糧用輸入小麦を一定水準以上備蓄した場合に補助",
+    "blockTotal": null,
+    "name": "株式会社増田製粉所",
+    "corporateNumber": "6140001016851",
+    "isOther": false,
+    "recipientTotal": 45254000,
+    "contractSummary": "食糧用輸入小麦の保管",
+    "amount": 45254000,
+    "contractMethod": "補助金等交付",
+    "bidders": 54,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44457
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "製粉企業等（日清製粉株式会社他53社）",
+    "role": "食糧用輸入小麦を一定水準以上備蓄した場合に補助",
+    "blockTotal": null,
+    "name": "熊本製粉株式会社",
+    "corporateNumber": "7330001001453",
+    "isOther": false,
+    "recipientTotal": 44202000,
+    "contractSummary": "食糧用輸入小麦の保管",
+    "amount": 44202000,
+    "contractMethod": "補助金等交付",
+    "bidders": 54,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44458
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "製粉企業等（日清製粉株式会社他53社）",
+    "role": "食糧用輸入小麦を一定水準以上備蓄した場合に補助",
+    "blockTotal": null,
+    "name": "飯坂製粉株式会社",
+    "corporateNumber": "9120101041229",
+    "isOther": false,
+    "recipientTotal": 30746000,
+    "contractSummary": "食糧用輸入小麦の保管",
+    "amount": 30746000,
+    "contractMethod": "補助金等交付",
+    "bidders": 54,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44459
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "製粉企業等（日清製粉株式会社他53社）",
+    "role": "食糧用輸入小麦を一定水準以上備蓄した場合に補助",
+    "blockTotal": null,
+    "name": "柄木田製粉株式会社",
+    "corporateNumber": "3100001000688",
+    "isOther": false,
+    "recipientTotal": 29881000,
+    "contractSummary": "食糧用輸入小麦の保管",
+    "amount": 29881000,
+    "contractMethod": "補助金等交付",
+    "bidders": 54,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44460
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "検量人（一般財団法人日本穀物検定協会他１社）",
+    "role": "食糧用輸入小麦の備蓄数量の確認に要する経費",
+    "blockTotal": 19784000,
+    "name": "一般財団法人日本穀物検定協会",
+    "corporateNumber": "3010005018629",
+    "isOther": false,
+    "recipientTotal": 19533000,
+    "contractSummary": "食糧用輸入小麦の在庫確認",
+    "amount": 19533000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44461
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "検量人（一般財団法人日本穀物検定協会他１社）",
+    "role": "食糧用輸入小麦の備蓄数量の確認に要する経費",
+    "blockTotal": null,
+    "name": "一般社団法人全沖縄検数協会",
+    "corporateNumber": "9360005004332",
+    "isOther": false,
+    "recipientTotal": 251000,
+    "contractSummary": "食糧用輸入小麦の在庫確認",
+    "amount": 251000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44462
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "検査機関（一般財団法人日本穀物検定協会他１社）",
+    "role": "新たな輸入先国の小麦の安全性検査に要する経費",
+    "blockTotal": 19407000,
+    "name": "一般財団法人日本穀物検定協会",
+    "corporateNumber": "3010005018629",
+    "isOther": false,
+    "recipientTotal": 12473000,
+    "contractSummary": "輸入小麦に係る残留農薬等の安全性検査",
+    "amount": 12473000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44463
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "検査機関（一般財団法人日本穀物検定協会他１社）",
+    "role": "新たな輸入先国の小麦の安全性検査に要する経費",
+    "blockTotal": null,
+    "name": "日本環境科学株式会社",
+    "corporateNumber": "4390001001525",
+    "isOther": false,
+    "recipientTotal": 6934000,
+    "contractSummary": "輸入小麦に係る残留農薬等の安全性検査",
+    "amount": 6934000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 4,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44464
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "調査会社（アイ・シー・ネット株式会社）",
+    "role": "小麦の輸入先国の多元化に向けた調査に要する経費",
+    "blockTotal": 5962000,
+    "name": "アイ・シー・ネット株式会社",
+    "corporateNumber": "6030001000271",
+    "isOther": false,
+    "recipientTotal": 5962000,
+    "contractSummary": "小麦の輸入先国の多元化に向けた調査業務",
+    "amount": 5962000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44465
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "検査機関（一般社団法人日本貨物検数協会 他1社）",
+    "role": "輸入小麦の試料採取および濃度測定業務に要する経費",
+    "blockTotal": 4545200,
+    "name": "一般財団法人日本穀物検定協会",
+    "corporateNumber": "3010005018629",
+    "isOther": false,
+    "recipientTotal": 2296800,
+    "contractSummary": "輸入小麦中のカビ毒（T-2、HT-2及びDAS）の濃度測定業務",
+    "amount": 2296800,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44466
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "検査機関（一般社団法人日本貨物検数協会 他1社）",
+    "role": "輸入小麦の試料採取および濃度測定業務に要する経費",
+    "blockTotal": null,
+    "name": "一般社団法人日本貨物検数協会",
+    "corporateNumber": "4010005014759",
+    "isOther": false,
+    "recipientTotal": 2248400,
+    "contractSummary": "輸入小麦の試料採取（サンプリング）業務",
+    "amount": 2248400,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44467
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "検査機関（一般財団法人日本穀物検定協会）",
+    "role": "輸入小麦中の麦角アルカロイドの濃度分析業務",
+    "blockTotal": 4312000,
+    "name": "一般財団法人日本穀物検定協会",
+    "corporateNumber": "3010005018629",
+    "isOther": false,
+    "recipientTotal": 4312000,
+    "contractSummary": "輸入小麦中のカビ毒（麦角アルカロイド）の濃度分析業務",
+    "amount": 4312000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44468
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "安全性検査経費（一般財団法人日本穀物検定協会他１社）",
+    "role": "輸入商社に義務付けている食品衛生法に基づく残留農薬等の検査に係る経費",
+    "blockTotal": 406746000,
+    "name": "海外貨物検査株式会社",
+    "corporateNumber": "5010001040519",
+    "isOther": false,
+    "recipientTotal": 287812000,
+    "contractSummary": "その他",
+    "amount": 287812000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44469
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "安全性検査経費（一般財団法人日本穀物検定協会他１社）",
+    "role": "輸入商社に義務付けている食品衛生法に基づく残留農薬等の検査に係る経費",
+    "blockTotal": null,
+    "name": "一般財団法人日本穀物検定協会",
+    "corporateNumber": "3010005018629",
+    "isOther": false,
+    "recipientTotal": 118934000,
+    "contractSummary": "その他",
+    "amount": 118934000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44470
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "港湾荷役経費（株式会社上組他57社）",
+    "role": "輸入した麦を船からサイロまで搬送するための荷役経費等",
+    "blockTotal": 5751633000,
+    "name": "株式会社上組",
+    "corporateNumber": "6140001006951",
+    "isOther": false,
+    "recipientTotal": 1643299000,
+    "contractSummary": "その他",
+    "amount": 1643299000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44471
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "港湾荷役経費（株式会社上組他57社）",
+    "role": "輸入した麦を船からサイロまで搬送するための荷役経費等",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 931816000,
+    "contractSummary": "その他",
+    "amount": 931816000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44472
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "港湾荷役経費（株式会社上組他57社）",
+    "role": "輸入した麦を船からサイロまで搬送するための荷役経費等",
+    "blockTotal": null,
+    "name": "日清サイロ株式会社",
+    "corporateNumber": "2010001073356",
+    "isOther": false,
+    "recipientTotal": 850785000,
+    "contractSummary": "その他",
+    "amount": 850785000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44473
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "港湾荷役経費（株式会社上組他57社）",
+    "role": "輸入した麦を船からサイロまで搬送するための荷役経費等",
+    "blockTotal": null,
+    "name": "株式会社ニップン",
+    "corporateNumber": "9011001017684",
+    "isOther": false,
+    "recipientTotal": 547977000,
+    "contractSummary": "その他",
+    "amount": 547977000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44474
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "港湾荷役経費（株式会社上組他57社）",
+    "role": "輸入した麦を船からサイロまで搬送するための荷役経費等",
+    "blockTotal": null,
+    "name": "千葉共同サイロ株式会社",
+    "corporateNumber": "4040001004645",
+    "isOther": false,
+    "recipientTotal": 500284000,
+    "contractSummary": "その他",
+    "amount": 500284000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44475
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "港湾荷役経費（株式会社上組他57社）",
+    "role": "輸入した麦を船からサイロまで搬送するための荷役経費等",
+    "blockTotal": null,
+    "name": "一般財団法人日本穀物検定協会",
+    "corporateNumber": "3010005018629",
+    "isOther": false,
+    "recipientTotal": 279752000,
+    "contractSummary": "その他",
+    "amount": 279752000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44476
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "港湾荷役経費（株式会社上組他57社）",
+    "role": "輸入した麦を船からサイロまで搬送するための荷役経費等",
+    "blockTotal": null,
+    "name": "日本通運株式会社",
+    "corporateNumber": "4010401022860",
+    "isOther": false,
+    "recipientTotal": 270932000,
+    "contractSummary": "その他",
+    "amount": 270932000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44477
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "港湾荷役経費（株式会社上組他57社）",
+    "role": "輸入した麦を船からサイロまで搬送するための荷役経費等",
+    "blockTotal": null,
+    "name": "丸全昭和運輸株式会社",
+    "corporateNumber": "8020001028881",
+    "isOther": false,
+    "recipientTotal": 269423000,
+    "contractSummary": "その他",
+    "amount": 269423000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44478
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "港湾荷役経費（株式会社上組他57社）",
+    "role": "輸入した麦を船からサイロまで搬送するための荷役経費等",
+    "blockTotal": null,
+    "name": "名港海運株式会社",
+    "corporateNumber": "6180001007509",
+    "isOther": false,
+    "recipientTotal": 184775000,
+    "contractSummary": "その他",
+    "amount": 184775000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44479
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "港湾荷役経費（株式会社上組他57社）",
+    "role": "輸入した麦を船からサイロまで搬送するための荷役経費等",
+    "blockTotal": null,
+    "name": "鈴與株式会社",
+    "corporateNumber": "2080001009460",
+    "isOther": false,
+    "recipientTotal": 143923000,
+    "contractSummary": "その他",
+    "amount": 143923000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44480
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "港湾荷役経費（株式会社上組他57社）",
+    "role": "輸入した麦を船からサイロまで搬送するための荷役経費等",
+    "blockTotal": null,
+    "name": "大阪港埠頭ターミナル株式会社",
+    "corporateNumber": "4120001030113",
+    "isOther": false,
+    "recipientTotal": 128667000,
+    "contractSummary": "その他",
+    "amount": 128667000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44481
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "品位等検査経費（一般財団法人日本穀物検定協会他１社）",
+    "role": "輸入麦の水分、たんぱく質の含有量等の品位が契約規格を満たしているかを検査する経費",
+    "blockTotal": 289116000,
+    "name": "一般財団法人日本穀物検定協会",
+    "corporateNumber": "3010005018629",
+    "isOther": false,
+    "recipientTotal": 190422000,
+    "contractSummary": "その他",
+    "amount": 190422000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44482
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "品位等検査経費（一般財団法人日本穀物検定協会他１社）",
+    "role": "輸入麦の水分、たんぱく質の含有量等の品位が契約規格を満たしているかを検査する経費",
+    "blockTotal": null,
+    "name": "一般社団法人日本貨物検数協会",
+    "corporateNumber": "4010005014759",
+    "isOther": false,
+    "recipientTotal": 98694000,
+    "contractSummary": "その他",
+    "amount": 98694000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44483
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "回送経費・くん蒸経費等（株式会社上組他21社）",
+    "role": "輸入麦を沖縄へ回送するための海上運賃等",
+    "blockTotal": 145666000,
+    "name": "上組海運株式会社",
+    "corporateNumber": "8140001006958",
+    "isOther": false,
+    "recipientTotal": 73504000,
+    "contractSummary": "その他",
+    "amount": 73504000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44484
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "回送経費・くん蒸経費等（株式会社上組他21社）",
+    "role": "輸入麦を沖縄へ回送するための海上運賃等",
+    "blockTotal": null,
+    "name": "全農物流株式会社",
+    "corporateNumber": "3010001011918",
+    "isOther": false,
+    "recipientTotal": 25203000,
+    "contractSummary": "その他",
+    "amount": 25203000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44485
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "回送経費・くん蒸経費等（株式会社上組他21社）",
+    "role": "輸入麦を沖縄へ回送するための海上運賃等",
+    "blockTotal": null,
+    "name": "琉球海運株式会社",
+    "corporateNumber": "3360001002270",
+    "isOther": false,
+    "recipientTotal": 21967000,
+    "contractSummary": "その他",
+    "amount": 21967000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44486
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "回送経費・くん蒸経費等（株式会社上組他21社）",
+    "role": "輸入麦を沖縄へ回送するための海上運賃等",
+    "blockTotal": null,
+    "name": "池田興業株式会社",
+    "corporateNumber": "9290801005094",
+    "isOther": false,
+    "recipientTotal": 6369000,
+    "contractSummary": "その他",
+    "amount": 6369000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44487
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "回送経費・くん蒸経費等（株式会社上組他21社）",
+    "role": "輸入麦を沖縄へ回送するための海上運賃等",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 5122000,
+    "contractSummary": "その他",
+    "amount": 5122000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44488
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "回送経費・くん蒸経費等（株式会社上組他21社）",
+    "role": "輸入麦を沖縄へ回送するための海上運賃等",
+    "blockTotal": null,
+    "name": "中部資材株式会社",
+    "corporateNumber": "1180001006837",
+    "isOther": false,
+    "recipientTotal": 3277000,
+    "contractSummary": "その他",
+    "amount": 3277000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44489
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "回送経費・くん蒸経費等（株式会社上組他21社）",
+    "role": "輸入麦を沖縄へ回送するための海上運賃等",
+    "blockTotal": null,
+    "name": "三光化学工業株式会社",
+    "corporateNumber": "4021001008051",
+    "isOther": false,
+    "recipientTotal": 2718000,
+    "contractSummary": "その他",
+    "amount": 2718000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44490
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "回送経費・くん蒸経費等（株式会社上組他21社）",
+    "role": "輸入麦を沖縄へ回送するための海上運賃等",
+    "blockTotal": null,
+    "name": "共立サニタリー株式会社",
+    "corporateNumber": "3290001002988",
+    "isOther": false,
+    "recipientTotal": 2143000,
+    "contractSummary": "その他",
+    "amount": 2143000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44491
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "回送経費・くん蒸経費等（株式会社上組他21社）",
+    "role": "輸入麦を沖縄へ回送するための海上運賃等",
+    "blockTotal": null,
+    "name": "関東港業株式会社",
+    "corporateNumber": "7020001025871",
+    "isOther": false,
+    "recipientTotal": 1946000,
+    "contractSummary": "その他",
+    "amount": 1946000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44492
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "回送経費・くん蒸経費等（株式会社上組他21社）",
+    "role": "輸入麦を沖縄へ回送するための海上運賃等",
+    "blockTotal": null,
+    "name": "デゲシュ・ジャパン株式会社",
+    "corporateNumber": "5030001036845",
+    "isOther": false,
+    "recipientTotal": 1817000,
+    "contractSummary": "その他",
+    "amount": 1817000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44493
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "回送経費・くん蒸経費等（株式会社上組他21社）",
+    "role": "輸入麦を沖縄へ回送するための海上運賃等",
+    "blockTotal": null,
+    "name": "テクノ化成株式会社",
+    "corporateNumber": "5140001002027",
+    "isOther": false,
+    "recipientTotal": 1600000,
+    "contractSummary": "その他",
+    "amount": 1600000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      44494
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入港における引渡し等",
+    "blockTotal": 255933052000,
+    "name": "丸紅株式会社",
+    "corporateNumber": "9010001008776",
+    "isOther": false,
+    "recipientTotal": 76320794000,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（一般輸入）",
+    "amount": 49161431000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 11,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44385
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入港における引渡し等",
+    "blockTotal": null,
+    "name": "丸紅株式会社",
+    "corporateNumber": "9010001008776",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（一般輸入・SBS輸入）",
+    "amount": 14080170000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44386
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入港における引渡し等",
+    "blockTotal": null,
+    "name": "丸紅株式会社",
+    "corporateNumber": "9010001008776",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（SBS輸入）",
+    "amount": 13079193000,
+    "contractMethod": "その他",
+    "bidders": 11,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44387
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入港における引渡し等",
+    "blockTotal": null,
+    "name": "ＣＺＬ株式会社",
+    "corporateNumber": "1010001038070",
+    "isOther": false,
+    "recipientTotal": 76052240000,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（一般輸入）",
+    "amount": 38517167000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 11,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44388
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入港における引渡し等",
+    "blockTotal": null,
+    "name": "ＣＺＬ株式会社",
+    "corporateNumber": "1010001038070",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（一般輸入・SBS輸入）",
+    "amount": 25657274000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44389
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入港における引渡し等",
+    "blockTotal": null,
+    "name": "ＣＺＬ株式会社",
+    "corporateNumber": "1010001038070",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（SBS輸入）",
+    "amount": 11877799000,
+    "contractMethod": "その他",
+    "bidders": 11,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44390
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入港における引渡し等",
+    "blockTotal": null,
+    "name": "三井物産株式会社",
+    "corporateNumber": "1010001008767",
+    "isOther": false,
+    "recipientTotal": 37486647000,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（一般輸入）",
+    "amount": 21080176000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 11,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44391
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入港における引渡し等",
+    "blockTotal": null,
+    "name": "三井物産株式会社",
+    "corporateNumber": "1010001008767",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（一般輸入・SBS輸入）",
+    "amount": 8398989000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44392
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入港における引渡し等",
+    "blockTotal": null,
+    "name": "三井物産株式会社",
+    "corporateNumber": "1010001008767",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（SBS輸入）",
+    "amount": 8007482000,
+    "contractMethod": "その他",
+    "bidders": 11,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44393
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入港における引渡し等",
+    "blockTotal": null,
+    "name": "三菱商事フィナンシャルサービス株式会社",
+    "corporateNumber": "3010001012610",
+    "isOther": false,
+    "recipientTotal": 19613378000,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（一般輸入）",
+    "amount": 13917306000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 11,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44394
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入港における引渡し等",
+    "blockTotal": null,
+    "name": "三菱商事フィナンシャルサービス株式会社",
+    "corporateNumber": "3010001012610",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（SBS輸入）",
+    "amount": 5229246000,
+    "contractMethod": "その他",
+    "bidders": 11,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44395
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入港における引渡し等",
+    "blockTotal": null,
+    "name": "三菱商事フィナンシャルサービス株式会社",
+    "corporateNumber": "3010001012610",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（一般輸入・SBS輸入）",
+    "amount": 466826000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44396
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入港における引渡し等",
+    "blockTotal": null,
+    "name": "カーギルジャパン合同会社",
+    "corporateNumber": "7010001034873",
+    "isOther": false,
+    "recipientTotal": 19010045000,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（一般輸入）",
+    "amount": 12407329000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 11,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44397
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入港における引渡し等",
+    "blockTotal": null,
+    "name": "カーギルジャパン合同会社",
+    "corporateNumber": "7010001034873",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（SBS輸入）",
+    "amount": 4762131000,
+    "contractMethod": "その他",
+    "bidders": 11,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44398
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入港における引渡し等",
+    "blockTotal": null,
+    "name": "カーギルジャパン合同会社",
+    "corporateNumber": "7010001034873",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（一般輸入・SBS輸入）",
+    "amount": 1840585000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44399
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入港における引渡し等",
+    "blockTotal": null,
+    "name": "三菱商事株式会社",
+    "corporateNumber": "5010001008771",
+    "isOther": false,
+    "recipientTotal": 16486198000,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（一般輸入・SBS輸入）",
+    "amount": 14532836000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44400
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入港における引渡し等",
+    "blockTotal": null,
+    "name": "三菱商事株式会社",
+    "corporateNumber": "5010001008771",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（一般輸入）",
+    "amount": 1580523000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 11,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44401
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入港における引渡し等",
+    "blockTotal": null,
+    "name": "三菱商事株式会社",
+    "corporateNumber": "5010001008771",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（SBS輸入）",
+    "amount": 372839000,
+    "contractMethod": "その他",
+    "bidders": 11,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44402
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入港における引渡し等",
+    "blockTotal": null,
+    "name": "伊藤忠商事株式会社",
+    "corporateNumber": "7120001077358",
+    "isOther": false,
+    "recipientTotal": 8715890000,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（SBS輸入）",
+    "amount": 7232370000,
+    "contractMethod": "その他",
+    "bidders": 11,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44403
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入港における引渡し等",
+    "blockTotal": null,
+    "name": "伊藤忠商事株式会社",
+    "corporateNumber": "7120001077358",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（一般輸入）",
+    "amount": 1224794000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 11,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44404
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入港における引渡し等",
+    "blockTotal": null,
+    "name": "伊藤忠商事株式会社",
+    "corporateNumber": "7120001077358",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（一般輸入・SBS輸入）",
+    "amount": 258726000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44405
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入港における引渡し等",
+    "blockTotal": null,
+    "name": "シー・ビー・エイチ・グレイン・ジャパン株式会社",
+    "corporateNumber": "9010001121166",
+    "isOther": false,
+    "recipientTotal": 1570482000,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（一般輸入）",
+    "amount": 1570482000,
+    "contractMethod": "指名競争契約（最低価格）",
+    "bidders": 11,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44406
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入港における引渡し等",
+    "blockTotal": null,
+    "name": "双日株式会社",
+    "corporateNumber": "5010401049977",
+    "isOther": false,
+    "recipientTotal": 355765000,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（SBS輸入）",
+    "amount": 355765000,
+    "contractMethod": "その他",
+    "bidders": 11,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44407
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入港における引渡し等",
+    "blockTotal": null,
+    "name": "兼松株式会社",
+    "corporateNumber": "7140001005647",
+    "isOther": false,
+    "recipientTotal": 141754000,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（SBS輸入）",
+    "amount": 128975000,
+    "contractMethod": "その他",
+    "bidders": 11,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44408
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入港における引渡し等",
+    "blockTotal": null,
+    "name": "兼松株式会社",
+    "corporateNumber": "7140001005647",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（一般・SBS輸入）",
+    "amount": 12779000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44409
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入港における引渡し等",
+    "blockTotal": null,
+    "name": "住友商事株式会社",
+    "corporateNumber": "1010001008692",
+    "isOther": false,
+    "recipientTotal": 91093000,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（SBS輸入）",
+    "amount": 91093000,
+    "contractMethod": "その他",
+    "bidders": 11,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44410
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入港における引渡し等",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 88766000,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（SBS輸入）",
+    "amount": 71674000,
+    "contractMethod": "その他",
+    "bidders": 11,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44411
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "輸入業者（丸紅株式会社他12社）",
+    "role": "①輸出国における現品の買付け\n②本邦輸入港までの輸送\n③本邦輸入港における引渡し等",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": null,
+    "contractSummary": "輸出国における現品の買付け、本邦輸入港までの輸送及び本邦輸入港における引渡等（一般・SBS輸入）",
+    "amount": 17092000,
+    "contractMethod": "国庫債務負担行為等",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44412
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "製粉企業等（日清製粉株式会社他52社）",
+    "role": "食糧用輸入小麦を一定水準以上備蓄した場合に補助",
+    "blockTotal": 3976704000,
+    "name": "日清製粉株式会社",
+    "corporateNumber": "2010001074767",
+    "isOther": false,
+    "recipientTotal": 1414895000,
+    "contractSummary": "食糧用輸入小麦の保管",
+    "amount": 1414895000,
+    "contractMethod": "補助金等交付",
+    "bidders": 53,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44413
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "製粉企業等（日清製粉株式会社他52社）",
+    "role": "食糧用輸入小麦を一定水準以上備蓄した場合に補助",
+    "blockTotal": null,
+    "name": "株式会社ニップン",
+    "corporateNumber": "9011001017684",
+    "isOther": false,
+    "recipientTotal": 1038065000,
+    "contractSummary": "食糧用輸入小麦の保管",
+    "amount": 1038065000,
+    "contractMethod": "補助金等交付",
+    "bidders": 53,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44414
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "製粉企業等（日清製粉株式会社他52社）",
+    "role": "食糧用輸入小麦を一定水準以上備蓄した場合に補助",
+    "blockTotal": null,
+    "name": "昭和産業株式会社",
+    "corporateNumber": "3010001008690",
+    "isOther": false,
+    "recipientTotal": 519167000,
+    "contractSummary": "食糧用輸入小麦の保管",
+    "amount": 519167000,
+    "contractMethod": "補助金等交付",
+    "bidders": 53,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44415
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "製粉企業等（日清製粉株式会社他52社）",
+    "role": "食糧用輸入小麦を一定水準以上備蓄した場合に補助",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 337917000,
+    "contractSummary": "食糧用輸入小麦の保管",
+    "amount": 337917000,
+    "contractMethod": "補助金等交付",
+    "bidders": 53,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44416
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "製粉企業等（日清製粉株式会社他52社）",
+    "role": "食糧用輸入小麦を一定水準以上備蓄した場合に補助",
+    "blockTotal": null,
+    "name": "日東富士製粉株式会社",
+    "corporateNumber": "3010001034893",
+    "isOther": false,
+    "recipientTotal": 289697000,
+    "contractSummary": "食糧用輸入小麦の保管",
+    "amount": 289697000,
+    "contractMethod": "補助金等交付",
+    "bidders": 53,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44417
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "製粉企業等（日清製粉株式会社他52社）",
+    "role": "食糧用輸入小麦を一定水準以上備蓄した場合に補助",
+    "blockTotal": null,
+    "name": "千葉製粉株式会社",
+    "corporateNumber": "7040001004683",
+    "isOther": false,
+    "recipientTotal": 136116000,
+    "contractSummary": "食糧用輸入小麦の保管",
+    "amount": 136116000,
+    "contractMethod": "補助金等交付",
+    "bidders": 53,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44418
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "製粉企業等（日清製粉株式会社他52社）",
+    "role": "食糧用輸入小麦を一定水準以上備蓄した場合に補助",
+    "blockTotal": null,
+    "name": "鳥越製粉株式会社",
+    "corporateNumber": "5290001055183",
+    "isOther": false,
+    "recipientTotal": 80772000,
+    "contractSummary": "食糧用輸入小麦の保管",
+    "amount": 80772000,
+    "contractMethod": "補助金等交付",
+    "bidders": 53,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44419
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "製粉企業等（日清製粉株式会社他52社）",
+    "role": "食糧用輸入小麦を一定水準以上備蓄した場合に補助",
+    "blockTotal": null,
+    "name": "株式会社増田製粉所",
+    "corporateNumber": "6140001016851",
+    "isOther": false,
+    "recipientTotal": 45149000,
+    "contractSummary": "食糧用輸入小麦の保管",
+    "amount": 45149000,
+    "contractMethod": "補助金等交付",
+    "bidders": 53,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44420
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "製粉企業等（日清製粉株式会社他52社）",
+    "role": "食糧用輸入小麦を一定水準以上備蓄した場合に補助",
+    "blockTotal": null,
+    "name": "熊本製粉株式会社",
+    "corporateNumber": "7330001001453",
+    "isOther": false,
+    "recipientTotal": 43937000,
+    "contractSummary": "食糧用輸入小麦の保管",
+    "amount": 43937000,
+    "contractMethod": "補助金等交付",
+    "bidders": 53,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44421
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "製粉企業等（日清製粉株式会社他52社）",
+    "role": "食糧用輸入小麦を一定水準以上備蓄した場合に補助",
+    "blockTotal": null,
+    "name": "飯坂製粉株式会社",
+    "corporateNumber": "9120101041229",
+    "isOther": false,
+    "recipientTotal": 38507000,
+    "contractSummary": "食糧用輸入小麦の保管",
+    "amount": 38507000,
+    "contractMethod": "補助金等交付",
+    "bidders": 53,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44422
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "製粉企業等（日清製粉株式会社他52社）",
+    "role": "食糧用輸入小麦を一定水準以上備蓄した場合に補助",
+    "blockTotal": null,
+    "name": "柄木田製粉株式会社",
+    "corporateNumber": "3100001000688",
+    "isOther": false,
+    "recipientTotal": 32482000,
+    "contractSummary": "食糧用輸入小麦の保管",
+    "amount": 32482000,
+    "contractMethod": "補助金等交付",
+    "bidders": 53,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44423
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "検量人（一般財団法人日本穀物検定協会他１社）",
+    "role": "食糧用輸入小麦の備蓄数量の確認に要する経費",
+    "blockTotal": 21684000,
+    "name": "一般財団法人日本穀物検定協会",
+    "corporateNumber": "3010005018629",
+    "isOther": false,
+    "recipientTotal": 21408000,
+    "contractSummary": "食糧用輸入小麦の在庫確認",
+    "amount": 21408000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44424
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "検量人（一般財団法人日本穀物検定協会他１社）",
+    "role": "食糧用輸入小麦の備蓄数量の確認に要する経費",
+    "blockTotal": null,
+    "name": "一般社団法人全沖縄検数協会",
+    "corporateNumber": "9360005004332",
+    "isOther": false,
+    "recipientTotal": 276000,
+    "contractSummary": "食糧用輸入小麦の在庫確認",
+    "amount": 276000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44425
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "検査機関（一般財団法人日本穀物検定協会他１社）",
+    "role": "新たな輸入先国の小麦の安全性検査に要する経費",
+    "blockTotal": 18802000,
+    "name": "一般財団法人日本穀物検定協会",
+    "corporateNumber": "3010005018629",
+    "isOther": false,
+    "recipientTotal": 12198000,
+    "contractSummary": "輸入小麦に係る残留農薬等の安全性検査",
+    "amount": 12198000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 3,
+    "winRate": 85.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44426
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "検査機関（一般財団法人日本穀物検定協会他１社）",
+    "role": "新たな輸入先国の小麦の安全性検査に要する経費",
+    "blockTotal": null,
+    "name": "日本環境科学株式会社",
+    "corporateNumber": "4390001001525",
+    "isOther": false,
+    "recipientTotal": 6604000,
+    "contractSummary": "輸入小麦に係る残留農薬等の安全性検査",
+    "amount": 6604000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 4,
+    "winRate": 64.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44427
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "検査機関（一般社団法人日本貨物検数協会）",
+    "role": "輸入小麦の試料採取および濃度測定業務に要する経費",
+    "blockTotal": 14349000,
+    "name": "一般社団法人日本貨物検数協会",
+    "corporateNumber": "4010005014759",
+    "isOther": false,
+    "recipientTotal": 14349000,
+    "contractSummary": "輸入麦類の試料採取（サンプリング）業務",
+    "amount": 7476000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44428
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "検査機関（一般社団法人日本貨物検数協会）",
+    "role": "輸入小麦の試料採取および濃度測定業務に要する経費",
+    "blockTotal": null,
+    "name": "一般社団法人日本貨物検数協会",
+    "corporateNumber": "4010005014759",
+    "isOther": false,
+    "recipientTotal": null,
+    "contractSummary": "輸入麦類中のカビ毒（T-2、HT-2及びDAS）の濃度測定業務",
+    "amount": 6873000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 4,
+    "winRate": 80.3,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44429
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "検査機関（一般財団法人日本穀物検定協会）",
+    "role": "輸入小麦中の麦角アルカロイドの濃度分析業務",
+    "blockTotal": 10780000,
+    "name": "一般財団法人日本穀物検定協会",
+    "corporateNumber": "3010005018629",
+    "isOther": false,
+    "recipientTotal": 10780000,
+    "contractSummary": "輸入小麦中のカビ毒（麦角アルカロイド）の濃度分析業務",
+    "amount": 10780000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44430
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "調査会社（株式会社メロス）",
+    "role": "小麦の輸入先国の多元化に向けた調査に要する経費",
+    "blockTotal": 9232000,
+    "name": "株式会社メロス",
+    "corporateNumber": "7010001176146",
+    "isOther": false,
+    "recipientTotal": 9232000,
+    "contractSummary": "小麦の輸入先国の多元化に向けた調査業務",
+    "amount": 9232000,
+    "contractMethod": "一般競争契約（総合評価）",
+    "bidders": 4,
+    "winRate": 62.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44431
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "安全性検査経費（一般財団法人日本穀物検定協会他１社）",
+    "role": "輸入商社に義務付けている食品衛生法に基づく残留農薬等の検査に係る経費",
+    "blockTotal": 782941000,
+    "name": "一般財団法人日本穀物検定協会",
+    "corporateNumber": "3010005018629",
+    "isOther": false,
+    "recipientTotal": 400840000,
+    "contractSummary": "その他",
+    "amount": 400840000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44432
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "安全性検査経費（一般財団法人日本穀物検定協会他１社）",
+    "role": "輸入商社に義務付けている食品衛生法に基づく残留農薬等の検査に係る経費",
+    "blockTotal": null,
+    "name": "海外貨物検査株式会社",
+    "corporateNumber": "5010001040519",
+    "isOther": false,
+    "recipientTotal": 382101000,
+    "contractSummary": "その他",
+    "amount": 382101000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44433
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "港湾荷役経費（株式会社上組他58社）",
+    "role": "輸入した麦を船からサイロまで搬送するための荷役経費等",
+    "blockTotal": 8047619000,
+    "name": "株式会社上組",
+    "corporateNumber": "6140001006951",
+    "isOther": false,
+    "recipientTotal": 2092513000,
+    "contractSummary": "その他",
+    "amount": 2092513000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44434
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "港湾荷役経費（株式会社上組他58社）",
+    "role": "輸入した麦を船からサイロまで搬送するための荷役経費等",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 1731898000,
+    "contractSummary": "その他",
+    "amount": 1731898000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44435
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "港湾荷役経費（株式会社上組他58社）",
+    "role": "輸入した麦を船からサイロまで搬送するための荷役経費等",
+    "blockTotal": null,
+    "name": "日清サイロ株式会社",
+    "corporateNumber": "2010001073356",
+    "isOther": false,
+    "recipientTotal": 1226499000,
+    "contractSummary": "その他",
+    "amount": 1226499000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44436
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "港湾荷役経費（株式会社上組他58社）",
+    "role": "輸入した麦を船からサイロまで搬送するための荷役経費等",
+    "blockTotal": null,
+    "name": "千葉共同サイロ株式会社",
+    "corporateNumber": "4040001004645",
+    "isOther": false,
+    "recipientTotal": 796496000,
+    "contractSummary": "その他",
+    "amount": 796496000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44437
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "港湾荷役経費（株式会社上組他58社）",
+    "role": "輸入した麦を船からサイロまで搬送するための荷役経費等",
+    "blockTotal": null,
+    "name": "株式会社ニップン",
+    "corporateNumber": "9011001017684",
+    "isOther": false,
+    "recipientTotal": 739021000,
+    "contractSummary": "その他",
+    "amount": 739021000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44438
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "港湾荷役経費（株式会社上組他58社）",
+    "role": "輸入した麦を船からサイロまで搬送するための荷役経費等",
+    "blockTotal": null,
+    "name": "日本通運株式会社",
+    "corporateNumber": "4010401022860",
+    "isOther": false,
+    "recipientTotal": 316274000,
+    "contractSummary": "その他",
+    "amount": 316274000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44439
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "港湾荷役経費（株式会社上組他58社）",
+    "role": "輸入した麦を船からサイロまで搬送するための荷役経費等",
+    "blockTotal": null,
+    "name": "名港海運株式会社",
+    "corporateNumber": "6180001007509",
+    "isOther": false,
+    "recipientTotal": 308743000,
+    "contractSummary": "その他",
+    "amount": 308743000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44440
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "港湾荷役経費（株式会社上組他58社）",
+    "role": "輸入した麦を船からサイロまで搬送するための荷役経費等",
+    "blockTotal": null,
+    "name": "丸全昭和運輸株式会社",
+    "corporateNumber": "8020001028881",
+    "isOther": false,
+    "recipientTotal": 285202000,
+    "contractSummary": "その他",
+    "amount": 285202000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44441
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "港湾荷役経費（株式会社上組他58社）",
+    "role": "輸入した麦を船からサイロまで搬送するための荷役経費等",
+    "blockTotal": null,
+    "name": "一般財団法人日本穀物検定協会",
+    "corporateNumber": "3010005018629",
+    "isOther": false,
+    "recipientTotal": 238792000,
+    "contractSummary": "その他",
+    "amount": 238792000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44442
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "港湾荷役経費（株式会社上組他58社）",
+    "role": "輸入した麦を船からサイロまで搬送するための荷役経費等",
+    "blockTotal": null,
+    "name": "鈴與株式会社",
+    "corporateNumber": "2080001009460",
+    "isOther": false,
+    "recipientTotal": 174911000,
+    "contractSummary": "その他",
+    "amount": 174911000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44443
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "港湾荷役経費（株式会社上組他58社）",
+    "role": "輸入した麦を船からサイロまで搬送するための荷役経費等",
+    "blockTotal": null,
+    "name": "株式会社宇徳",
+    "corporateNumber": "1020001025489",
+    "isOther": false,
+    "recipientTotal": 137270000,
+    "contractSummary": "その他",
+    "amount": 137270000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44444
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "品位等検査経費（一般財団法人日本穀物検定協会他1社）",
+    "role": "輸入麦の水分、たんぱく質の含有量等の品位が契約規格を満たしているかどうかを検査する経費",
+    "blockTotal": 380184000,
+    "name": "一般財団法人日本穀物検定協会",
+    "corporateNumber": "3010005018629",
+    "isOther": false,
+    "recipientTotal": 273500000,
+    "contractSummary": "その他",
+    "amount": 273500000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44445
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "品位等検査経費（一般財団法人日本穀物検定協会他1社）",
+    "role": "輸入麦の水分、たんぱく質の含有量等の品位が契約規格を満たしているかどうかを検査する経費",
+    "blockTotal": null,
+    "name": "一般社団法人日本貨物検数協会",
+    "corporateNumber": "4010005014759",
+    "isOther": false,
+    "recipientTotal": 106684000,
+    "contractSummary": "その他",
+    "amount": 106684000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44446
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "回送経費・くん蒸経費等（上組海運株式会社他21社）",
+    "role": "輸入麦を沖縄へ回送するための海上運賃等",
+    "blockTotal": 210519000,
+    "name": "上組海運株式会社",
+    "corporateNumber": "8140001006958",
+    "isOther": false,
+    "recipientTotal": 50075000,
+    "contractSummary": "その他",
+    "amount": 50075000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44447
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "回送経費・くん蒸経費等（上組海運株式会社他21社）",
+    "role": "輸入麦を沖縄へ回送するための海上運賃等",
+    "blockTotal": null,
+    "name": "全農物流株式会社",
+    "corporateNumber": "3010001011918",
+    "isOther": false,
+    "recipientTotal": 39976000,
+    "contractSummary": "その他",
+    "amount": 39976000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44448
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "回送経費・くん蒸経費等（上組海運株式会社他21社）",
+    "role": "輸入麦を沖縄へ回送するための海上運賃等",
+    "blockTotal": null,
+    "name": "琉球海運株式会社",
+    "corporateNumber": "3360001002270",
+    "isOther": false,
+    "recipientTotal": 36875000,
+    "contractSummary": "その他",
+    "amount": 36875000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44449
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "回送経費・くん蒸経費等（上組海運株式会社他21社）",
+    "role": "輸入麦を沖縄へ回送するための海上運賃等",
+    "blockTotal": null,
+    "name": "関東港業株式会社",
+    "corporateNumber": "7020001025871",
+    "isOther": false,
+    "recipientTotal": 22727000,
+    "contractSummary": "その他",
+    "amount": 22727000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44450
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "回送経費・くん蒸経費等（上組海運株式会社他21社）",
+    "role": "輸入麦を沖縄へ回送するための海上運賃等",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 16946000,
+    "contractSummary": "その他",
+    "amount": 16946000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44451
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "回送経費・くん蒸経費等（上組海運株式会社他21社）",
+    "role": "輸入麦を沖縄へ回送するための海上運賃等",
+    "blockTotal": null,
+    "name": "株式会社ニックン",
+    "corporateNumber": "7140001009920",
+    "isOther": false,
+    "recipientTotal": 12799000,
+    "contractSummary": "その他",
+    "amount": 12799000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44452
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "回送経費・くん蒸経費等（上組海運株式会社他21社）",
+    "role": "輸入麦を沖縄へ回送するための海上運賃等",
+    "blockTotal": null,
+    "name": "中部資材株式会社",
+    "corporateNumber": "1180001006837",
+    "isOther": false,
+    "recipientTotal": 9123000,
+    "contractSummary": "その他",
+    "amount": 9123000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44453
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "回送経費・くん蒸経費等（上組海運株式会社他21社）",
+    "role": "輸入麦を沖縄へ回送するための海上運賃等",
+    "blockTotal": null,
+    "name": "池田興業株式会社",
+    "corporateNumber": "9290801005094",
+    "isOther": false,
+    "recipientTotal": 5884000,
+    "contractSummary": "その他",
+    "amount": 5884000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44454
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "回送経費・くん蒸経費等（上組海運株式会社他21社）",
+    "role": "輸入麦を沖縄へ回送するための海上運賃等",
+    "blockTotal": null,
+    "name": "テクノ化成株式会社",
+    "corporateNumber": "5140001002027",
+    "isOther": false,
+    "recipientTotal": 5629000,
+    "contractSummary": "その他",
+    "amount": 5629000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44455
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "回送経費・くん蒸経費等（上組海運株式会社他21社）",
+    "role": "輸入麦を沖縄へ回送するための海上運賃等",
+    "blockTotal": null,
+    "name": "株式会社ケミクレア",
+    "corporateNumber": "4010001037458",
+    "isOther": false,
+    "recipientTotal": 5564000,
+    "contractSummary": "その他",
+    "amount": 5564000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44456
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "回送経費・くん蒸経費等（上組海運株式会社他21社）",
+    "role": "輸入麦を沖縄へ回送するための海上運賃等",
+    "blockTotal": null,
+    "name": "関東燻蒸株式会社",
+    "corporateNumber": "1020001025852",
+    "isOther": false,
+    "recipientTotal": 4921000,
+    "contractSummary": "その他",
+    "amount": 4921000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      44457
+     ]
+    }
+   }
+  ]
+ },
+ "inspection": {
+  "2024": {
+   "selfCheck": "・　食糧用麦の輸入については、これまでに次のような見直しを実施。　①　平成22年10月　　ア　国が一定期間保有する備蓄方式を変更し、輸入された小麦を直ちに販売し、製粉企業に一定期間備蓄させる方式（即時販売方式）を導入。　　イ　国が行っていた配船を商社が行う方式に変更　②　平成24年11月　　　　輸入麦の品質管理を安全性と効率性の面からより適切に行うことができるよう残留農薬等検査の見直しを行い、安全性対策等経費を縮減。　③　平成25年5月　　　　SBS方式の利用拡大の観点から、最低申込数量、輸入港ごとの最低荷揚げ数量、輸入港数の制限を撤廃。　④　平成27年１月　　　　日豪EPAの発効に伴い、食糧用麦SBSの本船単位の輸入の対象銘柄にAH（オーストラリアン・ハード）及びAPW　（オーストラリアン・プレミアム・ホワイト）を追加。  ⑤　平成29年10月        製粉業の競争力を強化する観点から、全銘柄を対象にしたSBSカテゴリーⅢ（本船・コンテナ輸入）を新設。　⑥　平成30年12月　　　 TPP11協定の発効に伴い、小麦はカナダ、豪州にSBS方式の国別枠を、大麦はSBS方式のTPP枠を設定。　⑦　平成31年２月　　　 日EU・EPA協定の発効に伴い、小麦・大麦ともにSBS方式のEU枠を設定。　⑧　令和２年１月　　　 日米貿易協定の発効に伴い、小麦にSBS方式の米国枠を設定。・　食糧用麦の備蓄については、平成22年10月に、国が一定期間備蓄する方式から、輸入された麦を直ちに製粉企業等に販売し、民間備蓄する方式への見直しを実施。",
+   "improvementDirection": "・　食糧用麦の輸入については、実需者ニーズに見合った麦の安定的な供給が確保されるよう、引き続き適切な輸入の実施に努める。・　備蓄事業については、事業実施主体から提出される事業実施計画の内容を十分に審査した上で、引き続き適正な執行に努める。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "事業内容の一部改善",
+   "teamFindingDetail": "・アウトプットの活動実績について、当初見込みを下回っている。・前年度に引き続き執行率がやや低い水準となっている。",
+   "reflection": "現状通り",
+   "reflectionDetail": "・引き続き適正な執行に努める。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2024-4-1",
+    "sha256": "73aa5512b664cb78499c381e6fa3bc786e95500c166bc94f1f3def07f9f388db",
+    "records": [
+     2414
+    ]
+   }
+  },
+  "2025": {
+   "selfCheck": "・　食糧用麦の輸入については、これまでに次のような見直しを実施。　①　平成22年10月　　ア　国が一定期間保有する備蓄方式を変更し、輸入された小麦を直ちに販売し、製粉企業に一定期間備蓄させる方式（即時販売方式）を導入。　　イ　国が行っていた配船を商社が行う方式に変更　②　平成24年11月　　　　輸入麦の品質管理を安全性と効率性の面からより適切に行うことができるよう残留農薬等検査の見直しを行い、安全性対策等経費を縮減。　③　平成25年5月　　　　SBS方式の利用拡大の観点から、最低申込数量、輸入港ごとの最低荷揚げ数量、輸入港数の制限を撤廃。　④　平成27年１月　　　　日豪EPAの発効に伴い、食糧用麦SBSの本船単位の輸入の対象銘柄にAH（オーストラリアン・ハード）及びAPW　（オーストラリアン・プレミアム・ホワイト）を追加。  ⑤　平成29年10月        製粉業の競争力を強化する観点から、全銘柄を対象にしたSBSカテゴリーⅢ（本船・コンテナ輸入）を新設。　⑥　平成30年12月　　　 TPP11協定の発効に伴い、小麦はカナダ、豪州にSBS方式の国別枠を、大麦はSBS方式のTPP枠を設定。　⑦　平成31年２月　　　 日EU・EPA協定の発効に伴い、小麦・大麦ともにSBS方式のEU枠を設定。　⑧　令和２年１月　　　 日米貿易協定の発効に伴い、小麦にSBS方式の米国枠を設定。・　食糧用麦の備蓄については、平成22年10月に、国が一定期間備蓄する方式から、輸入された麦を直ちに製粉企業等に販売し、民間備蓄する方式への見直しを実施。",
+   "improvementDirection": "・　食糧用麦の輸入については、実需者ニーズに見合った麦の安定的な供給が確保されるよう、引き続き適切な輸入の実施に努める。・　備蓄事業については、事業実施主体から提出される事業実施計画の内容を十分に審査した上で、引き続き適正な執行に努める。",
+   "externalReviewTarget": "書面点検",
+   "externalReviewFinding": "・制度の運営コストにどれくらい費用がかかっているのかについての効率性目標、さらに日本の麦生産の振興にどの程度貢献しているか等、についてもアウトカム指標が追加されることを検討して欲しい。",
+   "teamFinding": "事業内容の一部改善",
+   "teamFindingDetail": "・アウトプット、短期アウトカムともに継続して良好であり、引き続き事業の効果的・効率的な実施に努めていただきたい。・外部有識者の指摘を踏まえた検討を行っていただきたい。",
+   "reflection": "現状通り",
+   "reflectionDetail": "本所見を含め、関係者の意見を幅広く伺いながら検討を進める。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2025-4-1",
+    "sha256": "93248128997ba9cef4ada8f49c4d012dcb5f6fbb72a9a3148e9c07d1ae98184d",
+    "records": [
+     2329
+    ]
+   }
+  },
+  "2026": {
+   "selfCheck": "【令和８年４月10日租税特別措置・補助金見直しに関する関係閣僚等及び副大臣会議で示された「点検の視点」に基づく自己点検】\n①　効果検証の強化\n　本事業の実施に当たっては、行政事業レビューにおいて成果目標（長期アウトカム）を、麦の需給を継続的に安定させるとともに、不測時にも迅速に備蓄小麦を放出できる体制を維持することで、国民生活と国民経済の安定を実現することとしている。\n　長期アウトカムの達成に向け、需要に応じた外国産食糧用麦の計画的な輸入・売渡し、及び麦の供給が不足する事態に備えた輸入小麦の適切な備蓄を短期アウトカムとして設定し、効果検証の結果や成果を麦の需給及び価格の安定を図るために活用している。\n　また、備蓄事業については、麦の供給が不足する事態に備え、食糧用輸入小麦の年間需要量の2.3か月分を備蓄（事業実施主体には1.8か月分を助成）することにより、食糧用小麦の安定供給、我が国の食料安全保障に寄与している。\n②　政策目的と手段の精査\n　食糧用麦の輸入については、平成22年に、輸入された小麦を国が製粉企業に直ちに販売する即時販売方式を導入した。食糧用麦の輸入区分については、従来の一般輸入方式やSBS輸入方式（カテゴリーⅠ及びⅡ）に加え、製粉企業等が原料調達において、より創意工夫を発揮できるよう全ての銘柄を対象としたカテゴリーⅢを平成29年に新設した。また、輸入麦の品質管理を安全性と効率性の面からより適切に行うことができるよう残留農薬等検査の見直しを行い、安全性対策等経費を縮減。\n　備蓄事業については、主要食糧の需給及び価格の安定に関する法律（平成６年法律第113号）第41条に基づく「麦の需給に関する見通し」において、備蓄目標数量を定めている。また、事業実施主体（製粉企業等）を公募で選定し、備蓄事業を実施している。\n③　事業構造や執行面の改善\n　各経済連携協定の発効に伴い、SBSⅢに国別枠等を設定したほか、SBS方式の利用拡大の観点から、最低申込数量、輸入港ごとの最低荷揚げ数量、輸入港数の制限を撤廃するなどの見直しを実施。また、食糧用麦の備蓄において、国が一定期間保有する備蓄方式から輸入された麦を直ちに製粉企業等に販売し、一定期間備蓄させる方式へ見直しを行っている。\n　備蓄事業については、事業実施主体が食糧用輸入小麦の年間需要量の2.3か月分の備蓄を行った場合、1.8か月分の保管料を国から直接助成しているところ。また、備蓄数量の確認を競争入札で選定された検量人（港湾運送事業法第４条の規定に基づき検量事業の許可を受けた者）が行うことにより、透明性と公正性を確保している。\n④　自治体・事業者の自立や成長につながる仕組み\n　麦備蓄事業は食糧用小麦の安定供給を目的としているため、該当しない。その他麦管理経費は補助金ではないため該当なし。\n⑤　申請・報告等の事務負担の軽減\n　入札に係る手続きや在庫数量の管理については、政府所有米麦情報管理システムを活用し、事務負担の軽減と効率化を図っている。",
+   "improvementDirection": "・　食糧用麦の輸入については、実需者ニーズに見合った麦の安定的な供給が確保されるよう、引き続き適切な輸入の実施に努める。\n・　備蓄事業については、事業実施主体から提出される事業実施計画の内容を十分に審査した上で、引き続き適正な執行に努める。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "事業内容の一部改善",
+   "teamFindingDetail": "・執行率が低い水準にあるため、改善に努めること。",
+   "reflection": "現状通り",
+   "reflectionDetail": "本所見を含め、関係者の意見を幅広く伺いながら検討を進める。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2026-4-1",
+    "sha256": "6abc32bdc32f8e658d1c040d4bbb4ac0aaaf7c6589000292090a63b58877e242",
+    "records": [
+     2230
+    ]
+   }
+  }
+ }
+}

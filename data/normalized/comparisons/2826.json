@@ -1,0 +1,505 @@
+{
+ "id": "2826",
+ "financialSeries": [
+  {
+   "initialBudget": 26436935543000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 26436935543000,
+   "expenditure": 24092620329000,
+   "nextYearRequest": 27289289676000,
+   "fiscalYear": 2021,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 91.1,
+   "executionRateReported": 91.1,
+   "unexecuted": 2344315214000,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     12610
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": 27109283728000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 27109283728000,
+   "expenditure": 24196789664000,
+   "nextYearRequest": 27948909021000,
+   "fiscalYear": 2022,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 89.3,
+   "executionRateReported": 89.3,
+   "unexecuted": 2912494064000,
+   "changeReason": "基礎年金受給者数の増加等による",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     12608,
+     12609
+    ]
+   },
+   "initialBudgetChangePct": 2.5
+  },
+  {
+   "initialBudget": 28372593089000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 28372593089000,
+   "expenditure": 24694482463447,
+   "nextYearRequest": 29296027158000,
+   "fiscalYear": 2023,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 87.0,
+   "executionRateReported": 87.0,
+   "unexecuted": 3678110625553,
+   "changeReason": "基礎年金受給者数の増加等による",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     12606,
+     12607
+    ]
+   },
+   "initialBudgetChangePct": 4.7
+  },
+  {
+   "initialBudget": 30037732060000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 30037732060000,
+   "expenditure": 25480479854892,
+   "nextYearRequest": 27970120912000,
+   "fiscalYear": 2024,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 84.8,
+   "executionRateReported": 84.8,
+   "unexecuted": 4557252205108,
+   "changeReason": "決算結果等の反映による",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     12605
+    ]
+   },
+   "initialBudgetChangePct": 5.9
+  },
+  {
+   "initialBudget": 28374984014000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 28374984014000,
+   "expenditure": 26181229988019,
+   "nextYearRequest": 28544087948000,
+   "fiscalYear": 2025,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 92.3,
+   "executionRateReported": 92.3,
+   "unexecuted": 2193754025981,
+   "changeReason": "決算結果等の反映による",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     12604
+    ]
+   },
+   "initialBudgetChangePct": -5.5
+  },
+  {
+   "initialBudget": 28850964072000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 28850964072000,
+   "expenditure": null,
+   "nextYearRequest": 30461444448000,
+   "fiscalYear": 2026,
+   "reportedIn": 2026,
+   "completed": false,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": "決算結果等の反映による",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     12603
+    ]
+   },
+   "initialBudgetChangePct": 1.7
+  }
+ ],
+ "restatements": [],
+ "textChanges": [
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "老齢、障害又は死亡による所得の喪失・減少により、国民生活の安定が損なわれることを国民の共同連帯によって防止し、もって健全な国民生活の維持・向上に寄与するため、基礎年金の給付を行う。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     2270
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2190
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "年金受給者に対し、基礎年金の給付を着実に行っている。"
+    },
+    {
+     "op": " ",
+     "text": "今後とも、給付費の支払いに支障をきたさぬように、支払実績等を踏まえ必要な予算額を確保するとともに、適正な執行を行うなどの取組を進める必要がある。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     2270
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2190
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "厚生年金・国民年金・共済組合等からの拠出金等を財源として、基礎年金の給付を行う。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     2270
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2190
+    ]
+   }
+  },
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "老齢、障害又は死亡による所得の喪失・減少により、国民生活の安定が損なわれることを国民の共同連帯によって防止し、もって健全な国民生活の維持・向上に寄与するため、基礎年金の給付を行う。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2190
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     2130
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "年金受給者に対し、基礎年金の給付を着実に行っている。"
+    },
+    {
+     "op": " ",
+     "text": "今後とも、給付費の支払いに支障をきたさぬように、支払実績等を踏まえ必要な予算額を確保するとともに、適正な執行を行うなどの取組を進める必要がある。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2190
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     2130
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "厚生年金・国民年金・共済組合等からの拠出金等を財源として、基礎年金の給付を行う。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2190
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     2130
+    ]
+   }
+  }
+ ],
+ "schedule": [
+  {
+   "reviewYear": 2024,
+   "startYear": 1986,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     2270
+    ]
+   }
+  },
+  {
+   "reviewYear": 2025,
+   "startYear": 1986,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2190
+    ]
+   }
+  },
+  {
+   "reviewYear": 2026,
+   "startYear": 1986,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     2130
+    ]
+   }
+  }
+ ],
+ "kpiChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "removed": [],
+   "added": [
+    {
+     "type": "アウトプット",
+     "indicator": "年金受給者",
+     "goal": "老齢、障害又は死亡による所得の喪失・減少により、国民生活の安定が損なわれることを国民の共同連帯によって防止し、もって健全な国民生活の維持・向上に寄与する。",
+     "unit": "千人",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       43868,
+       43869,
+       43870,
+       43871
+      ]
+     }
+    }
+   ],
+   "targetChanges": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "removed": [
+    {
+     "type": "アウトプット",
+     "indicator": "年金受給者",
+     "goal": "老齢、障害又は死亡による所得の喪失・減少により、国民生活の安定が損なわれることを国民の共同連帯によって防止し、もって健全な国民生活の維持・向上に寄与する。",
+     "unit": "千人",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       43868,
+       43869,
+       43870,
+       43871
+      ]
+     }
+    }
+   ],
+   "added": [
+    {
+     "type": "アウトプット",
+     "indicator": "年金受給者数",
+     "goal": "老齢、障害又は死亡による所得の喪失・減少により、国民生活の安定が損なわれることを国民の共同連帯によって防止し、もって健全な国民生活の維持・向上に寄与する。",
+     "unit": "千人",
+     "source": {
+      "documentId": "rs-2026-3-1",
+      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "records": [
+       44962,
+       44963,
+       44964,
+       44965
+      ]
+     }
+    }
+   ],
+   "targetChanges": []
+  }
+ ],
+ "recipients": {
+  "2024": {
+   "recipientCount": 1,
+   "total": 24694482463000,
+   "hhi": 10000,
+   "top": [
+    {
+     "name": "年金受給者",
+     "amount": 24694482463000,
+     "share": 100.0
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2025": {
+   "recipientCount": 1,
+   "total": 25480479854000,
+   "hhi": 10000,
+   "top": [
+    {
+     "name": "年金受給者",
+     "amount": 25480479854000,
+     "share": 100.0
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2026": {
+   "recipientCount": 1,
+   "total": 26181229988000,
+   "hhi": 10000,
+   "top": [
+    {
+     "name": "年金受給者",
+     "amount": 26181229988000,
+     "share": 100.0
+    }
+   ],
+   "rowsWithoutName": 0
+  }
+ },
+ "recipientChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "enteredTop5": [],
+   "leftTop5": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "enteredTop5": [],
+   "leftTop5": []
+  }
+ ]
+}

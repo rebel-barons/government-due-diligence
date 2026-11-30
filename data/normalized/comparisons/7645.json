@@ -1,0 +1,602 @@
+{
+ "id": "7645",
+ "financialSeries": [
+  {
+   "initialBudget": null,
+   "supplementaryBudget": 2460000000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 2460000000,
+   "expenditure": null,
+   "nextYearRequest": null,
+   "fiscalYear": 2023,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     24586
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": 0,
+   "supplementaryBudget": 678833000,
+   "carryoverFromPrevious": 2460000000,
+   "reserveFunds": null,
+   "totalBudget": 3138833000,
+   "expenditure": 1693326000,
+   "nextYearRequest": 0,
+   "fiscalYear": 2024,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 53.9,
+   "executionRateReported": 53.9,
+   "unexecuted": 1445507000,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     24585
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": 0,
+   "supplementaryBudget": 650000000,
+   "carryoverFromPrevious": 678833000,
+   "reserveFunds": null,
+   "totalBudget": 1328833000,
+   "expenditure": 652188000,
+   "nextYearRequest": 38322000,
+   "fiscalYear": 2025,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 49.1,
+   "executionRateReported": 49.1,
+   "unexecuted": 676645000,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     24584
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": null,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": 650000000,
+   "reserveFunds": null,
+   "totalBudget": 650000000,
+   "expenditure": null,
+   "nextYearRequest": 461538000,
+   "fiscalYear": 2026,
+   "reportedIn": 2026,
+   "completed": false,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     24583
+    ]
+   },
+   "initialBudgetChangePct": null
+  }
+ ],
+ "restatements": [],
+ "textChanges": [
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "マイナンバーカードの利用シーンを拡大し、令和6年12月2日のマイナ保険証を基本とする運用への円滑な移行に向けてマイナンバーカードの利便性を国民に早期に実感いただくために実施するものである。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     5082
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     4708
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "・国公費や地方単独の医療費助成について、医療機関等を受診等する際にマイナンバーカード（マイナ保険証）とは別に、紙の受給者証を持参し提示する必要がある／・予防接種や妊婦健診、乳幼児健診について、予診票・問診票を何度も手書きする必要がある。"
+    },
+    {
+     "op": " ",
+     "text": "また、健診結果や接種記録をタイムリーに確認することができない／・介護保険について、被保険者、市町村、事業所等の間で介護保険被保険者証がやり取りされており、効率的な業務となっていない"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     5082
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     4708
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "医療費助成・予防接種・母子保健・介護分野における、自治体・医療機関等をつなぐ情報連携システム（Public Medical Hub：PMH）を活用した情報連携の先行実施事業に当たって、オンライン資格確認をはじめとする関連システムの改修等を行う。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     5082
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     4708
+    ]
+   }
+  },
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "マイナンバーカードの利用シーンを拡大し、令和6年12月2日のマイナ保険証を基本とする運用への円滑な移行に向けてマイナンバーカードの利便性を国民に早期に実感いただくために実施するものである。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     4708
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     4362
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.9904,
+   "added": 4,
+   "removed": 2,
+   "lines": [
+    {
+     "op": "-",
+     "text": "・国公費や地方単独の医療費助成について、医療機関等を受診等する際にマイナンバーカード（マイナ保険証）とは別に、紙の受給者証を持参し提示する必要がある／・予防接種や妊婦健診、乳幼児健診について、予診票・問診票を何度も手書きする必要がある。"
+    },
+    {
+     "op": "-",
+     "text": "また、健診結果や接種記録をタイムリーに確認することができない／・介護保険について、被保険者、市町村、事業所等の間で介護保険被保険者証がやり取りされており、効率的な業務となっていない"
+    },
+    {
+     "op": "+",
+     "text": "・国公費や地方単独の医療費助成について、医療機関等を受診等する際にマイナンバーカード（マイナ保険証）とは別に、紙の受給者証を持参し提示する必要がある"
+    },
+    {
+     "op": "+",
+     "text": "・予防接種や妊婦健診、乳幼児健診について、予診票・問診票を何度も手書きする必要がある。"
+    },
+    {
+     "op": "+",
+     "text": "また、健診結果や接種記録をタイムリーに確認することができない"
+    },
+    {
+     "op": "+",
+     "text": "・介護保険について、被保険者、市町村、事業所等の間で介護保険被保険者証がやり取りされており、効率的な業務となっていない"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     4708
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     4362
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "医療費助成・予防接種・母子保健・介護分野における、自治体・医療機関等をつなぐ情報連携システム（Public Medical Hub：PMH）を活用した情報連携の先行実施事業に当たって、オンライン資格確認をはじめとする関連システムの改修等を行う。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     4708
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     4362
+    ]
+   }
+  }
+ ],
+ "schedule": [
+  {
+   "reviewYear": 2024,
+   "startYear": 2023,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     5082
+    ]
+   }
+  },
+  {
+   "reviewYear": 2025,
+   "startYear": 2023,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     4708
+    ]
+   }
+  },
+  {
+   "reviewYear": 2026,
+   "startYear": 2023,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     4362
+    ]
+   }
+  }
+ ],
+ "kpiChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "removed": [],
+   "added": [
+    {
+     "type": "アウトプット",
+     "indicator": "先行実施自治体数",
+     "goal": "先行実施自治体における事業開始",
+     "unit": "団体",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       100571,
+       100572,
+       100573,
+       100574
+      ]
+     }
+    }
+   ],
+   "targetChanges": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "removed": [
+    {
+     "type": "アウトカム",
+     "indicator": "・一部医療機関の資格過誤に関わる業務の削減・一部自治体の各種対象事務に関わる業務の削減",
+     "goal": "一部医療機関等・自治体における業務効率化",
+     "unit": null,
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       100575,
+       100576,
+       100577,
+       100578
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "・医療機関等の資格過誤に関わる業務の削減・自治体の各種対象事務に関わる業務の削減",
+     "goal": "医療機関等・自治体における業務効率化",
+     "unit": null,
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       100579,
+       100580,
+       100581,
+       100582
+      ]
+     }
+    }
+   ],
+   "added": [
+    {
+     "type": "アウトカム",
+     "indicator": "・一部医療機関の資格過誤に関わる業務の削減\n・一部自治体の各種対象事務に関わる業務の削減",
+     "goal": "一部医療機関等・自治体における業務効率化",
+     "unit": null,
+     "source": {
+      "documentId": "rs-2026-3-1",
+      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "records": [
+       98768,
+       98769,
+       98770,
+       98771
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "・医療機関等の資格過誤に関わる業務の削減\n・自治体の各種対象事務に関わる業務の削減",
+     "goal": "医療機関等・自治体における業務効率化",
+     "unit": null,
+     "source": {
+      "documentId": "rs-2026-3-1",
+      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "records": [
+       98772,
+       98773,
+       98774,
+       98775
+      ]
+     }
+    }
+   ],
+   "targetChanges": []
+  }
+ ],
+ "recipients": {
+  "2024": {
+   "recipientCount": 3,
+   "total": 0,
+   "hhi": null,
+   "top": [
+    {
+     "name": "アクセンチュア株式会社",
+     "amount": 0,
+     "share": null
+    },
+    {
+     "name": "社会保険診療報酬支払基金",
+     "amount": 0,
+     "share": null
+    },
+    {
+     "name": "事業者",
+     "amount": 0,
+     "share": null
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2025": {
+   "recipientCount": 19,
+   "total": 1693326000,
+   "hhi": 1925,
+   "top": [
+    {
+     "name": "アクセンチュア株式会社",
+     "amount": 636932000,
+     "share": 37.6
+    },
+    {
+     "name": "社会保険診療報酬支払基金",
+     "amount": 211176000,
+     "share": 12.5
+    },
+    {
+     "name": "富士通Ｊａｐａｎ株式会社",
+     "amount": 199926000,
+     "share": 11.8
+    },
+    {
+     "name": "その他",
+     "amount": 190076000,
+     "share": 11.2
+    },
+    {
+     "name": "日本電子計算株式会社",
+     "amount": 95780000,
+     "share": 5.7
+    },
+    {
+     "name": "株式会社日立システムズ",
+     "amount": 54854000,
+     "share": 3.2
+    },
+    {
+     "name": "株式会社松阪電子計算センター",
+     "amount": 49691000,
+     "share": 2.9
+    },
+    {
+     "name": "トーテックアメニティ株式会社",
+     "amount": 48939000,
+     "share": 2.9
+    },
+    {
+     "name": "株式会社ＴＫＣ",
+     "amount": 48840000,
+     "share": 2.9
+    },
+    {
+     "name": "株式会社電算",
+     "amount": 44253000,
+     "share": 2.6
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2026": {
+   "recipientCount": 7,
+   "total": 652188000,
+   "hhi": 4959,
+   "top": [
+    {
+     "name": "社会保険診療報酬支払基金",
+     "amount": 435265000,
+     "share": 66.7
+    },
+    {
+     "name": "デロイトトーマツコンサルティング合同会社",
+     "amount": 138985000,
+     "share": 21.3
+    },
+    {
+     "name": "富士通株式会社",
+     "amount": 35455000,
+     "share": 5.4
+    },
+    {
+     "name": "富士通Ｊａｐａｎ株式会社",
+     "amount": 23100000,
+     "share": 3.5
+    },
+    {
+     "name": "株式会社ソフトウェア・サービス",
+     "amount": 19287000,
+     "share": 3.0
+    },
+    {
+     "name": "株式会社イーエムシステムズ",
+     "amount": 88000,
+     "share": 0.0
+    },
+    {
+     "name": "株式会社日本レジストリサービス",
+     "amount": 8000,
+     "share": 0.0
+    }
+   ],
+   "rowsWithoutName": 0
+  }
+ },
+ "recipientChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "enteredTop5": [
+    "その他",
+    "富士通Ｊａｐａｎ株式会社",
+    "日本電子計算株式会社"
+   ],
+   "leftTop5": [
+    "事業者"
+   ]
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "enteredTop5": [
+    "デロイトトーマツコンサルティング合同会社",
+    "富士通株式会社",
+    "株式会社ソフトウェア・サービス"
+   ],
+   "leftTop5": [
+    "その他",
+    "アクセンチュア株式会社",
+    "日本電子計算株式会社"
+   ]
+  }
+ ]
+}

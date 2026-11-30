@@ -1,0 +1,48 @@
+{
+  "id": "trn-reason-missing-6433-2026",
+  "programId": "6433",
+  "programName": "中小事業者を取り巻く取引の公正化",
+  "ministry": "公正取引委員会",
+  "rule": "TRN-REASON-MISSING",
+  "category": "transparency",
+  "subcategory": "増減理由の記載不足 (Missing Explanation)",
+  "title": "2027年度要求額が+115%変動しているが「主な増減理由」が空欄",
+  "summary": "2026年度シートで、2026年度当初予算 7.2億円 に対し2027年度要求額は 15.4億円（+115.0%）。「主な増減理由」欄は空欄。",
+  "fiscalYears": [
+    2026,
+    2027
+  ],
+  "evidence": [
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2026/rs/2-1_RS_2026_%E4%BA%88%E7%AE%97%E3%83%BB%E5%9F%B7%E8%A1%8C_%E3%82%B5%E3%83%9E%E3%83%AA.zip",
+      "documentId": "rs-2026-2-1",
+      "documentTitle": "行政事業レビュー 2026年度 2-1 予算・執行_サマリ（CSV）",
+      "documentSha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+      "reviewYear": 2026,
+      "fiscalYear": 2026,
+      "location": "2-1_RS_2026_予算・執行_サマリ.csv 第22326行（ヘッダー除くデータ行） 項目「当初予算（一般会計・特別会計合計） / 翌年度要求額（一般会計・特別会計合計） / 主な増減理由」",
+      "records": [
+        22326
+      ],
+      "field": "当初予算（一般会計・特別会計合計） / 翌年度要求額（一般会計・特別会計合計） / 主な増減理由",
+      "excerpt": "当初予算 715,142,000円 / 翌年度要求額 1,537,321,000円 / 主な増減理由: 空欄",
+      "comparison": null,
+      "calculation": "(1,537,321,000 − 715,142,000) ÷ 715,142,000 = +115.0%",
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    }
+  ],
+  "factStatus": "fact",
+  "question": "要求額が大きく増減した理由を示してください。",
+  "possibleExplanations": [
+    "増減理由が別資料（概算要求資料等）に記載されている可能性",
+    "事項要求など金額未確定の要求である可能性"
+  ],
+  "detection": {
+    "method": "deterministic-rule",
+    "script": "scripts/analyze.py"
+  },
+  "status": "unreviewed",
+  "createdAt": "2026-11-30T08:17:02+00:00",
+  "updatedAt": "2026-11-30T08:38:36+00:00",
+  "contentHash": "cefe4f73fa552624d19718b87592233ef0f6643984738212c29dc1dd8ad47494"
+}

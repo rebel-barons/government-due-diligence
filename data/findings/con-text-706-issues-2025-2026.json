@@ -1,0 +1,72 @@
+{
+  "id": "con-text-706-issues-2025-2026",
+  "programId": "706",
+  "programName": "マイナンバーカードの発行・交付に要する経費",
+  "ministry": "総務省",
+  "rule": "CON-TEXT",
+  "category": "consistency",
+  "subcategory": "現状・課題の変更 (Narrative Change)",
+  "title": "現状・課題に有効期限切れ対応の体制整備が追加",
+  "summary": "「電子証明書の有効期限切れ対象者の増加を踏まえた交付・申請受付体制構築のための支援」が新たに加わった。普及状況の数値表現も更新されている。",
+  "fiscalYears": [
+    2025,
+    2026
+  ],
+  "evidence": [
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/1-2_RS_2025_%E5%9F%BA%E6%9C%AC%E6%83%85%E5%A0%B1_%E4%BA%8B%E6%A5%AD%E6%A6%82%E8%A6%81%E7%AD%89.zip",
+      "documentId": "rs-2025-1-2",
+      "documentTitle": "行政事業レビュー 2025年度 1-2 基本情報_事業概要等（CSV）",
+      "documentSha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "1-2_RS_2025_基本情報_事業概要等.csv 第471行（ヘッダー除くデータ行） 項目「現状・課題」",
+      "records": [
+        471
+      ],
+      "field": "現状・課題",
+      "excerpt": "令和７年４月30日時点で累計有効申請件数が11,318万件を超え、マイナンバーカードは最も普及した本人確認のためのツールとなった。／今後、障害のある方や介護が必要な高齢者、保護者の同伴が必要となる児童など、マイナンバーカードを円滑に取得するための環境整備を必要とされる方への支援を行っていく必要がある。／併せて、マイナンバーカードの利用シーンの拡大等に取り組み、官民のオンライン・デジタル化を進めていく。",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2026/rs/1-2_RS_2026_%E5%9F%BA%E6%9C%AC%E6%83%85%E5%A0%B1_%E4%BA%8B%E6%A5%AD%E6%A6%82%E8%A6%81%E7%AD%89.zip",
+      "documentId": "rs-2026-1-2",
+      "documentTitle": "行政事業レビュー 2026年度 1-2 基本情報_事業概要等（CSV）",
+      "documentSha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+      "reviewYear": 2026,
+      "fiscalYear": 2026,
+      "location": "1-2_RS_2026_基本情報_事業概要等.csv 第458行（ヘッダー除くデータ行） 項目「現状・課題」",
+      "records": [
+        458
+      ],
+      "field": "現状・課題",
+      "excerpt": "令和8年3月31日時点で人口に対する保有枚数が約82％を超え、マイナンバーカードは最も普及した本人確認のためのツールとなった。\n障害のある方や介護が必要な高齢者、保護者の同伴が必要となる児童等のマイナンバーカード取得に課題がある方への支援のほか、今後のマイナンバーカード及び電子証明書の有効期限切れ対象者の増加を踏まえた交付・申請受付体制構築のための支援等、マイナンバーカードを円滑に取得するための環境整備を行う必要がある。\n併せて、マイナンバーカードの利用シーンの拡大等に取り組み、官民のオンライン・デジタル化を進めていく。",
+      "comparison": "文字列類似度 0.7011（difflib.SequenceMatcher）",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    }
+  ],
+  "factStatus": "analysis",
+  "whyItMatters": "支援の対象となる課題が追加されている。",
+  "question": "「交付・申請受付体制構築のための支援」の具体的内容と対象は何か。",
+  "possibleExplanations": [
+    "有効期限切れ更新需要の顕在化",
+    "年次更新に伴う追記"
+  ],
+  "ai": {
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00",
+    "changeType": "scope_expanded"
+  },
+  "detection": {
+    "method": "deterministic-diff + ai-semantic-review",
+    "script": "scripts/analyze.py"
+  },
+  "status": "unreviewed",
+  "createdAt": "2026-11-30T08:19:54+00:00",
+  "updatedAt": "2026-11-30T08:38:36+00:00",
+  "contentHash": "85ef797beddc35c65c73c30720af6a215b52cc4895e00669ca88c1070c13400b"
+}

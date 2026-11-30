@@ -1,0 +1,686 @@
+{
+ "id": "420",
+ "financialSeries": [
+  {
+   "initialBudget": null,
+   "supplementaryBudget": 1931046000,
+   "carryoverFromPrevious": 3062500000,
+   "reserveFunds": null,
+   "totalBudget": 4993546000,
+   "expenditure": 410497000,
+   "nextYearRequest": null,
+   "fiscalYear": 2021,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 8.2,
+   "executionRateReported": 8.2,
+   "unexecuted": 4583049000,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1535
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": null,
+   "supplementaryBudget": 837400000,
+   "carryoverFromPrevious": 1931046000,
+   "reserveFunds": null,
+   "totalBudget": 2768446000,
+   "expenditure": 450696000,
+   "nextYearRequest": null,
+   "fiscalYear": 2022,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 16.3,
+   "executionRateReported": 16.3,
+   "unexecuted": 2317750000,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1534
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": null,
+   "supplementaryBudget": 720000000,
+   "carryoverFromPrevious": 837400000,
+   "reserveFunds": 14600000,
+   "totalBudget": 1572000000,
+   "expenditure": 606035000,
+   "nextYearRequest": null,
+   "fiscalYear": 2023,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 38.6,
+   "executionRateReported": 38.6,
+   "unexecuted": 965965000,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1533
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": null,
+   "supplementaryBudget": 429370000,
+   "carryoverFromPrevious": 720000000,
+   "reserveFunds": null,
+   "totalBudget": 1149370000,
+   "expenditure": 689930000,
+   "nextYearRequest": null,
+   "fiscalYear": 2024,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 60.0,
+   "executionRateReported": 60.0,
+   "unexecuted": 459440000,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1532
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": 0,
+   "supplementaryBudget": 515855000,
+   "carryoverFromPrevious": 429370000,
+   "reserveFunds": null,
+   "totalBudget": 945225000,
+   "expenditure": 378621000,
+   "nextYearRequest": 120000000,
+   "fiscalYear": 2025,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 40.1,
+   "executionRateReported": 40.1,
+   "unexecuted": 566604000,
+   "changeReason": "○地域企業経営人材マッチング促進事業\n　・「REVICareerデータベース保守・運用関連経費」の新規当初要求（120百万円）",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1531
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": null,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": 515855000,
+   "reserveFunds": null,
+   "totalBudget": 515855000,
+   "expenditure": null,
+   "nextYearRequest": 515855000,
+   "fiscalYear": 2026,
+   "reportedIn": 2026,
+   "completed": false,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": "本事業を継続的に実施していくため、当初予算を新規で要求することに伴う増",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1530
+    ]
+   },
+   "initialBudgetChangePct": null
+  }
+ ],
+ "restatements": [],
+ "textChanges": [
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "地域金融機関による取引事業者支援を高度化することにより、もって、地域企業の生産性向上を果たし、地域経済活性化を実現すること。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     277
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     266
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "金融庁が、地域金融機関をメインバンクとする約１万社の中小・小規模企業から回答を得た企業アンケート調査（令和５年度）において、経営人材の不足状況について「不足している」と回答した企業の割合は全体で56.1％であり、その内「採用を検討している・今後検討予定あり」と回答した企業の割合は50.6％となっており、経営人材のニーズが高まっていることが窺われる。"
+    },
+    {
+     "op": " ",
+     "text": "また、新たに経営人材の採用を検討する場合、「メインバンクやそのグループ会社」に紹介してもらいたいと回答した企業の割合が全体で46.0％と最も高く、人材マッチングの担い手として地域金融機関にかかる期待の高さが窺われる。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     277
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     266
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "株式会社地域経済活性化支援機構（REVIC）の管理する人材プラットフォーム（以下「人材PF」という。"
+    },
+    {
+     "op": " ",
+     "text": "）を活用した人材マッチングを推進する。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     277
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     266
+    ]
+   }
+  },
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "地域金融機関による取引事業者支援を高度化することにより、もって、地域企業の生産性向上を果たし、地域経済活性化を実現すること。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     266
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     258
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "金融庁が、地域金融機関をメインバンクとする約１万社の中小・小規模企業から回答を得た企業アンケート調査（令和５年度）において、経営人材の不足状況について「不足している」と回答した企業の割合は全体で56.1％であり、その内「採用を検討している・今後検討予定あり」と回答した企業の割合は50.6％となっており、経営人材のニーズが高まっていることが窺われる。"
+    },
+    {
+     "op": " ",
+     "text": "また、新たに経営人材の採用を検討する場合、「メインバンクやそのグループ会社」に紹介してもらいたいと回答した企業の割合が全体で46.0％と最も高く、人材マッチングの担い手として地域金融機関にかかる期待の高さが窺われる。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     266
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     258
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "株式会社地域経済活性化支援機構（REVIC）の管理する人材プラットフォーム（以下「人材PF」という。"
+    },
+    {
+     "op": " ",
+     "text": "）を活用した人材マッチングを推進する。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     266
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     258
+    ]
+   }
+  }
+ ],
+ "schedule": [
+  {
+   "reviewYear": 2024,
+   "startYear": 2020,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     277
+    ]
+   }
+  },
+  {
+   "reviewYear": 2025,
+   "startYear": 2020,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     266
+    ]
+   }
+  },
+  {
+   "reviewYear": 2026,
+   "startYear": 2020,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     258
+    ]
+   }
+  }
+ ],
+ "kpiChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "removed": [],
+   "added": [
+    {
+     "type": "アウトプット",
+     "indicator": "人材PFへの登録求職者数",
+     "goal": "大企業及び個人に対する人材PFへの登録働きかけ",
+     "unit": "人",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       5635,
+       5636,
+       5637,
+       5638
+      ]
+     }
+    },
+    {
+     "type": "アウトプット",
+     "indicator": "人材PFへの登録金融機関数",
+     "goal": "地域金融機関に対する人材PFへの登録働きかけ",
+     "unit": "機関",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       5639,
+       5640,
+       5641,
+       5642
+      ]
+     }
+    },
+    {
+     "type": "アウトプット",
+     "indicator": "人材PFへの登録求人票数",
+     "goal": "地域金融機関に対する求人票の登録働きかけ",
+     "unit": "件",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       5643,
+       5644,
+       5645,
+       5646
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "人材マッチングの仲介を行った金融機関数",
+     "goal": "人材マッチングの仲介を行った金融機関数の増加",
+     "unit": "機関",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       5647,
+       5648,
+       5649,
+       5650
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "人材マッチング件数",
+     "goal": "人材マッチング件数の増加",
+     "unit": "件",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       5651,
+       5652,
+       5653,
+       5654
+      ]
+     }
+    }
+   ],
+   "targetChanges": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "removed": [],
+   "added": [],
+   "targetChanges": []
+  }
+ ],
+ "recipients": {
+  "2024": {
+   "recipientCount": 31,
+   "total": 1041735000,
+   "hhi": 3598,
+   "top": [
+    {
+     "name": "株式会社地域経済活性化支援機構",
+     "amount": 600580000,
+     "share": 57.7
+    },
+    {
+     "name": "ＰｗＣコンサルティング合同会社",
+     "amount": 133952000,
+     "share": 12.9
+    },
+    {
+     "name": "その他",
+     "amount": 66037000,
+     "share": 6.3
+    },
+    {
+     "name": "株式会社電通ダイレクト",
+     "amount": 51871000,
+     "share": 5.0
+    },
+    {
+     "name": "株式会社ユー・エス・イー",
+     "amount": 47629000,
+     "share": 4.6
+    },
+    {
+     "name": "株式会社セールスフォース・ジャパン",
+     "amount": 41339000,
+     "share": 4.0
+    },
+    {
+     "name": "ヒューレックス株式会社",
+     "amount": 17025000,
+     "share": 1.6
+    },
+    {
+     "name": "株式会社みらいワークス",
+     "amount": 13045000,
+     "share": 1.3
+    },
+    {
+     "name": "全日空商事株式会社",
+     "amount": 5841000,
+     "share": 0.6
+    },
+    {
+     "name": "株式会社プレジデント社",
+     "amount": 5335000,
+     "share": 0.5
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2025": {
+   "recipientCount": 28,
+   "total": 1246663000,
+   "hhi": 3586,
+   "top": [
+    {
+     "name": "株式会社地域経済活性化支援機構",
+     "amount": 689930000,
+     "share": 55.3
+    },
+    {
+     "name": "その他",
+     "amount": 257541000,
+     "share": 20.7
+    },
+    {
+     "name": "株式会社電通ダイレクト",
+     "amount": 93835000,
+     "share": 7.5
+    },
+    {
+     "name": "株式会社セールスフォース・ジャパン",
+     "amount": 62902000,
+     "share": 5.0
+    },
+    {
+     "name": "ＰｗＣコンサルティング合同会社",
+     "amount": 34346000,
+     "share": 2.8
+    },
+    {
+     "name": "ヒューレックス株式会社",
+     "amount": 18891000,
+     "share": 1.5
+    },
+    {
+     "name": "株式会社ユー・エス・イー",
+     "amount": 18762000,
+     "share": 1.5
+    },
+    {
+     "name": "全日空商事株式会社",
+     "amount": 6941000,
+     "share": 0.6
+    },
+    {
+     "name": "地域企業Ａ",
+     "amount": 5000000,
+     "share": 0.4
+    },
+    {
+     "name": "地域企業Ｂ",
+     "amount": 5000000,
+     "share": 0.4
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2026": {
+   "recipientCount": 26,
+   "total": 757242000,
+   "hhi": 4893,
+   "top": [
+    {
+     "name": "株式会社地域経済活性化支援機構",
+     "amount": 516402000,
+     "share": 68.2
+    },
+    {
+     "name": "株式会社セールスフォース・ジャパン",
+     "amount": 89660000,
+     "share": 11.8
+    },
+    {
+     "name": "株式会社電通ダイレクト",
+     "amount": 70669000,
+     "share": 9.3
+    },
+    {
+     "name": "株式会社ユー・エス・イー",
+     "amount": 22403000,
+     "share": 3.0
+    },
+    {
+     "name": "ヒューレックス株式会社",
+     "amount": 12210000,
+     "share": 1.6
+    },
+    {
+     "name": "株式会社共和企画",
+     "amount": 7326000,
+     "share": 1.0
+    },
+    {
+     "name": "株式会社プレジデント社",
+     "amount": 6730000,
+     "share": 0.9
+    },
+    {
+     "name": "株式会社アズディップ",
+     "amount": 4285000,
+     "share": 0.6
+    },
+    {
+     "name": "株式会社あいちＦＧマーケティング",
+     "amount": 4279000,
+     "share": 0.6
+    },
+    {
+     "name": "マジセミ株式会社",
+     "amount": 3938000,
+     "share": 0.5
+    }
+   ],
+   "rowsWithoutName": 0
+  }
+ },
+ "recipientChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "enteredTop5": [
+    "株式会社セールスフォース・ジャパン"
+   ],
+   "leftTop5": [
+    "株式会社ユー・エス・イー"
+   ]
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "enteredTop5": [
+    "ヒューレックス株式会社",
+    "株式会社ユー・エス・イー"
+   ],
+   "leftTop5": [
+    "その他",
+    "ＰｗＣコンサルティング合同会社"
+   ]
+  }
+ ]
+}

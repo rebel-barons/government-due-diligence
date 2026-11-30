@@ -1,0 +1,2931 @@
+{
+ "id": "7259",
+ "name": "電気・ガス価格激変緩和対策等事業",
+ "ministry": "経済産業省",
+ "policyMinistry": "経済産業省",
+ "selection": {
+  "rankInMinistry": 2,
+  "metric": 1134728851909
+ },
+ "reviewYears": [
+  2024,
+  2025,
+  2026
+ ],
+ "sheets": {
+  "2024": {
+   "name": "電気・ガス価格激変緩和対策等事業",
+   "ministry": "経済産業省",
+   "policyMinistry": "経済産業省",
+   "bureau": "資源エネルギー庁 / 電力・ガス事業部 / 電力産業・市場室",
+   "purpose": "電気・ガス料金の激変緩和対策等により、家計・企業等の負担を軽減することを目的とする。",
+   "issues": "現下の経済・物価の状況において、物価高により厳しい状況にある生活者を支援するため、家庭の電力使用量の最も大きい時期である１月から３月の冬期の電気・ガス代を支援する対策が必要。",
+   "overview": "以下の支援を実施。／（１）電気料金値引き原資の支援／　国が指定する値引き単価により需要家の使用量に応じた電気料金の値引きを行った小売電気事業者等に対して、その値引き原資を支援。　／（２）都市ガス料金値引き原資の支援／　国が指定する値引き単価により需要家の使用量に応じた都市ガス料金の値引きを行ったガス小売事業者等に対して、その値引き原資を支援。",
+   "overviewUrl": "https://www.meti.go.jp/main/yosan/yosan_fy2024/hosei/pdf/r6_pr.pdf",
+   "category": "前年度事業",
+   "startYear": 2022,
+   "startYearUnknown": false,
+   "endYear": 2024,
+   "noEndPlanned": false,
+   "majorExpense": "エネルギー対策費",
+   "methods": [],
+   "note": "特設サイトURL：https://denkigas-gekihenkanwa.go.jp/／※事業期間終了後閉鎖予定",
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     4811
+    ]
+   }
+  },
+  "2025": {
+   "name": "電気・ガス価格激変緩和対策等事業",
+   "ministry": "経済産業省",
+   "policyMinistry": "経済産業省",
+   "bureau": "資源エネルギー庁 / 電力・ガス事業部 / 電力産業・市場室",
+   "purpose": "電気・ガス料金の激変緩和対策等により、家計・企業等の負担を軽減することを目的とする。",
+   "issues": "物価高により厳しい状況にある生活者を支援するため、寒さの厳しい冬への対応として、１～３月の電気・ガス料金を支援する対策が必要。",
+   "overview": "以下の支援を実施。／（１）電気料金値引き原資の支援／　国が指定する値引き単価により需要家の使用量に応じた電気料金の値引きを行った小売電気事業者等に対して、その値引き原資を支援。　／（２）都市ガス料金値引き原資の支援／　国が指定する値引き単価により需要家の使用量に応じた都市ガス料金の値引きを行ったガス小売事業者等に対して、その値引き原資を支援。",
+   "overviewUrl": "https://www.meti.go.jp/main/yosan/yosan_fy2025/hosei/pdf/r7_pr.pdf",
+   "category": "前年度事業",
+   "startYear": 2022,
+   "startYearUnknown": false,
+   "endYear": 2026,
+   "noEndPlanned": false,
+   "majorExpense": "エネルギー対策費",
+   "methods": [],
+   "note": "特設サイトURL：https://denkigas-gekihenkanwa.go.jp/／※事業期間終了後閉鎖予定／2025/12/16　2025年度第1次補正予算の要求に伴う修正",
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     4456
+    ]
+   }
+  },
+  "2026": {
+   "name": "電気・ガス価格激変緩和対策等事業",
+   "ministry": "経済産業省",
+   "policyMinistry": "経済産業省",
+   "bureau": "資源エネルギー庁 / 電力・ガス事業部 / 電力産業・市場室",
+   "purpose": "電気・ガス料金の激変緩和対策等により、家計・企業等の負担を軽減することを目的とする。",
+   "issues": "物価高により厳しい状況にある生活者を支援するため、電気・ガス料金を支援する対策が必要。",
+   "overview": "以下の支援を実施。\n（１）電気料金値引き原資の支援\n　国が指定する値引き単価により需要家の使用量に応じた電気料金の値引きを行った小売電気事業者等に対して、その値引き原資を支援。　\n（２）都市ガス料金値引き原資の支援\n　国が指定する値引き単価により需要家の使用量に応じた都市ガス料金の値引きを行ったガス小売事業者等に対して、その値引き原資を支援。",
+   "overviewUrl": "https://www.meti.go.jp/main/yosan/yosan_fy2025/hosei/pdf/r7_pr.pdf",
+   "category": "前年度事業",
+   "startYear": 2022,
+   "startYearUnknown": false,
+   "endYear": 2026,
+   "noEndPlanned": false,
+   "majorExpense": "エネルギー対策費",
+   "methods": [],
+   "note": "特設サイトURL：https://denkigas-gekihenkanwa.go.jp/\n※事業期間終了後閉鎖予定\n2025/12/16　2025年度第1次補正予算の要求に伴う修正",
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     4147
+    ]
+   }
+  }
+ },
+ "financials": {
+  "2024": [
+   {
+    "fiscalYear": 2023,
+    "initialBudget": null,
+    "supplementaryBudget": 641631000000,
+    "carryoverFromPrevious": 2534654000000,
+    "reserveFunds": 100000000000,
+    "totalBudget": 3276285000000,
+    "expenditure": 2681240189398,
+    "nextYearRequest": null,
+    "executionRateReported": 81.8,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      17924
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": null,
+    "supplementaryBudget": 319357187000,
+    "carryoverFromPrevious": 595044872909,
+    "reserveFunds": 220326792000,
+    "totalBudget": 1134728851909,
+    "expenditure": null,
+    "nextYearRequest": null,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      17923
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "fiscalYear": 2023,
+    "initialBudget": null,
+    "supplementaryBudget": 641631000000,
+    "carryoverFromPrevious": 2534654000000,
+    "reserveFunds": 100000000000,
+    "totalBudget": 3276285000000,
+    "expenditure": 2681240189398,
+    "nextYearRequest": null,
+    "executionRateReported": 81.8,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      21073
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": null,
+    "supplementaryBudget": 319357187000,
+    "carryoverFromPrevious": 595044872909,
+    "reserveFunds": 220326792000,
+    "totalBudget": 1134728851909,
+    "expenditure": 976649041211,
+    "nextYearRequest": null,
+    "executionRateReported": 86.1,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      21072
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": null,
+    "supplementaryBudget": 529598424000,
+    "carryoverFromPrevious": 135156273487,
+    "reserveFunds": 288060924000,
+    "totalBudget": 952815621487,
+    "expenditure": null,
+    "nextYearRequest": null,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      21071
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "fiscalYear": 2023,
+    "initialBudget": null,
+    "supplementaryBudget": 641631000000,
+    "carryoverFromPrevious": 2534654000000,
+    "reserveFunds": 100000000000,
+    "totalBudget": 3276285000000,
+    "expenditure": 2681240189398,
+    "nextYearRequest": null,
+    "executionRateReported": 81.8,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      23696
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": null,
+    "supplementaryBudget": 319357187000,
+    "carryoverFromPrevious": 595044872909,
+    "reserveFunds": 220326792000,
+    "totalBudget": 1134728851909,
+    "expenditure": 976649041211,
+    "nextYearRequest": null,
+    "executionRateReported": 86.1,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      23695
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": null,
+    "supplementaryBudget": 529598424000,
+    "carryoverFromPrevious": 135156273487,
+    "reserveFunds": 288060924000,
+    "totalBudget": 952815621487,
+    "expenditure": 761599992000,
+    "nextYearRequest": null,
+    "executionRateReported": 79.9,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      23694
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2026,
+    "initialBudget": null,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": 133270655000,
+    "reserveFunds": 513504625000,
+    "totalBudget": 646775280000,
+    "expenditure": null,
+    "nextYearRequest": null,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      23693
+     ]
+    }
+   }
+  ]
+ },
+ "kpis": {
+  "2024": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "小売事業者等を通じた電気・都市ガス料金の値引きを行うため、小売事業者等による電気・ガス価格激変緩和対策事業等への参画を得る。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      97357,
+      97358,
+      97359,
+      97360,
+      97361
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "値引きを行う小売事業者等による対応の不備を改善",
+    "indicator": "小売事業者等による値引きによって生じた不備のうち、不備の改善がなされた割合",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": "値引きを行う小売事業者等に対する値引き実施確認の結果、値引きに何らかの不備があった小売事業者等の数値引きを行う小売事業者等に対する値引き実施確認の結果、不備が生じた案件のうち、改善がなされた小売事業者等の数",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      97362,
+      97363,
+      97364,
+      97365
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "電気・都市ガスの小売事業者等の値引き実施による需要家である家計・企業等の電気料金・都市ガス料金の負担軽減",
+    "indicator": "値引き実施期間中の2020年基準消費者物価指数（総合）における電気・ガス料金支援事業による寄与度の平均値",
+    "unit": "ポイント",
+    "direction": "下がると良い指標",
+    "dataSource": "2020年基準 消費者物価指数 全国　（総務省統計局）",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      97366,
+      97367,
+      97368,
+      97369
+     ]
+    }
+   },
+   {
+    "number": "4",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "電気・都市ガスの小売事業者等の値引き実施による需要家である家計・企業等の電気料金・都市ガス料金の負担軽減",
+    "indicator": "料金上昇の影響が大きい家庭世帯の電気料金・都市ガス料金について、値引き実施期間における事業開始前の料金と比較しての低減率",
+    "unit": "%",
+    "direction": null,
+    "dataSource": "2020年基準 消費者物価指数 全国　（総務省統計局）",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      97370,
+      97371,
+      97372,
+      97373
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "小売事業者等を通じた電気・都市ガス料金の値引きを行うため、小売事業者等による電気・ガス価格激変緩和対策等事業への参画を得る。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      96360,
+      96361,
+      96362,
+      96363,
+      96364
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "値引きを行う小売事業者等による対応の不備を改善",
+    "indicator": "小売事業者等による値引きによって生じた不備のうち、不備の改善がなされた割合",
+    "unit": "100％",
+    "direction": "上がると良い指標",
+    "dataSource": "値引きを行う小売事業者等に対する値引き実施確認の結果、値引きに何らかの不備があった小売事業者等の数値引きを行う小売事業者等に対する値引き実施確認の結果、不備が生じた案件のうち、改善がなされた小売事業者等の数　等、経済産業省調べ",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      96365,
+      96366,
+      96367,
+      96368
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "電気・都市ガスの小売事業者等の値引き実施による需要家である家計・企業等の電気料金・都市ガス料金の負担軽減",
+    "indicator": "値引き実施期間中の2020年基準消費者物価指数（総合）における電気・ガス料金支援事業による寄与度の平均値",
+    "unit": "ポイント",
+    "direction": "下がると良い指標",
+    "dataSource": "2020年基準 消費者物価指数 全国　（総務省統計局）「4：長期アウトカム」は、事業途中で指標の見直しにより、「３：長期アウトカム」に置き換えたが、会計検査院より、事業開始時に設定した「４：長期アウトカム」も残すべきとの指摘を受け、復活させた。そのため、長期アウトカムは、２つの指標を設定",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      96369,
+      96370,
+      96371,
+      96372
+     ]
+    }
+   },
+   {
+    "number": "4",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "電気・都市ガスの小売事業者等の値引き実施による需要家である家計・企業等の電気料金・都市ガス料金の負担軽減",
+    "indicator": "料金上昇の影響が大きい家庭世帯の電気料金・都市ガス料金について、値引き実施期間における事業開始前の料金と比較しての低減率",
+    "unit": "%",
+    "direction": "上がると良い指標",
+    "dataSource": "2020年基準 消費者物価指数 全国　（総務省統計局）「4：長期アウトカム」は、事業途中で指標の見直しにより、「３：長期アウトカム」に置き換えたが、会計検査院より、事業開始時に設定した「４：長期アウトカム」も残すべきとの指摘を受け、復活させた。そのため、長期アウトカムは、２つの指標を設定",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      96373,
+      96374,
+      96375,
+      96376
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "小売事業者等を通じた電気・都市ガス料金の値引きを行うため、小売事業者等による電気・ガス価格激変緩和対策等事業への参画を得る。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0,
+      "2026": 100.0
+     },
+     "actual": {
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     },
+     "achievement": {
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      94789,
+      94790,
+      94791,
+      94792,
+      94793
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "値引きを行う小売事業者等による対応の不備を改善",
+    "indicator": "小売事業者等による値引きによって生じた不備のうち、不備の改善がなされた割合",
+    "unit": "100％",
+    "direction": "上がると良い指標",
+    "dataSource": "値引きを行う小売事業者等に対する値引き実施確認の結果、値引きに何らかの不備があった小売事業者等の数\n値引きを行う小売事業者等に対する値引き実施確認の結果、不備が生じた案件のうち、改善がなされた小売事業者等の数　\n等、経済産業省調べ",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2026": 1.0
+     },
+     "target": {
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0,
+      "2026": 100.0
+     },
+     "actual": {
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     },
+     "achievement": {
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      94794,
+      94795,
+      94796,
+      94797
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "電気・都市ガスの小売事業者等の値引き実施による需要家である家計・企業等の電気料金・都市ガス料金の負担軽減",
+    "indicator": "値引き実施期間中の2020年基準消費者物価指数（総合）における電気・ガス料金支援事業による寄与度の平均値",
+    "unit": "ポイント",
+    "direction": "下がると良い指標",
+    "dataSource": "2020年基準 消費者物価指数 全国　（総務省統計局）\n「4：長期アウトカム」は、事業途中で指標の見直しにより、「３：長期アウトカム」に置き換えたが、会計検査院より、事業開始時に設定した「４：長期アウトカム」も残すべきとの指摘を受け、復活させた。そのため、長期アウトカムは、２つの指標を設定",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2026": 1.0
+     },
+     "target": {
+      "2022": -1.0,
+      "2023": -0.72,
+      "2024": -0.4,
+      "2025": -0.41,
+      "2026": -0.55
+     },
+     "actual": {
+      "2022": -1.0,
+      "2023": -0.7,
+      "2024": -0.37,
+      "2025": -0.37
+     },
+     "achievement": {
+      "2022": 100.0,
+      "2023": 97.2,
+      "2024": 92.5,
+      "2025": 90.2
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      94798,
+      94799,
+      94800,
+      94801
+     ]
+    }
+   },
+   {
+    "number": "4",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "電気・都市ガスの小売事業者等の値引き実施による需要家である家計・企業等の電気料金・都市ガス料金の負担軽減",
+    "indicator": "料金上昇の影響が大きい家庭世帯の電気料金・都市ガス料金について、値引き実施期間における事業開始前の料金と比較しての低減率",
+    "unit": "%",
+    "direction": "上がると良い指標",
+    "dataSource": "2020年基準 消費者物価指数 全国　（総務省統計局）\n「4：長期アウトカム」は、事業途中で指標の見直しにより、「３：長期アウトカム」に置き換えたが、会計検査院より、事業開始時に設定した「４：長期アウトカム」も残すべきとの指摘を受け、復活させた。そのため、長期アウトカムは、２つの指標を設定",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2022": 1.0,
+      "2023": 1.0,
+      "2024": 1.0,
+      "2025": 1.0,
+      "2026": 1.0
+     },
+     "target": {
+      "2022": 18.2,
+      "2023": 13.0,
+      "2024": 7.2,
+      "2025": 7.1,
+      "2026": 9.7
+     },
+     "actual": {
+      "2022": 15.3,
+      "2023": 22.3,
+      "2024": 16.4,
+      "2025": 19.1
+     },
+     "achievement": {
+      "2022": 84.1,
+      "2023": 171.5,
+      "2024": 227.8,
+      "2025": 269.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      94802,
+      94803,
+      94804,
+      94805
+     ]
+    }
+   }
+  ]
+ },
+ "recipients": {
+  "2024": [
+   {
+    "block": "A",
+    "blockName": "株式会社博報堂",
+    "role": "需要家に対する電気・都市ガス料金の値引きを実施する小売事業者等の公募・選定、実施結果の報告・管理業務",
+    "blockTotal": 2366654344000,
+    "name": "株式会社博報堂",
+    "corporateNumber": "8010401024011",
+    "isOther": false,
+    "recipientTotal": 2366654344000,
+    "contractSummary": "事務局経費、小売事業者等への値引き原資の補助",
+    "amount": 2366654344000,
+    "contractMethod": "補助金等交付",
+    "bidders": 2,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92279
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "東京電力エナジーパートナー株式会社ほか",
+    "role": "電気料金の値引きの実施",
+    "blockTotal": 1899731468000,
+    "name": "その他事業者",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 443811894000,
+    "contractSummary": "電気料金の値引き原資",
+    "amount": 443811894000,
+    "contractMethod": "補助金等交付",
+    "bidders": 531,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92280
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "東京電力エナジーパートナー株式会社ほか",
+    "role": "電気料金の値引きの実施",
+    "blockTotal": null,
+    "name": "東京電力エナジーパートナー株式会社",
+    "corporateNumber": "8010001166930",
+    "isOther": false,
+    "recipientTotal": 402145128000,
+    "contractSummary": "電気料金の値引き原資",
+    "amount": 402145128000,
+    "contractMethod": "補助金等交付",
+    "bidders": 531,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92281
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "東京電力エナジーパートナー株式会社ほか",
+    "role": "電気料金の値引きの実施",
+    "blockTotal": null,
+    "name": "関西電力株式会社",
+    "corporateNumber": "3120001059632",
+    "isOther": false,
+    "recipientTotal": 228143126000,
+    "contractSummary": "電気料金の値引き原資",
+    "amount": 228143126000,
+    "contractMethod": "補助金等交付",
+    "bidders": 531,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92282
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "東京電力エナジーパートナー株式会社ほか",
+    "role": "電気料金の値引きの実施",
+    "blockTotal": null,
+    "name": "中部電力ミライズ株式会社",
+    "corporateNumber": "2180001135973",
+    "isOther": false,
+    "recipientTotal": 198306056000,
+    "contractSummary": "電気料金の値引き原資",
+    "amount": 198306056000,
+    "contractMethod": "補助金等交付",
+    "bidders": 531,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92283
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "東京電力エナジーパートナー株式会社ほか",
+    "role": "電気料金の値引きの実施",
+    "blockTotal": null,
+    "name": "九州電力株式会社",
+    "corporateNumber": "4290001007004",
+    "isOther": false,
+    "recipientTotal": 156967385000,
+    "contractSummary": "電気料金の値引き原資",
+    "amount": 156967385000,
+    "contractMethod": "補助金等交付",
+    "bidders": 531,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92284
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "東京電力エナジーパートナー株式会社ほか",
+    "role": "電気料金の値引きの実施",
+    "blockTotal": null,
+    "name": "東北電力株式会社",
+    "corporateNumber": "4370001011311",
+    "isOther": false,
+    "recipientTotal": 138348475000,
+    "contractSummary": "電気料金の値引き原資",
+    "amount": 138348475000,
+    "contractMethod": "補助金等交付",
+    "bidders": 531,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92285
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "東京電力エナジーパートナー株式会社ほか",
+    "role": "電気料金の値引きの実施",
+    "blockTotal": null,
+    "name": "中国電力株式会社",
+    "corporateNumber": "4240001006753",
+    "isOther": false,
+    "recipientTotal": 92982385000,
+    "contractSummary": "電気料金の値引き原資",
+    "amount": 92982385000,
+    "contractMethod": "補助金等交付",
+    "bidders": 531,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92286
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "東京電力エナジーパートナー株式会社ほか",
+    "role": "電気料金の値引きの実施",
+    "blockTotal": null,
+    "name": "北海道電力株式会社",
+    "corporateNumber": "4430001022351",
+    "isOther": false,
+    "recipientTotal": 69708694000,
+    "contractSummary": "電気料金の値引き原資",
+    "amount": 69708694000,
+    "contractMethod": "補助金等交付",
+    "bidders": 531,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92287
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "東京電力エナジーパートナー株式会社ほか",
+    "role": "電気料金の値引きの実施",
+    "blockTotal": null,
+    "name": "四国電力株式会社",
+    "corporateNumber": "9470001001933",
+    "isOther": false,
+    "recipientTotal": 61887945000,
+    "contractSummary": "電気料金の値引き原資",
+    "amount": 61887945000,
+    "contractMethod": "補助金等交付",
+    "bidders": 531,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92288
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "東京電力エナジーパートナー株式会社ほか",
+    "role": "電気料金の値引きの実施",
+    "blockTotal": null,
+    "name": "東京瓦斯株式会社",
+    "corporateNumber": "6010401020516",
+    "isOther": false,
+    "recipientTotal": 56073298000,
+    "contractSummary": "電気料金の値引き原資",
+    "amount": 56073298000,
+    "contractMethod": "補助金等交付",
+    "bidders": 531,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92289
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "東京電力エナジーパートナー株式会社ほか",
+    "role": "電気料金の値引きの実施",
+    "blockTotal": null,
+    "name": "北陸電力株式会社",
+    "corporateNumber": "7230001003022",
+    "isOther": false,
+    "recipientTotal": 51357082000,
+    "contractSummary": "電気料金の値引き原資",
+    "amount": 51357082000,
+    "contractMethod": "補助金等交付",
+    "bidders": 531,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92290
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "東京瓦斯株式会社ほか",
+    "role": "都市ガス料金の値引き",
+    "blockTotal": 433779459000,
+    "name": "その他事業者",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 141044846000,
+    "contractSummary": "都市ガス料金の値引き原資",
+    "amount": 141044846000,
+    "contractMethod": "補助金等交付",
+    "bidders": 326,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92291
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "東京瓦斯株式会社ほか",
+    "role": "都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "東京瓦斯株式会社",
+    "corporateNumber": "6010401020516",
+    "isOther": false,
+    "recipientTotal": 119120495000,
+    "contractSummary": "都市ガス料金の値引き原資",
+    "amount": 119120495000,
+    "contractMethod": "補助金等交付",
+    "bidders": 326,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92292
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "東京瓦斯株式会社ほか",
+    "role": "都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "大阪瓦斯株式会社",
+    "corporateNumber": "3120001077601",
+    "isOther": false,
+    "recipientTotal": 70932054000,
+    "contractSummary": "都市ガス料金の値引き原資",
+    "amount": 70932054000,
+    "contractMethod": "補助金等交付",
+    "bidders": 326,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92293
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "東京瓦斯株式会社ほか",
+    "role": "都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "東邦瓦斯株式会社",
+    "corporateNumber": "2180001022387",
+    "isOther": false,
+    "recipientTotal": 37945177000,
+    "contractSummary": "都市ガス料金の値引き原資",
+    "amount": 37945177000,
+    "contractMethod": "補助金等交付",
+    "bidders": 326,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92294
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "東京瓦斯株式会社ほか",
+    "role": "都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "北海道瓦斯株式会社",
+    "corporateNumber": "5430001021815",
+    "isOther": false,
+    "recipientTotal": 11477097000,
+    "contractSummary": "都市ガス料金の値引き原資",
+    "amount": 11477097000,
+    "contractMethod": "補助金等交付",
+    "bidders": 326,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92295
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "東京瓦斯株式会社ほか",
+    "role": "都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "関西電力株式会社",
+    "corporateNumber": "3120001059632",
+    "isOther": false,
+    "recipientTotal": 10479800000,
+    "contractSummary": "都市ガス料金の値引き原資",
+    "amount": 10479800000,
+    "contractMethod": "補助金等交付",
+    "bidders": 326,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92296
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "東京瓦斯株式会社ほか",
+    "role": "都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "京葉瓦斯株式会社",
+    "corporateNumber": "8040001026108",
+    "isOther": false,
+    "recipientTotal": 9794063000,
+    "contractSummary": "都市ガス料金の値引き原資",
+    "amount": 9794063000,
+    "contractMethod": "補助金等交付",
+    "bidders": 326,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92297
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "東京瓦斯株式会社ほか",
+    "role": "都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "西部瓦斯株式会社",
+    "corporateNumber": "6290001088579",
+    "isOther": false,
+    "recipientTotal": 9372200000,
+    "contractSummary": "都市ガス料金の値引き原資",
+    "amount": 9372200000,
+    "contractMethod": "補助金等交付",
+    "bidders": 326,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92298
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "東京瓦斯株式会社ほか",
+    "role": "都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "静岡ガス株式会社",
+    "corporateNumber": "4080001002686",
+    "isOther": false,
+    "recipientTotal": 9366160000,
+    "contractSummary": "都市ガス料金の値引き原資",
+    "amount": 9366160000,
+    "contractMethod": "補助金等交付",
+    "bidders": 326,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92299
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "東京瓦斯株式会社ほか",
+    "role": "都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "東京電力エナジーパートナー株式会社",
+    "corporateNumber": "8010001166930",
+    "isOther": false,
+    "recipientTotal": 8429261000,
+    "contractSummary": "都市ガス料金の値引き原資",
+    "amount": 8429261000,
+    "contractMethod": "補助金等交付",
+    "bidders": 326,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92300
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "東京瓦斯株式会社ほか",
+    "role": "都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "北陸瓦斯株式会社",
+    "corporateNumber": "5110001004983",
+    "isOther": false,
+    "recipientTotal": 5818306000,
+    "contractSummary": "都市ガス料金の値引き原資",
+    "amount": 5818306000,
+    "contractMethod": "補助金等交付",
+    "bidders": 326,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92301
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社三井住友銀行ほか",
+    "role": "事務局会場費、信用保証業務",
+    "blockTotal": 2712312000,
+    "name": "株式会社三井住友銀行",
+    "corporateNumber": "5010001008813",
+    "isOther": false,
+    "recipientTotal": 1703481000,
+    "contractSummary": "信用保証料",
+    "amount": 1703481000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 2,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92302
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社三井住友銀行ほか",
+    "role": "事務局会場費、信用保証業務",
+    "blockTotal": null,
+    "name": "三井不動産株式会社",
+    "corporateNumber": "6010001034957",
+    "isOther": false,
+    "recipientTotal": 464372000,
+    "contractSummary": "事務局会場費",
+    "amount": 464372000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92303
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社三井住友銀行ほか",
+    "role": "事務局会場費、信用保証業務",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 399684000,
+    "contractSummary": "光熱費、清掃費他",
+    "amount": 399684000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 4,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92304
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社三井住友銀行ほか",
+    "role": "事務局会場費、信用保証業務",
+    "blockTotal": null,
+    "name": "三井住友ファイナンス＆リース株式会社",
+    "corporateNumber": "5010401072079",
+    "isOther": false,
+    "recipientTotal": 144775000,
+    "contractSummary": "信用保証費",
+    "amount": 144775000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 2,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92305
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社博報堂プロダクツほか",
+    "role": "審査管理・制度設計、広報、会計管理等",
+    "blockTotal": 12516212000,
+    "name": "株式会社博報堂プロダクツ",
+    "corporateNumber": "4010601035588",
+    "isOther": false,
+    "recipientTotal": 11410138000,
+    "contractSummary": "審査管理",
+    "amount": 11410138000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92306
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社博報堂プロダクツほか",
+    "role": "審査管理・制度設計、広報、会計管理等",
+    "blockTotal": null,
+    "name": "株式会社博報堂ＤＹメディアパートナーズ",
+    "corporateNumber": "3010401052280",
+    "isOther": false,
+    "recipientTotal": 527452000,
+    "contractSummary": "広報事業",
+    "amount": 527452000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92307
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社博報堂プロダクツほか",
+    "role": "審査管理・制度設計、広報、会計管理等",
+    "blockTotal": null,
+    "name": "デロイトトーマツファイナンシャルアドバイザリー合同会社",
+    "corporateNumber": "3010001076738",
+    "isOther": false,
+    "recipientTotal": 471582000,
+    "contractSummary": "制度設計業務",
+    "amount": 471582000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92308
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社博報堂プロダクツほか",
+    "role": "審査管理・制度設計、広報、会計管理等",
+    "blockTotal": null,
+    "name": "その他事業者",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 107040000,
+    "contractSummary": "会計管理等",
+    "amount": 107040000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 5,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92309
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社ヴァリアス・ディメンションズほか",
+    "role": "審査業務全般、コールセンター業務",
+    "blockTotal": 12046413000,
+    "name": "株式会社ヴァリアス・ディメンションズ",
+    "corporateNumber": "8010001117421",
+    "isOther": false,
+    "recipientTotal": 10895692000,
+    "contractSummary": "審査業務",
+    "amount": 10895692000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92310
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社ヴァリアス・ディメンションズほか",
+    "role": "審査業務全般、コールセンター業務",
+    "blockTotal": null,
+    "name": "株式会社プラスアルファ",
+    "corporateNumber": "8011001056080",
+    "isOther": false,
+    "recipientTotal": 347857000,
+    "contractSummary": "コールセンター業務",
+    "amount": 347857000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 4,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92311
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社ヴァリアス・ディメンションズほか",
+    "role": "審査業務全般、コールセンター業務",
+    "blockTotal": null,
+    "name": "株式会社カスタマーリレーションテレマーケティング",
+    "corporateNumber": "1120001123274",
+    "isOther": false,
+    "recipientTotal": 323531000,
+    "contractSummary": "コールセンター業務",
+    "amount": 323531000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 4,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92312
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社ヴァリアス・ディメンションズほか",
+    "role": "審査業務全般、コールセンター業務",
+    "blockTotal": null,
+    "name": "日本トータルテレマーケティング株式会社",
+    "corporateNumber": "4011001045013",
+    "isOther": false,
+    "recipientTotal": 297566000,
+    "contractSummary": "コールセンター業務",
+    "amount": 297566000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 4,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92313
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社ヴァリアス・ディメンションズほか",
+    "role": "審査業務全般、コールセンター業務",
+    "blockTotal": null,
+    "name": "株式会社ウィング",
+    "corporateNumber": "2240001021572",
+    "isOther": false,
+    "recipientTotal": 170884000,
+    "contractSummary": "コールセンター業務",
+    "amount": 170884000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 4,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92314
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "株式会社ヴァリアス・ディメンションズほか",
+    "role": "審査業務全般、コールセンター業務",
+    "blockTotal": null,
+    "name": "その他事業者",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 10883000,
+    "contractSummary": "その他",
+    "amount": 10883000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92315
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "デジタルシティ株式会社ほか",
+    "role": "申請システム、ホームページ制作・運用",
+    "blockTotal": 873078000,
+    "name": "デジタルシティ株式会社",
+    "corporateNumber": "8011001097587",
+    "isOther": false,
+    "recipientTotal": 468887000,
+    "contractSummary": "ホームページ設計・運用等",
+    "amount": 468887000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92316
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "デジタルシティ株式会社ほか",
+    "role": "申請システム、ホームページ制作・運用",
+    "blockTotal": null,
+    "name": "アルサーガパートナーズ株式会社",
+    "corporateNumber": "1011001109084",
+    "isOther": false,
+    "recipientTotal": 404191000,
+    "contractSummary": "システム設計・運用",
+    "amount": 404191000,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92317
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "東京電力エナジーパートナー株式会社ほか",
+    "role": "電気・都市ガス料金の値引き",
+    "blockTotal": 314585843000,
+    "name": "東京電力エナジーパートナー株式会社",
+    "corporateNumber": "8010001166930",
+    "isOther": false,
+    "recipientTotal": 78659530000,
+    "contractSummary": "電気・都市ガス料金の値引き原資",
+    "amount": 78659530000,
+    "contractMethod": "補助金等交付",
+    "bidders": 831,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92318
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "東京電力エナジーパートナー株式会社ほか",
+    "role": "電気・都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "関西電力株式会社",
+    "corporateNumber": "3120001059632",
+    "isOther": false,
+    "recipientTotal": 53981196000,
+    "contractSummary": "電気・都市ガス料金の値引き原資",
+    "amount": 53981196000,
+    "contractMethod": "補助金等交付",
+    "bidders": 831,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92319
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "東京電力エナジーパートナー株式会社ほか",
+    "role": "電気・都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "その他事業者",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 43494565000,
+    "contractSummary": "電気・都市ガス料金の値引き原資",
+    "amount": 43494565000,
+    "contractMethod": "補助金等交付",
+    "bidders": 831,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92320
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "東京電力エナジーパートナー株式会社ほか",
+    "role": "電気・都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "中部電力ミライズ株式会社",
+    "corporateNumber": "2180001135973",
+    "isOther": false,
+    "recipientTotal": 30522300000,
+    "contractSummary": "電気・都市ガス料金の値引き原資",
+    "amount": 30522300000,
+    "contractMethod": "補助金等交付",
+    "bidders": 831,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92321
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "東京電力エナジーパートナー株式会社ほか",
+    "role": "電気・都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "東北電力株式会社",
+    "corporateNumber": "4370001011311",
+    "isOther": false,
+    "recipientTotal": 27704577000,
+    "contractSummary": "電気・都市ガス料金の値引き原資",
+    "amount": 27704577000,
+    "contractMethod": "補助金等交付",
+    "bidders": 831,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92322
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "東京電力エナジーパートナー株式会社ほか",
+    "role": "電気・都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "九州電力株式会社",
+    "corporateNumber": "4290001007004",
+    "isOther": false,
+    "recipientTotal": 22877300000,
+    "contractSummary": "電気・都市ガス料金の値引き原資",
+    "amount": 22877300000,
+    "contractMethod": "補助金等交付",
+    "bidders": 831,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92323
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "東京電力エナジーパートナー株式会社ほか",
+    "role": "電気・都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "大阪瓦斯株式会社",
+    "corporateNumber": "3120001077601",
+    "isOther": false,
+    "recipientTotal": 16197000000,
+    "contractSummary": "電気・都市ガス料金の値引き原資",
+    "amount": 16197000000,
+    "contractMethod": "補助金等交付",
+    "bidders": 831,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92324
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "東京電力エナジーパートナー株式会社ほか",
+    "role": "電気・都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "中国電力株式会社",
+    "corporateNumber": "4240001006753",
+    "isOther": false,
+    "recipientTotal": 14356000000,
+    "contractSummary": "電気・都市ガス料金の値引き原資",
+    "amount": 14356000000,
+    "contractMethod": "補助金等交付",
+    "bidders": 831,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92325
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "東京電力エナジーパートナー株式会社ほか",
+    "role": "電気・都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "東京瓦斯株式会社",
+    "corporateNumber": "6010401020516",
+    "isOther": false,
+    "recipientTotal": 13388839000,
+    "contractSummary": "電気・都市ガス料金の値引き原資",
+    "amount": 13388839000,
+    "contractMethod": "補助金等交付",
+    "bidders": 831,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92326
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "東京電力エナジーパートナー株式会社ほか",
+    "role": "電気・都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "北陸電力株式会社",
+    "corporateNumber": "7230001003022",
+    "isOther": false,
+    "recipientTotal": 8365000000,
+    "contractSummary": "電気・都市ガス料金の値引き原資",
+    "amount": 8365000000,
+    "contractMethod": "補助金等交付",
+    "bidders": 831,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92327
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "東京電力エナジーパートナー株式会社ほか",
+    "role": "電気・都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "北海道電力株式会社",
+    "corporateNumber": "4430001022351",
+    "isOther": false,
+    "recipientTotal": 5039536000,
+    "contractSummary": "電気・都市ガス料金の値引き原資",
+    "amount": 5039536000,
+    "contractMethod": "補助金等交付",
+    "bidders": 831,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92328
+     ]
+    }
+   },
+   {
+    "block": "I",
+    "blockName": "デロイトトーマツファイナンシャルアドバイザリー合同会社",
+    "role": "申請書類の受付、審査支援、コールセンター統括等",
+    "blockTotal": 0,
+    "name": "デロイトトーマツファイナンシャルアドバイザリー合同会社",
+    "corporateNumber": "3010001076738",
+    "isOther": false,
+    "recipientTotal": 0,
+    "contractSummary": "事務局業務支援",
+    "amount": 0,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 13.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92329
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "株式会社ウェブインパクトほか",
+    "role": "HP、システム構築・運用、審査業務等",
+    "blockTotal": 0,
+    "name": "株式会社ウェブインパクト",
+    "corporateNumber": "4010001070401",
+    "isOther": false,
+    "recipientTotal": 0,
+    "contractSummary": "システム開発、運営等",
+    "amount": 0,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 4,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92330
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "株式会社ウェブインパクトほか",
+    "role": "HP、システム構築・運用、審査業務等",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 0,
+    "contractSummary": "その他",
+    "amount": 0,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 4,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92331
+     ]
+    }
+   },
+   {
+    "block": "J",
+    "blockName": "株式会社ウェブインパクトほか",
+    "role": "HP、システム構築・運用、審査業務等",
+    "blockTotal": null,
+    "name": "デロイトトーマツテレワークセンター株式会社",
+    "corporateNumber": "7380001012339",
+    "isOther": false,
+    "recipientTotal": 0,
+    "contractSummary": "審査、コールセンター業務",
+    "amount": 0,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92332
+     ]
+    }
+   },
+   {
+    "block": "K",
+    "blockName": "株式会社綜合キャリアオプション",
+    "role": "審査業務等",
+    "blockTotal": 0,
+    "name": "株式会社綜合キャリアオプション",
+    "corporateNumber": "3011001037077",
+    "isOther": false,
+    "recipientTotal": 0,
+    "contractSummary": "審査、コールセンター業務",
+    "amount": 0,
+    "contractMethod": "随意契約（その他）",
+    "bidders": 1,
+    "winRate": 100.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      92333
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "block": "A",
+    "blockName": "東京電力エナジーパートナー株式会社ほか",
+    "role": "2024年に実施の電気・都市ガス料金の値引き",
+    "blockTotal": 767792568327,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 183705132097,
+    "contractSummary": "電気・都市ガス料金の値引き原資",
+    "amount": 183705132097,
+    "contractMethod": "補助金等交付",
+    "bidders": 852,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      89561
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "東京電力エナジーパートナー株式会社ほか",
+    "role": "2024年に実施の電気・都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "東京電力エネジーパートナー株式会社",
+    "corporateNumber": "8010001166930",
+    "isOther": false,
+    "recipientTotal": 138770842362,
+    "contractSummary": "電気・都市ガス料金の値引き原資",
+    "amount": 138770842362,
+    "contractMethod": "補助金等交付",
+    "bidders": 852,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      89562
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "東京電力エナジーパートナー株式会社ほか",
+    "role": "2024年に実施の電気・都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "関西電力株式会社",
+    "corporateNumber": "3120001059632",
+    "isOther": false,
+    "recipientTotal": 78405240214,
+    "contractSummary": "電気・都市ガス料金の値引き原資",
+    "amount": 78405240214,
+    "contractMethod": "補助金等交付",
+    "bidders": 852,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      89563
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "東京電力エナジーパートナー株式会社ほか",
+    "role": "2024年に実施の電気・都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "東京瓦斯株式会社",
+    "corporateNumber": "6010401020516",
+    "isOther": false,
+    "recipientTotal": 76591371830,
+    "contractSummary": "電気・都市ガス料金の値引き原資",
+    "amount": 76591371830,
+    "contractMethod": "補助金等交付",
+    "bidders": 852,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      89564
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "東京電力エナジーパートナー株式会社ほか",
+    "role": "2024年に実施の電気・都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "中部電力ミライズ株式会社",
+    "corporateNumber": "2180001135973",
+    "isOther": false,
+    "recipientTotal": 70091878120,
+    "contractSummary": "電気・都市ガス料金の値引き原資",
+    "amount": 70091878120,
+    "contractMethod": "補助金等交付",
+    "bidders": 852,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      89565
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "東京電力エナジーパートナー株式会社ほか",
+    "role": "2024年に実施の電気・都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "九州電力株式会社",
+    "corporateNumber": "4290001007004",
+    "isOther": false,
+    "recipientTotal": 53577794864,
+    "contractSummary": "電気・都市ガス料金の値引き原資",
+    "amount": 53577794864,
+    "contractMethod": "補助金等交付",
+    "bidders": 852,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      89566
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "東京電力エナジーパートナー株式会社ほか",
+    "role": "2024年に実施の電気・都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "東北電力株式会社",
+    "corporateNumber": "4370001011311",
+    "isOther": false,
+    "recipientTotal": 46542164580,
+    "contractSummary": "電気料金の値引き原資",
+    "amount": 46542164580,
+    "contractMethod": "補助金等交付",
+    "bidders": 852,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      89567
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "東京電力エナジーパートナー株式会社ほか",
+    "role": "2024年に実施の電気・都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "大阪瓦斯株式会社",
+    "corporateNumber": "3120001077601",
+    "isOther": false,
+    "recipientTotal": 33568323502,
+    "contractSummary": "電気・都市ガス料金の値引き原資",
+    "amount": 33568323502,
+    "contractMethod": "補助金等交付",
+    "bidders": 852,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      89568
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "東京電力エナジーパートナー株式会社ほか",
+    "role": "2024年に実施の電気・都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "中国電力株式会社",
+    "corporateNumber": "4240001006753",
+    "isOther": false,
+    "recipientTotal": 31315814502,
+    "contractSummary": "電気・都市ガス料金の値引き原資",
+    "amount": 31315814502,
+    "contractMethod": "補助金等交付",
+    "bidders": 852,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      89569
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "東京電力エナジーパートナー株式会社ほか",
+    "role": "2024年に実施の電気・都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "北海道電力株式会社",
+    "corporateNumber": "4430001022351",
+    "isOther": false,
+    "recipientTotal": 29316435244,
+    "contractSummary": "電気料金の値引き原資",
+    "amount": 29316435244,
+    "contractMethod": "補助金等交付",
+    "bidders": 852,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      89570
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "東京電力エナジーパートナー株式会社ほか",
+    "role": "2024年に実施の電気・都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "四国電力株式会社",
+    "corporateNumber": "9470001001933",
+    "isOther": false,
+    "recipientTotal": 25907571012,
+    "contractSummary": "電気・都市ガス料金の値引き原資",
+    "amount": 25907571012,
+    "contractMethod": "補助金等交付",
+    "bidders": 852,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      89571
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "デロイトトーマツファイナンシャルアドバイザリー合同会社",
+    "role": "申請書類の受付、審査支援、コールセンター統括等",
+    "blockTotal": 4357878992,
+    "name": "デロイトトーマツファイナンシャルアドバイザリー合同会社",
+    "corporateNumber": "3010001076738",
+    "isOther": false,
+    "recipientTotal": 4357878992,
+    "contractSummary": "事務局業務支援",
+    "amount": 4357878992,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 13.0,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      89572
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "デロイトトーマツテレワークセンター株式会社",
+    "role": "審査、コールセンター業務、HP、システム構築等",
+    "blockTotal": 1123141974,
+    "name": "デロイトトーマツテレワークセンター株式会社",
+    "corporateNumber": "7380001012339",
+    "isOther": false,
+    "recipientTotal": 1123141974,
+    "contractSummary": "審査、コールセンター業務",
+    "amount": 1123141974,
+    "contractMethod": "その他",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      89573
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社ウェブインパクト",
+    "role": "システム開発、運営等",
+    "blockTotal": 144401000,
+    "name": "株式会社ウェブインパクト",
+    "corporateNumber": "4010001070401",
+    "isOther": false,
+    "recipientTotal": 144401000,
+    "contractSummary": "システム開発、運営業務",
+    "amount": 144401000,
+    "contractMethod": "その他",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      89574
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社RHEMS Japan",
+    "role": "ホームページの構築、運用保守",
+    "blockTotal": 52839000,
+    "name": "株式会社ＲＨＥＭＳ　Ｊａｐａｎ",
+    "corporateNumber": "6011201013263",
+    "isOther": false,
+    "recipientTotal": 52839000,
+    "contractSummary": "ホームページの構築、運用保守",
+    "amount": 52839000,
+    "contractMethod": "その他",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      89575
+     ]
+    }
+   },
+   {
+    "block": "F",
+    "blockName": "楽天インサイト株式会社",
+    "role": "事業の効果測定調査",
+    "blockTotal": 5227000,
+    "name": "楽天インサイト株式会社",
+    "corporateNumber": "8010701019594",
+    "isOther": false,
+    "recipientTotal": 5227000,
+    "contractSummary": "事業の効果測定調査",
+    "amount": 5227000,
+    "contractMethod": "その他",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      89576
+     ]
+    }
+   },
+   {
+    "block": "G",
+    "blockName": "株式会社綜合キャリアオプション",
+    "role": "審査業務等",
+    "blockTotal": 1034468227,
+    "name": "株式会社綜合キャリアオプション",
+    "corporateNumber": "3011001037077",
+    "isOther": false,
+    "recipientTotal": 1034468227,
+    "contractSummary": "コールセンター業務",
+    "amount": 1034468227,
+    "contractMethod": "その他",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      89577
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "東京電力エナジーパートナー株式会社　ほか",
+    "role": "2025年に実施の電気・都市ガス料金の値引き",
+    "blockTotal": 204498593892,
+    "name": "東京電力エネジーパートナー株式会社",
+    "corporateNumber": "8010001166930",
+    "isOther": false,
+    "recipientTotal": 52660299999,
+    "contractSummary": "電気・都市ガス料金の値引き",
+    "amount": 52660299999,
+    "contractMethod": "補助金等交付",
+    "bidders": 821,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      89578
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "東京電力エナジーパートナー株式会社　ほか",
+    "role": "2025年に実施の電気・都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 30321349176,
+    "contractSummary": "電気・都市ガス料金の値引き",
+    "amount": 30321349176,
+    "contractMethod": "補助金等交付",
+    "bidders": 821,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      89579
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "東京電力エナジーパートナー株式会社　ほか",
+    "role": "2025年に実施の電気・都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "関西電力株式会社",
+    "corporateNumber": "3120001059632",
+    "isOther": false,
+    "recipientTotal": 25539421368,
+    "contractSummary": "電気・都市ガス料金の値引き",
+    "amount": 25539421368,
+    "contractMethod": "補助金等交付",
+    "bidders": 821,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      89580
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "東京電力エナジーパートナー株式会社　ほか",
+    "role": "2025年に実施の電気・都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "中部電力ミライズ株式会社",
+    "corporateNumber": "2180001135973",
+    "isOther": false,
+    "recipientTotal": 22267834347,
+    "contractSummary": "電気・都市ガス料金の値引き",
+    "amount": 22267834347,
+    "contractMethod": "補助金等交付",
+    "bidders": 821,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      89581
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "東京電力エナジーパートナー株式会社　ほか",
+    "role": "2025年に実施の電気・都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "九州電力株式会社",
+    "corporateNumber": "4290001007004",
+    "isOther": false,
+    "recipientTotal": 16852864999,
+    "contractSummary": "電気・都市ガス料金の値引き",
+    "amount": 16852864999,
+    "contractMethod": "補助金等交付",
+    "bidders": 821,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      89582
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "東京電力エナジーパートナー株式会社　ほか",
+    "role": "2025年に実施の電気・都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "東北電力株式会社",
+    "corporateNumber": "4370001011311",
+    "isOther": false,
+    "recipientTotal": 14491827998,
+    "contractSummary": "電気・都市ガス料金の値引き",
+    "amount": 14491827998,
+    "contractMethod": "補助金等交付",
+    "bidders": 821,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      89583
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "東京電力エナジーパートナー株式会社　ほか",
+    "role": "2025年に実施の電気・都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "大阪瓦斯株式会社",
+    "corporateNumber": "3120001077601",
+    "isOther": false,
+    "recipientTotal": 11498216904,
+    "contractSummary": "電気・都市ガス料金の値引き",
+    "amount": 11498216904,
+    "contractMethod": "補助金等交付",
+    "bidders": 821,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      89584
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "東京電力エナジーパートナー株式会社　ほか",
+    "role": "2025年に実施の電気・都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "東京瓦斯株式会社",
+    "corporateNumber": "6010401020516",
+    "isOther": false,
+    "recipientTotal": 11160985820,
+    "contractSummary": "電気・都市ガス料金の値引き",
+    "amount": 11160985820,
+    "contractMethod": "補助金等交付",
+    "bidders": 821,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      89585
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "東京電力エナジーパートナー株式会社　ほか",
+    "role": "2025年に実施の電気・都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "中国電力株式会社",
+    "corporateNumber": "4240001006753",
+    "isOther": false,
+    "recipientTotal": 10469000000,
+    "contractSummary": "電気・都市ガス料金の値引き",
+    "amount": 10469000000,
+    "contractMethod": "補助金等交付",
+    "bidders": 821,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      89586
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "東京電力エナジーパートナー株式会社　ほか",
+    "role": "2025年に実施の電気・都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "北陸電力株式会社",
+    "corporateNumber": "7230001003022",
+    "isOther": false,
+    "recipientTotal": 5849000000,
+    "contractSummary": "電気・都市ガス料金の値引き",
+    "amount": 5849000000,
+    "contractMethod": "補助金等交付",
+    "bidders": 821,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      89587
+     ]
+    }
+   },
+   {
+    "block": "H",
+    "blockName": "東京電力エナジーパートナー株式会社　ほか",
+    "role": "2025年に実施の電気・都市ガス料金の値引き",
+    "blockTotal": null,
+    "name": "北海道電力株式会社",
+    "corporateNumber": "4430001022351",
+    "isOther": false,
+    "recipientTotal": 3387793281,
+    "contractSummary": "電気・都市ガス料金の値引き",
+    "amount": 3387793281,
+    "contractMethod": "補助金等交付",
+    "bidders": 821,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      89588
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "block": "A",
+    "blockName": "小売事業者等",
+    "role": "需要家に対して電気・都市ガス料金の値引きを実施",
+    "blockTotal": 760048047000,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 203145859000,
+    "contractSummary": "令和6年度電気・ガス料金負担軽減支援事業",
+    "amount": 203145859000,
+    "contractMethod": "補助金等交付",
+    "bidders": 846,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      87409
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "小売事業者等",
+    "role": "需要家に対して電気・都市ガス料金の値引きを実施",
+    "blockTotal": null,
+    "name": "東京電力エナジーパートナー株式会社",
+    "corporateNumber": "8010001166930",
+    "isOther": false,
+    "recipientTotal": 131709781000,
+    "contractSummary": "令和6年度電気・ガス料金負担軽減支援事業",
+    "amount": 131709781000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      87410
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "小売事業者等",
+    "role": "需要家に対して電気・都市ガス料金の値引きを実施",
+    "blockTotal": null,
+    "name": "関西電力株式会社",
+    "corporateNumber": "3120001059632",
+    "isOther": false,
+    "recipientTotal": 88616900000,
+    "contractSummary": "令和6年度電気・ガス料金負担軽減支援事業",
+    "amount": 88616900000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      87411
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "小売事業者等",
+    "role": "需要家に対して電気・都市ガス料金の値引きを実施",
+    "blockTotal": null,
+    "name": "中部電力ミライズ株式会社",
+    "corporateNumber": "2180001135973",
+    "isOther": false,
+    "recipientTotal": 76717090000,
+    "contractSummary": "令和6年度電気・ガス料金負担軽減支援事業",
+    "amount": 76717090000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      87412
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "小売事業者等",
+    "role": "需要家に対して電気・都市ガス料金の値引きを実施",
+    "blockTotal": null,
+    "name": "九州電力株式会社",
+    "corporateNumber": "4290001007004",
+    "isOther": false,
+    "recipientTotal": 56378639000,
+    "contractSummary": "令和6年度電気・ガス料金負担軽減支援事業",
+    "amount": 56378639000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      87413
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "小売事業者等",
+    "role": "需要家に対して電気・都市ガス料金の値引きを実施",
+    "blockTotal": null,
+    "name": "東京瓦斯株式会社",
+    "corporateNumber": "6010401020516",
+    "isOther": false,
+    "recipientTotal": 49623941000,
+    "contractSummary": "令和6年度電気・ガス料金負担軽減支援事業",
+    "amount": 49623941000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      87414
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "小売事業者等",
+    "role": "需要家に対して電気・都市ガス料金の値引きを実施",
+    "blockTotal": null,
+    "name": "東北電力株式会社",
+    "corporateNumber": "4370001011311",
+    "isOther": false,
+    "recipientTotal": 47646201000,
+    "contractSummary": "令和6年度電気・ガス料金負担軽減支援事業",
+    "amount": 47646201000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      87415
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "小売事業者等",
+    "role": "需要家に対して電気・都市ガス料金の値引きを実施",
+    "blockTotal": null,
+    "name": "中国電力株式会社",
+    "corporateNumber": "4240001006753",
+    "isOther": false,
+    "recipientTotal": 36270320000,
+    "contractSummary": "令和6年度電気・ガス料金負担軽減支援事業",
+    "amount": 36270320000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      87416
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "小売事業者等",
+    "role": "需要家に対して電気・都市ガス料金の値引きを実施",
+    "blockTotal": null,
+    "name": "大阪瓦斯株式会社",
+    "corporateNumber": "3120001077601",
+    "isOther": false,
+    "recipientTotal": 34350846000,
+    "contractSummary": "令和6年度電気・ガス料金負担軽減支援事業",
+    "amount": 34350846000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      87417
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "小売事業者等",
+    "role": "需要家に対して電気・都市ガス料金の値引きを実施",
+    "blockTotal": null,
+    "name": "北陸電力株式会社",
+    "corporateNumber": "7230001003022",
+    "isOther": false,
+    "recipientTotal": 18556129000,
+    "contractSummary": "令和6年度電気・ガス料金負担軽減支援事業",
+    "amount": 18556129000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      87418
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "小売事業者等",
+    "role": "需要家に対して電気・都市ガス料金の値引きを実施",
+    "blockTotal": null,
+    "name": "北海道電力株式会社",
+    "corporateNumber": "4430001022351",
+    "isOther": false,
+    "recipientTotal": 17032341000,
+    "contractSummary": "令和6年度電気・ガス料金負担軽減支援事業",
+    "amount": 17032341000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      87419
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "アデコ株式会社",
+    "role": "小売事業者等による申請書類の受付、広報、コールセンター業務、等を実施",
+    "blockTotal": 1551945000,
+    "name": "アデコ株式会社",
+    "corporateNumber": "8010401001563",
+    "isOther": false,
+    "recipientTotal": 1551945000,
+    "contractSummary": "令和６年度電気・ガス料金負担軽減支援委託事業（電気・ガス料金負担軽減支援事業事務局業務）",
+    "amount": 1551945000,
+    "contractMethod": "一般競争契約（最低価格）",
+    "bidders": 2,
+    "winRate": 55.0,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      87420
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "フォーエム株 式会社",
+    "role": "小売事業者向け専用サイトおよび各種申請受付フォームの 構築、業務管理システムの構築および運用保守",
+    "blockTotal": 39600000,
+    "name": "フォーエム株式会社",
+    "corporateNumber": "6010701008558",
+    "isOther": false,
+    "recipientTotal": 39600000,
+    "contractSummary": "令和６年度電気・ガス料金負担軽減支援委託事業（電気・ガス料金負担軽減支援事業事務局業務）",
+    "amount": 39600000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      87421
+     ]
+    }
+   },
+   {
+    "block": "D",
+    "blockName": "株式会社GIG",
+    "role": "ホームページの構築および運用保守",
+    "blockTotal": 5212000,
+    "name": "株式会社ＧＩＧ",
+    "corporateNumber": "5010501040365",
+    "isOther": false,
+    "recipientTotal": 5212000,
+    "contractSummary": "令和６年度電気・ガス料金負担軽減支援委託事業（電気・ガス料金負担軽減支援事業事務局業務）",
+    "amount": 5212000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      87422
+     ]
+    }
+   },
+   {
+    "block": "E",
+    "blockName": "株式会社  Fides Policy   & Strategy   Consulting",
+    "role": "業務設計/構築支援",
+    "blockTotal": 11000000,
+    "name": "株式会社Ｆｉｄｅｓ　Ｐｏｌｉｃｙ＆Ｓｔｒａｔｅｇｙ　Ｃｏｎｓｕｌｔｉｎｇ",
+    "corporateNumber": "7011001159990",
+    "isOther": false,
+    "recipientTotal": 11000000,
+    "contractSummary": "令和６年度電気・ガス料金負担軽減支援委託事業（電気・ガス料金負担軽減支援事業事務局業務）",
+    "amount": 11000000,
+    "contractMethod": "その他",
+    "bidders": null,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      87423
+     ]
+    }
+   }
+  ]
+ },
+ "inspection": {
+  "2024": {
+   "selfCheck": "電気・ガス価格激変緩和対策事業等を実施し、支援対象となる全ての需要家に支援が確実に届けられている。さらに、消費者物価指数にも物価抑制の効果が現れている。",
+   "improvementDirection": "電気・都市ガスの小売事業者等による需要家への値引きの確実な実施を担保するため、本事業の事務局が直接、小売事業者等に対して、検針票等における内容により値引きが行われているかを実際に照らし合わせることなどにより、値引きを実施していることを確認することにしている。値引き実施に不備があった場合、生じた不備のうち、改善がなされた割合を指標として設定した。",
+   "externalReviewTarget": "書面点検",
+   "externalReviewFinding": "・短期アウトカムの「値引きを行う小売事業者等による対応の不備」の具体的な内容と改善例を補記した方が良いのではないか（どのような不備がありどのような改善がなされたのか不明）。・支出先上位リストの一者応札・随契理由が、一部記載されていない箇所があり、明記が必要である。また随意契約等の理由（株式会社プラスアルファ）において「当社が」という記載があり、本欄は企業からの再委託理由を記載するのではなく、経済産業省として随意契約が適当と判断した理由を記載すべきであり、見直しが必要である。",
+   "teamFinding": "終了予定",
+   "teamFindingDetail": "有識者の所見を踏まえ所要の対応を行った。",
+   "reflection": "終了予定",
+   "reflectionDetail": "本事業については、事業全体を通して実施状況を分析し、今後類似の事業を実施する際には、その結果を踏まえて実施方法を検討していく。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2024-4-1",
+    "sha256": "73aa5512b664cb78499c381e6fa3bc786e95500c166bc94f1f3def07f9f388db",
+    "records": [
+     4589
+    ]
+   }
+  },
+  "2025": {
+   "selfCheck": "物価高対策として電気・ガス料金の値引きにより料金の上昇は抑えられ、例年より低い水準が維持でき一定の物価対策に資するものと評価。",
+   "improvementDirection": "点検結果を踏まえ限定した期間の電気・ガス料金に対し確実な値引きを実施していく。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "終了予定",
+   "teamFindingDetail": "本事業を総括し、その後の事業に活用すること。",
+   "reflection": "終了予定",
+   "reflectionDetail": "本事業については、事業全体を通して実施状況を分析し、今後類似の事業を実施する際には、その結果を踏まえて実施方法を検討していく。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2025-4-1",
+    "sha256": "93248128997ba9cef4ada8f49c4d012dcb5f6fbb72a9a3148e9c07d1ae98184d",
+    "records": [
+     4253
+    ]
+   }
+  },
+  "2026": {
+   "selfCheck": "電気・ガス料金について、値引きで料金上昇が抑えられ、例年より低い水準を維持。一定の物価対策に資するものと評価。",
+   "improvementDirection": "点検結果を踏まえ、限定した期間の電気・ガス料金に対し、確実な値引きを実施していく。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": "-",
+   "teamFinding": "終了予定",
+   "teamFindingDetail": "本事業を総括し、その後の事業に活用すること。",
+   "reflection": "予定通り終了",
+   "reflectionDetail": "事業全体を通して実施状況を分析し、今後類似の事業を実施する際には、その結果を踏まえて実施方法を検討していく。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2026-4-1",
+    "sha256": "6abc32bdc32f8e658d1c040d4bbb4ac0aaaf7c6589000292090a63b58877e242",
+    "records": [
+     3950
+    ]
+   }
+  }
+ }
+}

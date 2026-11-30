@@ -1,0 +1,3264 @@
+{
+ "id": "157",
+ "name": "災害救助等に要する経費",
+ "ministry": "内閣府",
+ "policyMinistry": "内閣府",
+ "selection": {
+  "rankInMinistry": 2,
+  "metric": 124588722000
+ },
+ "reviewYears": [
+  2024,
+  2025,
+  2026
+ ],
+ "sheets": {
+  "2024": {
+   "name": "災害救助等に要する経費",
+   "ministry": "内閣府",
+   "policyMinistry": "内閣府",
+   "bureau": "政策統括官（防災担当） / 参事官（被災者生活再建担当）",
+   "purpose": "〔災害救助費負担金〕／・災害に際して、国が地方公共団体等の協力の下に、応急的に必要な救助を行い、被災者の保護と社会の秩序の保全を図ることを目的とする。／／〔災害弔慰金等負担金〕／・市区町村が、自然災害により死亡した者の遺族に対し弔慰のために災害弔慰金を支給するとともに、自然災害により精神又は身体に重度の障害を受けた者に対し災害障害見舞金の支給を行い、もって住民の福祉及び生活の安定に資することを目的とする。／／〔災害援護貸付金〕／・自然災害により、世帯主が負傷を負い、又は住居や家財に被害を受けた場合に、市町村が災害援護貸付金の貸付を行うことで、当該世帯の生活の立て直しを図ることを目的とする。",
+   "issues": "近年、我が国では地震、台風、強風、竜巻、大雨等により多くの家屋の損傷等が度々発生しており、併せて人的被害が発生しているところ。／このため、人的被害の軽減を図るとともに、被災者のニーズに応じた救助（避難所及び応急仮設住宅の供与、住宅の応急修理等）を実施する必要がある。",
+   "overview": "災害が発生し、住家への一定規模以上の被害が発生が生じた場合のほか、多数の者が生命又は身体への危害を受け、又は受ける恐れが生じた場合には、都道府県知事等の判断により、災害救助法の適用が可能であり、適用後は、法律による救助を実施する。／また、災害救助法が適用された市町村において、災害弔慰金の支給に関する法律に基づき、災害弔慰金、災害障害見舞金の支給、災害援助貸付金の貸付を行うもの。／※平成25年10月１日、厚生労働省より移管されたもの。",
+   "overviewUrl": "https://www.bousai.go.jp/taisaku/hisaisyagyousei/index.html",
+   "category": "前年度事業",
+   "startYear": 2013,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     93
+    ]
+   }
+  },
+  "2025": {
+   "name": "災害救助等に要する経費",
+   "ministry": "内閣府",
+   "policyMinistry": "内閣府",
+   "bureau": "政策統括官（防災担当） / 参事官（被災者生活再建担当）",
+   "purpose": "〔災害救助費負担金〕／・災害に際して、国が地方公共団体等の協力の下に、応急的に必要な救助を行い、被災者の保護と社会の秩序の保全を図ることを目的とする。／／〔災害弔慰金等負担金〕／・市区町村が、自然災害により死亡した者の遺族に対し弔慰のために災害弔慰金を支給するとともに、自然災害により精神又は身体に重度の障害を受けた者に対し災害障害見舞金の支給を行い、もって住民の福祉及び生活の安定に資することを目的とする。／／〔災害援護貸付金〕／・自然災害により、世帯主が負傷を負い、又は住居や家財に被害を受けた場合に、市町村が災害援護貸付金の貸付を行うことで、当該世帯の生活の立て直しを図ることを目的とする。",
+   "issues": "近年、我が国では地震、台風、強風、竜巻、大雨等により多くの家屋の損傷等が度々発生しており、併せて人的被害が発生しているところ。／このため、人的被害の軽減を図るとともに、被災者のニーズに応じた救助（避難所及び応急仮設住宅の供与、住宅の応急修理等）を実施する必要がある。",
+   "overview": "災害が発生し、住家への一定規模以上の被害が発生が生じた場合のほか、多数の者が生命又は身体への危害を受け、又は受ける恐れが生じた場合には、都道府県知事等の判断により、災害救助法の適用が可能であり、適用後は、法律による救助を実施する。／また、災害救助法が適用された市町村において、災害弔慰金の支給に関する法律に基づき、災害弔慰金、災害障害見舞金の支給、災害援助貸付金の貸付を行うもの。／※平成25年10月１日、厚生労働省より移管されたもの。",
+   "overviewUrl": "https://www.bousai.go.jp/taisaku/hisaisyagyousei/index.html",
+   "category": "前年度事業",
+   "startYear": 2013,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": "更新日：令和７年12月25日／更新概要：予算額執行額表の2025補正予算の追記／更新理由：令和７年度補正予算（第１号）の成立",
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     88
+    ]
+   }
+  },
+  "2026": {
+   "name": "災害救助等に要する経費",
+   "ministry": "内閣府",
+   "policyMinistry": "内閣府",
+   "bureau": "政策統括官（防災担当） / 参事官（被災者生活再建担当）",
+   "purpose": "〔災害救助費負担金〕\n・災害に際して、国が地方公共団体等の協力の下に、応急的に必要な救助を行い、被災者の保護と社会の秩序の保全を図ることを目的とする。\n\n〔災害弔慰金等負担金〕\n・市区町村が、自然災害により死亡した者の遺族に対し弔慰のために災害弔慰金を支給するとともに、自然災害により精神又は身体に重度の障害を受けた者に対し災害障害見舞金の支給を行い、もって住民の福祉及び生活の安定に資することを目的とする。\n\n〔災害援護貸付金〕\n・自然災害により、世帯主が負傷を負い、又は住居や家財に被害を受けた場合に、市町村が災害援護貸付金の貸付を行うことで、当該世帯の生活の立て直しを図ることを目的とする。",
+   "issues": "近年、我が国では地震、台風、強風、竜巻、大雨等により多くの家屋の損傷等が度々発生しており、併せて人的被害が発生しているところ。\nこのため、人的被害の軽減を図るとともに、被災者のニーズに応じた救助（避難所及び応急仮設住宅の供与、住宅の応急修理等）を実施する必要がある。",
+   "overview": "災害が発生し、住家への一定規模以上の被害が発生が生じた場合のほか、多数の者が生命又は身体への危害を受け、又は受ける恐れが生じた場合には、都道府県知事等の判断により、災害救助法の適用が可能であり、適用後は、法律による救助を実施する。\nまた、災害救助法が適用された市町村において、災害弔慰金の支給に関する法律に基づき、災害弔慰金、災害障害見舞金の支給、災害援助貸付金の貸付を行うもの。\n※平成25年10月１日、厚生労働省より移管されたもの。",
+   "overviewUrl": "https://www.bousai.go.jp/taisaku/hisaisyagyousei/index.html",
+   "category": "前年度事業",
+   "startYear": 2013,
+   "startYearUnknown": false,
+   "endYear": 2026,
+   "noEndPlanned": false,
+   "majorExpense": "その他の事項経費",
+   "methods": [],
+   "note": "更新日：令和７年12月25日\n更新概要：予算額執行額表の2025補正予算の追記\n更新理由：令和７年度補正予算（第１号）の成立\n事業別フルコスト情報\nURL：https://www.cao.go.jp/yosan/soshiki/zaimu/index-zaimu.html",
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     83
+    ]
+   }
+  }
+ },
+ "financials": {
+  "2024": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 3530000000,
+    "supplementaryBudget": 761805000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 4291805000,
+    "expenditure": 3242880054,
+    "nextYearRequest": 3530000000,
+    "executionRateReported": 75.6,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      371
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 3130000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 3130000000,
+    "expenditure": 2880500000,
+    "nextYearRequest": 3130000000,
+    "executionRateReported": 92.0,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      370
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 3130000000,
+    "supplementaryBudget": 1086318000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": 51975728000,
+    "totalBudget": 56192046000,
+    "expenditure": 55010750000,
+    "nextYearRequest": 3130000000,
+    "executionRateReported": 97.9,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      369
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 3130000000,
+    "supplementaryBudget": 24855787000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 27985787000,
+    "expenditure": null,
+    "nextYearRequest": 3130000000,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      368
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 3530000000,
+    "supplementaryBudget": 761805000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 4291805000,
+    "expenditure": 3242880054,
+    "nextYearRequest": 3530000000,
+    "executionRateReported": 75.6,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      441
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 3130000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 3130000000,
+    "expenditure": 2880500000,
+    "nextYearRequest": 3130000000,
+    "executionRateReported": 92.0,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      440
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 3130000000,
+    "supplementaryBudget": 1086318000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": 51975728000,
+    "totalBudget": 56192046000,
+    "expenditure": 55010750000,
+    "nextYearRequest": 3130000000,
+    "executionRateReported": 97.9,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      439
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 3130000000,
+    "supplementaryBudget": 24855787000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": 96602935000,
+    "totalBudget": 124588722000,
+    "expenditure": 113949814596,
+    "nextYearRequest": 3130000000,
+    "executionRateReported": 91.5,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      438
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 3130000000,
+    "supplementaryBudget": 579375000,
+    "carryoverFromPrevious": 10181811000,
+    "reserveFunds": 655863000,
+    "totalBudget": 14547049000,
+    "expenditure": null,
+    "nextYearRequest": 3130000000,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      437
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 3530000000,
+    "supplementaryBudget": 761805000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 4291805000,
+    "expenditure": 3242880054,
+    "nextYearRequest": 3530000000,
+    "executionRateReported": 75.6,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      500
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 3130000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 3130000000,
+    "expenditure": 2880500000,
+    "nextYearRequest": 3130000000,
+    "executionRateReported": 92.0,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      499
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 3130000000,
+    "supplementaryBudget": 1086318000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": 51975728000,
+    "totalBudget": 56192046000,
+    "expenditure": 55010750000,
+    "nextYearRequest": 3130000000,
+    "executionRateReported": 97.9,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      498
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 3130000000,
+    "supplementaryBudget": 24855787000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": 96602935000,
+    "totalBudget": 124588722000,
+    "expenditure": 113949814596,
+    "nextYearRequest": 3130000000,
+    "executionRateReported": 91.5,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      497
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 3130000000,
+    "supplementaryBudget": 579375000,
+    "carryoverFromPrevious": 10181811000,
+    "reserveFunds": 655863000,
+    "totalBudget": 14547049000,
+    "expenditure": 6710647000,
+    "nextYearRequest": 3130000000,
+    "executionRateReported": 46.1,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      496
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2026,
+    "initialBudget": 3130000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": 31665110000,
+    "totalBudget": 34795110000,
+    "expenditure": null,
+    "nextYearRequest": null,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      495
+     ]
+    }
+   }
+  ]
+ },
+ "kpis": {
+  "2024": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "令和５年度には、「石川県能登地方を震源とする地震」「令和５年梅雨前線による大雨及び台風第２号による災害」「６月29日からの大雨による災害」「７月７日からの大雨による災害」「台風第６号の影響による停電」「台風第７号に伴う災害」「台風第13号に伴う災害」「能登半島地震」「１月23日からの大雪等による災害」が発生し、災害救助法を適用し、被災者のニーズに応じた支援を実施している。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      1965,
+      1968,
+      1969,
+      1970,
+      1971
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "令和５年度には、「石川県能登地方を震源とする地震」「令和５年梅雨前線による大雨及び台風第２号による災害」「６月29日からの大雨による災害」「７月７日からの大雨による災害」「台風第６号の影響による停電」「台風第７号に伴う災害」「台風第13号に伴う災害」「能登半島地震」「１月23日からの大雪等による災害」が発生し、市町村が死亡した者の遺族に対して、災害弔慰金を、重度の障害を負った者に対して、災害障害見舞金を支給している。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      1966,
+      1972,
+      1973,
+      1974,
+      1975
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "令和５年度には、「石川県能登地方を震源とする地震」「令和５年梅雨前線による大雨及び台風第２号による災害」「６月29日からの大雨による災害」「７月７日からの大雨による災害」「台風第６号の影響による停電」「台風第７号に伴う災害」「台風第13号に伴う災害」「能登半島地震」「１月23日からの大雪等による災害」が発生し、負傷または住家・家財に被害があった者に対して、市町村が災害援護資金を貸し付けている。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      1967,
+      1976,
+      1977,
+      1978,
+      1979
+     ]
+    }
+   },
+   {
+    "number": "4",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "地方自治体からの申請に基づき、必要な額を執行する",
+    "indicator": "自治体からの申請額に対する執行率",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": null,
+    "qualitativeReason": "災害救助費等負担金は、法に基づき地方自治体が支出した費用の一部を負担するものであり、定量的な目標の設定はなじまないため。",
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      1980,
+      1981,
+      1982,
+      1983
+     ]
+    }
+   },
+   {
+    "number": "5",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "地方自治体からの申請に基づき、必要な額を執行する",
+    "indicator": "自治体からの申請額に対する執行率",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": null,
+    "qualitativeReason": "災害弔慰金等負担金は、それぞれ法に基づき地方自治体が支出した費用の一部を負担するものであり、定量的な目標の設定はなじまないため。",
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      1984,
+      1985,
+      1986,
+      1987
+     ]
+    }
+   },
+   {
+    "number": "6",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "地方自治体からの申請に基づき、必要な額を執行する",
+    "indicator": "自治体からの申請額に対する執行率",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": null,
+    "qualitativeReason": "災害援護資金は、法に基づき地方自治体が支出した費用の一部を負担するものであり、定量的な目標の設定はなじまないため。",
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      1988,
+      1989,
+      1990,
+      1991
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "令和６年度には、「令和６年７月９日からの大雨災害」、「台風第10号」「低気圧と前線による大雨に伴う災害」「11月８日からの大雨」「令和６年12月28日からの大雪」「令和７年２月４日からの大雪」「流域下水道管の破損に起因する道路陥没事故」「令和７年２月17日からの日本海側を中心とした大雪」「令和７年岩手県大船渡市における大規模火災」「令和７年３月23日に発生した林野火災」が発生し、災害救助法を適用し、被災者のニーズに応じた支援を実施している。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      1998,
+      2001,
+      2002,
+      2003,
+      2004
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "令和６年度には、「令和６年７月９日からの大雨災害」、「台風第10号」「低気圧と前線による大雨に伴う災害」「11月８日からの大雨」「令和６年12月28日からの大雪」「令和７年２月４日からの大雪」「流域下水道管の破損に起因する道路陥没事故」「令和７年２月17日からの日本海側を中心とした大雪」「令和７年岩手県大船渡市における大規模火災」「令和７年３月23日に発生した林野火災」が発生し、市町村が死亡した者の遺族に対して、災害弔慰金を、重度の障害を負った者に対して、災害障害見舞金を支給している。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      1999,
+      2005,
+      2006,
+      2007,
+      2008
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "令和６年度には、「令和６年７月９日からの大雨災害」、「台風第10号」「低気圧と前線による大雨に伴う災害」「11月８日からの大雨」「令和６年12月28日からの大雪」「令和７年２月４日からの大雪」「流域下水道管の破損に起因する道路陥没事故」「令和７年２月17日からの日本海側を中心とした大雪」「令和７年岩手県大船渡市における大規模火災」「令和７年３月23日に発生した林野火災」が発生し、負傷または住家・家財に被害があった者に対して、市町村が災害援護資金を貸し付けている。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      2000,
+      2009,
+      2010,
+      2011,
+      2012
+     ]
+    }
+   },
+   {
+    "number": "4",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "地方自治体からの申請に基づき、必要な額を執行する",
+    "indicator": "自治体からの申請額に対する執行率",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": null,
+    "qualitativeReason": "災害救助費等負担金は、法に基づき地方自治体が支出した費用の一部を負担するものであり、定量的な目標の設定はなじまないため。",
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      2013,
+      2014,
+      2015,
+      2016
+     ]
+    }
+   },
+   {
+    "number": "5",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "地方自治体からの申請に基づき、必要な額を執行する",
+    "indicator": "自治体からの申請額に対する執行率",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": null,
+    "qualitativeReason": "災害弔慰金等負担金は、それぞれ法に基づき地方自治体が支出した費用の一部を負担するものであり、定量的な目標の設定はなじまないため。",
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      2017,
+      2018,
+      2019,
+      2020
+     ]
+    }
+   },
+   {
+    "number": "6",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "地方自治体からの申請に基づき、必要な額を執行する",
+    "indicator": "自治体からの申請額に対する執行率",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": null,
+    "qualitativeReason": "災害援護資金は、法に基づき地方自治体が支出した費用の一部を負担するものであり、定量的な目標の設定はなじまないため。",
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      2021,
+      2022,
+      2023,
+      2024
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "令和７年度には、「トカラ列島近海を震源とする地震」、「台風第８号」、「令和７年カムチャツカ半島付近の震源に伴う津波」、「８月６日からの低気圧と前線による大雨」、「８月20日からの大雨」、「台風12号」、「９月２日からの大雨」、「台風15号」、「９月12日からの大雨」、「台風22号」、「令和７年11月18日大分市佐賀関の大規模火災」、「令和７年青森県東方沖を震源とする地震」、「令和８年１月21日からの大雪」が発生し、災害救助法を適用し、被災者のニーズに応じた支援を実施している。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2020": 0.0,
+      "2021": 0.0,
+      "2022": 0.0,
+      "2023": 0.0,
+      "2024": 0.0,
+      "2025": 0.0,
+      "2026": 0.0
+     },
+     "actual": {
+      "2020": 143.0,
+      "2021": 131.0,
+      "2022": 363.0,
+      "2023": 150.0,
+      "2024": 282.0,
+      "2025": 230.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      2018,
+      2021,
+      2022,
+      2023,
+      2024
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "令和７年度には、「トカラ列島近海を震源とする地震」、「台風第８号」、「令和７年カムチャツカ半島付近の震源に伴う津波」、「８月６日からの低気圧と前線による大雨」、「８月20日からの大雨」、「台風12号」、「９月２日からの大雨」、「台風15号」、「９月12日からの大雨」、「台風22号」、「令和７年11月18日大分市佐賀関の大規模火災」、「令和７年青森県東方沖を震源とする地震」、「令和８年１月21日からの大雪」が発生し、市町村が死亡した者の遺族に対して、災害弔慰金を、重度の障害を負った者に対して、災害障害見舞金を支給している。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2020": 0.0,
+      "2021": 0.0,
+      "2022": 0.0,
+      "2023": 0.0,
+      "2024": 0.0,
+      "2025": 0.0,
+      "2026": 0.0
+     },
+     "actual": {
+      "2020": 153.0,
+      "2021": 126.0,
+      "2022": 19.0,
+      "2023": 19.0,
+      "2024": 16.0,
+      "2025": 17.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      2019,
+      2025,
+      2026,
+      2027,
+      2028
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "令和７年度には、「トカラ列島近海を震源とする地震」、「台風第８号」、「令和７年カムチャツカ半島付近の震源に伴う津波」、「８月６日からの低気圧と前線による大雨」、「８月20日からの大雨」、「台風12号」、「９月２日からの大雨」、「台風15号」、「９月12日からの大雨」、「台風22号」、「令和７年11月18日大分市佐賀関の大規模火災」、「令和７年青森県東方沖を震源とする地震」、「令和８年１月21日からの大雪」が発生し、負傷または住家・家財に被害があった者に対して、市町村が災害援護資金を貸し付けている。",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2020": 0.0,
+      "2021": 0.0,
+      "2022": 0.0,
+      "2023": 0.0,
+      "2024": 0.0,
+      "2025": 0.0,
+      "2026": 0.0
+     },
+     "actual": {
+      "2020": 231.0,
+      "2021": 83.0,
+      "2022": 82.0,
+      "2023": 17.0,
+      "2024": 12.0,
+      "2025": 8.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      2020,
+      2029,
+      2030,
+      2031,
+      2032
+     ]
+    }
+   },
+   {
+    "number": "4",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "地方自治体からの申請に基づき、必要な額を執行する",
+    "indicator": "自治体からの申請額に対する執行率",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": null,
+    "qualitativeReason": "災害救助費等負担金は、法に基づき地方自治体が支出した費用の一部を負担するものであり、定量的な目標の設定はなじまないため。",
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2024": 1.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      2033,
+      2034,
+      2035,
+      2036
+     ]
+    }
+   },
+   {
+    "number": "5",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "地方自治体からの申請に基づき、必要な額を執行する",
+    "indicator": "自治体からの申請額に対する執行率",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": null,
+    "qualitativeReason": "災害弔慰金等負担金は、それぞれ法に基づき地方自治体が支出した費用の一部を負担するものであり、定量的な目標の設定はなじまないため。",
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2024": 1.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      2037,
+      2038,
+      2039,
+      2040
+     ]
+    }
+   },
+   {
+    "number": "6",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "地方自治体からの申請に基づき、必要な額を執行する",
+    "indicator": "自治体からの申請額に対する執行率",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": null,
+    "qualitativeReason": "災害援護資金は、法に基づき地方自治体が支出した費用の一部を負担するものであり、定量的な目標の設定はなじまないため。",
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2024": 1.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      2041,
+      2042,
+      2043,
+      2044
+     ]
+    }
+   }
+  ]
+ },
+ "recipients": {
+  "2024": [
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": null,
+    "blockTotal": 54208669000,
+    "name": "石川県",
+    "corporateNumber": "2000020170003",
+    "isOther": false,
+    "recipientTotal": 51868745000,
+    "contractSummary": "令和４年８月３日からの大雨\n令和５年石川県能登地方を震源とする地震\n令和５年７月７日からの大雨\n令和６年石川県能登半島地震",
+    "amount": 51868745000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      1990
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": null,
+    "blockTotal": null,
+    "name": "秋田県",
+    "corporateNumber": "1000020050008",
+    "isOther": false,
+    "recipientTotal": 545210000,
+    "contractSummary": "令和５年７月７日からの大雨",
+    "amount": 545210000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      1991
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": null,
+    "blockTotal": null,
+    "name": "福島県",
+    "corporateNumber": "7000020070009",
+    "isOther": false,
+    "recipientTotal": 414827000,
+    "contractSummary": "令和元年東日本台風\n令和３年福島県沖を震源とする地震\n令和４年福島県沖を震源とする地震\n令和５年台風第13号に伴う災害",
+    "amount": 414827000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      1992
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": null,
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 318600000,
+    "contractSummary": "令和５年梅雨前線による大雨及び台風第２号 等",
+    "amount": 318600000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      1993
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": null,
+    "blockTotal": null,
+    "name": "静岡県",
+    "corporateNumber": "7000020220001",
+    "isOther": false,
+    "recipientTotal": 308967000,
+    "contractSummary": "令和３年７月１日からの大雨\n令和４年台風第15号に伴う災害\n令和５年梅雨前線による大雨及び台風第２号",
+    "amount": 308967000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      1994
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": null,
+    "blockTotal": null,
+    "name": "熊本県",
+    "corporateNumber": "7000020430005",
+    "isOther": false,
+    "recipientTotal": 168132000,
+    "contractSummary": "平成28年熊本地震\n令和２年７月豪雨",
+    "amount": 168132000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      1995
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": null,
+    "blockTotal": null,
+    "name": "茨城県",
+    "corporateNumber": "2000020080004",
+    "isOther": false,
+    "recipientTotal": 159376000,
+    "contractSummary": "令和５年梅雨前線による大雨及び台風第２号\n令和５年台風第13号",
+    "amount": 159376000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      1996
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": null,
+    "blockTotal": null,
+    "name": "福岡県",
+    "corporateNumber": "6000020400009",
+    "isOther": false,
+    "recipientTotal": 140600000,
+    "contractSummary": "令和３年８月11日からの大雨\n令和５年７月７日からの大雨",
+    "amount": 140600000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      1997
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": null,
+    "blockTotal": null,
+    "name": "千葉県",
+    "corporateNumber": "4000020120006",
+    "isOther": false,
+    "recipientTotal": 99414000,
+    "contractSummary": "令和５年台風第13号",
+    "amount": 99414000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      1998
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": null,
+    "blockTotal": null,
+    "name": "和歌山県",
+    "corporateNumber": "4000020300004",
+    "isOther": false,
+    "recipientTotal": 97630000,
+    "contractSummary": "令和５年梅雨前線による大雨及び台風第２号",
+    "amount": 97630000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      1999
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": null,
+    "blockTotal": null,
+    "name": "仙台市",
+    "corporateNumber": "8000020041009",
+    "isOther": false,
+    "recipientTotal": 87168000,
+    "contractSummary": "令和元年東日本台風\n令和４年福島県沖を震源とする地震",
+    "amount": 87168000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      2000
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "災害弔慰金及び災害見舞金を支給した都道府県等",
+    "role": null,
+    "blockTotal": 637500000,
+    "name": "石川県",
+    "corporateNumber": "2000020170003",
+    "isOther": false,
+    "recipientTotal": 537500000,
+    "contractSummary": "令和５年石川県能登地方を震源とする地震\n令和６年能登半島地震",
+    "amount": 537500000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      2001
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "災害弔慰金及び災害見舞金を支給した都道府県等",
+    "role": null,
+    "blockTotal": null,
+    "name": "新潟県",
+    "corporateNumber": "5000020150002",
+    "isOther": false,
+    "recipientTotal": 22500000,
+    "contractSummary": "令和４年度大雪\n令和６年能登半島地震",
+    "amount": 22500000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      2002
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "災害弔慰金及び災害見舞金を支給した都道府県等",
+    "role": null,
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 20000000,
+    "contractSummary": "令和５年７月７日からの大雨等",
+    "amount": 20000000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      2003
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "災害弔慰金及び災害見舞金を支給した都道府県等",
+    "role": null,
+    "blockTotal": null,
+    "name": "青森県",
+    "corporateNumber": "2000020020001",
+    "isOther": false,
+    "recipientTotal": 15000000,
+    "contractSummary": "令和４年度大雪",
+    "amount": 15000000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      2004
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "災害弔慰金及び災害見舞金を支給した都道府県等",
+    "role": null,
+    "blockTotal": null,
+    "name": "秋田県",
+    "corporateNumber": "1000020050008",
+    "isOther": false,
+    "recipientTotal": 8750000,
+    "contractSummary": "令和４年度大雪\n令和５年７月大雨",
+    "amount": 8750000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      2005
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "災害弔慰金及び災害見舞金を支給した都道府県等",
+    "role": null,
+    "blockTotal": null,
+    "name": "和歌山県",
+    "corporateNumber": "4000020300004",
+    "isOther": false,
+    "recipientTotal": 7500000,
+    "contractSummary": "令和５年台風第２号",
+    "amount": 7500000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      2006
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "災害弔慰金及び災害見舞金を支給した都道府県等",
+    "role": null,
+    "blockTotal": null,
+    "name": "静岡県",
+    "corporateNumber": "7000020220001",
+    "isOther": false,
+    "recipientTotal": 6250000,
+    "contractSummary": "令和４年台風第15号\n令和５年台風第２号",
+    "amount": 6250000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      2007
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "災害弔慰金及び災害見舞金を支給した都道府県等",
+    "role": null,
+    "blockTotal": null,
+    "name": "佐賀県",
+    "corporateNumber": "1000020410004",
+    "isOther": false,
+    "recipientTotal": 6250000,
+    "contractSummary": "令和５年７月７日からの大雨",
+    "amount": 6250000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      2008
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "災害弔慰金及び災害見舞金を支給した都道府県等",
+    "role": null,
+    "blockTotal": null,
+    "name": "茨城県",
+    "corporateNumber": "2000020080004",
+    "isOther": false,
+    "recipientTotal": 5000000,
+    "contractSummary": "令和５年台風第13号",
+    "amount": 5000000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      2009
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "災害弔慰金及び災害見舞金を支給した都道府県等",
+    "role": null,
+    "blockTotal": null,
+    "name": "福岡県",
+    "corporateNumber": "6000020400009",
+    "isOther": false,
+    "recipientTotal": 5000000,
+    "contractSummary": "令和５年７月７日からの大雨",
+    "amount": 5000000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      2010
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "災害弔慰金及び災害見舞金を支給した都道府県等",
+    "role": null,
+    "blockTotal": null,
+    "name": "沖縄県",
+    "corporateNumber": "1000020470007",
+    "isOther": false,
+    "recipientTotal": 3750000,
+    "contractSummary": "令和５年台風第２号\n令和５年台風第６号",
+    "amount": 3750000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      2011
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "災害援護貸付金の貸付を行った都道府県等",
+    "role": null,
+    "blockTotal": 164581000,
+    "name": "秋田県",
+    "corporateNumber": "1000020050008",
+    "isOther": false,
+    "recipientTotal": 49600000,
+    "contractSummary": "令和5年7月7日からの大雨",
+    "amount": 49600000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      2012
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "災害援護貸付金の貸付を行った都道府県等",
+    "role": null,
+    "blockTotal": null,
+    "name": "福島県",
+    "corporateNumber": "7000020070009",
+    "isOther": false,
+    "recipientTotal": 29240000,
+    "contractSummary": "令和4年福島県沖を震源とする地震\n令和5年福島県沖を震源とする地震",
+    "amount": 29240000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      2013
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "災害援護貸付金の貸付を行った都道府県等",
+    "role": null,
+    "blockTotal": null,
+    "name": "石川県",
+    "corporateNumber": "2000020170003",
+    "isOther": false,
+    "recipientTotal": 18000000,
+    "contractSummary": "令和６年能登半島地震",
+    "amount": 18000000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      2014
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "災害援護貸付金の貸付を行った都道府県等",
+    "role": null,
+    "blockTotal": null,
+    "name": "福岡県",
+    "corporateNumber": "6000020400009",
+    "isOther": false,
+    "recipientTotal": 15018000,
+    "contractSummary": "令和５年７月７日からの大雨",
+    "amount": 15018000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      2015
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "災害援護貸付金の貸付を行った都道府県等",
+    "role": null,
+    "blockTotal": null,
+    "name": "千葉県",
+    "corporateNumber": "4000020120006",
+    "isOther": false,
+    "recipientTotal": 12867000,
+    "contractSummary": "令和5年台風第13号",
+    "amount": 12867000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      2016
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "災害援護貸付金の貸付を行った都道府県等",
+    "role": null,
+    "blockTotal": null,
+    "name": "静岡市",
+    "corporateNumber": "8000020221007",
+    "isOther": false,
+    "recipientTotal": 10963000,
+    "contractSummary": "令和４年台風第15号",
+    "amount": 10963000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      2017
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "災害援護貸付金の貸付を行った都道府県等",
+    "role": null,
+    "blockTotal": null,
+    "name": "茨城県",
+    "corporateNumber": "2000020080004",
+    "isOther": false,
+    "recipientTotal": 9227000,
+    "contractSummary": "令和5年梅雨前線による大雨及び台風第2号\n令和5年台風第13号",
+    "amount": 9227000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      2018
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "災害援護貸付金の貸付を行った都道府県等",
+    "role": null,
+    "blockTotal": null,
+    "name": "新潟市",
+    "corporateNumber": "5000020151009",
+    "isOther": false,
+    "recipientTotal": 8667000,
+    "contractSummary": "令和6年能登半島地震",
+    "amount": 8667000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      2019
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "災害援護貸付金の貸付を行った都道府県等",
+    "role": null,
+    "blockTotal": null,
+    "name": "和歌山県",
+    "corporateNumber": "4000020300004",
+    "isOther": false,
+    "recipientTotal": 4733000,
+    "contractSummary": "令和5年梅雨前線による大雨及び台風第2号",
+    "amount": 4733000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      2020
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "災害援護貸付金の貸付を行った都道府県等",
+    "role": null,
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 3999000,
+    "contractSummary": "令和5年7月7日からの大雨等",
+    "amount": 3999000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      2021
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "災害援護貸付金の貸付を行った都道府県等",
+    "role": null,
+    "blockTotal": null,
+    "name": "山口県",
+    "corporateNumber": "2000020350001",
+    "isOther": false,
+    "recipientTotal": 2267000,
+    "contractSummary": "令和5年6月29日からの大雨",
+    "amount": 2267000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      2022
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": "--",
+    "blockTotal": 112903274916,
+    "name": "石川県",
+    "corporateNumber": "2000020170003",
+    "isOther": false,
+    "recipientTotal": 109954736576,
+    "contractSummary": "令和４年８月３日からの大雨\n令和５年７月12日からの大雨\n令和６年能登半島地震\n低気圧と前線による大雨",
+    "amount": 109954736576,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2021
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": "--",
+    "blockTotal": null,
+    "name": "新潟県",
+    "corporateNumber": "5000020150002",
+    "isOther": false,
+    "recipientTotal": 1575395555,
+    "contractSummary": "令和４年８月３日からの大雨\n令和６年能登半島地震",
+    "amount": 1575395555,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2022
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": "--",
+    "blockTotal": null,
+    "name": "山形県",
+    "corporateNumber": "5000020060003",
+    "isOther": false,
+    "recipientTotal": 520755500,
+    "contractSummary": "令和６年７月25日からの大雨",
+    "amount": 520755500,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2023
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": "--",
+    "blockTotal": null,
+    "name": "富山県",
+    "corporateNumber": "7000020160008",
+    "isOther": false,
+    "recipientTotal": 433355601,
+    "contractSummary": "令和５年７月７日からの大雨\n令和６年能登半島地震",
+    "amount": 433355601,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2024
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": "--",
+    "blockTotal": null,
+    "name": "秋田県",
+    "corporateNumber": "1000020050008",
+    "isOther": false,
+    "recipientTotal": 157733003,
+    "contractSummary": "令和５年７月７日からの大雨\n令和６年７月25日からの大雨",
+    "amount": 157733003,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2025
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": "--",
+    "blockTotal": null,
+    "name": "熊本県",
+    "corporateNumber": "7000020430005",
+    "isOther": false,
+    "recipientTotal": 104393983,
+    "contractSummary": "平成28年熊本地震\n令和２年７月豪雨",
+    "amount": 104393983,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2026
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": "--",
+    "blockTotal": null,
+    "name": "福島県",
+    "corporateNumber": "7000020070009",
+    "isOther": false,
+    "recipientTotal": 66607624,
+    "contractSummary": "令和元年台風第19号\n令和４年福島県沖を震源とする地震\n令和５年台風第13号",
+    "amount": 66607624,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2027
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": "--",
+    "blockTotal": null,
+    "name": "鹿児島県",
+    "corporateNumber": "8000020460001",
+    "isOther": false,
+    "recipientTotal": 22218038,
+    "contractSummary": "令和６年台風第10号\n令和６年11月８日からの大雨",
+    "amount": 22218038,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2028
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": "--",
+    "blockTotal": null,
+    "name": "宮崎県",
+    "corporateNumber": "4000020450006",
+    "isOther": false,
+    "recipientTotal": 14701431,
+    "contractSummary": "令和６年台風第10号",
+    "amount": 14701431,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2029
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": "--",
+    "blockTotal": null,
+    "name": "千葉県",
+    "corporateNumber": "4000020120006",
+    "isOther": false,
+    "recipientTotal": 13752500,
+    "contractSummary": "令和５年台風第13号",
+    "amount": 13752500,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2030
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": "--",
+    "blockTotal": null,
+    "name": "福岡県",
+    "corporateNumber": "6000020400009",
+    "isOther": false,
+    "recipientTotal": 11517682,
+    "contractSummary": "令和５年７月７日からの大雨\n令和６年台風第10号",
+    "amount": 11517682,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2031
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": "--",
+    "blockTotal": null,
+    "name": "愛知県",
+    "corporateNumber": "1000020230006",
+    "isOther": false,
+    "recipientTotal": 9589794,
+    "contractSummary": "令和６年台風第10号",
+    "amount": 9589794,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2032
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": "--",
+    "blockTotal": null,
+    "name": "静岡県",
+    "corporateNumber": "7000020220001",
+    "isOther": false,
+    "recipientTotal": 7632117,
+    "contractSummary": "令和４年台風第15号\n令和６年台風第10号",
+    "amount": 7632117,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2033
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": "--",
+    "blockTotal": null,
+    "name": "神奈川県",
+    "corporateNumber": "1000020140007",
+    "isOther": false,
+    "recipientTotal": 4479460,
+    "contractSummary": "令和６年台風第10号",
+    "amount": 4479460,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2034
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": "--",
+    "blockTotal": null,
+    "name": "宮城県",
+    "corporateNumber": "8000020040002",
+    "isOther": false,
+    "recipientTotal": 2084940,
+    "contractSummary": "令和元年台風第19号\n令和４年福島県沖を震源とする地震\n令和４年７月14日からの大雨",
+    "amount": 2084940,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2035
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": "--",
+    "blockTotal": null,
+    "name": "茨城県",
+    "corporateNumber": "2000020080004",
+    "isOther": false,
+    "recipientTotal": 1583050,
+    "contractSummary": "令和５年台風第13号",
+    "amount": 1583050,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2036
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": "--",
+    "blockTotal": null,
+    "name": "福井県",
+    "corporateNumber": "4000020180009",
+    "isOther": false,
+    "recipientTotal": 1575062,
+    "contractSummary": "令和６年能登半島地震",
+    "amount": 1575062,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2037
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": "--",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 1163000,
+    "contractSummary": "令和５年７月７日からの大雨　等",
+    "amount": 1163000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2038
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "災害弔慰金及び災害見舞金を支給した都道府県等",
+    "role": "-",
+    "blockTotal": 811250000,
+    "name": "石川県",
+    "corporateNumber": "2000020170003",
+    "isOther": false,
+    "recipientTotal": 740000000,
+    "contractSummary": "令和６年能登半島地震\n令和６年奥能登豪雨",
+    "amount": 740000000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2039
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "災害弔慰金及び災害見舞金を支給した都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "秋田県",
+    "corporateNumber": "1000020050008",
+    "isOther": false,
+    "recipientTotal": 17500000,
+    "contractSummary": "令和５年７月７日からの大雨\n令和６年７月秋田県豪雨",
+    "amount": 17500000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2040
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "災害弔慰金及び災害見舞金を支給した都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "神奈川県",
+    "corporateNumber": "1000020140007",
+    "isOther": false,
+    "recipientTotal": 11250000,
+    "contractSummary": "令和６年能登半島地震\n令和６年７月秋田県豪雨",
+    "amount": 11250000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2041
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "災害弔慰金及び災害見舞金を支給した都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "富山県",
+    "corporateNumber": "7000020160008",
+    "isOther": false,
+    "recipientTotal": 8750000,
+    "contractSummary": "令和６年能登半島地震",
+    "amount": 8750000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2042
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "災害弔慰金及び災害見舞金を支給した都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 7500000,
+    "contractSummary": "令和６年台風第10号等",
+    "amount": 7500000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2043
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "災害弔慰金及び災害見舞金を支給した都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "東京都",
+    "corporateNumber": "8000020130001",
+    "isOther": false,
+    "recipientTotal": 6250000,
+    "contractSummary": "令和６年能登半島地震",
+    "amount": 6250000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2044
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "災害弔慰金及び災害見舞金を支給した都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "福岡県",
+    "corporateNumber": "6000020400009",
+    "isOther": false,
+    "recipientTotal": 5000000,
+    "contractSummary": "令和６年台風第10号",
+    "amount": 5000000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2045
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "災害弔慰金及び災害見舞金を支給した都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "愛知県",
+    "corporateNumber": "1000020230006",
+    "isOther": false,
+    "recipientTotal": 5000000,
+    "contractSummary": "令和６年台風第10号",
+    "amount": 5000000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2046
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "災害弔慰金及び災害見舞金を支給した都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "新潟県",
+    "corporateNumber": "5000020150002",
+    "isOther": false,
+    "recipientTotal": 5000000,
+    "contractSummary": "令和６年能登半島地震",
+    "amount": 5000000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2047
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "災害弔慰金及び災害見舞金を支給した都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "長野県",
+    "corporateNumber": "1000020200000",
+    "isOther": false,
+    "recipientTotal": 2500000,
+    "contractSummary": "令和元年東日本台風",
+    "amount": 2500000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2048
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "災害弔慰金及び災害見舞金を支給した都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "福島県",
+    "corporateNumber": "7000020070009",
+    "isOther": false,
+    "recipientTotal": 2500000,
+    "contractSummary": "令和５年台風第13号",
+    "amount": 2500000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2049
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "災害援護貸付金の貸付を行った都道府県等",
+    "role": "-",
+    "blockTotal": 235288000,
+    "name": "新潟市",
+    "corporateNumber": "5000020151009",
+    "isOther": false,
+    "recipientTotal": 120000000,
+    "contractSummary": "令和６年能登半島地震",
+    "amount": 120000000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2050
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "災害援護貸付金の貸付を行った都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "石川県",
+    "corporateNumber": "2000020170003",
+    "isOther": false,
+    "recipientTotal": 68827000,
+    "contractSummary": "令和６年能登半島地震",
+    "amount": 68827000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2051
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "災害援護貸付金の貸付を行った都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "山形県",
+    "corporateNumber": "5000020060003",
+    "isOther": false,
+    "recipientTotal": 14792000,
+    "contractSummary": "令和６年７月25日からの大雨",
+    "amount": 14792000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2052
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "災害援護貸付金の貸付を行った都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "秋田県",
+    "corporateNumber": "1000020050008",
+    "isOther": false,
+    "recipientTotal": 13000000,
+    "contractSummary": "令和５年７月７日からの大雨",
+    "amount": 13000000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2053
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "災害援護貸付金の貸付を行った都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "宮崎県",
+    "corporateNumber": "4000020450006",
+    "isOther": false,
+    "recipientTotal": 8937000,
+    "contractSummary": "令和６年台風第10号",
+    "amount": 8937000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2054
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "災害援護貸付金の貸付を行った都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "富山県",
+    "corporateNumber": "7000020160008",
+    "isOther": false,
+    "recipientTotal": 4533000,
+    "contractSummary": "令和６年能登半島地震",
+    "amount": 4533000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2055
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "災害援護貸付金の貸付を行った都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "神奈川県",
+    "corporateNumber": "1000020140007",
+    "isOther": false,
+    "recipientTotal": 2333000,
+    "contractSummary": "令和６年台風第10号",
+    "amount": 2333000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2056
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "災害援護貸付金の貸付を行った都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "福島県",
+    "corporateNumber": "7000020070009",
+    "isOther": false,
+    "recipientTotal": 1733000,
+    "contractSummary": "令和５年台風第13号",
+    "amount": 1733000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2057
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "災害援護貸付金の貸付を行った都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "新潟県",
+    "corporateNumber": "5000020150002",
+    "isOther": false,
+    "recipientTotal": 1133000,
+    "contractSummary": "令和６年能登半島地震",
+    "amount": 1133000,
+    "contractMethod": "補助金等交付",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      2058
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": "--",
+    "blockTotal": 6280883000,
+    "name": "石川県",
+    "corporateNumber": "2000020170003",
+    "isOther": false,
+    "recipientTotal": 3617614000,
+    "contractSummary": "令和５年石川県能登地方を震源とする地震\n令和５年７月７日からの大雨\n令和６年能登半島地震\n低気圧と前線による大雨\n令和７年８月６日からの低気圧と前線による大雨",
+    "amount": 3617614000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      2003
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": "--",
+    "blockTotal": null,
+    "name": "熊本県",
+    "corporateNumber": "7000020430005",
+    "isOther": false,
+    "recipientTotal": 734037000,
+    "contractSummary": "平成28年熊本地震\n令和２年７月豪雨\n令和７年８月６日からの低気圧と前線による大雨",
+    "amount": 734037000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      2004
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": "--",
+    "blockTotal": null,
+    "name": "新潟県",
+    "corporateNumber": "5000020150002",
+    "isOther": false,
+    "recipientTotal": 617638000,
+    "contractSummary": "令和６年能登半島地震\n令和７年２月17日からの大雪",
+    "amount": 617638000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      2005
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": "--",
+    "blockTotal": null,
+    "name": "岩手県",
+    "corporateNumber": "4000020030007",
+    "isOther": false,
+    "recipientTotal": 422919000,
+    "contractSummary": "令和７年岩手県大船渡市における大規模火災\n令和７年カムチャツカ半島付近の地震に伴う津波\n令和７年青森県東方沖を震源とする地震",
+    "amount": 422919000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      2006
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": "--",
+    "blockTotal": null,
+    "name": "鹿児島県",
+    "corporateNumber": "8000020460001",
+    "isOther": false,
+    "recipientTotal": 253711000,
+    "contractSummary": "トカラ列島近海を震源とする地震\n令和７年８月６日からの低気圧と前線による大雨\n令和7年台風第12号\n令和６年台風第10号\n令和６年11月８日からの大雨",
+    "amount": 253711000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      2007
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": "--",
+    "blockTotal": null,
+    "name": "富山県",
+    "corporateNumber": "7000020160008",
+    "isOther": false,
+    "recipientTotal": 171647000,
+    "contractSummary": "令和６年能登半島地震\n令和５年７月７日からの大雨",
+    "amount": 171647000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      2008
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": "--",
+    "blockTotal": null,
+    "name": "静岡県",
+    "corporateNumber": "7000020220001",
+    "isOther": false,
+    "recipientTotal": 160125000,
+    "contractSummary": "令和６年台風第10号\n令和７年台風第15号",
+    "amount": 160125000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      2009
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": "--",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 131146000,
+    "contractSummary": "令和７年台風第22号等",
+    "amount": 131146000,
+    "contractMethod": "補助金等交付",
+    "bidders": 16,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      2010
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": "--",
+    "blockTotal": null,
+    "name": "熊本市",
+    "corporateNumber": "9000020431001",
+    "isOther": false,
+    "recipientTotal": 105464000,
+    "contractSummary": "令和７年８月６日からの低気圧と前線による大雨",
+    "amount": 105464000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      2011
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": "--",
+    "blockTotal": null,
+    "name": "福島県",
+    "corporateNumber": "7000020070009",
+    "isOther": false,
+    "recipientTotal": 34370000,
+    "contractSummary": "令和元年台風第19号\n令和５年台風第13号\n令和７年２月４日からの大雪\n令和７年カムチャツカ半島付近の地震に伴う津波",
+    "amount": 34370000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      2012
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "災害救助法に基づく救助を実施した都道府県等",
+    "role": "--",
+    "blockTotal": null,
+    "name": "宮崎県",
+    "corporateNumber": "4000020450006",
+    "isOther": false,
+    "recipientTotal": 32212000,
+    "contractSummary": "令和６年台風第10号",
+    "amount": 32212000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      2013
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "災害弔慰金及び災害見舞金を支給した都道府県等",
+    "role": "-",
+    "blockTotal": 393125000,
+    "name": "石川県",
+    "corporateNumber": "2000020170003",
+    "isOther": false,
+    "recipientTotal": 281875000,
+    "contractSummary": "令和6年能登半島地震\n令和6年奥能登豪雨\n令和6年12月28日からの大雪\n令和7年2月4日からの大雪\n補助金等交付",
+    "amount": 281875000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      2014
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "災害弔慰金及び災害見舞金を支給した都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "新潟県",
+    "corporateNumber": "5000020150002",
+    "isOther": false,
+    "recipientTotal": 22500000,
+    "contractSummary": "令和6年能登半島地震\n令和7年2月4日からの大雪\n令和7年2月17日からの日本海側を中心とした大雪\n補助金等交付",
+    "amount": 22500000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      2015
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "災害弔慰金及び災害見舞金を支給した都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "青森県",
+    "corporateNumber": "2000020020001",
+    "isOther": false,
+    "recipientTotal": 16250000,
+    "contractSummary": "令和6年度大雪災害\n補助金等交付",
+    "amount": 16250000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      2016
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "災害弔慰金及び災害見舞金を支給した都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "富山県",
+    "corporateNumber": "7000020160008",
+    "isOther": false,
+    "recipientTotal": 15000000,
+    "contractSummary": "令和6年能登半島地震\n令和6年9月大雨災害\n令和7年2月大雪災害\n補助金等交付",
+    "amount": 15000000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      2017
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "災害弔慰金及び災害見舞金を支給した都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "熊本県",
+    "corporateNumber": "7000020430005",
+    "isOther": false,
+    "recipientTotal": 12500000,
+    "contractSummary": "平成28年熊本地震\n令和7年8月6日からの低気圧と前線による大雨に伴う災害\n補助金等交付",
+    "amount": 12500000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      2018
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "災害弔慰金及び災害見舞金を支給した都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "その他",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 12500000,
+    "contractSummary": "令和7年2月26日に発生した強風による災害",
+    "amount": 12500000,
+    "contractMethod": "補助金等交付",
+    "bidders": 6,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      2019
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "災害弔慰金及び災害見舞金を支給した都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "長野県",
+    "corporateNumber": "1000020200000",
+    "isOther": false,
+    "recipientTotal": 7500000,
+    "contractSummary": "令和6年冬季大雪\n補助金等交付",
+    "amount": 7500000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      2020
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "災害弔慰金及び災害見舞金を支給した都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "山形県",
+    "corporateNumber": "5000020060003",
+    "isOther": false,
+    "recipientTotal": 6250000,
+    "contractSummary": "豪雪（令和6年度）\n補助金等交付",
+    "amount": 6250000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      2021
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "災害弔慰金及び災害見舞金を支給した都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "福島県",
+    "corporateNumber": "7000020070009",
+    "isOther": false,
+    "recipientTotal": 6250000,
+    "contractSummary": "令和６年度冬季の大雪\n補助金等交付",
+    "amount": 6250000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      2022
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "災害弔慰金及び災害見舞金を支給した都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "秋田県",
+    "corporateNumber": "1000020050008",
+    "isOther": false,
+    "recipientTotal": 5000000,
+    "contractSummary": "令和6年度大雪\n補助金等交付",
+    "amount": 5000000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      2023
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "災害弔慰金及び災害見舞金を支給した都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "北海道",
+    "corporateNumber": "7000020010006",
+    "isOther": false,
+    "recipientTotal": 3750000,
+    "contractSummary": "令和6年度大雪災害\n平成30年度北海道胆振東部地震\n補助金等交付",
+    "amount": 3750000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      2024
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "災害弔慰金及び災害見舞金を支給した都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "島根県",
+    "corporateNumber": "1000020320005",
+    "isOther": false,
+    "recipientTotal": 3750000,
+    "contractSummary": "令和7年2月大雪災害",
+    "amount": 3750000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      2025
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "災害援護貸付金の貸付を行った都道府県等",
+    "role": "-",
+    "blockTotal": 36639000,
+    "name": "熊本県",
+    "corporateNumber": "7000020430005",
+    "isOther": false,
+    "recipientTotal": 22873000,
+    "contractSummary": "令和7年8月6日からの低気圧と前線による大雨",
+    "amount": 22873000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      2026
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "災害援護貸付金の貸付を行った都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "熊本市",
+    "corporateNumber": "9000020431001",
+    "isOther": false,
+    "recipientTotal": 6067000,
+    "contractSummary": "令和7年8月豪雨",
+    "amount": 6067000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      2027
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "災害援護貸付金の貸付を行った都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "福岡県",
+    "corporateNumber": "6000020400009",
+    "isOther": false,
+    "recipientTotal": 3066000,
+    "contractSummary": "令和7年8月6日からの低気圧と前線による大雨",
+    "amount": 3066000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      2028
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "災害援護貸付金の貸付を行った都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "富山県",
+    "corporateNumber": "7000020160008",
+    "isOther": false,
+    "recipientTotal": 2333000,
+    "contractSummary": "令和6年能登半島地震",
+    "amount": 2333000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      2029
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "災害援護貸付金の貸付を行った都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "秋田県",
+    "corporateNumber": "1000020050008",
+    "isOther": false,
+    "recipientTotal": 1100000,
+    "contractSummary": "令和5年7月7日からの大雨",
+    "amount": 1100000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      2030
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "災害援護貸付金の貸付を行った都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "鹿児島県",
+    "corporateNumber": "8000020460001",
+    "isOther": false,
+    "recipientTotal": 800000,
+    "contractSummary": "令和7年8月6日からの低気圧と前線による大雨",
+    "amount": 800000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      2031
+     ]
+    }
+   },
+   {
+    "block": "C",
+    "blockName": "災害援護貸付金の貸付を行った都道府県等",
+    "role": "-",
+    "blockTotal": null,
+    "name": "愛媛県",
+    "corporateNumber": "1000020380008",
+    "isOther": false,
+    "recipientTotal": 400000,
+    "contractSummary": "令和7年3月23日に発生した林野火災",
+    "amount": 400000,
+    "contractMethod": "補助金等交付",
+    "bidders": 1,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      2032
+     ]
+    }
+   }
+  ]
+ },
+ "inspection": {
+  "2024": {
+   "selfCheck": "災害救助費等負担金は、災害に際し、現に救助を必要とする者に対し、応急救助を実施するものであり、コストの削減等の点検にはなじまない。災害弔慰金等負担金は、災害で死亡した者の遺族に対し、行政(国・都道府県、市町村)が弔慰を示すこと等を目的とするものであり、コストの削減等の点検にはなじまない。また支給に当たっては法に基づき、適切に災害弔慰金が支給されている。災害援護貸付金は、災害に対し、被災者が生活の立て直しを図るために市町村が貸し付けるものである。被災者のニーズに応じて貸付が行われるため、コスト削減等の点検にはなじまない。また貸付に当たっては法に基づき、適切に貸付事業が実施されている。なお、いずれも災害の発生に伴い必要となる経費であり、予め正確な所要額を見込むことはできないことから、当初予算額では必要最低限度のみを計上しており、不足額については補正予算等において措置している。",
+   "improvementDirection": "法律の規定に基づき支給するものであり、改善の余地はない。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "引き続き、予算の効果的かつ効率的な執行に努めること。",
+   "reflection": "現状通り",
+   "reflectionDetail": "所見を踏まえ、引き続き、事業の制度内容について適切かつ的確に検証し、予算の効果的かつ効率的な執行に努める。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2024-4-1",
+    "sha256": "73aa5512b664cb78499c381e6fa3bc786e95500c166bc94f1f3def07f9f388db",
+    "records": [
+     92
+    ]
+   }
+  },
+  "2025": {
+   "selfCheck": "災害救助費等負担金は、災害に際し、現に救助を必要とする者に対し、応急救助を実施するものであり、コストの削減等の点検にはなじまない。災害弔慰金等負担金は、災害で死亡した者の遺族に対し、行政(国・都道府県、市町村)が弔慰を示すこと等を目的とするものであり、コストの削減等の点検にはなじまない。また支給に当たっては法に基づき、適切に災害弔慰金が支給されている。災害援護貸付金は、災害に対し、被災者が生活の立て直しを図るために市町村が貸し付けるものである。被災者のニーズに応じて貸付が行われるため、コスト削減等の点検にはなじまない。また貸付に当たっては法に基づき、適切に貸付事業が実施されている。なお、いずれも災害の発生に伴い必要となる経費であり、予め正確な所要額を見込むことはできないことから、当初予算額では必要最低限度のみを計上しており、不足額については補正予算等において措置している。",
+   "improvementDirection": "法律の規定に基づき支給するものであり、改善の余地はない。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "引き続き、予算の効果的かつ効率的な執行に努めること。",
+   "reflection": "現状通り",
+   "reflectionDetail": "所見を踏まえ、引き続き、事業の制度内容について適切かつ的確に検証し、予算の効果的かつ効率的な執行に努める。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2025-4-1",
+    "sha256": "93248128997ba9cef4ada8f49c4d012dcb5f6fbb72a9a3148e9c07d1ae98184d",
+    "records": [
+     87
+    ]
+   }
+  },
+  "2026": {
+   "selfCheck": "災害救助費等負担金は、災害に際し、現に救助を必要とする者に対し、応急救助を実施するものであり、コストの削減等の点検にはなじまない。災害弔慰金等負担金は、災害で死亡した者の遺族に対し、行政(国・都道府県、市町村)が弔慰を示すこと等を目的とするものであり、コストの削減等の点検にはなじまない。また支給に当たっては法に基づき、適切に災害弔慰金が支給されている。災害援護貸付金は、災害に対し、被災者が生活の立て直しを図るために市町村が貸し付けるものである。被災者のニーズに応じて貸付が行われるため、コスト削減等の点検にはなじまない。また貸付に当たっては法に基づき、適切に貸付事業が実施されている。なお、いずれも災害の発生に伴い必要となる経費であり、予め正確な所要額を見込むことはできないことから、当初予算額では必要最低限度のみを計上しており、不足額については補正予算等において措置している。",
+   "improvementDirection": "法律の規定に基づき支給するものであり、改善の余地はない。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "終了予定",
+   "teamFindingDetail": "今後、同種の事業を実施する際は、当該事業の知見を最大限生かして、効率的・効果的な事業の実施に努めること。",
+   "reflection": "予定通り終了",
+   "reflectionDetail": "防災庁（R８中に設置）において、引き続き適切な執行に努める。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2026-4-1",
+    "sha256": "6abc32bdc32f8e658d1c040d4bbb4ac0aaaf7c6589000292090a63b58877e242",
+    "records": [
+     82
+    ]
+   }
+  }
+ }
+}

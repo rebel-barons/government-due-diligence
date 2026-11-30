@@ -1,0 +1,323 @@
+{
+  "rule": "予算事業IDが2024・2025・2026年度の全レビューシート（1-2 事業概要等）に存在し、府省庁が3年とも同一の事業を母集団とし、政策所管府省庁ごとに、2026年度シート2-1の2024年度「歳出予算現額（計）」の上位2事業を選定",
+  "universeSize": 4807,
+  "perMinistry": 2,
+  "metric": "FY2024 歳出予算現額（一般会計・特別会計合計）, review year 2026",
+  "selected": [
+    {
+      "id": "6486",
+      "name": "子どものための教育・保育給付に必要な経費",
+      "policyMinistry": "こども家庭庁",
+      "rankInMinistry": 1,
+      "metric": 1877406762000
+    },
+    {
+      "id": "6494",
+      "name": "児童手当等交付金に必要な経費",
+      "policyMinistry": "こども家庭庁",
+      "rankInMinistry": 2,
+      "metric": 1524556760000
+    },
+    {
+      "id": "5440",
+      "name": "カジノ事業者等の監督体制の整備",
+      "policyMinistry": "カジノ管理委員会",
+      "rankInMinistry": 1,
+      "metric": 103500000
+    },
+    {
+      "id": "4",
+      "name": "情報システムの整備（情報通信技術調達等適正・効率化推進費）",
+      "policyMinistry": "デジタル庁",
+      "rankInMinistry": 1,
+      "metric": 269432043050
+    },
+    {
+      "id": "7645",
+      "name": "医療費助成・予防接種・母子保健等に係る情報連携システム基盤の構築事業",
+      "policyMinistry": "デジタル庁",
+      "rankInMinistry": 2,
+      "metric": 3138833000
+    },
+    {
+      "id": "315",
+      "name": "個人情報の適正な取扱いに関する国際協力に必要な経費",
+      "policyMinistry": "個人情報保護委員会",
+      "rankInMinistry": 1,
+      "metric": 273889000
+    },
+    {
+      "id": "316",
+      "name": "個人情報の利活用及び監督に必要な経費",
+      "policyMinistry": "個人情報保護委員会",
+      "rankInMinistry": 2,
+      "metric": 238539000
+    },
+    {
+      "id": "6433",
+      "name": "中小事業者を取り巻く取引の公正化",
+      "policyMinistry": "公正取引委員会",
+      "rankInMinistry": 1,
+      "metric": 802250709
+    },
+    {
+      "id": "6431",
+      "name": "独占禁止法違反行為への厳正な対処",
+      "policyMinistry": "公正取引委員会",
+      "rankInMinistry": 2,
+      "metric": 654884659
+    },
+    {
+      "id": "46",
+      "name": "情報収集衛星の研究・開発",
+      "policyMinistry": "内閣官房",
+      "rankInMinistry": 1,
+      "metric": 73239401100
+    },
+    {
+      "id": "48",
+      "name": "サイバーセキュリティ関係情報システム等経費",
+      "policyMinistry": "内閣官房",
+      "rankInMinistry": 2,
+      "metric": 13424570000
+    },
+    {
+      "id": "7629",
+      "name": "物価高騰対応重点支援地方創生臨時交付金",
+      "policyMinistry": "内閣府",
+      "rankInMinistry": 1,
+      "metric": 3411966050993
+    },
+    {
+      "id": "157",
+      "name": "災害救助等に要する経費",
+      "policyMinistry": "内閣府",
+      "rankInMinistry": 2,
+      "metric": 124588722000
+    },
+    {
+      "id": "2826",
+      "name": "基礎年金給付に必要な経費",
+      "policyMinistry": "厚生労働省",
+      "rankInMinistry": 1,
+      "metric": 30037732060000
+    },
+    {
+      "id": "2828",
+      "name": "保険給付に必要な経費\n（年金特別会計厚生年金勘定）",
+      "policyMinistry": "厚生労働省",
+      "rankInMinistry": 2,
+      "metric": 24953650424000
+    },
+    {
+      "id": "5075",
+      "name": "放射線監視等交付金",
+      "policyMinistry": "原子力規制委員会",
+      "rankInMinistry": 1,
+      "metric": 9487979000
+    },
+    {
+      "id": "5077",
+      "name": "原子力発電施設等緊急時対策通信設備等整備事業",
+      "policyMinistry": "原子力規制委員会",
+      "rankInMinistry": 2,
+      "metric": 7204892000
+    },
+    {
+      "id": "4448",
+      "name": "防災・安全交付金",
+      "policyMinistry": "国土交通省",
+      "rankInMinistry": 1,
+      "metric": 1735353560830
+    },
+    {
+      "id": "4032",
+      "name": "道路事業（直轄・改築等）",
+      "policyMinistry": "国土交通省",
+      "rankInMinistry": 2,
+      "metric": 1319438420763
+    },
+    {
+      "id": "1097",
+      "name": "無償資金協力",
+      "policyMinistry": "外務省",
+      "rankInMinistry": 1,
+      "metric": 287405834000
+    },
+    {
+      "id": "1098",
+      "name": "独立行政法人国際協力機構運営費交付金",
+      "policyMinistry": "外務省",
+      "rankInMinistry": 2,
+      "metric": 167141389000
+    },
+    {
+      "id": "650",
+      "name": "中間貯蔵関連事業",
+      "policyMinistry": "復興庁",
+      "rankInMinistry": 1,
+      "metric": 93259924000
+    },
+    {
+      "id": "500",
+      "name": "福島再生加速化交付金",
+      "policyMinistry": "復興庁",
+      "rankInMinistry": 2,
+      "metric": 72155555000
+    },
+    {
+      "id": "1548",
+      "name": "義務教育費国庫負担金に必要な経費",
+      "policyMinistry": "文部科学省",
+      "rankInMinistry": 1,
+      "metric": 1626037771000
+    },
+    {
+      "id": "1586",
+      "name": "国立大学法人の運営に必要な経費",
+      "policyMinistry": "文部科学省",
+      "rankInMinistry": 2,
+      "metric": 1087615854000
+    },
+    {
+      "id": "948",
+      "name": "法務省施設の整備充実",
+      "policyMinistry": "法務省",
+      "rankInMinistry": 1,
+      "metric": 58983169000
+    },
+    {
+      "id": "926",
+      "name": "国籍・戸籍事務等の運営",
+      "policyMinistry": "法務省",
+      "rankInMinistry": 2,
+      "metric": 33107116000
+    },
+    {
+      "id": "470",
+      "name": "地方消費者行政強化交付金",
+      "policyMinistry": "消費者庁",
+      "rankInMinistry": 1,
+      "metric": 4750000000
+    },
+    {
+      "id": "493",
+      "name": "国民生活センターの運営",
+      "policyMinistry": "消費者庁",
+      "rankInMinistry": 2,
+      "metric": 3562345000
+    },
+    {
+      "id": "7463",
+      "name": "断熱窓への改修促進等による住宅の省エネ・省CO2加速化支援事業（経済産業省・国土交通省連携事業）",
+      "policyMinistry": "環境省",
+      "rankInMinistry": 1,
+      "metric": 269301984000
+    },
+    {
+      "id": "4843",
+      "name": "循環型社会形成推進交付金",
+      "policyMinistry": "環境省",
+      "rankInMinistry": 2,
+      "metric": 163771160000
+    },
+    {
+      "id": "3730",
+      "name": "燃料油価格激変緩和対策事業",
+      "policyMinistry": "経済産業省",
+      "rankInMinistry": 1,
+      "metric": 1950677545000
+    },
+    {
+      "id": "7259",
+      "name": "電気・ガス価格激変緩和対策等事業",
+      "policyMinistry": "経済産業省",
+      "rankInMinistry": 2,
+      "metric": 1134728851909
+    },
+    {
+      "id": "706",
+      "name": "マイナンバーカードの発行・交付に要する経費",
+      "policyMinistry": "総務省",
+      "rankInMinistry": 1,
+      "metric": 241840066000
+    },
+    {
+      "id": "832",
+      "name": "恩給支給事業",
+      "policyMinistry": "総務省",
+      "rankInMinistry": 2,
+      "metric": 70464551000
+    },
+    {
+      "id": "349",
+      "name": "都道府県警察費補助金（都道府県警察における一般の捜査活動等に要する経費）",
+      "policyMinistry": "警察庁",
+      "rankInMinistry": 1,
+      "metric": 30177599000
+    },
+    {
+      "id": "409",
+      "name": "警察施設（国費施設）の整備等",
+      "policyMinistry": "警察庁",
+      "rankInMinistry": 2,
+      "metric": 17671056931
+    },
+    {
+      "id": "1411",
+      "name": "地震再保険事業",
+      "policyMinistry": "財務省",
+      "rankInMinistry": 1,
+      "metric": 113241096000
+    },
+    {
+      "id": "1412",
+      "name": "国家公務員共済組合連合会等助成費",
+      "policyMinistry": "財務省",
+      "rankInMinistry": 2,
+      "metric": 84565069000
+    },
+    {
+      "id": "3209",
+      "name": "麦管理経費（食糧麦買入費、麦管理費）",
+      "policyMinistry": "農林水産省",
+      "rankInMinistry": 1,
+      "metric": 465073204000
+    },
+    {
+      "id": "3303",
+      "name": "水田活用の直接支払交付金",
+      "policyMinistry": "農林水産省",
+      "rankInMinistry": 2,
+      "metric": 290300000000
+    },
+    {
+      "id": "420",
+      "name": "地域企業経営人材マッチング促進事業",
+      "policyMinistry": "金融庁",
+      "rankInMinistry": 1,
+      "metric": 1149370000
+    },
+    {
+      "id": "20214",
+      "name": "金融庁施設整備事業",
+      "policyMinistry": "金融庁",
+      "rankInMinistry": 2,
+      "metric": 841916000
+    },
+    {
+      "id": "5389",
+      "name": "米軍再編関係経費",
+      "policyMinistry": "防衛省",
+      "rankInMinistry": 1,
+      "metric": 834814091000
+    },
+    {
+      "id": "5268",
+      "name": "航空機修理費（空自）",
+      "policyMinistry": "防衛省",
+      "rankInMinistry": 2,
+      "metric": 665228239455
+    }
+  ]
+}

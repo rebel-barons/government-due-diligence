@@ -1,0 +1,858 @@
+{
+ "id": "316",
+ "financialSeries": [
+  {
+   "initialBudget": 137899999,
+   "supplementaryBudget": -1800000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": -15000000,
+   "totalBudget": 121099999,
+   "expenditure": 92000000,
+   "nextYearRequest": 337006000,
+   "fiscalYear": 2021,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 76.0,
+   "executionRateReported": 76.0,
+   "unexecuted": 29099999,
+   "changeReason": "政府情報システム経費は、デジタル庁に一括計上。\n「新たな成長推進枠」188百万円。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1191
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": 280625000,
+   "supplementaryBudget": 23300000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": 20479000,
+   "totalBudget": 324404000,
+   "expenditure": 281500000,
+   "nextYearRequest": 348491000,
+   "fiscalYear": 2022,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 86.8,
+   "executionRateReported": 86.8,
+   "unexecuted": 42904000,
+   "changeReason": "「重要政策推進枠」130百万円。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1190
+    ]
+   },
+   "initialBudgetChangePct": 103.5
+  },
+  {
+   "initialBudget": 252000000,
+   "supplementaryBudget": 20000000,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 272000000,
+   "expenditure": 184087000,
+   "nextYearRequest": 279000000,
+   "fiscalYear": 2023,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 67.7,
+   "executionRateReported": 67.7,
+   "unexecuted": 87913000,
+   "changeReason": "【主な増減理由】\n・令和４年４月施行の行政機関及び独立行政法人等に係る規律や、令和５年４月施行の地方公共団体の機関及び地方独立行政法人に係る規律などについて、その施行状況把握に係る経費\n・個人情報等の適正な取扱いに関する諸外国の法制度や、個人情報等を取り巻く最新の動向把握に係る経費\n・デジタル技術の飛躍的な進展による個人情報を取り巻く環境の急速な変化を踏まえ、国内外における個人情報に関連するデータ活用の実態把握に係る経費\n・漏えい等事案の報告について、セキュリティ専門機関も活用した適切な対応に係る経費\n・個人データの第三者提供を行う事業者における、個人情報の取扱いに関する実態把握に係る経費\n\n【要望額】\n　6年度要望額107百万円",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1189
+    ]
+   },
+   "initialBudgetChangePct": -10.2
+  },
+  {
+   "initialBudget": 238539000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 238539000,
+   "expenditure": 99431000,
+   "nextYearRequest": 266133000,
+   "fiscalYear": 2024,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 41.7,
+   "executionRateReported": 41.7,
+   "unexecuted": 139108000,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1188
+    ]
+   },
+   "initialBudgetChangePct": -5.3
+  },
+  {
+   "initialBudget": 259775000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 259775000,
+   "expenditure": 167297000,
+   "nextYearRequest": 284483000,
+   "fiscalYear": 2025,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 64.4,
+   "executionRateReported": 64.4,
+   "unexecuted": 92478000,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1187
+    ]
+   },
+   "initialBudgetChangePct": 8.9
+  },
+  {
+   "initialBudget": 253598000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": null,
+   "reserveFunds": null,
+   "totalBudget": 253598000,
+   "expenditure": null,
+   "nextYearRequest": 305598000,
+   "fiscalYear": 2026,
+   "reportedIn": 2026,
+   "completed": false,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     1186
+    ]
+   },
+   "initialBudgetChangePct": -2.4
+  }
+ ],
+ "restatements": [],
+ "textChanges": [
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "当事業は、個人情報の保護に関する法律（以下「個人情報保護法」という。"
+    },
+    {
+     "op": " ",
+     "text": "）に基づき、「個人情報の適正かつ効果的な活用が新たな産業の創出並びに活力ある経済社会及び豊かな国民生活の実現に資するものであることその他の個人情報の有用性に配慮しつつ、個人の権利利益を保護する」ための事業である。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     219
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     210
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2024,
+   "to": 2025,
+   "changed": true,
+   "similarity": 0.9938,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": " ",
+     "text": "・2023年４月の令和３年改正法の全面施行に伴い、地方公共団体等についても、個人情報保護法により全国共通のルールが適用された。"
+    },
+    {
+     "op": " ",
+     "text": "こうした所掌事務の拡大に対応するため、引き続き個人情報保護委員会の体制強化と更なる専門性の向上を図るとともに、官民や地域の枠を越え、さらには国境を越えたデータ流通や社会全体のデジタル化に対応した個人の権利利益の保護の要請に対応する。"
+    },
+    {
+     "op": " ",
+     "text": "／・個人情報等の適正な取扱いを確保するため、国内外の事業者に対して適切かつ効率的・効果的な監督を行うとともに、行政機関等に対し積極的な調査を行い効果的な監視を行う。"
+    },
+    {
+     "op": " ",
+     "text": "また、事業者及び行政機関等に対し、安全管理措置等に関する周知広報に積極的に取り組む。"
+    },
+    {
+     "op": " ",
+     "text": "／・デジタル技術の急速な進展等、個人情報等をめぐる国内外の状況変化等に適時適切に対応するため、多様な関係者とコミュニケーションを図りながら、個人情報の有用性に配慮しつつ、個人の権利利益を保護するための取組を行う。"
+    },
+    {
+     "op": "-",
+     "text": "／・2023年度に実施した実地調査等において、国の行政機関等、地方公共団体等における安全管理措置について、改善を要する事項が複数認められた。"
+    },
+    {
+     "op": "+",
+     "text": "／・実施した実地調査等において、国の行政機関等、地方公共団体等における安全管理措置について、改善を要する事項が複数認められた。"
+    },
+    {
+     "op": " ",
+     "text": "そのため、今後も実地調査等を実施するとともに、安全管理措置等に関する周知・広報を積極的に行うことで、国の行政機関等、地方公共団体等、事業者における安全管理措置の底上げを図る必要がある。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     219
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     210
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "個人情報保護法において、「個人情報の適正かつ効果的な活用が新たな産業の創出並びに活力ある経済社会及び豊かな国民生活の実現に資するものであることその他の個人情報の有用性に配慮しつつ、個人の権利利益を保護するため、個人情報の適正な取扱いの確保を図ること」が個人情報保護委員会の任務とされており、その任務を達成するため、個人情報の保護及び利活用に関する施策を推進することとする。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     219
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     210
+    ]
+   }
+  },
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "当事業は、個人情報の保護に関する法律（以下「個人情報保護法」という。"
+    },
+    {
+     "op": " ",
+     "text": "）に基づき、「個人情報の適正かつ効果的な活用が新たな産業の創出並びに活力ある経済社会及び豊かな国民生活の実現に資するものであることその他の個人情報の有用性に配慮しつつ、個人の権利利益を保護する」ための事業である。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     210
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     202
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.9912,
+   "added": 3,
+   "removed": 3,
+   "lines": [
+    {
+     "op": " ",
+     "text": "・2023年４月の令和３年改正法の全面施行に伴い、地方公共団体等についても、個人情報保護法により全国共通のルールが適用された。"
+    },
+    {
+     "op": " ",
+     "text": "こうした所掌事務の拡大に対応するため、引き続き個人情報保護委員会の体制強化と更なる専門性の向上を図るとともに、官民や地域の枠を越え、さらには国境を越えたデータ流通や社会全体のデジタル化に対応した個人の権利利益の保護の要請に対応する。"
+    },
+    {
+     "op": "-",
+     "text": "／・個人情報等の適正な取扱いを確保するため、国内外の事業者に対して適切かつ効率的・効果的な監督を行うとともに、行政機関等に対し積極的な調査を行い効果的な監視を行う。"
+    },
+    {
+     "op": "+",
+     "text": "・個人情報等の適正な取扱いを確保するため、国内外の事業者に対して適切かつ効率的・効果的な監督を行うとともに、行政機関等に対し積極的な調査を行い効果的な監視を行う。"
+    },
+    {
+     "op": " ",
+     "text": "また、事業者及び行政機関等に対し、安全管理措置等に関する周知広報に積極的に取り組む。"
+    },
+    {
+     "op": "-",
+     "text": "／・デジタル技術の急速な進展等、個人情報等をめぐる国内外の状況変化等に適時適切に対応するため、多様な関係者とコミュニケーションを図りながら、個人情報の有用性に配慮しつつ、個人の権利利益を保護するための取組を行う。"
+    },
+    {
+     "op": "-",
+     "text": "／・実施した実地調査等において、国の行政機関等、地方公共団体等における安全管理措置について、改善を要する事項が複数認められた。"
+    },
+    {
+     "op": "+",
+     "text": "・AI等のデジタル技術の急速な進展等、個人情報等をめぐる国内外の状況変化等に適時適切に対応するため、多様な関係者とコミュニケーションを図りながら、個人情報の有用性に配慮しつつ、個人の権利利益を保護するための取組を行う。"
+    },
+    {
+     "op": "+",
+     "text": "・実施した実地調査等において、国の行政機関等、地方公共団体等における安全管理措置について、改善を要する事項が複数認められた。"
+    },
+    {
+     "op": " ",
+     "text": "そのため、今後も実地調査等を実施するとともに、安全管理措置等に関する周知・広報を積極的に行うことで、国の行政機関等、地方公共団体等、事業者における安全管理措置の底上げを図る必要がある。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     210
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     202
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "個人情報保護法において、「個人情報の適正かつ効果的な活用が新たな産業の創出並びに活力ある経済社会及び豊かな国民生活の実現に資するものであることその他の個人情報の有用性に配慮しつつ、個人の権利利益を保護するため、個人情報の適正な取扱いの確保を図ること」が個人情報保護委員会の任務とされており、その任務を達成するため、個人情報の保護及び利活用に関する施策を推進することとする。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     210
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     202
+    ]
+   }
+  }
+ ],
+ "schedule": [
+  {
+   "reviewYear": 2024,
+   "startYear": 2015,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     219
+    ]
+   }
+  },
+  {
+   "reviewYear": 2025,
+   "startYear": 2015,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     210
+    ]
+   }
+  },
+  {
+   "reviewYear": 2026,
+   "startYear": 2015,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     202
+    ]
+   }
+  }
+ ],
+ "kpiChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "removed": [],
+   "added": [
+    {
+     "type": "アウトプット",
+     "indicator": "認定個人情報保護団体の対象事業者向け研修会の開催件数",
+     "goal": "認定個人情報保護団体の対象事業者向け研修会の開催",
+     "unit": "件",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       4543,
+       4544,
+       4545,
+       4546
+      ]
+     }
+    },
+    {
+     "type": "アウトプット",
+     "indicator": "実地調査等の実施件数",
+     "goal": "国の行政機関等、地方公共団体等に対する実地調査等の実施",
+     "unit": "件",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       4547,
+       4548,
+       4549,
+       4550
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "研修会開催後のアンケート（４段階）における、「とても満足」「やや満足」の占める割合",
+     "goal": "認定個人情報保護団体対象事業者向け研修会における一定の満足度の確保",
+     "unit": "%",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       4551,
+       4552,
+       4553,
+       4554
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "認定個人情報保護団体として認定されている団体数",
+     "goal": "認定個人情報保護団体数",
+     "unit": "%",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       4555,
+       4556,
+       4557,
+       4558
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "-",
+     "goal": "個人情報等の適正かつ効果的な活用の促進",
+     "unit": null,
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       4559,
+       4560,
+       4561,
+       4562
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "国の行政機関等、地方公共団体等における漏えい等報告の件数（法令上報告が義務付けられているもの）※2025年度より「施行状況調査の結果における、安全管理措置の規定に未整備項目がない国の行政機関等、地方公共団体等の割合」に成果指標を変更",
+     "goal": "国の行政機関等、地方公共団体等における安全管理措置の底上げ",
+     "unit": "件",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       4563,
+       4564,
+       4565,
+       4566,
+       4567,
+       4568,
+       4569,
+       4570
+      ]
+     }
+    }
+   ],
+   "targetChanges": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "removed": [
+    {
+     "type": "アウトカム",
+     "indicator": "研修会開催後のアンケート（４段階）における、「とても満足」「やや満足」の占める割合",
+     "goal": "認定個人情報保護団体対象事業者向け研修会における一定の満足度の確保",
+     "unit": "%",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       4551,
+       4552,
+       4553,
+       4554
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "国の行政機関等、地方公共団体等における漏えい等報告の件数（法令上報告が義務付けられているもの）※2025年度より「施行状況調査の結果における、安全管理措置の規定に未整備項目がない国の行政機関等、地方公共団体等の割合」に成果指標を変更",
+     "goal": "国の行政機関等、地方公共団体等における安全管理措置の底上げ",
+     "unit": "件",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       4563,
+       4564,
+       4565,
+       4566,
+       4567,
+       4568,
+       4569,
+       4570
+      ]
+     }
+    }
+   ],
+   "added": [
+    {
+     "type": "アウトカム",
+     "indicator": "研修会開催後のアンケート(4段階)における、「とても満足」「やや満足」の占める割合",
+     "goal": "認定個人情報保護団体対象事業者向け研修会における一定の満足度の確保",
+     "unit": "%",
+     "source": {
+      "documentId": "rs-2026-3-1",
+      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "records": [
+       4586,
+       4587,
+       4588,
+       4589
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "施行状況調査の結果における、安全管理措置の規定に未整備項目がない国の行政機関等、地方公共団体等の割合\n\n※前年度においては、長期アウトカムの成果指標として用いていたが、「アクティビティの成果や有効性を早期に的確に検証するための目標・指標」という短期アウトカムの趣旨に合致することから、本指標を短期アウトカムに変更した。",
+     "goal": "国の行政機関等、地方公共団体等における安全管理措置の底上げ",
+     "unit": "%",
+     "source": {
+      "documentId": "rs-2026-3-1",
+      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "records": [
+       4590,
+       4591,
+       4592,
+       4593
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "施行状況調査の結果における、安全管理措置の規定に未整備項目がない国の行政機関等、地方公共団体等の割合\n\n※2026年度より短期アウトカムに変更。",
+     "goal": "国の行政機関等、地方公共団体等における安全管理措置の底上げ",
+     "unit": "%",
+     "source": {
+      "documentId": "rs-2026-3-1",
+      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "records": [
+       4606,
+       4607,
+       4608,
+       4609,
+       4610,
+       4611,
+       4612,
+       4613
+      ]
+     }
+    }
+   ],
+   "targetChanges": []
+  }
+ ],
+ "recipients": {
+  "2024": {
+   "recipientCount": 15,
+   "total": 184087000,
+   "hhi": 1243,
+   "top": [
+    {
+     "name": "株式会社野村総合研究所",
+     "amount": 38500000,
+     "share": 20.9
+    },
+    {
+     "name": "渥美坂井法律事務所弁護士法人",
+     "amount": 29700000,
+     "share": 16.1
+    },
+    {
+     "name": "株式会社ぎょうせい",
+     "amount": 29524000,
+     "share": 16.0
+    },
+    {
+     "name": "株式会社東京商工リサーチ",
+     "amount": 20829000,
+     "share": 11.3
+    },
+    {
+     "name": "株式会社日本総合研究所",
+     "amount": 12800000,
+     "share": 7.0
+    },
+    {
+     "name": "株式会社ファイブドライブ",
+     "amount": 11194000,
+     "share": 6.1
+    },
+    {
+     "name": "ワールドインテリジェンスパートナーズジャパン株式会社",
+     "amount": 8712000,
+     "share": 4.7
+    },
+    {
+     "name": "ガートナージャパン株式会社",
+     "amount": 7590000,
+     "share": 4.1
+    },
+    {
+     "name": "株式会社アズコムデータセキュリティ",
+     "amount": 6930000,
+     "share": 3.8
+    },
+    {
+     "name": "個人Ａほか",
+     "amount": 5278000,
+     "share": 2.9
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2025": {
+   "recipientCount": 26,
+   "total": 99431000,
+   "hhi": 1200,
+   "top": [
+    {
+     "name": "第一法規株式会社",
+     "amount": 21340000,
+     "share": 21.5
+    },
+    {
+     "name": "株式会社ぎょうせい",
+     "amount": 16874000,
+     "share": 17.0
+    },
+    {
+     "name": "株式会社野村総合研究所",
+     "amount": 13200000,
+     "share": 13.3
+    },
+    {
+     "name": "株式会社ファイブドライブ",
+     "amount": 10560000,
+     "share": 10.6
+    },
+    {
+     "name": "有限会社ビジョンブリッジ",
+     "amount": 7646000,
+     "share": 7.7
+    },
+    {
+     "name": "株式会社アズコムデータセキュリティ",
+     "amount": 6600000,
+     "share": 6.6
+    },
+    {
+     "name": "個人Ａほか",
+     "amount": 4265000,
+     "share": 4.3
+    },
+    {
+     "name": "株式会社オーエムシー",
+     "amount": 3218000,
+     "share": 3.2
+    },
+    {
+     "name": "一般財団法人ＡＶＣＣ",
+     "amount": 2915000,
+     "share": 2.9
+    },
+    {
+     "name": "株式会社インソース",
+     "amount": 2728000,
+     "share": 2.7
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2026": {
+   "recipientCount": 25,
+   "total": 167297000,
+   "hhi": 1906,
+   "top": [
+    {
+     "name": "株式会社野村総合研究所",
+     "amount": 67045000,
+     "share": 40.1
+    },
+    {
+     "name": "合同会社デロイトトーマツ",
+     "amount": 14256000,
+     "share": 8.5
+    },
+    {
+     "name": "株式会社プロセスユニーク",
+     "amount": 13124000,
+     "share": 7.8
+    },
+    {
+     "name": "株式会社情報通信総合研究所",
+     "amount": 11990000,
+     "share": 7.2
+    },
+    {
+     "name": "株式会社ファイブドライブ",
+     "amount": 10482000,
+     "share": 6.3
+    },
+    {
+     "name": "株式会社アズコムデータセキュリティ",
+     "amount": 9130000,
+     "share": 5.5
+    },
+    {
+     "name": "一般財団法人行政管理研究センター",
+     "amount": 5499000,
+     "share": 3.3
+    },
+    {
+     "name": "個人Ａほか",
+     "amount": 4618000,
+     "share": 2.8
+    },
+    {
+     "name": "株式会社ホープン",
+     "amount": 3974000,
+     "share": 2.4
+    },
+    {
+     "name": "その他",
+     "amount": 3837000,
+     "share": 2.3
+    }
+   ],
+   "rowsWithoutName": 0
+  }
+ },
+ "recipientChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "enteredTop5": [
+    "有限会社ビジョンブリッジ",
+    "株式会社ファイブドライブ",
+    "第一法規株式会社"
+   ],
+   "leftTop5": [
+    "株式会社日本総合研究所",
+    "株式会社東京商工リサーチ",
+    "渥美坂井法律事務所弁護士法人"
+   ]
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "enteredTop5": [
+    "合同会社デロイトトーマツ",
+    "株式会社プロセスユニーク",
+    "株式会社情報通信総合研究所"
+   ],
+   "leftTop5": [
+    "有限会社ビジョンブリッジ",
+    "株式会社ぎょうせい",
+    "第一法規株式会社"
+   ]
+  }
+ ]
+}

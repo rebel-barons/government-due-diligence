@@ -1,0 +1,734 @@
+{
+ "id": "3209",
+ "financialSeries": [
+  {
+   "initialBudget": 316015000000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": 2133000000,
+   "reserveFunds": null,
+   "totalBudget": 318148000000,
+   "expenditure": 249250000000,
+   "nextYearRequest": 356419000000,
+   "fiscalYear": 2021,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 78.3,
+   "executionRateReported": 78.3,
+   "unexecuted": 68898000000,
+   "changeReason": "食糧買入費及び食糧管理費については、その年々の需給や穀物相場等の動向に基づき、予算額に増減が生じるところである。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     13930
+    ]
+   },
+   "initialBudgetChangePct": null
+  },
+  {
+   "initialBudget": 307657000000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": 4645000000,
+   "reserveFunds": 68273000000,
+   "totalBudget": 380575000000,
+   "expenditure": 331688000000,
+   "nextYearRequest": 624429000000,
+   "fiscalYear": 2022,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 87.2,
+   "executionRateReported": 87.2,
+   "unexecuted": 48887000000,
+   "changeReason": "食糧買入費及び食糧管理費については、その年々の需給や穀物相場等の動向に基づき、予算額に増減が生じるところである。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     13929
+    ]
+   },
+   "initialBudgetChangePct": -2.6
+  },
+  {
+   "initialBudget": 490137000000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": 6915000000,
+   "reserveFunds": null,
+   "totalBudget": 497052000000,
+   "expenditure": 268004990000,
+   "nextYearRequest": 490669000000,
+   "fiscalYear": 2023,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 53.9,
+   "executionRateReported": 53.9,
+   "unexecuted": 229047010000,
+   "changeReason": "食糧買入費及び食糧管理費については、その年々の需給や穀物相場等の動向に基づき、予算額に増減が生じるところである。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     13927,
+     13928
+    ]
+   },
+   "initialBudgetChangePct": 59.3
+  },
+  {
+   "initialBudget": 457328520000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": 7744684000,
+   "reserveFunds": null,
+   "totalBudget": 465073204000,
+   "expenditure": 261432013763,
+   "nextYearRequest": 453203756000,
+   "fiscalYear": 2024,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 56.2,
+   "executionRateReported": 56.2,
+   "unexecuted": 203641190237,
+   "changeReason": "食糧買入費及び食糧管理費については、その年々の需給や穀物相場等の動向に基づき、予算額に増減が生じるところである。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     13926
+    ]
+   },
+   "initialBudgetChangePct": -6.7
+  },
+  {
+   "initialBudget": 436046685000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": 9732509938,
+   "reserveFunds": null,
+   "totalBudget": 445779194938,
+   "expenditure": 259984851000,
+   "nextYearRequest": 412555302000,
+   "fiscalYear": 2025,
+   "reportedIn": 2026,
+   "completed": true,
+   "executionRate": 58.3,
+   "executionRateReported": 58.3,
+   "unexecuted": 185794343938,
+   "changeReason": null,
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     13925
+    ]
+   },
+   "initialBudgetChangePct": -4.7
+  },
+  {
+   "initialBudget": 398256452000,
+   "supplementaryBudget": null,
+   "carryoverFromPrevious": 8405075000,
+   "reserveFunds": null,
+   "totalBudget": 406661527000,
+   "expenditure": null,
+   "nextYearRequest": 490045099000,
+   "fiscalYear": 2026,
+   "reportedIn": 2026,
+   "completed": false,
+   "executionRate": null,
+   "executionRateReported": null,
+   "unexecuted": null,
+   "changeReason": "麦の需給表を踏まえた輸入食糧麦の輸入数量の増加及び輸入食糧麦買入費における、ドル・円換算レートの上昇等により、昨年度よりも要求額が増加。",
+   "source": {
+    "documentId": "rs-2026-2-1",
+    "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+    "records": [
+     13924
+    ]
+   },
+   "initialBudgetChangePct": -8.7
+  }
+ ],
+ "restatements": [],
+ "textChanges": [
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "主要食糧の需給及び価格の安定に関する法律（以下、「法」という。"
+    },
+    {
+     "op": " ",
+     "text": "）に基づき、主要な食糧である麦が、主食としての役割を果たし、かつ、北海道の畑作輪作体系、都府県の水田営農における重要な農産物としての地位を占めていることにかんがみ、国家貿易による輸入・売渡し・備蓄に係る措置を総合的に講ずることにより、麦の需給及び価格の安定を図り、もって国民生活と国民経済の安定に資する。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     2550
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2460
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "食糧用麦については、国内産麦では量的又は質的に満たせない需要分（需要量の８割以上、約500万トン）を安定的に供給するため、国家貿易により外国産麦を輸入。"
+    },
+    {
+     "op": " ",
+     "text": "／主要輸出国における不作、港湾ストライキ等の輸送障害等により、主要な食糧である小麦について、必要量の輸入が困難な事態となった場合、需給がひっ迫し、国民の食生活に重大な影響が生じる可能性があり、国民・市場の不安を払拭するため、備蓄を行う必要。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     2550
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2460
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2024,
+   "to": 2025,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "我が国は、麦の需要の約８割を輸入で賄っており、そのうち、汎用性が高く輸入ロットが大きい主要５銘柄の小麦（年間約400万トン）は、主にアメリカ、カナダ、オーストラリアから競争入札により輸入する(一般輸入）。"
+    },
+    {
+     "op": " ",
+     "text": "また、食糧用大麦や輸入ロットが小さい食糧用小麦（年間約90万トン）は、輸入業者と実需者が結びついて申込むＳＢＳ方式により輸入を行う。"
+    },
+    {
+     "op": " ",
+     "text": "／　また、麦の供給が不足する事態に備え、食糧用輸入小麦の買受資格者が食糧用輸入小麦の年間需要量の2.3か月分を備蓄する場合、1.8か月分の備蓄に要する費用を助成するとともに、不測の事態が生じた場合において、新たな輸入先国から安全な小麦の輸入を確保できるよう、安全性検査を実施する。"
+    },
+    {
+     "op": " ",
+     "text": "さらに、我が国未承認の遺伝子組換え小麦の混入の疑義が生じた場合の確認検査等を行う。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     2550
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2460
+    ]
+   }
+  },
+  {
+   "field": "purpose",
+   "label": "事業の目的",
+   "from": 2025,
+   "to": 2026,
+   "changed": false,
+   "similarity": 1.0,
+   "added": 0,
+   "removed": 0,
+   "lines": [
+    {
+     "op": " ",
+     "text": "主要食糧の需給及び価格の安定に関する法律（以下、「法」という。"
+    },
+    {
+     "op": " ",
+     "text": "）に基づき、主要な食糧である麦が、主食としての役割を果たし、かつ、北海道の畑作輪作体系、都府県の水田営農における重要な農産物としての地位を占めていることにかんがみ、国家貿易による輸入・売渡し・備蓄に係る措置を総合的に講ずることにより、麦の需給及び価格の安定を図り、もって国民生活と国民経済の安定に資する。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2460
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     2363
+    ]
+   }
+  },
+  {
+   "field": "issues",
+   "label": "現状・課題",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.9949,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": " ",
+     "text": "食糧用麦については、国内産麦では量的又は質的に満たせない需要分（需要量の８割以上、約500万トン）を安定的に供給するため、国家貿易により外国産麦を輸入。"
+    },
+    {
+     "op": "-",
+     "text": "／主要輸出国における不作、港湾ストライキ等の輸送障害等により、主要な食糧である小麦について、必要量の輸入が困難な事態となった場合、需給がひっ迫し、国民の食生活に重大な影響が生じる可能性があり、国民・市場の不安を払拭するため、備蓄を行う必要。"
+    },
+    {
+     "op": "+",
+     "text": "主要輸出国における不作、港湾ストライキ等の輸送障害等により、主要な食糧である小麦について、必要量の輸入が困難な事態となった場合、需給がひっ迫し、国民の食生活に重大な影響が生じる可能性があり、国民・市場の不安を払拭するため、備蓄を行う必要。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2460
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     2363
+    ]
+   }
+  },
+  {
+   "field": "overview",
+   "label": "事業の概要",
+   "from": 2025,
+   "to": 2026,
+   "changed": true,
+   "similarity": 0.9957,
+   "added": 1,
+   "removed": 1,
+   "lines": [
+    {
+     "op": " ",
+     "text": "我が国は、麦の需要の約８割を輸入で賄っており、そのうち、汎用性が高く輸入ロットが大きい主要５銘柄の小麦（年間約400万トン）は、主にアメリカ、カナダ、オーストラリアから競争入札により輸入する(一般輸入）。"
+    },
+    {
+     "op": " ",
+     "text": "また、食糧用大麦や輸入ロットが小さい食糧用小麦（年間約90万トン）は、輸入業者と実需者が結びついて申込むＳＢＳ方式により輸入を行う。"
+    },
+    {
+     "op": "-",
+     "text": "／　また、麦の供給が不足する事態に備え、食糧用輸入小麦の買受資格者が食糧用輸入小麦の年間需要量の2.3か月分を備蓄する場合、1.8か月分の備蓄に要する費用を助成するとともに、不測の事態が生じた場合において、新たな輸入先国から安全な小麦の輸入を確保できるよう、安全性検査を実施する。"
+    },
+    {
+     "op": "+",
+     "text": "また、麦の供給が不足する事態に備え、食糧用輸入小麦の買受資格者が食糧用輸入小麦の年間需要量の2.3か月分を備蓄する場合、1.8か月分の備蓄に要する費用を助成するとともに、不測の事態が生じた場合において、新たな輸入先国から安全な小麦の輸入を確保できるよう、安全性検査を実施する。"
+    },
+    {
+     "op": " ",
+     "text": "さらに、我が国未承認の遺伝子組換え小麦の混入の疑義が生じた場合の確認検査等を行う。"
+    }
+   ],
+   "sourceFrom": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2460
+    ]
+   },
+   "sourceTo": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     2363
+    ]
+   }
+  }
+ ],
+ "schedule": [
+  {
+   "reviewYear": 2024,
+   "startYear": 1945,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     2550
+    ]
+   }
+  },
+  {
+   "reviewYear": 2025,
+   "startYear": 1945,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2460
+    ]
+   }
+  },
+  {
+   "reviewYear": 2026,
+   "startYear": 1945,
+   "endYear": null,
+   "noEndPlanned": true,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     2363
+    ]
+   }
+  }
+ ],
+ "kpiChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "removed": [
+    {
+     "type": "アウトカム",
+     "indicator": "外国産食糧用麦の安定的な輸入及び外国産食糧用麦が適切に備蓄されている状態の実現（アクティビティ１及び２の短期アウトカム達成率の5カ年平均）",
+     "goal": "国家貿易による輸入・売渡し・備蓄に係る措置を総合的に講ずることにより、麦の需給を継続的に安定させるとともに、不測時にも迅速に備蓄小麦を放出できる体制を維持することで、国民生活と国民経済の安定を実現",
+     "unit": "％",
+     "source": {
+      "documentId": "rs-2024-3-1",
+      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+      "records": [
+       48311,
+       48312,
+       48313,
+       48314
+      ]
+     }
+    }
+   ],
+   "added": [
+    {
+     "type": "アウトカム",
+     "indicator": "外国産食糧用麦の安定的な輸入及び外国産食糧用麦が適切に備蓄されている状態の実現（アクティビティ101及び102の短期アウトカム達成率の5カ年平均）",
+     "goal": "国家貿易による輸入・売渡し・備蓄に係る措置を総合的に講ずることにより、麦の需給を継続的に安定させるとともに、不測時にも迅速に備蓄小麦を放出できる体制を維持することで、国民生活と国民経済の安定を実現",
+     "unit": "％",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       49203,
+       49204,
+       49205,
+       49206
+      ]
+     }
+    }
+   ],
+   "targetChanges": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "removed": [
+    {
+     "type": "アウトカム",
+     "indicator": "・成果実績は食糧用麦の輸入数量（売渡数量）。・達成度は「麦の需給に関する見通し」における外国産食糧用麦の輸入量に対する輸入実績数量の割合。",
+     "goal": "令和６年度において、製粉企業等の実需者の需要に応じた外国産食糧用麦466万トンの計画的な輸入・売渡しを通じて、需給が安定している状態の実現。",
+     "unit": "千トン",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       49195,
+       49196,
+       49197,
+       49198
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "・成果実績は外国産食糧用小麦の備蓄数量。・達成度は「麦の需給に関する見通し」における外国産食糧用小麦の備蓄目標数量に対する備蓄実績数量の割合。",
+     "goal": "令和６年度において、麦の供給が不足する事態に備え、輸入小麦の年間需要量2.3か月分に相当する87万トンが適切に備蓄されている状態の実現",
+     "unit": "万トン",
+     "source": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       49199,
+       49200,
+       49201,
+       49202
+      ]
+     }
+    }
+   ],
+   "added": [
+    {
+     "type": "アウトカム",
+     "indicator": "・成果実績は食糧用麦の輸入数量（売渡数量）。\n・達成度は「麦の需給に関する見通し」における外国産食糧用麦の輸入量に対する輸入実績数量の割合。",
+     "goal": "令和７年度において、製粉企業等の実需者の需要に応じた外国産食糧用麦470万トンの計画的な輸入・売渡しを通じて、需給が安定している状態の実現。",
+     "unit": "千トン",
+     "source": {
+      "documentId": "rs-2026-3-1",
+      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "records": [
+       49765,
+       49766,
+       49767,
+       49768
+      ]
+     }
+    },
+    {
+     "type": "アウトカム",
+     "indicator": "・成果実績は外国産食糧用小麦の備蓄数量。\n・達成度は「麦の需給に関する見通し」における外国産食糧用小麦の備蓄目標数量に対する備蓄実績数量の割合。",
+     "goal": "令和７年度において、麦の供給が不足する事態に備え、輸入小麦の年間需要量2.3か月分に相当する87万トンが適切に備蓄されている状態の実現",
+     "unit": "万トン",
+     "source": {
+      "documentId": "rs-2026-3-1",
+      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "records": [
+       49769,
+       49770,
+       49771,
+       49772
+      ]
+     }
+    }
+   ],
+   "targetChanges": []
+  }
+ ],
+ "recipients": {
+  "2024": {
+   "recipientCount": 51,
+   "total": 274977934500,
+   "hhi": 1647,
+   "top": [
+    {
+     "name": "ＣＺＬ株式会社",
+     "amount": 62966477000,
+     "share": 22.9
+    },
+    {
+     "name": "伊藤忠商事株式会社",
+     "amount": 51880042000,
+     "share": 18.9
+    },
+    {
+     "name": "三菱商事株式会社",
+     "amount": 49539118000,
+     "share": 18.0
+    },
+    {
+     "name": "丸紅株式会社",
+     "amount": 43086892000,
+     "share": 15.7
+    },
+    {
+     "name": "三井物産株式会社",
+     "amount": 35338266000,
+     "share": 12.9
+    },
+    {
+     "name": "カーギルジャパン合同会社",
+     "amount": 13624746000,
+     "share": 5.0
+    },
+    {
+     "name": "シー・ビー・エイチ・グレイン・ジャパン株式会社",
+     "amount": 6466476000,
+     "share": 2.4
+    },
+    {
+     "name": "株式会社上組",
+     "amount": 1760080000,
+     "share": 0.6
+    },
+    {
+     "name": "株式会社ニップン",
+     "amount": 1710989300,
+     "share": 0.6
+    },
+    {
+     "name": "日清製粉株式会社",
+     "amount": 1501102600,
+     "share": 0.5
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2025": {
+   "recipientCount": 45,
+   "total": 268025109200,
+   "hhi": 1637,
+   "top": [
+    {
+     "name": "丸紅株式会社",
+     "amount": 64948783000,
+     "share": 24.2
+    },
+    {
+     "name": "ＣＺＬ株式会社",
+     "amount": 57873325000,
+     "share": 21.6
+    },
+    {
+     "name": "三井物産株式会社",
+     "amount": 39663131000,
+     "share": 14.8
+    },
+    {
+     "name": "三菱商事株式会社",
+     "amount": 38723211000,
+     "share": 14.4
+    },
+    {
+     "name": "伊藤忠商事株式会社",
+     "amount": 27982498000,
+     "share": 10.4
+    },
+    {
+     "name": "カーギルジャパン合同会社",
+     "amount": 15518142000,
+     "share": 5.8
+    },
+    {
+     "name": "シー・ビー・エイチ・グレイン・ジャパン株式会社",
+     "amount": 8746453000,
+     "share": 3.3
+    },
+    {
+     "name": "住友商事株式会社",
+     "amount": 2046306000,
+     "share": 0.8
+    },
+    {
+     "name": "株式会社上組",
+     "amount": 1643299000,
+     "share": 0.6
+    },
+    {
+     "name": "株式会社ニップン",
+     "amount": 1541809000,
+     "share": 0.6
+    }
+   ],
+   "rowsWithoutName": 0
+  },
+  "2026": {
+   "recipientCount": 46,
+   "total": 269405866000,
+   "hhi": 1947,
+   "top": [
+    {
+     "name": "丸紅株式会社",
+     "amount": 76320794000,
+     "share": 28.3
+    },
+    {
+     "name": "ＣＺＬ株式会社",
+     "amount": 76052240000,
+     "share": 28.2
+    },
+    {
+     "name": "三井物産株式会社",
+     "amount": 37486647000,
+     "share": 13.9
+    },
+    {
+     "name": "三菱商事フィナンシャルサービス株式会社",
+     "amount": 19613378000,
+     "share": 7.3
+    },
+    {
+     "name": "カーギルジャパン合同会社",
+     "amount": 19010045000,
+     "share": 7.1
+    },
+    {
+     "name": "三菱商事株式会社",
+     "amount": 16486198000,
+     "share": 6.1
+    },
+    {
+     "name": "伊藤忠商事株式会社",
+     "amount": 8715890000,
+     "share": 3.2
+    },
+    {
+     "name": "その他",
+     "amount": 2175527000,
+     "share": 0.8
+    },
+    {
+     "name": "株式会社上組",
+     "amount": 2092513000,
+     "share": 0.8
+    },
+    {
+     "name": "株式会社ニップン",
+     "amount": 1777086000,
+     "share": 0.7
+    }
+   ],
+   "rowsWithoutName": 0
+  }
+ },
+ "recipientChanges": [
+  {
+   "from": 2024,
+   "to": 2025,
+   "enteredTop5": [],
+   "leftTop5": []
+  },
+  {
+   "from": 2025,
+   "to": 2026,
+   "enteredTop5": [
+    "カーギルジャパン合同会社",
+    "三菱商事フィナンシャルサービス株式会社"
+   ],
+   "leftTop5": [
+    "三菱商事株式会社",
+    "伊藤忠商事株式会社"
+   ]
+  }
+ ]
+}

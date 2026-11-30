@@ -1,0 +1,1798 @@
+{
+ "id": "3303",
+ "name": "水田活用の直接支払交付金",
+ "ministry": "農林水産省",
+ "policyMinistry": "農林水産省",
+ "selection": {
+  "rankInMinistry": 2,
+  "metric": 290300000000
+ },
+ "reviewYears": [
+  2024,
+  2025,
+  2026
+ ],
+ "sheets": {
+  "2024": {
+   "name": "水田活用の直接支払交付金",
+   "ministry": "農林水産省",
+   "policyMinistry": "農林水産省",
+   "bureau": "農産局 / 農産政策部 / 企画課 / 水田農業対策室",
+   "purpose": "我が国においては、主食用米の需要が毎年減少することが見込まれる中で、本交付金により麦、大豆、飼料用米、米粉用米など主食用米以外の作物への転換を支援することで、食料自給率・自給力の向上を図る。",
+   "issues": "主食用米の全国ベースの需要量は一貫して減少傾向にあり、最近は人口減少等を背景に年10万トン程度に減少幅が拡大している。／このような状況の中、主食用米の需要に応じた生産を進めつつ、食料自給率・自給力の向上を図るためには、小麦や大豆等の海外からの輸入に依存している品目や米粉用米等の非主食用米、加工・業務用野菜等の高収益作物の作付け等の取組を進める必要がある。",
+   "overview": "水田を活用して、主食用米以外の作物（麦、大豆、飼料用米、米粉用米等）を生産・販売する農業者等に対して、交付金を交付（補助率：定額）。",
+   "overviewUrl": "https://www.maff.go.jp/j/syouan/keikaku/soukatu/220816.html",
+   "category": "前年度事業",
+   "startYear": 2013,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "食料安定供給関係費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2024-1-2",
+    "sha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+    "records": [
+     2625
+    ]
+   }
+  },
+  "2025": {
+   "name": "水田活用の直接支払交付金",
+   "ministry": "農林水産省",
+   "policyMinistry": "農林水産省",
+   "bureau": "農産局 / 農産政策部 / 企画課 / 水田農業対策室",
+   "purpose": "麦、大豆、飼料用米、米粉用米など主食用米以外の作物への転換を支援することで、主食用米の需要に応じた生産を進めつつ、食料自給率・自給力の向上を図る。",
+   "issues": "主食用米の需要に応じた生産を進めつつ、食料自給率・自給力の向上を図るためには、小麦や大豆等の海外からの輸入に依存している品目や米粉用米等の非主食用米、加工・業務用野菜等の高収益作物の作付け等の取組を進める必要がある。",
+   "overview": "水田を活用して、主食用米以外の作物（麦、大豆、飼料用米、米粉用米等）を生産・販売する農業者等に対して、交付金を交付（補助率：定額）。",
+   "overviewUrl": "https://www.maff.go.jp/j/syouan/keikaku/soukatu/220816.html",
+   "category": "前年度事業",
+   "startYear": 2013,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "食料安定供給関係費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2025-1-2",
+    "sha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+    "records": [
+     2528
+    ]
+   }
+  },
+  "2026": {
+   "name": "水田活用の直接支払交付金",
+   "ministry": "農林水産省",
+   "policyMinistry": "農林水産省",
+   "bureau": "農産局 / 農産政策部 / 企画課 / 水田農業対策室",
+   "purpose": "水田において、麦、大豆や米粉用米等の多様な米などへの転換を支援することで、需要に応じた生産を進め、食料自給率・自給力の向上を図る。",
+   "issues": "食料自給率・自給力の向上を図るためには、麦や大豆等の海外からの輸入に依存している品目や米粉用米等の非主食用米、加工・業務用野菜等の高収益作物の作付けに関して、それぞれ需要に応じた生産の取組を進める必要がある。",
+   "overview": "水田を活用して、麦、大豆、米粉用米等を生産・販売する農業者等に対して、交付金を交付（補助率：定額）。",
+   "overviewUrl": "https://www.maff.go.jp/j/syouan/keikaku/soukatu/220816.html",
+   "category": "前年度事業",
+   "startYear": 2013,
+   "startYearUnknown": false,
+   "endYear": null,
+   "noEndPlanned": true,
+   "majorExpense": "食料安定供給関係費",
+   "methods": [],
+   "note": null,
+   "source": {
+    "documentId": "rs-2026-1-2",
+    "sha256": "33464ee2f3de60905c30a2bc46b9f947f5821459199aa9c2e985dccd3dc4beec",
+    "records": [
+     2429
+    ]
+   }
+  }
+ },
+ "financials": {
+  "2024": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 305000000000,
+    "supplementaryBudget": 24046000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 329046000000,
+    "expenditure": 328021000000,
+    "nextYearRequest": 332000000000,
+    "executionRateReported": 99.7,
+    "changeReason": "新規メニュー（水田リノベーション助成等）の創設に伴う増額。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      10415
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 303000000000,
+    "supplementaryBudget": 19000000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": 870000000,
+    "totalBudget": 322870000000,
+    "expenditure": 322756000000,
+    "nextYearRequest": 303000000000,
+    "executionRateReported": 100.0,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      10414
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 291785062000,
+    "supplementaryBudget": 11000000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": -870000000,
+    "totalBudget": 301915062000,
+    "expenditure": 296860069000,
+    "nextYearRequest": 291785062000,
+    "executionRateReported": 98.3,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      10413
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 290300000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 290300000000,
+    "expenditure": null,
+    "nextYearRequest": 290300000000,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2024-2-1",
+     "sha256": "b890c01ed416fd79d70e0e32af976bc2b09cf5c223cd894024234e2dee60286b",
+     "records": [
+      10412
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 305000000000,
+    "supplementaryBudget": 24046000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 329046000000,
+    "expenditure": 328021000000,
+    "nextYearRequest": 332000000000,
+    "executionRateReported": 99.7,
+    "changeReason": "新規メニュー（水田リノベーション助成等）の創設に伴う増額。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      12509
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 303000000000,
+    "supplementaryBudget": 19000000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": 870000000,
+    "totalBudget": 322870000000,
+    "expenditure": 322756000000,
+    "nextYearRequest": 303000000000,
+    "executionRateReported": 100.0,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      12508
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 291785062000,
+    "supplementaryBudget": 11000000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": -870000000,
+    "totalBudget": 301915062000,
+    "expenditure": 296860069000,
+    "nextYearRequest": 291785062000,
+    "executionRateReported": 98.3,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      12507
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 290300000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 290300000000,
+    "expenditure": 274758455000,
+    "nextYearRequest": 290300000000,
+    "executionRateReported": 94.6,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      12506
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 275800000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 275800000000,
+    "expenditure": null,
+    "nextYearRequest": 275800000000,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2025-2-1",
+     "sha256": "b75aa23477677ed30d06b45495e9e269797f628521e78a93765a1206e689a67f",
+     "records": [
+      12505
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "fiscalYear": 2021,
+    "initialBudget": 305000000000,
+    "supplementaryBudget": 24046000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 329046000000,
+    "expenditure": 328021000000,
+    "nextYearRequest": 332000000000,
+    "executionRateReported": 99.7,
+    "changeReason": "新規メニュー（水田リノベーション助成等）の創設に伴う増額。",
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      14346
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2022,
+    "initialBudget": 303000000000,
+    "supplementaryBudget": 19000000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": 870000000,
+    "totalBudget": 322870000000,
+    "expenditure": 322756000000,
+    "nextYearRequest": 303000000000,
+    "executionRateReported": 100.0,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      14345
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2023,
+    "initialBudget": 291785062000,
+    "supplementaryBudget": 11000000000,
+    "carryoverFromPrevious": null,
+    "reserveFunds": -870000000,
+    "totalBudget": 301915062000,
+    "expenditure": 296860069000,
+    "nextYearRequest": 291785062000,
+    "executionRateReported": 98.3,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      14344
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2024,
+    "initialBudget": 290300000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 290300000000,
+    "expenditure": 274758455000,
+    "nextYearRequest": 290300000000,
+    "executionRateReported": 94.6,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      14343
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2025,
+    "initialBudget": 275800000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": -1207279000,
+    "totalBudget": 274592721000,
+    "expenditure": 223138298000,
+    "nextYearRequest": 275800000000,
+    "executionRateReported": 81.3,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      14342
+     ]
+    }
+   },
+   {
+    "fiscalYear": 2026,
+    "initialBudget": 261000000000,
+    "supplementaryBudget": null,
+    "carryoverFromPrevious": null,
+    "reserveFunds": null,
+    "totalBudget": 261000000000,
+    "expenditure": null,
+    "nextYearRequest": null,
+    "executionRateReported": null,
+    "changeReason": null,
+    "remarks": null,
+    "accounts": [
+     "一般会計"
+    ],
+    "source": {
+     "documentId": "rs-2026-2-1",
+     "sha256": "3a7d4b0abab2f55dbcd0778cba28a5ea138f0e5b1245d1957d948a4ed9ca27af",
+     "records": [
+      14341
+     ]
+    }
+   }
+  ]
+ },
+ "kpis": {
+  "2024": [
+   {
+    "number": "1",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "水田を活用して、麦、大豆、米粉用米等を生産・販売する農業者に対して、交付金を交付",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      50753
+     ]
+    }
+   },
+   {
+    "number": "8",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "水田における戦略作物の作付",
+    "indicator": "水田活用の直接支払交付金の交付対象面積（戦略作物の作付面積）",
+    "unit": "万ha",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      50754,
+      50755,
+      50756,
+      50757
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "小麦、大豆の作付面積の増加",
+    "indicator": "小麦、大豆の作付面積",
+    "unit": "万ha",
+    "direction": "上がると良い指標",
+    "dataSource": "目標値：食料・農業・農村基本計画　第１表　令和12年度における食料消費の見通し及び生産努力目標成果実績：作物統計",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      50758,
+      50759,
+      50760,
+      50761
+     ]
+    }
+   },
+   {
+    "number": "4",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "小麦・大豆の生産努力目標（142万トン）の達成",
+    "indicator": "小麦・大豆の生産数量",
+    "unit": "トン",
+    "direction": null,
+    "dataSource": "目標値：食料・農業・農村基本計画　第１表　令和12年度における食料消費の見通し及び生産努力目標成果実績：作物統計",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      50762,
+      50763,
+      50764,
+      50765
+     ]
+    }
+   },
+   {
+    "number": "7",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "米粉用米の生産努力目標（13万トン）の達成",
+    "indicator": "米粉用米の生産数量",
+    "unit": "トン",
+    "direction": null,
+    "dataSource": "目標値：食料・農業・農村基本計画　第１表　令和12年度における食料消費の見通し及び生産努力目標成果実績：新規需要米の生産集出荷数量の報告",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      50766,
+      50767,
+      50768,
+      50769
+     ]
+    }
+   },
+   {
+    "number": "9",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "米粉用米の作付面積の増加",
+    "indicator": "米粉用米の作付面積",
+    "unit": "万ha",
+    "direction": null,
+    "dataSource": "目標値：食料・農業・農村基本計画　第１表　令和12年度における食料消費の見通し及び生産努力目標成果実績：新規需要米の生産集出荷数量の報告",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      50770,
+      50771,
+      50772,
+      50773
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "水田を活用して、麦、大豆、米粉用米等を生産・販売する農業者に対して、交付金を交付",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      51723
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "水田における戦略作物の作付",
+    "indicator": "水田活用の直接支払交付金の交付対象面積（戦略作物の作付面積）",
+    "unit": "万ha",
+    "direction": null,
+    "dataSource": "成果実績：経営所得安定対策の支払実績令和６年度実績：令和７年10月頃把握予定",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      51724,
+      51725,
+      51726,
+      51727
+     ]
+    }
+   },
+   {
+    "number": "301",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "小麦、大豆の作付面積の増加（旧）",
+    "indicator": "小麦、大豆の作付面積",
+    "unit": "万ha",
+    "direction": "上がると良い指標",
+    "dataSource": "目標値：食料・農業・農村基本計画（令和２年３月閣議決定）　第１表　令和12年度における食料消費の見通し及び生産努力目標成果実績：作物統計令和７年度実績：令和８年４月頃把握予定",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      51728,
+      51729,
+      51730,
+      51731
+     ]
+    }
+   },
+   {
+    "number": "302",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "米粉用米の作付面積の増加（旧）",
+    "indicator": "米粉用米の作付面積",
+    "unit": "万ha",
+    "direction": "上がると良い指標",
+    "dataSource": "目標値：食料・農業・農村基本計画（令和２年3月閣議決定　第１表　令和12年度における食料消費の見通し及び生産努力目標成果実績：新規需要米の生産集出荷数量の報告令和７年度実績：令和７年９月頃把握予定",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      51732,
+      51733,
+      51734,
+      51735
+     ]
+    }
+   },
+   {
+    "number": "303",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "小麦、大豆の作付面積の増加（新）",
+    "indicator": "小麦、大豆の作付面積",
+    "unit": "万ha",
+    "direction": "上がると良い指標",
+    "dataSource": "目標値：食料・農業・農村基本計画（令和７年４月閣議決定）別表１　品目ごとの国内消費仕向量、生産量、輸出量、単収、作付面積）（令和12年目標に向けて毎年度一定割合が増加するとした目安値を便宜的に記載。新たな基本計画の策定に伴い目標を修正）成果実績：作物統計令和７年度実績：令和８年４月頃把握予定",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      51736,
+      51737,
+      51738,
+      51739
+     ]
+    }
+   },
+   {
+    "number": "304",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "米の単収の増加（新）",
+    "indicator": "米の単収",
+    "unit": "kg/10a",
+    "direction": "上がると良い指標",
+    "dataSource": "目標値：食料・農業・農村基本計画（令和７年４月閣議決定）別表１　品目ごとの国内消費仕向量、生産量、輸出量、単収、作付面積）（令和12年目標に向けて毎年度一定割合が増加するとした目安値を便宜的に記載。新たな基本計画の策定に伴い目標を修正）成果実績：作物統計、食糧需給表、水田における作付状況を基に算出令和７年度実績：令和８年２月頃把握予定",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      51740,
+      51741,
+      51742,
+      51743
+     ]
+    }
+   },
+   {
+    "number": "501",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "小麦・大豆の生産努力目標（142万トン）の達成（旧）",
+    "indicator": "小麦・大豆の生産数量",
+    "unit": "トン",
+    "direction": "上がると良い指標",
+    "dataSource": "目標値：食料・農業・農村基本計画（令和２年３月閣議決定）　第１表　令和12年度における食料消費の見通し及び生産努力目標成果実績：作物統計令和７年度実績：令和８年４月頃把握予定",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      51744,
+      51745,
+      51746,
+      51747
+     ]
+    }
+   },
+   {
+    "number": "502",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "米粉用米の生産努力目標（13万トン）の達成（旧）",
+    "indicator": "米粉用米の生産数量",
+    "unit": "トン",
+    "direction": "上がると良い指標",
+    "dataSource": "目標値：食料・農業・農村基本計画（令和２年３月閣議決定）　第１表　令和12年度における食料消費の見通し及び生産努力目標成果実績：新規需要米の生産集出荷数量の報告令和７年度実績：令和８年６月頃把握予定",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      51748,
+      51749,
+      51750,
+      51751
+     ]
+    }
+   },
+   {
+    "number": "503",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "小麦・大豆の生産量176万トン（小麦137万トン、大豆39万トン）の達成（新）",
+    "indicator": "小麦・大豆の生産数量",
+    "unit": "トン",
+    "direction": "上がると良い指標",
+    "dataSource": "目標値：食料・農業・農村基本計画（令和７年４月閣議決定）別表１　品目ごとの国内消費仕向量、生産量、輸出量、単収、作付面積）（新たな基本計画の策定に伴い目標を修正）成果実績：作物統計令和７年度実績：令和８年４月頃把握予定",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      51752,
+      51753,
+      51754,
+      51755
+     ]
+    }
+   },
+   {
+    "number": "504",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "米（加工用米・新規需要米を含む）の生産量818万トンの達成（新）",
+    "indicator": "米（加工用米・新規需要米を含む）の生産量",
+    "unit": "万トン",
+    "direction": "上がると良い指標",
+    "dataSource": "目標値：食料・農業・農村基本計画（令和７年４月11日閣議決定）別表１「品目ごとの国内消費仕向量、生産量、輸出量、単収、作付面積」（新たな基本計画の策定に伴い目標を修正）成果実績：食料需給表令和７年度実績：令和８年中に把握予定",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      51756,
+      51757,
+      51758,
+      51759
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "number": "101",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "水田を活用して、麦、大豆、米粉用米等を生産・販売する農業者に対して、交付金を交付",
+    "goal": null,
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      52074
+     ]
+    }
+   },
+   {
+    "number": "201",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "水田における戦略作物の作付",
+    "indicator": "水田活用の直接支払交付金の交付対象面積\n（戦略作物の作付面積）",
+    "unit": "万ha",
+    "direction": null,
+    "dataSource": "成果実績：経営所得安定対策の支払実績\n令和７年度実績：令和８年10月頃把握予定",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2020": 53.8,
+      "2021": 53.5,
+      "2022": 53.1,
+      "2023": 51.6,
+      "2024": 50.1,
+      "2025": 50.1,
+      "2026": 50.1
+     },
+     "actual": {
+      "2020": 55.0,
+      "2021": 54.8,
+      "2022": 54.3,
+      "2023": 52.7,
+      "2024": 47.6
+     },
+     "achievement": {
+      "2020": 102.2,
+      "2021": 102.4,
+      "2022": 102.3,
+      "2023": 102.1,
+      "2024": 95.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      52075,
+      52076,
+      52077,
+      52078
+     ]
+    }
+   },
+   {
+    "number": "303",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "小麦、大豆の作付面積の増加",
+    "indicator": "小麦、大豆の作付面積",
+    "unit": "万ha",
+    "direction": "上がると良い指標",
+    "dataSource": "目標値：食料・農業・農村基本計画（令和７年４月閣議決定）別表１　品目ごとの国内消費仕向量、生産量、輸出量、単収、作付面積）（令和12年目標に向けて毎年度一定割合が増加するとした目安値を便宜的に記載。新たな基本計画の策定に伴い目標を修正）\n成果実績：作物統計",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2027": 1.0
+     },
+     "target": {
+      "2027": 41.3
+     },
+     "actual": {
+      "2024": 38.6,
+      "2025": 37.4
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      52079,
+      52080,
+      52081,
+      52082
+     ]
+    }
+   },
+   {
+    "number": "304",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "米の単収の増加",
+    "indicator": "米の単収",
+    "unit": "kg/10a",
+    "direction": "上がると良い指標",
+    "dataSource": "目標値：食料・農業・農村基本計画（令和７年４月閣議決定）別表１　品目ごとの国内消費仕向量、生産量、輸出量、単収、作付面積）（令和12年目標に向けて毎年度一定割合が増加するとした目安値を便宜的に記載。新たな基本計画の策定に伴い目標を修正）\n成果実績：作物統計、食糧需給表、水田における作付状況を基に算出",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2027": 1.0
+     },
+     "target": {
+      "2025": 526.0,
+      "2027": 563.0
+     },
+     "actual": {
+      "2025": 526.0
+     },
+     "achievement": {
+      "2025": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      52083,
+      52084,
+      52085,
+      52086
+     ]
+    }
+   },
+   {
+    "number": "503",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "小麦・大豆の生産量176万トン（小麦137万トン、大豆39万トン）の達成",
+    "indicator": "小麦・大豆の生産数量",
+    "unit": "トン",
+    "direction": "上がると良い指標",
+    "dataSource": "目標値：食料・農業・農村基本計画（令和７年４月閣議決定）別表１　品目ごとの国内消費仕向量、生産量、輸出量、単収、作付面積）\n（新たな基本計画の策定に伴い目標を修正）\n成果実績：作物統計",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2030": 1.0
+     },
+     "target": {
+      "2024": 1176930.0,
+      "2025": 1214275.0,
+      "2030": 1759000.0
+     },
+     "actual": {
+      "2024": 1281400.0,
+      "2025": 1292200.0
+     },
+     "achievement": {
+      "2024": 108.9,
+      "2025": 106.4
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      52087,
+      52088,
+      52089,
+      52090
+     ]
+    }
+   },
+   {
+    "number": "504",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "米（加工用米・新規需要米を含む）の生産量818万トンの達成",
+    "indicator": "米（加工用米・新規需要米を含む）の生産量",
+    "unit": "万トン",
+    "direction": "上がると良い指標",
+    "dataSource": "目標値：食料・農業・農村基本計画（令和７年４月11日閣議決定）別表１「品目ごとの国内消費仕向量、生産量、輸出量、単収、作付面積」（新たな基本計画の策定に伴い目標を修正）\n成果実績：食料需給表",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2030": 1.0
+     },
+     "target": {
+      "2030": 818.0
+     },
+     "actual": {
+      "2025": 787.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      52091,
+      52092,
+      52093,
+      52094
+     ]
+    }
+   }
+  ]
+ },
+ "recipients": {
+  "2024": [
+   {
+    "block": "A",
+    "blockName": "地方農政局等（地方農政局、北海道農政事務所、沖縄総合事務局）",
+    "role": "農業者等への交付金の交付",
+    "blockTotal": 296860069000,
+    "name": "東北農政局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 73193049000,
+    "contractSummary": "農業者等への交付金の交付",
+    "amount": 73193049000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      48332
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方農政局等（地方農政局、北海道農政事務所、沖縄総合事務局）",
+    "role": "農業者等への交付金の交付",
+    "blockTotal": null,
+    "name": "関東農政局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 61418020000,
+    "contractSummary": "農業者等への交付金の交付",
+    "amount": 61418020000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      48333
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方農政局等（地方農政局、北海道農政事務所、沖縄総合事務局）",
+    "role": "農業者等への交付金の交付",
+    "blockTotal": null,
+    "name": "九州農政局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 59584214000,
+    "contractSummary": "農業者等への交付金の交付",
+    "amount": 59584214000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      48334
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方農政局等（地方農政局、北海道農政事務所、沖縄総合事務局）",
+    "role": "農業者等への交付金の交付",
+    "blockTotal": null,
+    "name": "北海道農政事務所",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 35565681000,
+    "contractSummary": "農業者等への交付金の交付",
+    "amount": 35565681000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      48335
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方農政局等（地方農政局、北海道農政事務所、沖縄総合事務局）",
+    "role": "農業者等への交付金の交付",
+    "blockTotal": null,
+    "name": "北陸農政局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 20340098000,
+    "contractSummary": "農業者等への交付金の交付",
+    "amount": 20340098000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      48336
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方農政局等（地方農政局、北海道農政事務所、沖縄総合事務局）",
+    "role": "農業者等への交付金の交付",
+    "blockTotal": null,
+    "name": "中国四国農政局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 19224431000,
+    "contractSummary": "農業者等への交付金の交付",
+    "amount": 19224431000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      48337
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方農政局等（地方農政局、北海道農政事務所、沖縄総合事務局）",
+    "role": "農業者等への交付金の交付",
+    "blockTotal": null,
+    "name": "東海農政局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 16835326000,
+    "contractSummary": "農業者等への交付金の交付",
+    "amount": 16835326000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      48338
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方農政局等（地方農政局、北海道農政事務所、沖縄総合事務局）",
+    "role": "農業者等への交付金の交付",
+    "blockTotal": null,
+    "name": "近畿農政局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 10651519000,
+    "contractSummary": "農業者等への交付金の交付",
+    "amount": 10651519000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      48339
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方農政局等（地方農政局、北海道農政事務所、沖縄総合事務局）",
+    "role": "農業者等への交付金の交付",
+    "blockTotal": null,
+    "name": "沖縄総合事務局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 47731000,
+    "contractSummary": "農業者等への交付金の交付",
+    "amount": 47731000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      48340
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "農業者等",
+    "role": "麦・大豆等の交付金交付対象作物を生産・販売\n（精査中）",
+    "blockTotal": 296860069000,
+    "name": "農業者等",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 296860069000,
+    "contractSummary": "その他",
+    "amount": 296860069000,
+    "contractMethod": null,
+    "bidders": 0,
+    "winRate": 0.0,
+    "source": {
+     "documentId": "rs-2024-5-1",
+     "sha256": "457bb34e2a5c594a127bdf201684d35c08e2ee7fcbddc5ce28e14e76c2a3a4fe",
+     "records": [
+      48341
+     ]
+    }
+   }
+  ],
+  "2025": [
+   {
+    "block": "A",
+    "blockName": "地方農政局等（地方農政局、北海道農政事務所、沖縄総合事務局）",
+    "role": "農業者等への交付金の交付",
+    "blockTotal": 274758454000,
+    "name": "東北農政局",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 64936613000,
+    "contractSummary": "農業者への交付金の交付",
+    "amount": 64936613000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      46239
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方農政局等（地方農政局、北海道農政事務所、沖縄総合事務局）",
+    "role": "農業者等への交付金の交付",
+    "blockTotal": null,
+    "name": "九州農政局",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 59764043000,
+    "contractSummary": "農業者への交付金の交付",
+    "amount": 59764043000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      46240
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方農政局等（地方農政局、北海道農政事務所、沖縄総合事務局）",
+    "role": "農業者等への交付金の交付",
+    "blockTotal": null,
+    "name": "関東農政局",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 48591099000,
+    "contractSummary": "農業者への交付金の交付",
+    "amount": 48591099000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      46241
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方農政局等（地方農政局、北海道農政事務所、沖縄総合事務局）",
+    "role": "農業者等への交付金の交付",
+    "blockTotal": null,
+    "name": "北海道農政事務所",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 35717462000,
+    "contractSummary": "農業者への交付金の交付",
+    "amount": 35717462000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      46242
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方農政局等（地方農政局、北海道農政事務所、沖縄総合事務局）",
+    "role": "農業者等への交付金の交付",
+    "blockTotal": null,
+    "name": "北陸農政局",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 19993977000,
+    "contractSummary": "農業者への交付金の交付",
+    "amount": 19993977000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      46243
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方農政局等（地方農政局、北海道農政事務所、沖縄総合事務局）",
+    "role": "農業者等への交付金の交付",
+    "blockTotal": null,
+    "name": "中国四国農政局",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 18044510000,
+    "contractSummary": "農業者への交付金の交付",
+    "amount": 18044510000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      46244
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方農政局等（地方農政局、北海道農政事務所、沖縄総合事務局）",
+    "role": "農業者等への交付金の交付",
+    "blockTotal": null,
+    "name": "東海農政局",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 16414862000,
+    "contractSummary": "農業者への交付金の交付",
+    "amount": 16414862000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      46245
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方農政局等（地方農政局、北海道農政事務所、沖縄総合事務局）",
+    "role": "農業者等への交付金の交付",
+    "blockTotal": null,
+    "name": "近畿農政局",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 11229571000,
+    "contractSummary": "農業者への交付金の交付",
+    "amount": 11229571000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      46246
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方農政局等（地方農政局、北海道農政事務所、沖縄総合事務局）",
+    "role": "農業者等への交付金の交付",
+    "blockTotal": null,
+    "name": "沖縄総合事務局",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 66317000,
+    "contractSummary": "農業者への交付金の交付",
+    "amount": 66317000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      46247
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "農業者等",
+    "role": "麦・大豆等の交付金交付対象作物を生産・販売",
+    "blockTotal": 274758454000,
+    "name": "農業者等",
+    "corporateNumber": null,
+    "isOther": true,
+    "recipientTotal": 274758454000,
+    "contractSummary": "麦・大豆等の交付金交付対象作物を生産・販売",
+    "amount": 274758454000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2025-5-1",
+     "sha256": "1cdc4e6ee6c4ec753d4a5f14032623cfd4d3e9862408bf1b2c7c73d2dfb15621",
+     "records": [
+      46248
+     ]
+    }
+   }
+  ],
+  "2026": [
+   {
+    "block": "A",
+    "blockName": "地方農政局等（地方農政局、北海道農政事務所、沖縄総合事務局）",
+    "role": "農業者等への交付金の交付",
+    "blockTotal": 223138298000,
+    "name": "九州農政局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 53671564000,
+    "contractSummary": "農業者等への交付金の交付",
+    "amount": 53671564000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      46193
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方農政局等（地方農政局、北海道農政事務所、沖縄総合事務局）",
+    "role": "農業者等への交付金の交付",
+    "blockTotal": null,
+    "name": "東北農政局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 49415804000,
+    "contractSummary": "農業者等への交付金の交付",
+    "amount": 49415804000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      46194
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方農政局等（地方農政局、北海道農政事務所、沖縄総合事務局）",
+    "role": "農業者等への交付金の交付",
+    "blockTotal": null,
+    "name": "北海道農政事務所",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 32603909000,
+    "contractSummary": "農業者等への交付金の交付",
+    "amount": 32603909000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      46195
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方農政局等（地方農政局、北海道農政事務所、沖縄総合事務局）",
+    "role": "農業者等への交付金の交付",
+    "blockTotal": null,
+    "name": "関東農政局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 32108289000,
+    "contractSummary": "農業者等への交付金の交付",
+    "amount": 32108289000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      46196
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方農政局等（地方農政局、北海道農政事務所、沖縄総合事務局）",
+    "role": "農業者等への交付金の交付",
+    "blockTotal": null,
+    "name": "北陸農政局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 16048587000,
+    "contractSummary": "農業者等への交付金の交付",
+    "amount": 16048587000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      46197
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方農政局等（地方農政局、北海道農政事務所、沖縄総合事務局）",
+    "role": "農業者等への交付金の交付",
+    "blockTotal": null,
+    "name": "中国四国農政局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 14670898000,
+    "contractSummary": "農業者等への交付金の交付",
+    "amount": 14670898000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      46198
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方農政局等（地方農政局、北海道農政事務所、沖縄総合事務局）",
+    "role": "農業者等への交付金の交付",
+    "blockTotal": null,
+    "name": "東海農政局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 14499435000,
+    "contractSummary": "農業者等への交付金の交付",
+    "amount": 14499435000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      46199
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方農政局等（地方農政局、北海道農政事務所、沖縄総合事務局）",
+    "role": "農業者等への交付金の交付",
+    "blockTotal": null,
+    "name": "近畿農政局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 10057076000,
+    "contractSummary": "農業者等への交付金の交付",
+    "amount": 10057076000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      46200
+     ]
+    }
+   },
+   {
+    "block": "A",
+    "blockName": "地方農政局等（地方農政局、北海道農政事務所、沖縄総合事務局）",
+    "role": "農業者等への交付金の交付",
+    "blockTotal": null,
+    "name": "沖縄総合事務局",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 62736000,
+    "contractSummary": "農業者等への交付金の交付",
+    "amount": 62736000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      46201
+     ]
+    }
+   },
+   {
+    "block": "B",
+    "blockName": "農業者等",
+    "role": "麦・大豆等の交付金交付対象作物を生産・販売",
+    "blockTotal": 223138298000,
+    "name": "農業者等",
+    "corporateNumber": null,
+    "isOther": false,
+    "recipientTotal": 223138298000,
+    "contractSummary": "麦・大豆等の交付金交付対象作物を生産・販売",
+    "amount": 223138298000,
+    "contractMethod": "その他",
+    "bidders": 0,
+    "winRate": null,
+    "source": {
+     "documentId": "rs-2026-5-1",
+     "sha256": "aaa7b137bdd07c87c494fe543031540517da56cf459567279344833dc1871293",
+     "records": [
+      46202
+     ]
+    }
+   }
+  ]
+ },
+ "inspection": {
+  "2024": {
+   "selfCheck": "本交付金は、食料の安定供給の確保のため、食料自給率・自給力の向上等を図るものであり、国民・社会のニーズに沿ったもので、優先度の高い事業となっている。事業の効率性については、交付単価を主食用米の所得と差が出ないよう設定することを基本にしており、事業目的に即し必要なものに限定し農業者へ直接交付していることから、適切に執行されている。",
+   "improvementDirection": "引き続き適切な予算の執行に努める。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "現状通り",
+   "teamFindingDetail": "ー",
+   "reflection": "現状通り",
+   "reflectionDetail": "主食用米の需要が毎年減少することが見込まれる中、本交付金により麦、大豆、飼料用米、米粉用米など主食用米以外の作物への支援を引き続き行う。令和５年度の実績値については、実績値が確認でき次第追記を行う。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2024-4-1",
+    "sha256": "73aa5512b664cb78499c381e6fa3bc786e95500c166bc94f1f3def07f9f388db",
+    "records": [
+     2488
+    ]
+   }
+  },
+  "2025": {
+   "selfCheck": "本交付金は、食料の安定供給の確保のため、食料自給率・自給力の向上等を図るものであり、国民・社会のニーズに沿ったもので、優先度の高い事業となっている。事業の効率性については、交付単価を主食用米の所得と差が出ないよう設定することを基本にしており、事業目的に即し必要なものに限定し農業者へ直接交付していることから、適切に執行されている。",
+   "improvementDirection": "引き続き適切な予算の執行に努める。",
+   "externalReviewTarget": "書面点検",
+   "externalReviewFinding": "日本の農政の根幹として長年にわたり実施されていたコメの転作奨励をどうするかは食料安全保障にとり極めて重要で難しい課題である。担い手が農業経営者として意欲的に創意工夫に取り組める「土台」となるような政策構築を期待する。",
+   "teamFinding": "事業内容の一部改善",
+   "teamFindingDetail": "・令和９年度の水田政策の見直しに向けた検討を不断に進めていただきたい。・財務省の予算執行調査及び外部有識者による指摘を踏まえた検討を行っていただきたい。・引き続き事業の効果的・効率的な実施に努めていただきたい。",
+   "reflection": "現状通り",
+   "reflectionDetail": "水田活用の直接支払交付金については、令和９年度に根本的に見直すこととしており、本所見を含め、関係者の意見を幅広く伺いながら検討を進める。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2025-4-1",
+    "sha256": "93248128997ba9cef4ada8f49c4d012dcb5f6fbb72a9a3148e9c07d1ae98184d",
+    "records": [
+     2399,
+     2400
+    ]
+   }
+  },
+  "2026": {
+   "selfCheck": "【令和８年４月10日租税特別措置・補助金見直しに関する関係閣僚等及び副大臣会議で示された「点検の視点」に基づく自己点検】\n①　効果検証の強化\n　本事業は、食料・農業・農村基本計画（令和７年４月閣議決定）別表１「品目ごとの国内消費仕向量、生産量、輸出量、単収、作付面積」で定められた、①2030年度の小麦・大豆の生産量目標である175.9万トン、②2030年度のコメの生産目標である818万トンを成果目標としており、事業効果を検証できる体制となっている。\n　なお、令和９年度以降の水田政策見直しにおいて、本事業については、新たな支援制度への見直しを行う。具体的には、作物ごとの生産性向上に向け、収量に応じた面積払いを導入することとしている。\n②　政策目的と手段の精査\n　本事業は、水田において、麦、大豆、米粉用米等の主食用米以外の作物への転換を支援することで、多様な米の生産と、麦、大豆等の食料自給率・自給力の向上に寄与する作物の生産を推進するもの。農業者が自らの経営判断によって、水田において作付けする作物を決定する「需要に応じた生産」を推進しており、政策目的に適合したものとなっている。\n　なお、需要に応じた生産に向けては、農業者の経営判断に資するよう、需給見通しや作付意向などのきめ細やかな情報提供を行っているほか、令和８年７月には食糧法を改正し、政府は、需要拡大・輸出促進などの施策を講じつつ、需給見通しを含む基本方針の策定・公表に加え、必要な情報提供に努めること等を規定したところである。\n③　事業構造や執行面の改善\n　本事業は、地域農業再生協議会が農業者から申請のあった取組内容、作付実態や出荷・販売の状況等を確認した上で、支援要件に合致していることが確認できた農業者に対して、国が直接交付するもので、農業者に支出する際は、地域農業再生協議会や地方農政局等で関係書類等の内容を確認しており、不正等を防止する仕組みとなっている。\n　なお、地域農業再生協議会の事務負担軽減のため、令和６年度から、事務手続きの簡素化・省力化を行っているところである。\n④　自治体・事業者の自立や成長につながる仕組み\n　本事業により、農業者自らの判断によって、水田において作付けする作物を決定する「需要に応じた生産」が推進されている。また、産地交付金を活用し、地域の特色をいかした魅力的な産地づくりに向けて、地域の実情に応じて都道府県や地域農業再生協議会で支援品目や支援単価等が決定できる仕組みとなっており、地域が主体的に取り組めるものとなっている。　\n⑤　申請・報告等の事務負担の軽減\n　地域農業再生協議会の事務負担軽減のため、令和６年度から、事務手続きの簡素化・省力化を行っているところ。また、本事業は、令和９年度から、生産性向上に向けた新たな支援制度となる予定であるが、新たな支援制度においては、システムの有効活用も含め、都道府県や地域農業再生協議会の事務負担の軽減を検討する。\n\n【その他】\n　長期アウトカム目標に対し、2025年度実績では、それぞれ①129.2万トン（73％）、②787万トン（96％）となっている。",
+   "improvementDirection": "【令和８年４月10日租税特別措置・補助金見直しに関する関係閣僚等及び副大臣会議で示された「点検の視点」に基づく自己点検】\n　本事業は、水田を活用して、米粉用米等の多様な米の生産と、麦、大豆等の食料自給率・自給力の向上に寄与する作物の生産について成果を上げてきたところであるが、今後、農業の構造変化（基幹的農業後継者の減少等）が見込まれる中で、将来にわたり国民に食料の安定供給を果たすため、令和９年度からは新たな支援制度への見直しを行う。具体的には、水田・畑に関わらず、麦や大豆、米粉用米等の多様な米について、生産性向上の取組に対し、収量に応じた面積払いで支援することとしている。",
+   "externalReviewTarget": "外部有識者による点検対象外",
+   "externalReviewFinding": null,
+   "teamFinding": "事業内容の一部改善",
+   "teamFindingDetail": "令和９年度の水田政策の見直しに向けた検討を不断に進めること。",
+   "reflection": "年度内に改善を検討",
+   "reflectionDetail": "水田活用の直接支払交付金については、令和９年度から根本的に見直すこととしており、関係性の意見を幅広く伺いながら検討を進める。",
+   "reflectedAmountGeneral": null,
+   "source": {
+    "documentId": "rs-2026-4-1",
+    "sha256": "6abc32bdc32f8e658d1c040d4bbb4ac0aaaf7c6589000292090a63b58877e242",
+    "records": [
+     2297,
+     2298,
+     2299,
+     2300
+    ]
+   }
+  }
+ }
+}

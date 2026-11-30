@@ -1,0 +1,72 @@
+{
+  "id": "con-text-500-issues-2024-2025",
+  "programId": "500",
+  "programName": "福島再生加速化交付金",
+  "ministry": "復興庁",
+  "rule": "CON-TEXT",
+  "category": "consistency",
+  "subcategory": "現状・課題の変更 (Narrative Change)",
+  "title": "現状・課題に「当面10年間」の期間記述が追加",
+  "summary": "「令和３年度からの当面10年間」「第２期復興・創生期間以降も引き続き国が前面に立って取り組む」という期間に関する記述が加わった。",
+  "fiscalYears": [
+    2024,
+    2025
+  ],
+  "evidence": [
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2024/rs/1-2_RS_2024_%E5%9F%BA%E6%9C%AC%E6%83%85%E5%A0%B1_%E4%BA%8B%E6%A5%AD%E6%A6%82%E8%A6%81%E7%AD%89.zip",
+      "documentId": "rs-2024-1-2",
+      "documentTitle": "行政事業レビュー 2024年度 1-2 基本情報_事業概要等（CSV）",
+      "documentSha256": "82488871dff9b2a450444d11b4010951ca02e2ec7bd886e6e923c4b2a512e4e2",
+      "reviewYear": 2024,
+      "fiscalYear": 2024,
+      "location": "1-2_RS_2024_基本情報_事業概要等.csv 第344行（ヘッダー除くデータ行） 項目「現状・課題」",
+      "records": [
+        344
+      ],
+      "field": "現状・課題",
+      "excerpt": "福島においては、避難指示解除区域における生活環境の整備が進むなど、復興・再生に向けた動きが本格的に始まっているが、一方で、未だ多くの方々が避難生活を余儀なくされているなど、原子力災害被災地域における復興・再生は中長期的な対応が必要であり、復興のステージが進むにつれて生じる新たな課題や多様なニーズにきめ細かく対応していくことが重要であり、引き続き、国が前面に立って、福島の本格的な復興・再生に向け取り組んでいく必要がある。",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/1-2_RS_2025_%E5%9F%BA%E6%9C%AC%E6%83%85%E5%A0%B1_%E4%BA%8B%E6%A5%AD%E6%A6%82%E8%A6%81%E7%AD%89.zip",
+      "documentId": "rs-2025-1-2",
+      "documentTitle": "行政事業レビュー 2025年度 1-2 基本情報_事業概要等（CSV）",
+      "documentSha256": "4030473de09a9e622d9d6ab049c3e3dc4cda9cfacafb2f962bd62da08e9b98c2",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "1-2_RS_2025_基本情報_事業概要等.csv 第327行（ヘッダー除くデータ行） 項目「現状・課題」",
+      "records": [
+        327
+      ],
+      "field": "現状・課題",
+      "excerpt": "福島の復興・再生には中長期的な対応が必要であり、第２期復興・創生期間以降も引き続き国が前面に立って取り組む。こうした状況に鑑み、令和３年度からの当面10年間、復興のステージが進むにつれて生じる新たな課題や多様なニーズにきめ細かく対応しつつ、本格的な復興・再生に向けた取組を行う。",
+      "comparison": "文字列類似度 0.4457（difflib.SequenceMatcher）",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    }
+  ],
+  "factStatus": "analysis",
+  "whyItMatters": "事業の継続期間・終了条件に関わる記述が加わっている。",
+  "question": "「当面10年間」は事業の終了条件や見直しの時期とどう関係するか。",
+  "possibleExplanations": [
+    "復興・創生期間の枠組みの明記",
+    "期間の見通しの記載追加"
+  ],
+  "ai": {
+    "model": "claude-opus-5-5 (Claude Code batch)",
+    "promptVersion": "text_change_review/1",
+    "reviewedAt": "2026-11-30T08:19:54+00:00",
+    "changeType": "scope_expanded"
+  },
+  "detection": {
+    "method": "deterministic-diff + ai-semantic-review",
+    "script": "scripts/analyze.py"
+  },
+  "status": "unreviewed",
+  "createdAt": "2026-11-30T08:19:54+00:00",
+  "updatedAt": "2026-11-30T08:38:36+00:00",
+  "contentHash": "332ffb8b73f6579b0dc68e244abe76480de3a4dcf2675d9d9d01435c648ff4bd"
+}
