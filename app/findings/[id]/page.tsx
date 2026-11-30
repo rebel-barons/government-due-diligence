@@ -3,6 +3,8 @@ import Link from "next/link";
 import { getFindings, gitLog, REPO_URL } from "@/lib/data";
 import { CategoryChip, FactChip, StatusChip } from "@/components/ui";
 import { shortDate, jaLabel } from "@/lib/format";
+import { ShareButtons } from "@/components/Share";
+import { Comments } from "@/components/Comments";
 
 export function generateStaticParams() {
   return getFindings().map((f) => ({ id: f.id }));
@@ -48,6 +50,7 @@ export default async function FindingPage({ params }: { params: Promise<{ id: st
         <p className="mt-1 text-sm text-slate-600">
           <Link href={`/programs/${f.programId}/`} className="link">{f.programName}</Link>（{f.ministry}、予算事業ID {f.programId}）
         </p>
+        <div className="mt-4"><ShareButtons title={f.title} /></div>
         {f.status === "retracted" && <p className="mt-2 rounded border border-slate-300 bg-slate-50 p-2 text-sm">取り下げ: {f.retractionReason}</p>}
       </div>
 
@@ -83,7 +86,7 @@ export default async function FindingPage({ params }: { params: Promise<{ id: st
       </section>
 
       <section>
-        {n(5, "DD質問 DD Question")}
+        {n(5, "DD質問")}
         <blockquote className="mt-2 border-l-4 border-navy-600 bg-white p-3 text-sm">{f.question}</blockquote>
       </section>
 
@@ -106,6 +109,8 @@ export default async function FindingPage({ params }: { params: Promise<{ id: st
           {history.length === 0 && <li>Git履歴はこのビルド環境では取得できませんでした。リポジトリの data/findings/{f.id}.json の履歴を参照してください。</li>}
         </ul>
       </section>
+
+      <Comments term={f.id} />
     </article>
   );
 }

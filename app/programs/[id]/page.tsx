@@ -1,3 +1,4 @@
+import { ShareButtons } from "@/components/Share";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getComparison, getDocuments, getFindings, getProgram, getPrograms, latestYear } from "@/lib/data";
@@ -54,6 +55,7 @@ export default async function ProgramPage({ params }: { params: Promise<{ id: st
         </p>
         <h1 className="mt-1 font-serif text-2xl font-black leading-snug text-ink sm:text-3xl">{p.name}</h1>
         <p className="mt-1 text-sm text-slate-600">{s.ministry}{s.bureau ? ` / ${s.bureau}` : ""}　事業区分: {s.category ?? <Missing />}　主要経費: {s.majorExpense ?? <Missing />}</p>
+        <div className="mt-4"><ShareButtons title={p.name} /></div>
       </div>
 
       <section className="grid gap-4 lg:grid-cols-3">

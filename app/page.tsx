@@ -1,3 +1,4 @@
+import { ShareButtons } from "@/components/Share";
 import Link from "next/link";
 import { getComparison, getDocuments, getFindings, getPrograms } from "@/lib/data";
 import { TotalsChart, type TotalRow } from "@/components/charts";
@@ -53,6 +54,7 @@ export default function Home() {
           企業の買収前に行う財務デューデリジェンスの手法で、国の行政事業レビューを年度ごとに突き合わせています。
           数字の計算はすべてプログラムで行い、検出事項には必ず原典を付けています。
         </p>
+        <div className="mt-6"><ShareButtons title="すべての税金に、説明を。" /></div>
       </section>
 
       <div className="grid grid-cols-2 border-b border-ink sm:grid-cols-4">
