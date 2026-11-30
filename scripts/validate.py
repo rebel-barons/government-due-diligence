@@ -8,12 +8,16 @@ Usage: python scripts/validate.py
 4. Every evidence item points to a manifest document, and every cited CSV
    record in that document really belongs to the finding's program
    (予算事業ID matches). This re-reads the original ZIPs.
+5. In AI-drafted text findings (CON-TEXT), every phrase in 「」 really occurs
+   in the old or new source text (width/whitespace-insensitive; "…" may skip).
 """
 from __future__ import annotations
 
 import hashlib
 import json
+import re
 import sys
+import unicodedata
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -25,6 +29,22 @@ MONEY = {"initialBudget", "supplementaryBudget", "carryoverFromPrevious", "reser
          "expenditure", "nextYearRequest", "amount", "blockTotal", "recipientTotal", "reflectedAmountGeneral"}
 
 errors: list[str] = []
+
+
+def _n(s: str) -> str:
+    return re.sub(r"\s+", "", unicodedata.normalize("NFKC", s or ""))
+
+
+def quotes_in_source(f: dict, texts: list[str]) -> list[str]:
+    """「」 phrases in the AI-drafted fields that occur in none of the source texts."""
+    src = [_n(t) for t in texts]
+    bad = []
+    for field in ("title", "summary", "whyItMatters", "question"):
+        for q in re.findall(r"「([^「」]+)」", f.get(field) or ""):
+            parts = [x for x in re.split(r"…|\.\.\.", _n(q)) if x]
+            if not any(all(x in t for x in parts) for t in src):
+                bad.append(f"{field}: 「{q}」")
+    return bad
 
 
 def err(msg: str) -> None:
@@ -76,11 +96,16 @@ def main() -> int:
             if not e.get("sourceUrl") or not e.get("excerpt"):
                 err(f"{fp.name}: evidence without sourceUrl/excerpt")
             if key not in rows_cache:
-                rows_cache[key] = {r["_record"]: r["予算事業ID"] for r in read_rows(docs[key])}
+                rows_cache[key] = {r["_record"]: r for r in read_rows(docs[key])}
             for rec in e["records"]:
-                pid = rows_cache[key].get(rec)
+                pid = (rows_cache[key].get(rec) or {}).get("予算事業ID")
                 if pid != f["programId"]:
                     err(f"{fp.name}: {e['documentId']} record {rec} is program {pid}, not {f['programId']}")
+
+        if f.get("rule") == "CON-TEXT" and f["status"] != "retracted":
+            texts = [rows_cache[(e["documentId"], e["documentSha256"])][e["records"][0]].get(e["field"], "") for e in f["evidence"]]
+            for b in quotes_in_source(f, texts):
+                err(f"{fp.name}: quoted phrase not in source text — {b}")
 
     print(f"documents={len(docs)} findings={len(findings)} errors={len(errors)}")
     for e in errors[:50]:

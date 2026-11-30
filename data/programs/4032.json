@@ -451,6 +451,7 @@
     "goalType": null,
     "activity": "直轄国道（一般国道のうち、政令で指定する区間）等の新設・改築等を実施",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -462,7 +463,29 @@
      "documentId": "rs-2024-3-1",
      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
      "records": [
-      62313,
+      62313
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "基幹ネットワークの整備",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "高規格幹線道路等（直轄事業）の新規開通延長",
+    "unit": "km",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
       62314,
       62315,
       62316,
@@ -477,6 +500,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "高規格道路のミッシングリンクの改善",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "R7年度までに約30%とする",
     "unit": "%",
     "direction": "上がると良い指標",
@@ -502,6 +526,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "都市間速達性の確保率※の向上（※主要都市等を結ぶ都市間リンクのうち都市間連絡速度（都市間の最短道路距離を最短所要時間で除したもの）60km/hが確保されている割合）",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "R7年度までに約63%とする",
     "unit": "%",
     "direction": "上がると良い指標",
@@ -529,6 +554,7 @@
     "goalType": null,
     "activity": "直轄国道（一般国道のうち、政令で指定する区間）等の新設・改築等を実施",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -540,7 +566,29 @@
      "documentId": "rs-2025-3-1",
      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
      "records": [
-      62595,
+      62595
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "基幹ネットワークの整備",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "高規格幹線道路等（直轄事業）の新規開通延長",
+    "unit": "km",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
       62596,
       62597,
       62598,
@@ -555,6 +603,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "高規格道路のミッシングリンクの改善",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "R7年度までに約30%とする",
     "unit": "%",
     "direction": "上がると良い指標",
@@ -580,6 +629,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "都市間速達性の確保率※の向上（※主要都市等を結ぶ都市間リンクのうち都市間連絡速度（都市間の最短道路距離を最短所要時間で除したもの）60km/hが確保されている割合）",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "R7年度までに約63%とする",
     "unit": "%",
     "direction": "上がると良い指標",
@@ -607,8 +657,32 @@
     "goalType": null,
     "activity": "直轄国道（一般国道のうち、政令で指定する区間）等の新設・改築等を実施",
     "goal": null,
+    "goalField": "活動目標／成果目標",
     "indicator": null,
     "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      61859
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "基幹ネットワークの整備",
+    "goalField": "活動目標／成果目標",
+    "indicator": "高規格幹線道路等（直轄事業）の新規開通延長",
+    "unit": "km",
     "direction": null,
     "dataSource": null,
     "qualitativeReason": null,
@@ -644,7 +718,6 @@
      "documentId": "rs-2026-3-1",
      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
      "records": [
-      61859,
       61860,
       61861,
       61862,
@@ -659,6 +732,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "高規格道路のミッシングリンクの改善",
+    "goalField": "活動目標／成果目標",
     "indicator": "R7年度までに約30%とする",
     "unit": "%",
     "direction": "上がると良い指標",
@@ -709,6 +783,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "都市間速達性の確保率※の向上\n（※主要都市等を結ぶ都市間リンクのうち都市間連絡速度（都市間の最短道路距離を最短所要時間で除したもの）60km/hが確保されている割合）",
+    "goalField": "活動目標／成果目標",
     "indicator": "R7年度までに約63%とする",
     "unit": "%",
     "direction": "上がると良い指標",

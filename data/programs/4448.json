@@ -451,6 +451,7 @@
     "goalType": null,
     "activity": "地方公共団体等に対して、社会資本総合整備計画（防災・安全交付金）に基づき行われる社会資本の整備その他の取組を支援する。",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -462,11 +463,55 @@
      "documentId": "rs-2024-3-1",
      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
      "records": [
-      67192,
+      67192
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "政策目的に資する社会資本の整備",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "社会資本総合整備計画数（全国ベース）",
+    "unit": "計画",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
       67193,
       67194,
       67195,
-      67196,
+      67196
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "全ての社会資本総合整備計画において、計画終了時に、各計画で定める成果指標の目標値を達成する※基幹事業ごとに関連する成果指標を記載",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "社会資本総合整備計画中の成果指標の目標値の達成度（％）（全国ベース）",
+    "unit": "%",
+    "direction": null,
+    "dataSource": "社会資本総合整備計画の終了時に地方公共団体等から提出された事後評価（国土交通省）",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
       67197,
       67198,
       67199,
@@ -483,6 +528,7 @@
     "goalType": null,
     "activity": "地方公共団体等に対して、社会資本総合整備計画（防災・安全交付金）に基づき行われる社会資本の整備その他の取組を支援する。",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -494,11 +540,55 @@
      "documentId": "rs-2025-3-1",
      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
      "records": [
-      67358,
+      67358
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "政策目的に資する社会資本の整備",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "社会資本総合整備計画数（全国ベース）",
+    "unit": "計画",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
       67359,
       67360,
       67361,
-      67362,
+      67362
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "全ての社会資本総合整備計画において、計画終了時に、各計画で定める成果指標の目標値を達成する※基幹事業ごとに関連する成果指標を記載",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "社会資本総合整備計画中の成果指標の目標値の達成度（％）（全国ベース）",
+    "unit": "%",
+    "direction": "上がると良い指標",
+    "dataSource": "社会資本総合整備計画の終了時に地方公共団体等から提出された事後評価（国土交通省）",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
       67363,
       67364,
       67365,
@@ -515,16 +605,87 @@
     "goalType": null,
     "activity": "地方公共団体等に対して、社会資本総合整備計画（防災・安全交付金）に基づき行われる社会資本の整備その他の取組を支援する。",
     "goal": null,
+    "goalField": "活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
     "dataSource": null,
     "qualitativeReason": null,
     "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      66892
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "全ての社会資本総合整備計画において、計画終了時に、各計画で定める成果指標の目標値を達成する\n※基幹事業ごとに関連する成果指標を記載",
+    "goalField": "活動目標／成果目標",
+    "indicator": "社会資本総合整備計画中の成果指標の目標値の達成度（％）（全国ベース）",
+    "unit": "%",
+    "direction": "上がると良い指標",
+    "dataSource": "社会資本総合整備計画の終了時に地方公共団体等から提出された事後評価（国土交通省）",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
     "values": {
      "targetYear": {
       "2026": 1.0
      },
+     "target": {
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0,
+      "2026": 100.0
+     },
+     "actual": {
+      "2021": 84.2,
+      "2022": 88.7,
+      "2023": 85.1,
+      "2024": 82.7
+     },
+     "achievement": {
+      "2021": 84.2,
+      "2022": 88.7,
+      "2023": 85.1,
+      "2024": 82.7
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      66893,
+      66894,
+      66895,
+      66896
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "政策目的に資する社会資本の整備",
+    "goalField": "活動目標／成果目標",
+    "indicator": "社会資本総合整備計画数（全国ベース）",
+    "unit": "計画",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
      "target": {
       "2021": 2727.0,
       "2022": 2858.0,
@@ -552,11 +713,6 @@
      "documentId": "rs-2026-3-1",
      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
      "records": [
-      66892,
-      66893,
-      66894,
-      66895,
-      66896,
       66897,
       66898,
       66899,

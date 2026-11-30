@@ -460,6 +460,7 @@
     "goalType": null,
     "activity": "原子力施設において、緊急事態が発生した場合には、住民の安全確保等の応急対策を迅速に講じる必要があることから、国、自治体、原子力事業者等が迅速かつ的確に情報を収集・共有を行うために、24時間365日緊急時対策拠点の通信設備等の整備維持管理を行う。",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -471,11 +472,7 @@
      "documentId": "rs-2024-3-1",
      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
      "records": [
-      75906,
-      75909,
-      75910,
-      75911,
-      75912
+      75906
      ]
     }
    },
@@ -486,6 +483,7 @@
     "goalType": null,
     "activity": "原子力施設において緊急事態が発生した場合に、原子力災害対策への支援として原子力施設の状態把握、原子炉事故の進展予測に資する情報を迅速に関係各所に提供するために、緊急時対策支援システムの整備維持管理を行う。",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -497,11 +495,7 @@
      "documentId": "rs-2024-3-1",
      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
      "records": [
-      75907,
-      75913,
-      75914,
-      75915,
-      75916
+      75907
      ]
     }
    },
@@ -512,6 +506,7 @@
     "goalType": null,
     "activity": "通信ネットワーク設備における危機管理体制を一層強化することを目的として、如何なるリスクが存在／潜在するかを分析し、脆弱性（リスク）ごとの解決策を検証する。",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -523,7 +518,81 @@
      "documentId": "rs-2024-3-1",
      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
      "records": [
-      75908,
+      75908
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "統合原子力防災ネットワークシステムの維持管理",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "統合原子力防災ネットワークシステムのサーバ（機能提供）　稼働時間",
+    "unit": "時間",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      75909,
+      75910,
+      75911,
+      75912
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "緊急時対策支援システムの常時運用",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "緊急時対策支援システムの稼働時間",
+    "unit": "時間",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      75913,
+      75914,
+      75915,
+      75916
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "「リスク評価業務」にて整理されたリスクに対応することで現状システムの危機管理体制の強化及び次期システムへの課題に反映する。",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "H29年度に実施したリスク評価（ストレステスト）で対象としたチェック項目数（57個）に占める、当該テストにより改善課題があるとされたリスク項目数",
+    "unit": "リスク項目数",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
       75917,
       75918,
       75919,
@@ -538,6 +607,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "統合原子力防災ネットワークシステムを利用した緊急時対応及び訓練について、トラブル無く同システムが利用できること",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "緊急時対応及び訓練の合計回数のうちトラブル無くシステムが利用された回数の割合",
     "unit": "％",
     "direction": null,
@@ -563,6 +633,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "緊急時対策支援システムを利用した緊急時対応及び訓練において、トラブル無く緊急時対策支援システムが利用できること",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "緊急時対応及び訓練の合計回数のうちトラブル無くシステムが利用された回数の割合",
     "unit": "％",
     "direction": null,
@@ -588,6 +659,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "成果指標の値＝１００％（平成29年度より実施）",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "前年度までのリスク評価（ストレステスト）で抽出した改善課題があるとされた項目数(24)と令和2年度に除外した課題について令和5年度に同様な改善課題が確認され追加した項目数(1)に占める、改善又は解決された同項目数の割合",
     "unit": "％",
     "direction": null,
@@ -615,6 +687,7 @@
     "goalType": null,
     "activity": "原子力施設において、緊急事態が発生した場合には、住民の安全確保等の応急対策を迅速に講じる必要があることから、国、自治体、原子力事業者等が迅速かつ的確に情報を収集・共有を行うために、24時間365日緊急時対策拠点の通信設備等の整備維持管理を行う。",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -626,11 +699,7 @@
      "documentId": "rs-2025-3-1",
      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
      "records": [
-      75733,
-      75737,
-      75738,
-      75739,
-      75740
+      75733
      ]
     }
    },
@@ -641,6 +710,7 @@
     "goalType": null,
     "activity": "原子力施設において緊急事態が発生した場合に、原子力災害対策への支援として原子力施設の状態把握、原子炉事故の進展予測に資する情報を迅速に関係各所に提供するために、緊急時対策支援システムの整備維持管理を行う。",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -652,11 +722,7 @@
      "documentId": "rs-2025-3-1",
      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
      "records": [
-      75734,
-      75741,
-      75742,
-      75743,
-      75744
+      75734
      ]
     }
    },
@@ -667,6 +733,7 @@
     "goalType": null,
     "activity": "通信ネットワーク設備における危機管理体制を一層強化することを目的として、如何なるリスクが存在／潜在するかを分析し、脆弱性（リスク）ごとの解決策を検証する。",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -678,11 +745,7 @@
      "documentId": "rs-2025-3-1",
      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
      "records": [
-      75735,
-      75745,
-      75746,
-      75747,
-      75748
+      75735
      ]
     }
    },
@@ -693,6 +756,7 @@
     "goalType": null,
     "activity": "緊急時対応及び訓練の活用状況を確認する",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -704,11 +768,85 @@
      "documentId": "rs-2025-3-1",
      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
      "records": [
-      75736,
-      75753,
-      75754,
-      75755,
-      75756
+      75736
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "統合原子力防災ネットワークシステムの維持管理",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "統合原子力防災ネットワークシステムのサーバ（機能提供）　稼働時間",
+    "unit": "時間",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      75737,
+      75738,
+      75739,
+      75740
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "緊急時対策支援システムの常時運用",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "緊急時対策支援システムの稼働時間",
+    "unit": "時間",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      75741,
+      75742,
+      75743,
+      75744
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "「リスク評価業務」にて整理されたリスクに対応することで現状システムの危機管理体制の強化及び次期システムへの課題に反映する。",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "H29年度に実施したリスク評価（ストレステスト）で対象としたチェック項目数（57個）に占める、当該テストにより改善課題があるとされたリスク項目数",
+    "unit": "リスク項目数",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      75745,
+      75746,
+      75747,
+      75748
      ]
     }
    },
@@ -719,6 +857,7 @@
     "goalType": null,
     "activity": null,
     "goal": "緊急時対応及び訓練で統合原子力防災ネットワークシステムを利用した回数",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "緊急時対応及び訓練等で統合原子力防災ネットワークシステムを利用した回数",
     "unit": "回",
     "direction": null,
@@ -738,12 +877,39 @@
     }
    },
    {
+    "number": "4",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "統合原子力防災ネットワークシステムを利用した緊急時対応及び訓練について、トラブル無く同システムが利用できること",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "緊急時対応及び訓練の合計回数のうちトラブル無くシステムが利用された回数の割合",
+    "unit": "％",
+    "direction": null,
+    "dataSource": "「平成30～34年度統合原子力防災ネットワークシステムの設備更新」に係る報告書",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      75753,
+      75754,
+      75755,
+      75756
+     ]
+    }
+   },
+   {
     "number": "5",
     "type": "アウトカム",
     "period": "長期",
     "goalType": "定量的",
     "activity": null,
     "goal": "緊急時対策支援システムを利用した緊急時対応及び訓練において、トラブル無く緊急時対策支援システムが利用できること",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "緊急時対応及び訓練の合計回数のうちトラブル無くシステムが利用された回数の割合",
     "unit": "％",
     "direction": null,
@@ -769,6 +935,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "成果指標の値＝１００％（平成29年度より実施）",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "前年度までのリスク評価（ストレステスト）で抽出した改善課題があるとされた項目数(24)と令和2年度に除外した課題について令和5年度に同様な改善課題が確認され追加した項目数(1)に占める、改善又は解決された同項目数の割合",
     "unit": "％",
     "direction": null,
@@ -796,48 +963,19 @@
     "goalType": null,
     "activity": "原子力施設において、緊急事態が発生した場合には、住民の安全確保等の応急対策を迅速に講じる必要があることから、国、自治体、原子力事業者等が迅速かつ的確に情報を収集・共有を行うために、24時間365日緊急時対策拠点の通信設備等の整備維持管理を行う。",
     "goal": null,
+    "goalField": "活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
     "dataSource": null,
     "qualitativeReason": null,
     "qualitativeResult": null,
-    "values": {
-     "target": {
-      "2020": 8760.0,
-      "2021": 8760.0,
-      "2022": 8760.0,
-      "2023": 8784.0,
-      "2024": 8760.0,
-      "2025": 8760.0,
-      "2026": 8760.0
-     },
-     "actual": {
-      "2020": 8760.0,
-      "2021": 8760.0,
-      "2022": 8760.0,
-      "2023": 8784.0,
-      "2024": 8760.0,
-      "2025": 8760.0
-     },
-     "achievement": {
-      "2020": 100.0,
-      "2021": 100.0,
-      "2022": 100.0,
-      "2023": 100.0,
-      "2024": 100.0,
-      "2025": 100.0
-     }
-    },
+    "values": {},
     "source": {
      "documentId": "rs-2026-3-1",
      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
      "records": [
-      75096,
-      75100,
-      75101,
-      75102,
-      75103
+      75096
      ]
     }
    },
@@ -848,8 +986,78 @@
     "goalType": null,
     "activity": "原子力施設において緊急事態が発生した場合に、原子力災害対策への支援として原子力施設の状態把握、原子炉事故の進展予測に資する情報を迅速に関係各所に提供するために、緊急時対策支援システムの整備維持管理を行う。",
     "goal": null,
+    "goalField": "活動目標／成果目標",
     "indicator": null,
     "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      75097
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "通信ネットワーク設備における危機管理体制を一層強化することを目的として、如何なるリスクが存在／潜在するかを分析し、脆弱性（リスク）ごとの解決策を検証する。",
+    "goal": null,
+    "goalField": "活動目標／成果目標",
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      75098
+     ]
+    }
+   },
+   {
+    "number": "4",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "緊急時対応及び訓練の活用状況を確認する",
+    "goal": null,
+    "goalField": "活動目標／成果目標",
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      75099
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "統合原子力防災ネットワークシステムの維持管理",
+    "goalField": "活動目標／成果目標",
+    "indicator": "統合原子力防災ネットワークシステムのサーバ（機能提供）　稼働時間",
+    "unit": "時間",
     "direction": null,
     "dataSource": null,
     "qualitativeReason": null,
@@ -885,7 +1093,58 @@
      "documentId": "rs-2026-3-1",
      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
      "records": [
-      75097,
+      75100,
+      75101,
+      75102,
+      75103
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "緊急時対策支援システムの常時運用",
+    "goalField": "活動目標／成果目標",
+    "indicator": "緊急時対策支援システムの稼働時間",
+    "unit": "時間",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2020": 8760.0,
+      "2021": 8760.0,
+      "2022": 8760.0,
+      "2023": 8784.0,
+      "2024": 8760.0,
+      "2025": 8760.0,
+      "2026": 8760.0
+     },
+     "actual": {
+      "2020": 8760.0,
+      "2021": 8760.0,
+      "2022": 8760.0,
+      "2023": 8784.0,
+      "2024": 8760.0,
+      "2025": 8760.0
+     },
+     "achievement": {
+      "2020": 100.0,
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
       75104,
       75105,
       75106,
@@ -895,13 +1154,14 @@
    },
    {
     "number": "3",
-    "type": "アクティビティ",
+    "type": "アウトプット",
     "period": null,
     "goalType": null,
-    "activity": "通信ネットワーク設備における危機管理体制を一層強化することを目的として、如何なるリスクが存在／潜在するかを分析し、脆弱性（リスク）ごとの解決策を検証する。",
-    "goal": null,
-    "indicator": null,
-    "unit": null,
+    "activity": null,
+    "goal": "「リスク評価業務」にて整理されたリスクに対応することで現状システムの危機管理体制の強化及び次期システムへの課題に反映する。",
+    "goalField": "活動目標／成果目標",
+    "indicator": "H29年度に実施したリスク評価（ストレステスト）で対象としたチェック項目数（57個）に占める、当該テストにより改善課題があるとされたリスク項目数",
+    "unit": "リスク項目数",
     "direction": null,
     "dataSource": null,
     "qualitativeReason": null,
@@ -937,7 +1197,6 @@
      "documentId": "rs-2026-3-1",
      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
      "records": [
-      75098,
       75108,
       75109,
       75110,
@@ -947,15 +1206,16 @@
    },
    {
     "number": "4",
-    "type": "アクティビティ",
-    "period": null,
-    "goalType": null,
-    "activity": "緊急時対応及び訓練の活用状況を確認する",
-    "goal": null,
-    "indicator": null,
-    "unit": null,
-    "direction": null,
-    "dataSource": null,
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "統合原子力防災ネットワークシステムを利用した緊急時対応及び訓練について、トラブル無く同システムが利用できること",
+    "goalField": "活動目標／成果目標",
+    "indicator": "緊急時対応及び訓練の合計回数のうちトラブル無くシステムが利用された回数の割合",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": "「平成30～34年度統合原子力防災ネットワークシステムの設備更新」及び「令和5～9年度統合原子力防災ネットワークシステムの設備更新及び運用保守」に係る報告書",
     "qualitativeReason": null,
     "qualitativeResult": null,
     "values": {
@@ -992,7 +1252,6 @@
      "documentId": "rs-2026-3-1",
      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
      "records": [
-      75099,
       75112,
       75113,
       75114,
@@ -1007,6 +1266,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "緊急時対策支援システムを利用した緊急時対応及び訓練において、トラブル無く緊急時対策支援システムが利用できること",
+    "goalField": "活動目標／成果目標",
     "indicator": "緊急時対応及び訓練の合計回数のうちトラブル無くシステムが利用された回数の割合",
     "unit": "％",
     "direction": null,
@@ -1061,6 +1321,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "成果指標の値＝１００％\n（平成29年度より実施）",
+    "goalField": "活動目標／成果目標",
     "indicator": "前年度までのリスク評価（ストレステスト）で抽出した改善課題があるとされた項目数(24)と令和2年度に除外した課題について令和5年度に同様な改善課題が確認され追加した項目数(1)に占める、改善又は解決された同項目数の割合",
     "unit": "％",
     "direction": null,
@@ -1115,6 +1376,7 @@
     "goalType": null,
     "activity": null,
     "goal": "緊急時対応及び訓練で統合原子力防災ネットワークシステムを利用した回数",
+    "goalField": "活動目標／成果目標",
     "indicator": "緊急時対応及び訓練等で統合原子力防災ネットワークシステムを利用した回数",
     "unit": "回",
     "direction": null,

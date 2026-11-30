@@ -1,0 +1,153 @@
+{
+  "id": "con-kpi-removed-6494-2024-2025",
+  "programId": "6494",
+  "programName": "児童手当等交付金に必要な経費",
+  "ministry": "こども家庭庁",
+  "rule": "CON-KPI-REMOVED",
+  "category": "consistency",
+  "subcategory": "成果指標の削除・入替 (KPI Removal)",
+  "title": "成果指標（アウトカム）1件が2025年度シートで見当たらない",
+  "summary": "2024年度シートにあった成果指標1件が、2025年度シートに同じ名称で存在しない。同年度に追加された成果指標は5件。",
+  "fiscalYears": [
+    2024,
+    2025
+  ],
+  "evidence": [
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2024/rs/3-1_RS_2024_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2024-3-1",
+      "documentTitle": "行政事業レビュー 2024年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+      "reviewYear": 2024,
+      "fiscalYear": 2024,
+      "location": "3-1_RS_2024_効果発現経路_目標・実績.csv 第88234〜88237行（ヘッダー除くデータ行） 項目「活動指標／成果指標」",
+      "records": [
+        88234,
+        88235,
+        88236,
+        88237
+      ],
+      "field": "活動指標／成果指標",
+      "excerpt": "2024年度シート: 「子育てや教育にお金がかかりすぎるから」を挙げる夫婦の割合（％）",
+      "comparison": "2025年度シートに同名の成果指標なし",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/3-1_RS_2025_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2025-3-1",
+      "documentTitle": "行政事業レビュー 2025年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第87673〜87676行（ヘッダー除くデータ行） 項目「活動指標／成果指標」",
+      "records": [
+        87673,
+        87674,
+        87675,
+        87676
+      ],
+      "field": "活動指標／成果指標",
+      "excerpt": "2025年度シートで追加: 可処分所得-家計支出の増加（単位なし）",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/3-1_RS_2025_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2025-3-1",
+      "documentTitle": "行政事業レビュー 2025年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第87677〜87680行（ヘッダー除くデータ行） 項目「活動指標／成果指標」",
+      "records": [
+        87677,
+        87678,
+        87679,
+        87680
+      ],
+      "field": "活動指標／成果指標",
+      "excerpt": "2025年度シートで追加: こどもがいる世帯のうち、暮らし向きが苦しいと感じる割合の減少（％）",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/3-1_RS_2025_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2025-3-1",
+      "documentTitle": "行政事業レビュー 2025年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第87681〜87684行（ヘッダー除くデータ行） 項目「活動指標／成果指標」",
+      "records": [
+        87681,
+        87682,
+        87683,
+        87684
+      ],
+      "field": "活動指標／成果指標",
+      "excerpt": "2025年度シートで追加: 「お金」について心配や悩みを抱えている子どもの割合の減少（％）",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/3-1_RS_2025_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2025-3-1",
+      "documentTitle": "行政事業レビュー 2025年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第87685〜87688行（ヘッダー除くデータ行） 項目「活動指標／成果指標」",
+      "records": [
+        87685,
+        87686,
+        87687,
+        87688
+      ],
+      "field": "活動指標／成果指標",
+      "excerpt": "2025年度シートで追加: 幸福だと思うこどもの割合の増加（％）",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/3-1_RS_2025_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2025-3-1",
+      "documentTitle": "行政事業レビュー 2025年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第87689〜87692行（ヘッダー除くデータ行） 項目「活動指標／成果指標」",
+      "records": [
+        87689,
+        87690,
+        87691,
+        87692
+      ],
+      "field": "活動指標／成果指標",
+      "excerpt": "2025年度シートで追加: 理想のこども数を持たない理由として「子育てや教育にお金がかかりすぎるから」を挙げる夫婦の割合の減少（％）",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    }
+  ],
+  "factStatus": "fact",
+  "question": "削除された成果指標の最終実績と、削除・変更の理由、新しい指標との対応関係を示してください。",
+  "possibleExplanations": [
+    "指標の名称変更・統合（実質的に同じ指標）",
+    "事業内容の見直しに伴う指標の再設定",
+    "目標達成による指標の終了"
+  ],
+  "note": "指標の同一性は「種別＋指標名」の一致で判定しています（全角・半角、空白、先頭の「・」、「※」以降の注記の違いは同じ指標とみなします）。それ以外で名称が変わると削除・追加として表示されます。",
+  "detection": {
+    "method": "deterministic-rule",
+    "script": "scripts/analyze.py"
+  },
+  "status": "unreviewed",
+  "createdAt": "2026-11-30T10:25:02+00:00",
+  "updatedAt": "2026-11-30T10:25:02+00:00",
+  "contentHash": "1134c8008abb7e9db929833dfb584737437533200acec005565ed741f3e7903b"
+}

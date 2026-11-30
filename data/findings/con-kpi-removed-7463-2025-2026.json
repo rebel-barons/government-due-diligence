@@ -6,13 +6,73 @@
   "rule": "CON-KPI-REMOVED",
   "category": "consistency",
   "subcategory": "成果指標の削除・入替 (KPI Removal)",
-  "title": "成果指標（アウトカム）1件が2026年度シートで見当たらない",
-  "summary": "2025年度シートにあった成果指標1件が、2026年度シートに同じ名称で存在しない。同年度に追加された成果指標は1件。",
+  "title": "成果指標（アウトカム）4件が2026年度シートで見当たらない",
+  "summary": "2025年度シートにあった成果指標4件が、2026年度シートに同じ名称で存在しない。同年度に追加された成果指標は4件。",
   "fiscalYears": [
     2025,
     2026
   ],
   "evidence": [
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/3-1_RS_2025_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2025-3-1",
+      "documentTitle": "行政事業レビュー 2025年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第98251〜98254行（ヘッダー除くデータ行） 項目「活動指標／成果指標」",
+      "records": [
+        98251,
+        98252,
+        98253,
+        98254
+      ],
+      "field": "活動指標／成果指標",
+      "excerpt": "2025年度シート: 補助事業の予算執行率（％）",
+      "comparison": "2026年度シートに同名の成果指標なし",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/3-1_RS_2025_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2025-3-1",
+      "documentTitle": "行政事業レビュー 2025年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第98255〜98258行（ヘッダー除くデータ行） 項目「活動指標／成果指標」",
+      "records": [
+        98255,
+        98256,
+        98257,
+        98258
+      ],
+      "field": "活動指標／成果指標",
+      "excerpt": "2025年度シート: 窓の断熱改修の実施済戸数（戸）",
+      "comparison": "2026年度シートに同名の成果指標なし",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/3-1_RS_2025_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2025-3-1",
+      "documentTitle": "行政事業レビュー 2025年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第98259〜98262行（ヘッダー除くデータ行） 項目「活動指標／成果指標」",
+      "records": [
+        98259,
+        98260,
+        98261,
+        98262
+      ],
+      "field": "活動指標／成果指標",
+      "excerpt": "2025年度シート: 住宅の脱炭素化促進による2013年度比の家庭部門のCO2削減率（％）",
+      "comparison": "2026年度シートに同名の成果指標なし",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
     {
       "sourceUrl": "https://rssystem.go.jp/files/2025/rs/3-1_RS_2025_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
       "documentId": "rs-2025-3-1",
@@ -30,6 +90,66 @@
       "field": "活動指標／成果指標",
       "excerpt": "2025年度シート: 断熱窓改修における国内市場規模（2025年からの累積）（億円）",
       "comparison": "2026年度シートに同名の成果指標なし",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2026/rs/3-1_RS_2026_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2026-3-1",
+      "documentTitle": "行政事業レビュー 2026年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "reviewYear": 2026,
+      "fiscalYear": 2026,
+      "location": "3-1_RS_2026_効果発現経路_目標・実績.csv 第96482〜96485行（ヘッダー除くデータ行） 項目「活動指標／成果指標」",
+      "records": [
+        96482,
+        96483,
+        96484,
+        96485
+      ],
+      "field": "活動指標／成果指標",
+      "excerpt": "2026年度シートで追加: 補助事業の予算執行率（単年度）（％）",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2026/rs/3-1_RS_2026_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2026-3-1",
+      "documentTitle": "行政事業レビュー 2026年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "reviewYear": 2026,
+      "fiscalYear": 2026,
+      "location": "3-1_RS_2026_効果発現経路_目標・実績.csv 第96486〜96489行（ヘッダー除くデータ行） 項目「活動指標／成果指標」",
+      "records": [
+        96486,
+        96487,
+        96488,
+        96489
+      ],
+      "field": "活動指標／成果指標",
+      "excerpt": "2026年度シートで追加: 窓の断熱改修の実施済戸数（2023年度からの累積）（万戸）",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2026/rs/3-1_RS_2026_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2026-3-1",
+      "documentTitle": "行政事業レビュー 2026年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "reviewYear": 2026,
+      "fiscalYear": 2026,
+      "location": "3-1_RS_2026_効果発現経路_目標・実績.csv 第96490〜96493行（ヘッダー除くデータ行） 項目「活動指標／成果指標」",
+      "records": [
+        96490,
+        96491,
+        96492,
+        96493
+      ],
+      "field": "活動指標／成果指標",
+      "excerpt": "2026年度シートで追加: 住宅の脱炭素化促進による2013年度比の家庭部門のCO2削減率（単年度）（％）",
+      "comparison": null,
       "calculation": null,
       "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
     },
@@ -61,13 +181,13 @@
     "事業内容の見直しに伴う指標の再設定",
     "目標達成による指標の終了"
   ],
-  "note": "指標の同一性は「種別＋指標名」の完全一致で判定しています。名称が少しでも変わると削除・追加として表示されます。",
+  "note": "指標の同一性は「種別＋指標名」の一致で判定しています（全角・半角、空白、先頭の「・」、「※」以降の注記の違いは同じ指標とみなします）。それ以外で名称が変わると削除・追加として表示されます。",
   "detection": {
     "method": "deterministic-rule",
     "script": "scripts/analyze.py"
   },
   "status": "unreviewed",
   "createdAt": "2026-11-30T08:17:02+00:00",
-  "updatedAt": "2026-11-30T08:38:36+00:00",
-  "contentHash": "6ae59885cad89287a0d4fecfe6a265f7da77f706596db70654ad2944e8721c43"
+  "updatedAt": "2026-11-30T10:25:02+00:00",
+  "contentHash": "1f05b2f04e89711038a0856632ad851b80cb4368b0de5e6028d2b6f8170db89c"
 }

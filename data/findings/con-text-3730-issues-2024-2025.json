@@ -7,7 +7,7 @@
   "category": "consistency",
   "subcategory": "現状・課題の変更 (Narrative Change)",
   "title": "現状・課題が補助率見直しから定額引下げ幅へ置換",
-  "summary": "前年の「175円程度」「補助率を段階的に見直す」という記述が、「ガソリン・軽油については１０円」などの定額引下げ幅の記述に置き換わった。",
+  "summary": "前年の「175円程度」「補助率を段階的に（…）見直す」という記述が、「ガソリン・軽油については１０円」などの定額引下げ幅の記述に置き換わった。",
   "fiscalYears": [
     2024,
     2025
@@ -66,6 +66,6 @@
   },
   "status": "unreviewed",
   "createdAt": "2026-11-30T08:19:54+00:00",
-  "updatedAt": "2026-11-30T08:38:36+00:00",
-  "contentHash": "d9c1ecd0b34e4c40e8955496d25377eef05e8f8154af357bc1511c00478475f5"
+  "updatedAt": "2026-11-30T10:30:55+00:00",
+  "contentHash": "bbeefd1eb3c1e8998406b96e47735ac61ee536a3f0db567c829a0b4cd4409a88"
 }

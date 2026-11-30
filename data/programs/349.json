@@ -451,6 +451,7 @@
     "goalType": null,
     "activity": "都道府県の支弁する一般の犯罪捜査、防犯活動、交通取締り、車両の維持費等に要する経費並びに大規模な災害等における警備のための出動に係る機動隊の超過勤務手当について補助",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -462,15 +463,81 @@
      "documentId": "rs-2024-3-1",
      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
      "records": [
-      4922,
+      4922
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "都道府県警察における一般の捜査活動等に要する経費の補助",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "都道府県警察費補助金の交付額",
+    "unit": "百万円",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
       4923,
       4924,
       4925,
-      4926,
+      4926
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "一般捜査活動等に要する経費について国としての治安責任を応分に負担する。",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "都道府県警察費補助金の交付決定額に対する交付確定額の割合",
+    "unit": "％",
+    "direction": null,
+    "dataSource": "警察庁長官官房会計課調べ",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
       4927,
       4928,
       4929,
-      4930,
+      4930
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "刑法犯認知件数を過去３年間の平均値よりも減少させる※数値については暦年",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "刑法犯認知件数",
+    "unit": "件",
+    "direction": null,
+    "dataSource": "犯罪統計",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
       4931,
       4932,
       4933,
@@ -487,6 +554,7 @@
     "goalType": null,
     "activity": "都道府県の支弁する一般の犯罪捜査、防犯活動、交通取締り、車両の維持費等に要する経費並びに大規模な災害等における警備のための出動に係る機動隊の超過勤務手当について補助",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -498,15 +566,81 @@
      "documentId": "rs-2025-3-1",
      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
      "records": [
-      4979,
+      4979
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "都道府県警察における一般の捜査活動等に要する経費の補助",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "都道府県警察費補助金の交付額",
+    "unit": "百万円",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
       4980,
       4981,
       4982,
-      4983,
+      4983
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "一般捜査活動等に要する経費について国としての治安責任を応分に負担する。",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "都道府県警察費補助金の交付決定額に対する交付確定額の割合",
+    "unit": "％",
+    "direction": null,
+    "dataSource": "警察庁長官官房会計課調べ",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
       4984,
       4985,
       4986,
-      4987,
+      4987
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "刑法犯認知件数を過去３年間の平均値よりも減少させる※数値については暦年",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "刑法犯認知件数",
+    "unit": "件",
+    "direction": null,
+    "dataSource": "犯罪統計",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
       4988,
       4989,
       4990,
@@ -523,10 +657,129 @@
     "goalType": null,
     "activity": "都道府県の支弁する一般の犯罪捜査、防犯活動、交通取締り、車両の維持費等に要する経費並びに大規模な災害等における警備のための出動に係る機動隊の超過勤務手当について補助",
     "goal": null,
+    "goalField": "活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
     "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      5043
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "刑法犯認知件数を過去３年間の平均値よりも減少させる\n※数値については暦年",
+    "goalField": "活動目標／成果目標",
+    "indicator": "刑法犯認知件数",
+    "unit": "件",
+    "direction": null,
+    "dataSource": "犯罪統計",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2026": 1.0
+     },
+     "target": {
+      "2022": 643631.0,
+      "2023": 594555.0,
+      "2024": 624262.0,
+      "2025": 680787.0,
+      "2026": 738391.0
+     },
+     "actual": {
+      "2022": 601331.0,
+      "2023": 703351.0,
+      "2024": 737679.0,
+      "2025": 774142.0
+     },
+     "achievement": {
+      "2022": 93.4,
+      "2023": 118.3,
+      "2024": 118.2,
+      "2025": 113.7
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      5044,
+      5045,
+      5046,
+      5047
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "都道府県警察における一般の捜査活動等に要する経費の補助",
+    "goalField": "活動目標／成果目標",
+    "indicator": "都道府県警察費補助金の交付額",
+    "unit": "百万円",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2022": 29727.0,
+      "2023": 30903.0,
+      "2024": 30178.0,
+      "2025": 30803.0,
+      "2026": 30574.0
+     },
+     "actual": {
+      "2022": 30006.0,
+      "2023": 30812.0,
+      "2024": 29646.0,
+      "2025": 29708.0
+     },
+     "achievement": {
+      "2022": 100.9,
+      "2023": 99.7,
+      "2024": 98.2,
+      "2025": 96.4
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      5048,
+      5049,
+      5050,
+      5051
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "一般捜査活動等に要する経費について国としての治安責任を応分に負担する。",
+    "goalField": "活動目標／成果目標",
+    "indicator": "都道府県警察費補助金の交付決定額に対する交付確定額の割合",
+    "unit": "％",
+    "direction": null,
+    "dataSource": "警察庁長官官房会計課調べ",
     "qualitativeReason": null,
     "qualitativeResult": null,
     "values": {
@@ -557,15 +810,6 @@
      "documentId": "rs-2026-3-1",
      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
      "records": [
-      5043,
-      5044,
-      5045,
-      5046,
-      5047,
-      5048,
-      5049,
-      5050,
-      5051,
       5052,
       5053,
       5054,

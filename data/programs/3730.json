@@ -384,6 +384,7 @@
     "goalType": null,
     "activity": "燃料油価格の激変緩和対策を行う。",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -395,7 +396,29 @@
      "documentId": "rs-2024-3-1",
      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
      "records": [
-      57640,
+      57640
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "元売事業者等において対象燃料油を卸す際に原油価格上昇分の価格抑制を行う",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "補助事業者への交付決定件数",
+    "unit": "件",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
       57641,
       57642,
       57643,
@@ -410,6 +433,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "元売事業者等に支給した補助金が小売価格に反映されるようにする",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "レギュラーガソリンの全国平均小売価格が想定価格水準に抑えられていること",
     "unit": null,
     "direction": null,
@@ -437,6 +461,7 @@
     "goalType": null,
     "activity": "燃料油価格の引下げ措置の実施",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -448,7 +473,29 @@
      "documentId": "rs-2025-3-1",
      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
      "records": [
-      58257,
+      58257
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "元売事業者等において対象燃料油を卸す際に原油価格上昇分の価格抑制を行う",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "補助事業者への交付決定件数",
+    "unit": "件",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
       58258,
       58259,
       58260,
@@ -463,6 +510,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "元売事業者等に支給した補助金が小売価格に反映されるようにする",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "レギュラーガソリンの全国平均小売価格が想定価格水準に抑えられていること",
     "unit": "%",
     "direction": "上がると良い指標",
@@ -490,8 +538,32 @@
     "goalType": null,
     "activity": "燃料油価格の引下げ措置の実施",
     "goal": null,
+    "goalField": "活動目標／成果目標",
     "indicator": null,
     "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      57886
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "元売事業者等において対象燃料油を卸す際に原油価格上昇分の価格抑制を行う",
+    "goalField": "活動目標／成果目標",
+    "indicator": "補助事業者への交付決定件数",
+    "unit": "件",
     "direction": null,
     "dataSource": null,
     "qualitativeReason": null,
@@ -524,7 +596,6 @@
      "documentId": "rs-2026-3-1",
      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
      "records": [
-      57886,
       57887,
       57888,
       57889,
@@ -539,6 +610,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "元売事業者等に支給した補助金が小売価格に反映されるようにする",
+    "goalField": "活動目標／成果目標",
     "indicator": "レギュラーガソリンの全国平均小売価格が想定価格水準に抑えられていること",
     "unit": "%",
     "direction": "上がると良い指標",

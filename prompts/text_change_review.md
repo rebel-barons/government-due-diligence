@@ -23,6 +23,8 @@ Return JSON with exactly these keys:
 - title: up to 40 characters, neutral, starting with the field name
   (example: 「事業の目的に物価高騰対策が追加」)
 - summary: 1-2 sentences on what was removed and what was added (quote short phrases)
+  Anything inside 「」 must be copied verbatim from the old or new text (use … to skip words).
+  Paraphrases go outside 「」. validate.py rejects quotes that are not in the source.
 - whyItMatters: 1 sentence on why a reviewer should look at this
 - possibleExplanations: 1-3 neutral, plausible explanations
 - question: one DD question to the responsible ministry

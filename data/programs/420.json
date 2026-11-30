@@ -451,6 +451,7 @@
     "goalType": null,
     "activity": "求職者に対する人材PF登録の働きかけ",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -462,15 +463,7 @@
      "documentId": "rs-2024-3-1",
      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
      "records": [
-      5602,
-      5605,
-      5606,
-      5607,
-      5608,
-      5617,
-      5618,
-      5619,
-      5620
+      5602
      ]
     }
    },
@@ -481,6 +474,7 @@
     "goalType": null,
     "activity": "人材マッチング仲介者に対する人材PF登録の働きかけ",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -492,15 +486,7 @@
      "documentId": "rs-2024-3-1",
      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
      "records": [
-      5603,
-      5609,
-      5610,
-      5611,
-      5612,
-      5621,
-      5622,
-      5623,
-      5624
+      5603
      ]
     }
    },
@@ -511,6 +497,7 @@
     "goalType": null,
     "activity": "求人企業に対する人材マッチング実施の働きかけ",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -522,11 +509,137 @@
      "documentId": "rs-2024-3-1",
      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
      "records": [
-      5604,
+      5604
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "大企業及び個人に対する人材PFへの登録働きかけ",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "人材PFへの登録求職者数",
+    "unit": "人",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      5605,
+      5606,
+      5607,
+      5608
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "地域金融機関に対する人材PFへの登録働きかけ",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "人材PFへの登録金融機関数",
+    "unit": "機関",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      5609,
+      5610,
+      5611,
+      5612
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "地域金融機関に対する求人票の登録働きかけ",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "人材PFへの登録求人票数",
+    "unit": "件",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
       5613,
       5614,
       5615,
       5616
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "人材マッチング件数",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "人材マッチング件数",
+    "unit": "件",
+    "direction": null,
+    "dataSource": "金融機関の取組みの評価等に関する企業アンケート調査",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      5617,
+      5618,
+      5619,
+      5620
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アウトカム",
+    "period": "中期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "人材マッチングの仲介を行った金融機関数",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "人材マッチングの仲介を行った金融機関数",
+    "unit": "機関",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      5621,
+      5622,
+      5623,
+      5624
      ]
     }
    }
@@ -539,6 +652,7 @@
     "goalType": null,
     "activity": "求職者に対する人材PF登録の働きかけ",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -561,6 +675,7 @@
     "goalType": null,
     "activity": "人材マッチング仲介者に対する人材PF登録の働きかけ",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -583,6 +698,7 @@
     "goalType": null,
     "activity": "求人企業に対する人材マッチング実施の働きかけ",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -605,6 +721,7 @@
     "goalType": null,
     "activity": null,
     "goal": "大企業及び個人に対する人材PFへの登録働きかけ",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "人材PFへの登録求職者数",
     "unit": "人",
     "direction": null,
@@ -630,6 +747,7 @@
     "goalType": null,
     "activity": null,
     "goal": "地域金融機関に対する人材PFへの登録働きかけ",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "人材PFへの登録金融機関数",
     "unit": "機関",
     "direction": null,
@@ -655,6 +773,7 @@
     "goalType": null,
     "activity": null,
     "goal": "地域金融機関に対する求人票の登録働きかけ",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "人材PFへの登録求人票数",
     "unit": "件",
     "direction": null,
@@ -680,6 +799,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "人材マッチングの仲介を行った金融機関数の増加",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "人材マッチングの仲介を行った金融機関数",
     "unit": "機関",
     "direction": "上がると良い指標",
@@ -705,6 +825,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "人材マッチング件数の増加",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "人材マッチング件数",
     "unit": "件",
     "direction": "上がると良い指標",
@@ -732,6 +853,7 @@
     "goalType": null,
     "activity": "求職者に対する人材PF登録の働きかけ",
     "goal": null,
+    "goalField": "活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -754,6 +876,7 @@
     "goalType": null,
     "activity": "人材マッチング仲介者に対する人材PF登録の働きかけ",
     "goal": null,
+    "goalField": "活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -776,6 +899,7 @@
     "goalType": null,
     "activity": "求人企業に対する人材マッチング実施の働きかけ",
     "goal": null,
+    "goalField": "活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -798,6 +922,7 @@
     "goalType": null,
     "activity": null,
     "goal": "大企業及び個人に対する人材PFへの登録働きかけ",
+    "goalField": "活動目標／成果目標",
     "indicator": "人材PFへの登録求職者数",
     "unit": "人",
     "direction": null,
@@ -846,6 +971,7 @@
     "goalType": null,
     "activity": null,
     "goal": "地域金融機関に対する人材PFへの登録働きかけ",
+    "goalField": "活動目標／成果目標",
     "indicator": "人材PFへの登録金融機関数",
     "unit": "機関",
     "direction": null,
@@ -894,6 +1020,7 @@
     "goalType": null,
     "activity": null,
     "goal": "地域金融機関に対する求人票の登録働きかけ",
+    "goalField": "活動目標／成果目標",
     "indicator": "人材PFへの登録求人票数",
     "unit": "件",
     "direction": null,
@@ -942,6 +1069,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "人材マッチングの仲介を行った金融機関数の増加",
+    "goalField": "活動目標／成果目標",
     "indicator": "人材マッチングの仲介を行った金融機関数",
     "unit": "機関",
     "direction": "上がると良い指標",
@@ -993,6 +1121,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "人材マッチング件数の増加",
+    "goalField": "活動目標／成果目標",
     "indicator": "人材マッチング件数",
     "unit": "件",
     "direction": "上がると良い指標",

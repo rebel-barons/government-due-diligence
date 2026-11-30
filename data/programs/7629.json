@@ -313,6 +313,7 @@
     "goalType": null,
     "activity": "地方公共団体に対し、物価高騰対応重点支援地方創生臨時交付金を交付する。",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -324,7 +325,29 @@
      "documentId": "rs-2024-3-1",
      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
      "records": [
-      101265,
+      101265
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "物価高騰対策のために必要な事業の実施を支援する。",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "予算額のうち交付限度額として地方公共団体に通知した額の割合",
+    "unit": "%",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
       101266,
       101267,
       101268,
@@ -339,6 +362,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "各地方公共団体が物価高騰対応のために必要な事業を実施する。",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "実施計画を策定した地方公共団体数",
     "unit": "団体",
     "direction": null,
@@ -364,6 +388,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "事業期間を通じて交付金が物価高騰対応に効果的であったとする地方公共団体の割合を高める。",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "事業期間を通じて交付金が物価高騰対応に効果的であったと回答した地方公共団体の割合",
     "unit": "%",
     "direction": null,
@@ -391,6 +416,7 @@
     "goalType": null,
     "activity": "地方公共団体に対し、物価高騰対応重点支援地方創生臨時交付金を交付する。",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -402,7 +428,29 @@
      "documentId": "rs-2025-3-1",
      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
      "records": [
-      100175,
+      100175
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "物価高騰対策のために必要な事業の実施を支援する。",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "予算額のうち交付限度額として地方公共団体に通知した額の割合",
+    "unit": "%",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
       100176,
       100177,
       100178,
@@ -417,6 +465,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "各地方公共団体が物価高騰対応のために必要な事業を実施する。",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "実施計画を策定した地方公共団体数",
     "unit": "団体",
     "direction": "上がると良い指標",
@@ -442,6 +491,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "事業期間を通じて交付金が物価高騰対応に効果的であったとする地方公共団体の割合を高める。",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "事業期間を通じて交付金が物価高騰対応に効果的であったと回答した地方公共団体の割合",
     "unit": "%",
     "direction": "上がると良い指標",
@@ -469,8 +519,32 @@
     "goalType": null,
     "activity": "地方公共団体に対し、物価高騰対応重点支援地方創生臨時交付金を交付する。",
     "goal": null,
+    "goalField": "活動目標／成果目標",
     "indicator": null,
     "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      98338
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "物価高騰対策のために必要な事業の実施を支援する。",
+    "goalField": "活動目標／成果目標",
+    "indicator": "予算額のうち交付限度額として地方公共団体に通知した額の割合",
+    "unit": "%",
     "direction": null,
     "dataSource": null,
     "qualitativeReason": null,
@@ -497,7 +571,6 @@
      "documentId": "rs-2026-3-1",
      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
      "records": [
-      98338,
       98339,
       98340,
       98341,
@@ -512,6 +585,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "各地方公共団体が物価高騰対応のために必要な事業を実施する。",
+    "goalField": "活動目標／成果目標",
     "indicator": "実施計画を策定した地方公共団体数",
     "unit": "団体",
     "direction": "上がると良い指標",
@@ -557,6 +631,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "事業期間を通じて交付金が物価高騰対応に効果的であったとする地方公共団体の割合を高める。",
+    "goalField": "活動目標／成果目標",
     "indicator": "事業期間を通じて交付金が物価高騰対応に効果的であったと回答した地方公共団体の割合",
     "unit": "%",
     "direction": "上がると良い指標",

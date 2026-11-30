@@ -457,6 +457,7 @@
     "goalType": null,
     "activity": "原子力施設が立地又は隣接する２４道府県に対し、環境放射線の監視を行うために必要な施設等の整備、原子力施設周辺における環境放射線の調査等を実施するための資金を交付し、空間線量率の測定を行う。",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -468,19 +469,7 @@
      "documentId": "rs-2024-3-1",
      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
      "records": [
-      75875,
-      75877,
-      75878,
-      75879,
-      75880,
-      75885,
-      75886,
-      75887,
-      75888,
-      75889,
-      75890,
-      75891,
-      75892
+      75875
      ]
     }
    },
@@ -491,6 +480,7 @@
     "goalType": null,
     "activity": "原子力施設が立地又は隣接する２４道府県に対し、環境放射線の監視を行うために必要な施設等の整備、原子力施設周辺における環境放射線の調査等を実施するための資金を交付し、環境試料の測定を行う。",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -502,11 +492,111 @@
      "documentId": "rs-2024-3-1",
      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
      "records": [
-      75876,
+      75876
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "各道府県のモニタリングポストにより空間線量率の常時測定を行うこと。",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "各道府県より報告があった空間線量率の測定件数（1台の測定機につき1日の測定を1件と計上）",
+    "unit": "件",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      75877,
+      75878,
+      75879,
+      75880
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "環境試料の測定",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "各道府県より報告があった環境試料の測定件数",
+    "unit": "件数",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
       75881,
       75882,
       75883,
       75884
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "空間放射線量率計（低線量計、高線量計、可搬型モニタリングポスト、電子線量計）等を令和７年度までに更新・整備する。",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "更新・整備を行った空間放射線量率計の累積台数",
+    "unit": "台",
+    "direction": "上がると良い指標",
+    "dataSource": "目標値：国土強靱化年次計画2023",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      75885,
+      75886,
+      75887,
+      75888
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "原子力関係施設等からの放射線の監視を常時行い、住民や環境への影響の有無を把握できるよう監視体制を維持する。（恒久的に継続して実施していくため目標最終年度の設定なし）",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "国が原子力災害対策指針で要求する監視体制を維持できた自治体数。",
+    "unit": "自治体数",
+    "direction": null,
+    "dataSource": "地方公共団体から送付される報告書等※目標最終年度が設定できない理由本事業は、地方公共団体が原子力施設周辺の住民の健康と安全を守るため、電源開発促進対策特別会計が創設された昭和４９年から継続的に実施されているものであり、原子力発電施設等周辺のリアルタイムによる空間放射線量率の測定及び空気中、水中その他の環境における放射性物質の濃度変化の状況の調査を平常時から緊急時に至るまでシームレスに継続実施する必要があることから、目標最終年度を設定することができない。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      75889,
+      75890,
+      75891,
+      75892
      ]
     }
    }
@@ -519,6 +609,7 @@
     "goalType": null,
     "activity": "原子力施設が立地又は隣接する２４道府県に対し、環境放射線の監視を行うために必要な施設等の整備、原子力施設周辺における環境放射線の調査等を実施するための資金を交付し、空間線量率の測定を行う。",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -530,19 +621,7 @@
      "documentId": "rs-2025-3-1",
      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
      "records": [
-      75693,
-      75695,
-      75696,
-      75697,
-      75698,
-      75703,
-      75704,
-      75705,
-      75706,
-      75707,
-      75708,
-      75709,
-      75710
+      75693
      ]
     }
    },
@@ -553,6 +632,7 @@
     "goalType": null,
     "activity": "原子力施設が立地又は隣接する２４道府県に対し、環境放射線の監視を行うために必要な施設等の整備、原子力施設周辺における環境放射線の調査等を実施するための資金を交付し、環境試料の測定を行う。",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -564,11 +644,111 @@
      "documentId": "rs-2025-3-1",
      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
      "records": [
-      75694,
+      75694
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "各道府県のモニタリングポストにより空間線量率の常時測定を行うこと。",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "各道府県より報告があった空間線量率の測定件数（1台の測定機につき1日の測定を1件と計上）",
+    "unit": "件",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      75695,
+      75696,
+      75697,
+      75698
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "環境試料の測定",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "各道府県より報告があった環境試料の測定件数",
+    "unit": "件数",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
       75699,
       75700,
       75701,
       75702
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "老朽化等により、新たに継続使用が困難となった空間放射線量率計（低線量計、高線量計、可搬型モニタリングポスト、電子線量計）等を翌年度中に更新・整備する。",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "当該年度に更新・整備を行った空間放射線量率計の台数",
+    "unit": "台",
+    "direction": "上がると良い指標",
+    "dataSource": "関係自治体からの更新要望の聞き取り。なお、2024年度までについては、国土強靱化年次計画2024に基づき、成果指標を、更新・整備を行った空間放射線量率計の累積台数としていた。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      75703,
+      75704,
+      75705,
+      75706
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "原子力関係施設等からの放射線の監視を常時行い、住民や環境への影響の有無を把握できるよう監視体制を維持する。（恒久的に継続して実施していくため目標最終年度の設定なし）",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "国が原子力災害対策指針で要求する監視体制を維持できた自治体数。",
+    "unit": "自治体数",
+    "direction": "上がると良い指標",
+    "dataSource": "地方公共団体から送付される報告書等※目標最終年度が設定できない理由本事業は、地方公共団体が原子力施設周辺の住民の健康と安全を守るため、電源開発促進対策特別会計が創設された昭和４９年から継続的に実施されているものであり、原子力発電施設等周辺のリアルタイムによる空間放射線量率の測定及び空気中、水中その他の環境における放射性物質の濃度変化の状況の調査を平常時から緊急時に至るまで切れ目なく継続実施する必要があることから、目標最終年度を設定することができない。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      75707,
+      75708,
+      75709,
+      75710
      ]
     }
    }
@@ -581,16 +761,161 @@
     "goalType": null,
     "activity": "原子力施設が立地又は隣接する２４道府県に対し、環境放射線の監視を行うために必要な施設等の整備、原子力施設周辺における環境放射線の調査等を実施するための資金を交付し、空間線量率の測定を行う。",
     "goal": null,
+    "goalField": "活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
     "dataSource": null,
     "qualitativeReason": null,
     "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      75056
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "原子力施設が立地又は隣接する２４道府県に対し、環境放射線の監視を行うために必要な施設等の整備、原子力施設周辺における環境放射線の調査等を実施するための資金を交付し、環境試料の測定を行う。",
+    "goal": null,
+    "goalField": "活動目標／成果目標",
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      75057
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "老朽化等により、新たに継続使用が困難となった空間放射線量率計（低線量計、高線量計、可搬型モニタリングポスト、電子線量計）等を翌年度中に更新・整備する。",
+    "goalField": "活動目標／成果目標",
+    "indicator": "当該年度に更新・整備を行った空間放射線量率計の台数",
+    "unit": "台",
+    "direction": "上がると良い指標",
+    "dataSource": "関係自治体からの更新要望の聞き取り。\nなお、2024年度までについては、国土強靱化年次計画2024に基づき、成果指標を、更新・整備を行った空間放射線量率計の累積台数としていた。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
     "values": {
      "targetYear": {
       "2025": 1.0
      },
+     "target": {
+      "2021": 168.0,
+      "2022": 286.0,
+      "2023": 336.0,
+      "2024": 360.0,
+      "2025": 131.0
+     },
+     "actual": {
+      "2021": 168.0,
+      "2022": 286.0,
+      "2023": 402.0,
+      "2024": 561.0
+     },
+     "achievement": {
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 119.6,
+      "2024": 155.8
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      75058,
+      75059,
+      75060,
+      75061
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "原子力関係施設等からの放射線の監視を常時行い、住民や環境への影響の有無を把握できるよう監視体制を維持する。（恒久的に継続して実施していくため目標最終年度の設定なし）",
+    "goalField": "活動目標／成果目標",
+    "indicator": "国が原子力災害対策指針で要求する監視体制を維持できた自治体数。",
+    "unit": "自治体数",
+    "direction": "上がると良い指標",
+    "dataSource": "地方公共団体から送付される報告書等\n※目標最終年度が設定できない理由\n本事業は、地方公共団体が原子力施設周辺の住民の健康と安全を守るため、電源開発促進対策特別会計が創設された昭和４９年から継続的に実施されているものであり、原子力発電施設等周辺のリアルタイムによる空間放射線量率の測定及び空気中、水中その他の環境における放射性物質の濃度変化の状況の調査を平常時から緊急時に至るまで切れ目なく継続実施する必要があることから、目標最終年度を設定することができない。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2025": 1.0
+     },
+     "target": {
+      "2021": 24.0,
+      "2022": 24.0,
+      "2023": 24.0,
+      "2024": 24.0,
+      "2025": 24.0,
+      "2026": 24.0
+     },
+     "actual": {
+      "2021": 24.0,
+      "2022": 24.0,
+      "2023": 24.0,
+      "2024": 24.0,
+      "2025": 24.0
+     },
+     "achievement": {
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      75062,
+      75063,
+      75064,
+      75065
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "各道府県のモニタリングポストにより空間線量率の常時測定を行うこと。",
+    "goalField": "活動目標／成果目標",
+    "indicator": "各道府県より報告があった空間線量率の測定件数（1台の測定機につき1日の測定を1件と計上）",
+    "unit": "件",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
      "target": {
       "2020": 227726.0,
       "2021": 208517.0,
@@ -621,15 +946,6 @@
      "documentId": "rs-2026-3-1",
      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
      "records": [
-      75056,
-      75058,
-      75059,
-      75060,
-      75061,
-      75062,
-      75063,
-      75064,
-      75065,
       75066,
       75067,
       75068,
@@ -639,13 +955,14 @@
    },
    {
     "number": "2",
-    "type": "アクティビティ",
+    "type": "アウトプット",
     "period": null,
     "goalType": null,
-    "activity": "原子力施設が立地又は隣接する２４道府県に対し、環境放射線の監視を行うために必要な施設等の整備、原子力施設周辺における環境放射線の調査等を実施するための資金を交付し、環境試料の測定を行う。",
-    "goal": null,
-    "indicator": null,
-    "unit": null,
+    "activity": null,
+    "goal": "環境試料の測定",
+    "goalField": "活動目標／成果目標",
+    "indicator": "各道府県より報告があった環境試料の測定件数",
+    "unit": "件数",
     "direction": null,
     "dataSource": null,
     "qualitativeReason": null,
@@ -681,7 +998,6 @@
      "documentId": "rs-2026-3-1",
      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
      "records": [
-      75057,
       75070,
       75071,
       75072,

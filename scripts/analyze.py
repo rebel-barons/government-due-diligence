@@ -186,7 +186,7 @@ def rule_supplementary_dependence(p, c):
         "title": "補正予算・予備費等の合計が当初予算の合計を上回る",
         "summary": f"{years}について、{ini_text}。補正予算と予備費等の合計は {yen(extra)}。",
         "fiscalYears": [s["fiscalYear"] for s in done],
-        "evidence": evidence + [{**evidence[-1], "excerpt": f"合計: 当初 {ini:,}円 / 補正+予備費等 {extra:,}円",
+        "evidence": evidence + [{**ev({"documentId": evidence[-1]["documentId"], "sha256": evidence[-1]["documentSha256"], "records": sorted({r for e in evidence for r in e["records"]})}, evidence[-1]["field"], "", evidence[-1]["fiscalYear"]), "excerpt": f"合計: 当初 {ini:,}円 / 補正+予備費等 {extra:,}円",
                                   "calculation": f"Σ当初予算 = {ini:,}円、Σ(補正予算+予備費等) = {extra:,}円（空欄は0として合計）"}],
         "factStatus": "fact",
         "question": "当初予算ではなく補正予算・予備費で措置している理由と、事業の継続期間・終了判断の基準を示してください。",
@@ -233,7 +233,9 @@ def rule_end_year(p, c):
         if (a["endYear"], a["noEndPlanned"]) == (b["endYear"], b["noEndPlanned"]):
             continue
 
-        def desc(s):
+        def desc(s, short=False):
+            if s["endYear"] is not None and s["noEndPlanned"] and not short:
+                return f'{s["endYear"]}年度（同じシートの「終了予定なし」欄もTRUE）'
             if s["endYear"] is not None:
                 return f'{s["endYear"]}年度'
             return "「終了予定なし」" if s["noEndPlanned"] else "空欄"
@@ -249,7 +251,7 @@ def rule_end_year(p, c):
             "rule": "CON-END-YEAR",
             "category": "consistency",
             "subcategory": "事業終了予定年度の変更 (Sunset Change)",
-            "title": f"事業終了（予定）年度が{desc(a)}から{desc(b)}に{kind}",
+            "title": f"事業終了（予定）年度が{desc(a, True)}から{desc(b, True)}に{kind}",
             "summary": f'{a["reviewYear"]}年度シートでは事業終了（予定）年度が{desc(a)}、{b["reviewYear"]}年度シートでは{desc(b)}。',
             "fiscalYears": [a["reviewYear"], b["reviewYear"]],
             "evidence": [
@@ -271,9 +273,9 @@ def rule_kpi_removed(p, c):
         if not removed:
             continue
         added = [x for x in k["added"] if x["type"] == "アウトカム"]
-        evidence = [ev(x["source"], "活動指標／成果指標", f'{k["from"]}年度シート: {x["indicator"] or x["goal"]}（{x["unit"] or "単位なし"}）', k["from"],
+        evidence = [ev(x["source"], x["labelField"], f'{k["from"]}年度シート: {x["label"] or "（指標名・目標の記載なし）"}（{x["unit"] or "単位なし"}）', k["from"],
                        comparison=f'{k["to"]}年度シートに同名の成果指標なし') for x in removed]
-        evidence += [ev(x["source"], "活動指標／成果指標", f'{k["to"]}年度シートで追加: {x["indicator"] or x["goal"]}（{x["unit"] or "単位なし"}）', k["to"]) for x in added]
+        evidence += [ev(x["source"], x["labelField"], f'{k["to"]}年度シートで追加: {x["label"] or "（指標名・目標の記載なし）"}（{x["unit"] or "単位なし"}）', k["to"]) for x in added]
         out.append({
             "rule": "CON-KPI-REMOVED",
             "category": "consistency",
@@ -285,7 +287,7 @@ def rule_kpi_removed(p, c):
             "factStatus": "fact",
             "question": "削除された成果指標の最終実績と、削除・変更の理由、新しい指標との対応関係を示してください。",
             "possibleExplanations": ["指標の名称変更・統合（実質的に同じ指標）", "事業内容の見直しに伴う指標の再設定", "目標達成による指標の終了"],
-            "note": "指標の同一性は「種別＋指標名」の完全一致で判定しています。名称が少しでも変わると削除・追加として表示されます。",
+            "note": "指標の同一性は「種別＋指標名」の一致で判定しています（全角・半角、空白、先頭の「・」、「※」以降の注記の違いは同じ指標とみなします）。それ以外で名称が変わると削除・追加として表示されます。",
             "key": f'{k["from"]}-{k["to"]}',
         })
     return out

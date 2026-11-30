@@ -25,7 +25,7 @@ from analyze import AI_REVIEWS, COMPARE, PROGRAMS, TEXT_AI_SIMILARITY, text_inpu
 ROOT = Path(__file__).resolve().parent.parent
 QUEUE = ROOT / "data" / "work" / "ai_queue.json"
 PROMPT = ROOT / "prompts" / "text_change_review.md"
-PROMPT_VERSION = "text_change_review/1"
+PROMPT_VERSION = "text_change_review/2"
 REQUIRED = {"substantive", "changeType", "title", "summary", "whyItMatters", "possibleExplanations", "question"}
 CHANGE_TYPES = {"scope_expanded", "scope_narrowed", "purpose_changed", "problem_restated",
                 "method_changed", "content_replaced", "editorial"}

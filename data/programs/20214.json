@@ -244,6 +244,7 @@
     "goalType": null,
     "activity": "中央合同庁舎第７号館において、LED照明の導入工事その他の設備等の更新を実施する。",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -255,11 +256,55 @@
      "documentId": "rs-2024-3-1",
      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
      "records": [
-      110132,
+      110132
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "LED照明への交換工事等の実施",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "実施件数",
+    "unit": "件",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
       110133,
       110134,
       110135,
-      110136,
+      110136
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "中央合同庁舎第７号館のLED照明の導入割合を早期に100%とするなど、設備・施設の更新を行う",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "LED照明の導入割合",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
       110137,
       110138,
       110139,
@@ -276,6 +321,7 @@
     "goalType": null,
     "activity": "中央合同庁舎第７号館において、LED照明の導入工事その他の設備等の更新を実施する。",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -287,11 +333,55 @@
      "documentId": "rs-2025-3-1",
      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
      "records": [
-      109141,
+      109141
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "LED照明への交換工事等の実施",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "実施件数",
+    "unit": "件",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
       109142,
       109143,
       109144,
-      109145,
+      109145
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "中央合同庁舎第７号館のLED照明の導入割合を早期に100%とするなど、設備・施設の更新を行う",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "LED照明の導入割合",
+    "unit": "%",
+    "direction": "上がると良い指標",
+    "dataSource": "政府がその事務及び事業に関し温室効果ガスの排出の削減等のため実行すべき措置について定める計画https://www.env.go.jp/earth/action/",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
       109146,
       109147,
       109148,
@@ -308,16 +398,70 @@
     "goalType": null,
     "activity": "中央合同庁舎第７号館において、LED照明の導入工事その他の設備等の更新を実施する。",
     "goal": null,
+    "goalField": "活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
     "dataSource": null,
     "qualitativeReason": null,
     "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      107152
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "中央合同庁舎第７号館のLED照明の導入割合を早期に100%とするなど、設備・施設の更新を行う",
+    "goalField": "活動目標／成果目標",
+    "indicator": "LED照明の導入割合",
+    "unit": "%",
+    "direction": "上がると良い指標",
+    "dataSource": "政府がその事務及び事業に関し温室効果ガスの排出の削減等のため実行すべき措置について定める計画\nhttps://www.env.go.jp/earth/action/",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
     "values": {
      "targetYear": {
       "2030": 1.0
      },
+     "target": {
+      "2030": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      107153,
+      107154,
+      107155,
+      107156
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "LED照明への交換工事等の実施",
+    "goalField": "活動目標／成果目標",
+    "indicator": "実施件数",
+    "unit": "件",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
      "target": {
       "2024": 0.0,
       "2025": 1.0,
@@ -335,11 +479,6 @@
      "documentId": "rs-2026-3-1",
      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
      "records": [
-      107152,
-      107153,
-      107154,
-      107155,
-      107156,
       107157,
       107158,
       107159,

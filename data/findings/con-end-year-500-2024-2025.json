@@ -7,7 +7,7 @@
   "category": "consistency",
   "subcategory": "事業終了予定年度の変更 (Sunset Change)",
   "title": "事業終了（予定）年度が2025年度から2030年度に延長",
-  "summary": "2024年度シートでは事業終了（予定）年度が2025年度、2025年度シートでは2030年度。",
+  "summary": "2024年度シートでは事業終了（予定）年度が2025年度（同じシートの「終了予定なし」欄もTRUE）、2025年度シートでは2030年度。",
   "fiscalYears": [
     2024,
     2025
@@ -25,7 +25,7 @@
         344
       ],
       "field": "事業終了（予定）年度 / 終了予定なし",
-      "excerpt": "2024年度シート: 2025年度",
+      "excerpt": "2024年度シート: 2025年度（同じシートの「終了予定なし」欄もTRUE）",
       "comparison": null,
       "calculation": null,
       "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
@@ -61,6 +61,6 @@
   },
   "status": "unreviewed",
   "createdAt": "2026-11-30T08:17:02+00:00",
-  "updatedAt": "2026-11-30T08:38:36+00:00",
-  "contentHash": "2ef4f3aca00bde95475e52482d51fdd154b4a95993b1c1f87f48dcb90639ee2b"
+  "updatedAt": "2026-11-30T10:28:53+00:00",
+  "contentHash": "1bcf6761e25b7bc27a358c613dc6caea4424a033c760e9965284ca8c659cd240"
 }

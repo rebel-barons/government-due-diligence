@@ -325,6 +325,7 @@
     "goalType": null,
     "activity": "既存住宅の窓断熱改修に対する補助",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -336,15 +337,81 @@
      "documentId": "rs-2024-3-1",
      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
      "records": [
-      99392,
+      99392
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "補助事業を通じた既存住宅の窓等の断熱改修",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "補助の実施戸数（単年度）",
+    "unit": "戸",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
       99393,
       99394,
       99395,
-      99396,
+      99396
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "主要メーカーのリフォーム向け製品（内窓）の出荷量全体に占める高断熱窓の割合の増加",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "主要メーカーのリフォーム向け製品（内窓）の出荷量全体に占める高断熱窓の割合",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": "主要メーカーのリフォーム向け製品（内窓）の出荷量全体に占める高断熱窓の出荷量の割合をメーカーへのヒアリングに基づき算出。なお、目標年度は断熱窓導入の集中的支援期間の終期である2025年度とする。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
       99397,
       99398,
       99399,
-      99400,
+      99400
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "省エネ基準に適合する住宅ストックの割合の増加による年度当たりのCO2削減量の増加",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "省エネ基準に適合した住宅ストックの割合の増加による年度当たりのCO2排出削減量",
+    "unit": "万t-CO2",
+    "direction": "下がると良い指標",
+    "dataSource": "成果実績：当該年度における省エネ基準に適合した既存住宅の割合から推計目標値：省エネ基準に適合する住宅ストックの割合※を30％まで増加させた場合のCO2削減効果：223万t-CO2＜環境省\"地球温暖化対策計画\"（令和3年10月）＞※2022年度時点で約18％（国土交通省調べ）",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
       99401,
       99402,
       99403,
@@ -361,6 +428,7 @@
     "goalType": null,
     "activity": "既存住宅の窓断熱改修に対する補助",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -372,19 +440,107 @@
      "documentId": "rs-2025-3-1",
      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
      "records": [
-      98246,
+      98246
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "補助事業を通じた既存住宅の窓等の断熱改修",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "補助の実施戸数（単年度）",
+    "unit": "戸",
+    "direction": null,
+    "dataSource": "補助事業の実績",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
       98247,
       98248,
       98249,
-      98250,
+      98250
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "補助事業の予算執行率の増加",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "補助事業の予算執行率",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": "補助事業の実績",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
       98251,
       98252,
       98253,
-      98254,
+      98254
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトカム",
+    "period": "中期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "断熱性能が向上した既存住宅の増加",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "窓の断熱改修の実施済戸数",
+    "unit": "戸",
+    "direction": "上がると良い指標",
+    "dataSource": "成果指標：補助事業実績戸数（先進的窓リノベ及び窓断熱改修を含む他の事業）の累積値。メーカーに高断熱窓の出荷数をヒアリングし検証。目標値：2025年において、住宅ストックのうち約3,600万戸（67％）の住宅は、断熱性能の低い単板ガラス・一重サッシの窓のみで構成されている。今後、既存住宅が建替えられる際には、これらの断熱性能の低い住宅から建て替えられると仮定。3,600万戸から、2050年までの建て替え件数の合計（約,2500万戸）を引くと、改修が必要な住宅の戸数が得られる。2050年までにこれらの住宅の窓をすべて断熱改修するとして、2032年時点の累積改修数を設定する。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
       98255,
       98256,
       98257,
-      98258,
+      98258
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "住宅の脱炭素化促進による家庭部門のCO2削減",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "住宅の脱炭素化促進による2013年度比の家庭部門のCO2削減率",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": "2050年ネット・ゼロ実現に向けた2040年度（2013年度比）の家庭部門のCO2削減率：76％※地球温暖化対策計画（令和7年2月）の温室効果ガス別の排出削減・吸収量の目標・目安において、家庭部門の2040年度（2013年度比）目標「▲71～81％」の中間値。地球温暖化対策計画の進捗状況より各年度の実績を確認。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
       98259,
       98260,
       98261,
@@ -399,6 +555,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "補助事業を通じた断熱窓の市場規模拡大",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "断熱窓改修における国内市場規模（2025年からの累積）",
     "unit": "億円",
     "direction": "上がると良い指標",
@@ -426,16 +583,159 @@
     "goalType": null,
     "activity": "既存住宅の窓断熱改修に対する補助",
     "goal": null,
+    "goalField": "活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
     "dataSource": null,
     "qualitativeReason": null,
     "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      96481
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "補助事業の予算執行率の増加",
+    "goalField": "活動目標／成果目標",
+    "indicator": "補助事業の予算執行率（単年度）",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": "成果実績：補助事業の実績\n目標値：執行率100％",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2028": 1.0
+     },
+     "target": {
+      "2023": 100.0,
+      "2024": 100.0,
+      "2025": 100.0,
+      "2026": 100.0,
+      "2027": 100.0,
+      "2028": 100.0
+     },
+     "actual": {
+      "2023": 96.6,
+      "2024": 73.1,
+      "2025": 78.5
+     },
+     "achievement": {
+      "2023": 96.6,
+      "2024": 73.1,
+      "2025": 78.5
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      96482,
+      96483,
+      96484,
+      96485
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトカム",
+    "period": "中期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "断熱性能が向上した既存住宅の増加",
+    "goalField": "活動目標／成果目標",
+    "indicator": "窓の断熱改修の実施済戸数（2023年度からの累積）",
+    "unit": "万戸",
+    "direction": "上がると良い指標",
+    "dataSource": "成果実績：補助事業実績戸数（先進的窓リノベ及び窓断熱改修を含む他の事業）の累積値。メーカーに高断熱窓の出荷数をヒアリングし検証。\n目標値：2023年において、住宅ストックのうち約3,600万戸（67％）〈※１〉の住宅は、断熱性能の低い単板ガラス・一重サッシの窓のみで構成されている。今後、既存住宅が建替えられる際には、これらの断熱性能の低い住宅から建て替えられると仮定。約3,600万戸から、2050年までの建て替え件数の合計（約2,700万戸）〈※２〉を引くと、改修が必要な住宅の戸数が得られる。2050年までにこれらの住宅の窓をすべて断熱改修するとして、2032年時点の累積改修数を設定する。\n※１：総務省「令和5年住宅・土地統計調査（令和5年）」等を基に推計\n※２：国土交通省「住宅・建築物の新築・ストックの省エネ性能別構成割合（～2050）の試算（別紙）」を基に推計\n※単位を「戸」から「万戸」に変更。目標値の試算に誤りがあったため修正するとともに、計上可能な実績年度に合わせて2023年度からの累積値に変更を行った。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2030": 1.0,
+      "2032": 1.0
+     },
+     "target": {
+      "2030": 254.0,
+      "2032": 317.0
+     },
+     "actual": {
+      "2023": 25.4,
+      "2024": 58.7,
+      "2025": 96.1
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      96486,
+      96487,
+      96488,
+      96489
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "住宅の脱炭素化促進による家庭部門のCO2削減",
+    "goalField": "活動目標／成果目標",
+    "indicator": "住宅の脱炭素化促進による2013年度比の家庭部門のCO2削減率（単年度）",
+    "unit": "％",
+    "direction": "上がると良い指標",
+    "dataSource": "成果実績：地球温暖化対策計画の進捗状況より各年度の実績を確認\n目標値：2050年ネット・ゼロ実現に向けた2040年度（2013年度比）の家庭部門のCO2削減率：76％\n※地球温暖化対策計画（令和7年2月）の温室効果ガス別の排出削減・吸収量の目標・目安において、家庭部門の2040年度（2013年度比）目標「▲71～81％」の中間値",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
     "values": {
      "targetYear": {
       "2040": 1.0
      },
+     "target": {
+      "2030": 66.0,
+      "2040": 76.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      96490,
+      96491,
+      96492,
+      96493
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "補助事業を通じた既存住宅の窓等の断熱改修",
+    "goalField": "活動目標／成果目標",
+    "indicator": "補助の実施窓数（単年度）",
+    "unit": "窓",
+    "direction": null,
+    "dataSource": "成果実績：補助事業の実績\n目標値：補助事業の予算積算\n※昨年度まで「補助の実施戸数」を指標としていたところ、令和7年度補正予算より予算額を窓数で算出しているため、過去の数値を含め、指標を戸数から窓数に変更した。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
      "target": {
       "2023": 208000.0,
       "2024": 2569646.0,
@@ -457,19 +757,6 @@
      "documentId": "rs-2026-3-1",
      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
      "records": [
-      96481,
-      96482,
-      96483,
-      96484,
-      96485,
-      96486,
-      96487,
-      96488,
-      96489,
-      96490,
-      96491,
-      96492,
-      96493,
       96494,
       96495,
       96496,
@@ -484,6 +771,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "補助事業を通じた断熱窓の市場規模拡大",
+    "goalField": "活動目標／成果目標",
     "indicator": "断熱窓改修における国内市場規模（2023年度からの累積）",
     "unit": "億円",
     "direction": "上がると良い指標",

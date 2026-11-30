@@ -7,7 +7,7 @@
   "category": "consistency",
   "subcategory": "成果指標の削除・入替 (KPI Removal)",
   "title": "成果指標（アウトカム）1件が2026年度シートで見当たらない",
-  "summary": "2025年度シートにあった成果指標1件が、2026年度シートに同じ名称で存在しない。同年度に追加された成果指標は0件。",
+  "summary": "2025年度シートにあった成果指標1件が、2026年度シートに同じ名称で存在しない。同年度に追加された成果指標は1件。",
   "fiscalYears": [
     2025,
     2026
@@ -32,6 +32,26 @@
       "comparison": "2026年度シートに同名の成果指標なし",
       "calculation": null,
       "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2026/rs/3-1_RS_2026_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2026-3-1",
+      "documentTitle": "行政事業レビュー 2026年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "reviewYear": 2026,
+      "fiscalYear": 2026,
+      "location": "3-1_RS_2026_効果発現経路_目標・実績.csv 第85174〜85177行（ヘッダー除くデータ行） 項目「活動目標／成果目標」",
+      "records": [
+        85174,
+        85175,
+        85176,
+        85177
+      ],
+      "field": "活動目標／成果目標",
+      "excerpt": "2026年度シートで追加: 独占禁止法違反行為の是正を通じた市場における公正かつ自由な競争の促進による一般消費者の利益の確保（単位なし）",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
     }
   ],
   "factStatus": "fact",
@@ -41,13 +61,13 @@
     "事業内容の見直しに伴う指標の再設定",
     "目標達成による指標の終了"
   ],
-  "note": "指標の同一性は「種別＋指標名」の完全一致で判定しています。名称が少しでも変わると削除・追加として表示されます。",
+  "note": "指標の同一性は「種別＋指標名」の一致で判定しています（全角・半角、空白、先頭の「・」、「※」以降の注記の違いは同じ指標とみなします）。それ以外で名称が変わると削除・追加として表示されます。",
   "detection": {
     "method": "deterministic-rule",
     "script": "scripts/analyze.py"
   },
   "status": "unreviewed",
   "createdAt": "2026-11-30T08:17:02+00:00",
-  "updatedAt": "2026-11-30T08:38:36+00:00",
-  "contentHash": "f129623455dfeb14427795b804ffe7e6941e45c2650c24fdbc652f9cf41e590f"
+  "updatedAt": "2026-11-30T10:26:53+00:00",
+  "contentHash": "26fa0cc4eb140980d3401808975b7ac4557c266a29add3df8ae57cd86a778e35"
 }

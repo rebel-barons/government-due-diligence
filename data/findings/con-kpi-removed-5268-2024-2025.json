@@ -130,8 +130,9 @@
     "method": "deterministic-rule",
     "script": "scripts/analyze.py"
   },
-  "status": "unreviewed",
+  "status": "retracted",
   "createdAt": "2026-11-30T08:17:02+00:00",
-  "updatedAt": "2026-11-30T08:38:36+00:00",
-  "contentHash": "be901ef0d59a70f9c24338b5fb736676ce0c9017a2551d7d612b27206e18d4be"
+  "updatedAt": "2026-11-30T10:25:02+00:00",
+  "contentHash": "be901ef0d59a70f9c24338b5fb736676ce0c9017a2551d7d612b27206e18d4be",
+  "retractionReason": "現行データ・現行ルールでは検出されなくなったため（自動判定）"
 }

@@ -1,0 +1,273 @@
+{
+  "id": "con-kpi-removed-5440-2024-2025",
+  "programId": "5440",
+  "programName": "カジノ事業者等の監督体制の整備",
+  "ministry": "カジノ管理委員会",
+  "rule": "CON-KPI-REMOVED",
+  "category": "consistency",
+  "subcategory": "成果指標の削除・入替 (KPI Removal)",
+  "title": "成果指標（アウトカム）8件が2025年度シートで見当たらない",
+  "summary": "2024年度シートにあった成果指標8件が、2025年度シートに同じ名称で存在しない。同年度に追加された成果指標は4件。",
+  "fiscalYears": [
+    2024,
+    2025
+  ],
+  "evidence": [
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2024/rs/3-1_RS_2024_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2024-3-1",
+      "documentTitle": "行政事業レビュー 2024年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+      "reviewYear": 2024,
+      "fiscalYear": 2024,
+      "location": "3-1_RS_2024_効果発現経路_目標・実績.csv 第79139〜79142行（ヘッダー除くデータ行） 項目「活動指標／成果指標」",
+      "records": [
+        79139,
+        79140,
+        79141,
+        79142
+      ],
+      "field": "活動指標／成果指標",
+      "excerpt": "2024年度シート: 収集した文献等のうち、キーワードで分類し整理した総数（件）",
+      "comparison": "2025年度シートに同名の成果指標なし",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2024/rs/3-1_RS_2024_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2024-3-1",
+      "documentTitle": "行政事業レビュー 2024年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+      "reviewYear": 2024,
+      "fiscalYear": 2024,
+      "location": "3-1_RS_2024_効果発現経路_目標・実績.csv 第79143〜79146行（ヘッダー除くデータ行） 項目「アクティビティ／活動目標／成果目標」",
+      "records": [
+        79143,
+        79144,
+        79145,
+        79146
+      ],
+      "field": "アクティビティ／活動目標／成果目標",
+      "excerpt": "2024年度シート: 依存防止対策に関する監督手法の確立及び広告・勧誘に関する指針の作成・公表（単位なし）",
+      "comparison": "2025年度シートに同名の成果指標なし",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2024/rs/3-1_RS_2024_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2024-3-1",
+      "documentTitle": "行政事業レビュー 2024年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+      "reviewYear": 2024,
+      "fiscalYear": 2024,
+      "location": "3-1_RS_2024_効果発現経路_目標・実績.csv 第79147〜79150行（ヘッダー除くデータ行） 項目「アクティビティ／活動目標／成果目標」",
+      "records": [
+        79147,
+        79148,
+        79149,
+        79150
+      ],
+      "field": "アクティビティ／活動目標／成果目標",
+      "excerpt": "2024年度シート: 海外における最新の監督事務に関する状況・課題の把握及び我が国における監査・監督手法の立案（単位なし）",
+      "comparison": "2025年度シートに同名の成果指標なし",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2024/rs/3-1_RS_2024_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2024-3-1",
+      "documentTitle": "行政事業レビュー 2024年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+      "reviewYear": 2024,
+      "fiscalYear": 2024,
+      "location": "3-1_RS_2024_効果発現経路_目標・実績.csv 第79151〜79154行（ヘッダー除くデータ行） 項目「アクティビティ／活動目標／成果目標」",
+      "records": [
+        79151,
+        79152,
+        79153,
+        79154
+      ],
+      "field": "アクティビティ／活動目標／成果目標",
+      "excerpt": "2024年度シート: カジノ事業の監督手法の確立（単位なし）",
+      "comparison": "2025年度シートに同名の成果指標なし",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2024/rs/3-1_RS_2024_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2024-3-1",
+      "documentTitle": "行政事業レビュー 2024年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+      "reviewYear": 2024,
+      "fiscalYear": 2024,
+      "location": "3-1_RS_2024_効果発現経路_目標・実績.csv 第79155〜79158行（ヘッダー除くデータ行） 項目「アクティビティ／活動目標／成果目標」",
+      "records": [
+        79155,
+        79156,
+        79157,
+        79158
+      ],
+      "field": "アクティビティ／活動目標／成果目標",
+      "excerpt": "2024年度シート: 諸外国の取組状況等の最新の知見並びに我が国におけるマネロン対策の方向性の整理に資する考察（単位なし）",
+      "comparison": "2025年度シートに同名の成果指標なし",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2024/rs/3-1_RS_2024_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2024-3-1",
+      "documentTitle": "行政事業レビュー 2024年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+      "reviewYear": 2024,
+      "fiscalYear": 2024,
+      "location": "3-1_RS_2024_効果発現経路_目標・実績.csv 第79159〜79162行（ヘッダー除くデータ行） 項目「アクティビティ／活動目標／成果目標」",
+      "records": [
+        79159,
+        79160,
+        79161,
+        79162
+      ],
+      "field": "アクティビティ／活動目標／成果目標",
+      "excerpt": "2024年度シート: カジノ事業者への啓発ガイダンスの提供（単位なし）",
+      "comparison": "2025年度シートに同名の成果指標なし",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2024/rs/3-1_RS_2024_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2024-3-1",
+      "documentTitle": "行政事業レビュー 2024年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+      "reviewYear": 2024,
+      "fiscalYear": 2024,
+      "location": "3-1_RS_2024_効果発現経路_目標・実績.csv 第79163〜79166行（ヘッダー除くデータ行） 項目「アクティビティ／活動目標／成果目標」",
+      "records": [
+        79163,
+        79164,
+        79165,
+        79166
+      ],
+      "field": "アクティビティ／活動目標／成果目標",
+      "excerpt": "2024年度シート: システム構築に向けた要求事項の整理（単位なし）",
+      "comparison": "2025年度シートに同名の成果指標なし",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2024/rs/3-1_RS_2024_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2024-3-1",
+      "documentTitle": "行政事業レビュー 2024年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+      "reviewYear": 2024,
+      "fiscalYear": 2024,
+      "location": "3-1_RS_2024_効果発現経路_目標・実績.csv 第79167〜79170行（ヘッダー除くデータ行） 項目「アクティビティ／活動目標／成果目標」",
+      "records": [
+        79167,
+        79168,
+        79169,
+        79170
+      ],
+      "field": "アクティビティ／活動目標／成果目標",
+      "excerpt": "2024年度シート: 監督関連事務で入手する情報の統合的な管理の実現（単位なし）",
+      "comparison": "2025年度シートに同名の成果指標なし",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/3-1_RS_2025_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2025-3-1",
+      "documentTitle": "行政事業レビュー 2025年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第78918〜78921行（ヘッダー除くデータ行） 項目「アクティビティ／活動目標／成果目標」",
+      "records": [
+        78918,
+        78919,
+        78920,
+        78921
+      ],
+      "field": "アクティビティ／活動目標／成果目標",
+      "excerpt": "2025年度シートで追加: 中長期的な観点からの我が国のカジノ規制に生じうる課題等の整理（単位なし）",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/3-1_RS_2025_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2025-3-1",
+      "documentTitle": "行政事業レビュー 2025年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第78922〜78925行（ヘッダー除くデータ行） 項目「アクティビティ／活動目標／成果目標」",
+      "records": [
+        78922,
+        78923,
+        78924,
+        78925
+      ],
+      "field": "アクティビティ／活動目標／成果目標",
+      "excerpt": "2025年度シートで追加: 調査結果を活用した依存防止対策に関する監督手法の検討・整理及び広告勧誘指針案の作成（単位なし）",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/3-1_RS_2025_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2025-3-1",
+      "documentTitle": "行政事業レビュー 2025年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第78926〜78929行（ヘッダー除くデータ行） 項目「アクティビティ／活動目標／成果目標」",
+      "records": [
+        78926,
+        78927,
+        78928,
+        78929
+      ],
+      "field": "アクティビティ／活動目標／成果目標",
+      "excerpt": "2025年度シートで追加: 健全なカジノ事業を実現するためのカジノ規制の整備・運用（単位なし）",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/3-1_RS_2025_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2025-3-1",
+      "documentTitle": "行政事業レビュー 2025年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第78930〜78933行（ヘッダー除くデータ行） 項目「アクティビティ／活動目標／成果目標」",
+      "records": [
+        78930,
+        78931,
+        78932,
+        78933
+      ],
+      "field": "アクティビティ／活動目標／成果目標",
+      "excerpt": "2025年度シートで追加: 依存防止対策に関する監督手法の確立及び広告勧誘指針の策定・公表並びにこれらに基づくカジノ事業者等の厳正な監督の実施（単位なし）",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    }
+  ],
+  "factStatus": "fact",
+  "question": "削除された成果指標の最終実績と、削除・変更の理由、新しい指標との対応関係を示してください。",
+  "possibleExplanations": [
+    "指標の名称変更・統合（実質的に同じ指標）",
+    "事業内容の見直しに伴う指標の再設定",
+    "目標達成による指標の終了"
+  ],
+  "note": "指標の同一性は「種別＋指標名」の一致で判定しています（全角・半角、空白、先頭の「・」、「※」以降の注記の違いは同じ指標とみなします）。それ以外で名称が変わると削除・追加として表示されます。",
+  "detection": {
+    "method": "deterministic-rule",
+    "script": "scripts/analyze.py"
+  },
+  "status": "unreviewed",
+  "createdAt": "2026-11-30T10:25:02+00:00",
+  "updatedAt": "2026-11-30T10:27:28+00:00",
+  "contentHash": "5883bd1e4dd37b500bb24aa7871bcf081b19b26ef7750289f5d5dc1b26c621de"
+}

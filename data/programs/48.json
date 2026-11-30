@@ -451,6 +451,7 @@
     "goalType": null,
     "activity": "政府機関等のサイバーセキュリティ対策を強化するためのマネジメント監査の実施支援及び助言業務、独立行政法人等に対する監査業務の委託等",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -462,15 +463,7 @@
      "documentId": "rs-2024-3-1",
      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
      "records": [
-      515,
-      518,
-      519,
-      520,
-      521,
-      530,
-      531,
-      532,
-      533
+      515
      ]
     }
    },
@@ -481,6 +474,7 @@
     "goalType": null,
     "activity": "日ASEANサイバーセキュリティ官民連携に関する調査等業務、日・ASEANサイバーセキュリティ政策会議等の開催・運営等支援業務等",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -492,15 +486,7 @@
      "documentId": "rs-2024-3-1",
      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
      "records": [
-      516,
-      522,
-      523,
-      524,
-      525,
-      534,
-      535,
-      536,
-      537
+      516
      ]
     }
    },
@@ -511,6 +497,7 @@
     "goalType": null,
     "activity": "プラス・セキュリティ知識を補充できる環境整備等",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -522,11 +509,159 @@
      "documentId": "rs-2024-3-1",
      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
      "records": [
-      517,
+      517
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "マネジメント監査及びペネトレーションテストの実施",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "実施府省庁、法人数",
+    "unit": "実施府省庁等数",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      518,
+      519,
+      520,
+      521
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "能力構築支援のために実施する会合・イベント等の開催",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "会合・イベント等の開催回数",
+    "unit": "回数",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      522,
+      523,
+      524,
+      525
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "当該知識拡充に係る普及啓発活動や、NISCウェブサイトにおける当該知識に係るコンテンツの拡充等",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "事業実施数",
+    "unit": "回数",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
       526,
       527,
       528,
-      529,
+      529
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "マネジメント監査及びペネトレーションテストの実施を通じて、政府機関等におけるサイバーセキュリティ対策の効果的な強化等を図る。",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "－",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "当アクティビティで行っている事業は、政府機関等におけるサイバーセキュリティ対策に関する現状を把握し、対策強化のための自律的かつ継続的な改善機構であるPDCAサイクルの構築及び必要なサイバーセキュリティ対策の実施を支援するとともに、PDCAサイクルが継続的かつ有効に機能するよう助言等するものであることから、定量的なアウトカムを設定することが困難であるため。",
+    "qualitativeResult": "本事業は、マネジメント監査及びペネトレーションテストを実施することで、改善に向けた助言等やそれに対するフォローアップが行われることにより、政府機関等のサイバーセキュリティ対策の強化等を図ることに寄与した。",
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      530,
+      531,
+      532,
+      533
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "日ASEANサイバーセキュリティ政策会議等を通じた能力構築支援等の取組により、国際協力・連携を強化し、我が国の安全保障の確保に寄与する。",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "－",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "当アクティビティで行っている事業について、他国との調整事項等に係るものであり、定量的なアウトカムを設定することが困難であるため。",
+    "qualitativeResult": "本事業は、諸外国との脅威認識の共有や多岐に渡る政策課題についての意見交換を活発に行うことで、相手国との信頼関係の醸成や我が国における政策の検討に資するとともに、日ASEANサイバーセキュリティ政策会議等を通じた各種協力活動や国際ワークショップの実施により、ASEAN諸国等に対する能力構築支援を推進することにより、国際協力・連携の取り組みが強化され、我が国の安全保障の確保に寄与した。",
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      534,
+      535,
+      536,
+      537
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定性的",
+    "activity": null,
+    "goal": "プラス・セキュリティ知識の拡充を確実に継続して実施する等により、サイバーセキュリティの確保に資する。",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "－",
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": "当アクティビティで行われている事業について、単年度ごとに予算が措置される政策立案のための費用であり、本政策を取り巻く環境により事業内容が変わる等あることから定量的なアウトカムを設定することが困難であるため。",
+    "qualitativeResult": "本事業は、企業等経営者層のサイバーセキュリティに係る「プラス・セキュリティ」知識の補充及び内外のセキュリティ専門人材との共同等が円滑に行われることが必要な事業であり、上記を実施することで「戦略マネジメント層」の充実等に寄与した。",
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
       538,
       539,
       540,
@@ -543,6 +678,7 @@
     "goalType": null,
     "activity": "政府機関等のサイバーセキュリティ対策を強化するためのマネジメント監査の実施支援及び助言業務、独立行政法人等に対する監査業務の委託等",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -565,6 +701,7 @@
     "goalType": null,
     "activity": "日・ASEANサイバーセキュリティ政策会議等の開催・運営等支援業務、日ＡＳＥＡＮ間におけるサイバーセキュリティ脅威情報等の収集・共有に係る調査等業務等",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -587,6 +724,7 @@
     "goalType": null,
     "activity": "プラス・セキュリティ知識を補充できる環境整備等",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -609,6 +747,7 @@
     "goalType": null,
     "activity": null,
     "goal": "マネジメント監査及びペネトレーションテストの実施",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "実施府省庁、法人数",
     "unit": "実施府省庁等数",
     "direction": null,
@@ -634,6 +773,7 @@
     "goalType": null,
     "activity": null,
     "goal": "能力構築支援のために実施する会合・イベント等の開催",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "会合・イベント等の開催回数",
     "unit": "回数",
     "direction": null,
@@ -659,6 +799,7 @@
     "goalType": null,
     "activity": null,
     "goal": "当該知識拡充に係る普及啓発活動や、NISCウェブサイトにおける当該知識に係るコンテンツの拡充等",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "事業実施数",
     "unit": "回数",
     "direction": null,
@@ -684,6 +825,7 @@
     "goalType": "定性的",
     "activity": null,
     "goal": "マネジメント監査及びペネトレーションテストの実施を通じて、政府機関等におけるサイバーセキュリティ対策の効果的な強化等を図る。",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "－",
     "unit": null,
     "direction": null,
@@ -709,6 +851,7 @@
     "goalType": "定性的",
     "activity": null,
     "goal": "日ASEANサイバーセキュリティ政策会議等を通じた能力構築支援等の取組により、国際協力・連携を強化し、我が国の安全保障の確保に寄与する。",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "－",
     "unit": null,
     "direction": null,
@@ -734,6 +877,7 @@
     "goalType": "定性的",
     "activity": null,
     "goal": "プラス・セキュリティ知識の拡充を確実に継続して実施する等により、サイバーセキュリティの確保に資する。",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "－",
     "unit": null,
     "direction": null,
@@ -761,6 +905,7 @@
     "goalType": null,
     "activity": "政府機関等のサイバーセキュリティ対策を強化するためのマネジメント監査の実施支援及び助言業務、独立行政法人等に対する監査業務の委託等",
     "goal": null,
+    "goalField": "活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -783,6 +928,7 @@
     "goalType": null,
     "activity": null,
     "goal": "マネジメント監査及びペネトレーションテストの実施",
+    "goalField": "活動目標／成果目標",
     "indicator": "実施府省庁、法人数",
     "unit": "実施府省庁等数",
     "direction": null,
@@ -834,6 +980,7 @@
     "goalType": "定性的",
     "activity": null,
     "goal": "マネジメント監査及びペネトレーションテストの実施を通じて、政府機関等におけるサイバーセキュリティ対策の効果的な強化等を図る。",
+    "goalField": "活動目標／成果目標",
     "indicator": "－",
     "unit": null,
     "direction": null,

@@ -6,8 +6,8 @@
   "rule": "CON-KPI-REMOVED",
   "category": "consistency",
   "subcategory": "成果指標の削除・入替 (KPI Removal)",
-  "title": "成果指標（アウトカム）1件が2026年度シートで見当たらない",
-  "summary": "2025年度シートにあった成果指標1件が、2026年度シートに同じ名称で存在しない。同年度に追加された成果指標は1件。",
+  "title": "成果指標（アウトカム）5件が2026年度シートで見当たらない",
+  "summary": "2025年度シートにあった成果指標5件が、2026年度シートに同じ名称で存在しない。同年度に追加された成果指標は2件。",
   "fiscalYears": [
     2025,
     2026
@@ -20,15 +20,95 @@
       "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
       "reviewYear": 2025,
       "fiscalYear": 2025,
-      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第85987〜85990行（ヘッダー除くデータ行） 項目「活動指標／成果指標」",
+      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第85987〜85990行（ヘッダー除くデータ行） 項目「アクティビティ／活動目標／成果目標」",
       "records": [
         85987,
         85988,
         85989,
         85990
       ],
-      "field": "活動指標／成果指標",
-      "excerpt": "2025年度シート: -（単位なし）",
+      "field": "アクティビティ／活動目標／成果目標",
+      "excerpt": "2025年度シート: 事業者が取適法等の内容を正確に理解する（単位なし）",
+      "comparison": "2026年度シートに同名の成果指標なし",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/3-1_RS_2025_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2025-3-1",
+      "documentTitle": "行政事業レビュー 2025年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第85991〜85994行（ヘッダー除くデータ行） 項目「アクティビティ／活動目標／成果目標」",
+      "records": [
+        85991,
+        85992,
+        85993,
+        85994
+      ],
+      "field": "アクティビティ／活動目標／成果目標",
+      "excerpt": "2025年度シート: 発注事業者におけるコンプライアンス意識の向上（単位なし）",
+      "comparison": "2026年度シートに同名の成果指標なし",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/3-1_RS_2025_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2025-3-1",
+      "documentTitle": "行政事業レビュー 2025年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第86007〜86010行（ヘッダー除くデータ行） 項目「アクティビティ／活動目標／成果目標」",
+      "records": [
+        86007,
+        86008,
+        86009,
+        86010
+      ],
+      "field": "アクティビティ／活動目標／成果目標",
+      "excerpt": "2025年度シート: フリーランス・事業者間取引適正化等法違反行為の未然防止によって、フリーランスに係る取引が適正化される（単位なし）",
+      "comparison": "2026年度シートに同名の成果指標なし",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/3-1_RS_2025_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2025-3-1",
+      "documentTitle": "行政事業レビュー 2025年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第86011〜86014行（ヘッダー除くデータ行） 項目「アクティビティ／活動目標／成果目標」",
+      "records": [
+        86011,
+        86012,
+        86013,
+        86014
+      ],
+      "field": "アクティビティ／活動目標／成果目標",
+      "excerpt": "2025年度シート: フリーランス・事業者間取引適正化等法違反行為の未然防止によって、フリーランスに係る取引が適正化される（単位なし）",
+      "comparison": "2026年度シートに同名の成果指標なし",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/3-1_RS_2025_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2025-3-1",
+      "documentTitle": "行政事業レビュー 2025年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第86015〜86018行（ヘッダー除くデータ行） 項目「アクティビティ／活動目標／成果目標」",
+      "records": [
+        86015,
+        86016,
+        86017,
+        86018
+      ],
+      "field": "アクティビティ／活動目標／成果目標",
+      "excerpt": "2025年度シート: フリーランス・事業者間取引適正化等法違反行為等の解消によって、フリーランスに係る取引が適正化される（単位なし）",
       "comparison": "2026年度シートに同名の成果指標なし",
       "calculation": null,
       "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
@@ -52,6 +132,26 @@
       "comparison": null,
       "calculation": null,
       "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2026/rs/3-1_RS_2026_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2026-3-1",
+      "documentTitle": "行政事業レビュー 2026年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+      "reviewYear": 2026,
+      "fiscalYear": 2026,
+      "location": "3-1_RS_2026_効果発現経路_目標・実績.csv 第85293〜85296行（ヘッダー除くデータ行） 項目「活動目標／成果目標」",
+      "records": [
+        85293,
+        85294,
+        85295,
+        85296
+      ],
+      "field": "活動目標／成果目標",
+      "excerpt": "2026年度シートで追加: フリーランス・事業者間取引適正化等法違反行為の未然防止及び同法違反行為等の解消によって、フリーランスに係る取引が適正化される（単位なし）",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
     }
   ],
   "factStatus": "fact",
@@ -61,13 +161,13 @@
     "事業内容の見直しに伴う指標の再設定",
     "目標達成による指標の終了"
   ],
-  "note": "指標の同一性は「種別＋指標名」の完全一致で判定しています。名称が少しでも変わると削除・追加として表示されます。",
+  "note": "指標の同一性は「種別＋指標名」の一致で判定しています（全角・半角、空白、先頭の「・」、「※」以降の注記の違いは同じ指標とみなします）。それ以外で名称が変わると削除・追加として表示されます。",
   "detection": {
     "method": "deterministic-rule",
     "script": "scripts/analyze.py"
   },
   "status": "unreviewed",
   "createdAt": "2026-11-30T08:17:02+00:00",
-  "updatedAt": "2026-11-30T08:38:36+00:00",
-  "contentHash": "b75e578b76fc378ff3bf3d6fbc405fdb191a759f756082479e19d9998072b19f"
+  "updatedAt": "2026-11-30T10:26:53+00:00",
+  "contentHash": "78b780536ede22505e6f03fa857ee05ddaf6e51a4f7744bf83f4060b2d7ba8b3"
 }

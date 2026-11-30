@@ -451,6 +451,7 @@
     "goalType": null,
     "activity": "市町村等が実施する、廃棄物の資源化を行うマテリアルリサイクル推進施設の整備を交付金により支援",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -462,11 +463,7 @@
      "documentId": "rs-2024-3-1",
      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
      "records": [
-      72537,
-      72541,
-      72542,
-      72543,
-      72544
+      72537
      ]
     }
    },
@@ -477,6 +474,7 @@
     "goalType": null,
     "activity": "市町村等が実施する、最終処分場の整備を交付金により支援",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -488,11 +486,7 @@
      "documentId": "rs-2024-3-1",
      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
      "records": [
-      72538,
-      72545,
-      72546,
-      72547,
-      72548
+      72538
      ]
     }
    },
@@ -503,6 +497,7 @@
     "goalType": null,
     "activity": "市町村等が実施する、廃棄物の発電や熱回収等を行うエネルギー回収型廃棄物処理施設の整備を交付金により支援",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -514,11 +509,7 @@
      "documentId": "rs-2024-3-1",
      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
      "records": [
-      72539,
-      72549,
-      72550,
-      72551,
-      72552
+      72539
      ]
     }
    },
@@ -529,6 +520,7 @@
     "goalType": null,
     "activity": "市町村等が実施する、し尿と生活雑排水を併せて処理する個別分散型汚水処理施設である浄化槽の整備を交付金により支援",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -540,7 +532,107 @@
      "documentId": "rs-2024-3-1",
      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
      "records": [
-      72540,
+      72540
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "交付金の活用による廃棄物の資源化を行うマテリアルリサイクル推進施設の整備の着実な実施",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "廃棄物の資源化を行うマテリアルリサイクル推進施設の整備への支援の実施箇所数",
+    "unit": "箇所",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      72541,
+      72542,
+      72543,
+      72544
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "交付金の活用による最終処分場の整備の着実な実施",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "最終処分場の整備への支援の実施箇所数",
+    "unit": "箇所",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      72545,
+      72546,
+      72547,
+      72548
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "交付金の活用による廃棄物の発電や熱回収を行うエネルギー回収型廃棄物処理施設の整備の着実な実施",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "廃棄物の発電や熱回収を行うエネルギー回収型廃棄物処理施設の整備への支援の実施箇所数",
+    "unit": "箇所",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
+      72549,
+      72550,
+      72551,
+      72552
+     ]
+    }
+   },
+   {
+    "number": "4",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "交付金の活用によるし尿と生活雑排水を併せて処理する個別分散型汚水処理施設である浄化槽の整備の着実な実施",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "し尿と生活雑排水を併せて処理する個別分散型汚水処理施設である浄化槽の整備への支援の実施箇所数",
+    "unit": "箇所",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
       72553,
       72554,
       72555,
@@ -555,6 +647,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "令和９年度までにごみのリサイクル率を28%とする。",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "ごみリサイクル率（％）（令和５年度調査中）",
     "unit": "％",
     "direction": "上がると良い指標",
@@ -580,6 +673,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "2030年度まで最終処分場残余年数を22年分を維持する。",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "最終処分場残余年数（年）（令和５年度調査中）",
     "unit": "年",
     "direction": "上がると良い指標",
@@ -605,6 +699,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "令和５年度から令和９年度に整備されたごみ焼却施設の発電効率の平均値を22%とする。",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "ごみ焼却施設発電効率（％）（令和５年度調査中）",
     "unit": "MW%",
     "direction": "上がると良い指標",
@@ -630,6 +725,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "令和9年度までに、浄化槽整備区域内の浄化槽人口普及率を72.5%とする。",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "浄化槽整備区域内の浄化槽人口普及率（％）",
     "unit": "%",
     "direction": "上がると良い指標",
@@ -655,6 +751,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "2030年度までに最終処分量を年間300万トンとする。",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "最終処分量",
     "unit": "万トン",
     "direction": "下がると良い指標",
@@ -680,6 +777,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "2030年度までにごみ焼却施設の廃棄物発電の導入によるCO2排出削減量を157万t-CO2とする。（※目標の最大値で設定）",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "CO2排出削減量",
     "unit": "t-CO2",
     "direction": "上がると良い指標",
@@ -705,6 +803,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "交付金による浄化槽整備の促進に向けた、補助金関係の情報やマニュアルが掲載された浄化槽サイト(HP)ページアクセス件数の増加",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "浄化槽サイト（「交付金」「マニュアル」）のアクセス件数",
     "unit": "件",
     "direction": "上がると良い指標",
@@ -732,6 +831,7 @@
     "goalType": null,
     "activity": "市町村等が実施する、廃棄物の資源化を行うマテリアルリサイクル推進施設の整備を交付金により支援",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -743,11 +843,7 @@
      "documentId": "rs-2025-3-1",
      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
      "records": [
-      72275,
-      72279,
-      72280,
-      72281,
-      72282
+      72275
      ]
     }
    },
@@ -758,6 +854,7 @@
     "goalType": null,
     "activity": "市町村等が実施する、最終処分場の整備を交付金により支援",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -769,11 +866,7 @@
      "documentId": "rs-2025-3-1",
      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
      "records": [
-      72276,
-      72283,
-      72284,
-      72285,
-      72286
+      72276
      ]
     }
    },
@@ -784,6 +877,7 @@
     "goalType": null,
     "activity": "市町村等が実施する、廃棄物の発電や熱回収等を行うエネルギー回収型廃棄物処理施設の整備を交付金により支援",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -795,11 +889,7 @@
      "documentId": "rs-2025-3-1",
      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
      "records": [
-      72277,
-      72287,
-      72288,
-      72289,
-      72290
+      72277
      ]
     }
    },
@@ -810,6 +900,7 @@
     "goalType": null,
     "activity": "市町村等が実施する、し尿と生活雑排水を併せて処理する個別分散型汚水処理施設である浄化槽の整備を交付金により支援",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -821,7 +912,107 @@
      "documentId": "rs-2025-3-1",
      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
      "records": [
-      72278,
+      72278
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "交付金の活用による廃棄物の資源化を行うマテリアルリサイクル推進施設の整備の着実な実施",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "廃棄物の資源化を行うマテリアルリサイクル推進施設の整備への支援の実施箇所数",
+    "unit": "箇所",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      72279,
+      72280,
+      72281,
+      72282
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "交付金の活用による最終処分場の整備の着実な実施",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "最終処分場の整備への支援の実施箇所数",
+    "unit": "箇所",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      72283,
+      72284,
+      72285,
+      72286
+     ]
+    }
+   },
+   {
+    "number": "3",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "交付金の活用による廃棄物の発電や熱回収を行うエネルギー回収型廃棄物処理施設の整備の着実な実施",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "廃棄物の発電や熱回収を行うエネルギー回収型廃棄物処理施設の整備への支援の実施箇所数",
+    "unit": "箇所",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
+      72287,
+      72288,
+      72289,
+      72290
+     ]
+    }
+   },
+   {
+    "number": "4",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "交付金の活用によるし尿と生活雑排水を併せて処理する個別分散型汚水処理施設である浄化槽の整備の着実な実施",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "し尿と生活雑排水を併せて処理する個別分散型汚水処理施設である浄化槽の整備への支援の実施箇所数",
+    "unit": "箇所",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
       72291,
       72292,
       72293,
@@ -836,6 +1027,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "令和９年度までにごみのリサイクル率を28%とする。",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "ごみリサイクル率（％）（令和６年度調査中）",
     "unit": "％",
     "direction": "上がると良い指標",
@@ -861,6 +1053,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "2030年度まで最終処分場残余年数を22年分を維持する。",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "最終処分場残余年数（年）（令和６年度調査中）",
     "unit": "年",
     "direction": "上がると良い指標",
@@ -886,6 +1079,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "令和５年度から令和９年度に整備されたごみ焼却施設の発電効率の平均値を22%とする。",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "ごみ焼却施設発電効率（％）（令和６年度調査中）",
     "unit": "%",
     "direction": "上がると良い指標",
@@ -911,6 +1105,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "令和9年度までに、浄化槽整備区域内の浄化槽人口普及率を72.5%とする。",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "浄化槽整備区域内の浄化槽人口普及率（％）",
     "unit": "%",
     "direction": "上がると良い指標",
@@ -936,6 +1131,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "2030年度までに最終処分量を年間320万トンとする。",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "最終処分量",
     "unit": "万トン",
     "direction": "下がると良い指標",
@@ -961,6 +1157,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "2030年度までにごみ焼却施設の廃棄物発電の導入によるCO2排出削減量を157万t-CO2とする。（※目標の最大値で設定）",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "CO2排出削減量",
     "unit": "t-CO2",
     "direction": "上がると良い指標",
@@ -986,6 +1183,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "交付金による浄化槽整備の促進に向けた、補助金関係の情報やマニュアルが掲載された浄化槽サイト(HP)ページアクセス件数の増加",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "浄化槽サイト（「交付金」「マニュアル」）のアクセス件数",
     "unit": "件",
     "direction": "上がると良い指標",
@@ -1013,6 +1211,7 @@
     "goalType": null,
     "activity": "市町村等が実施する、廃棄物の資源化を行うマテリアルリサイクル推進施設の整備を交付金により支援",
     "goal": null,
+    "goalField": "活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -1035,6 +1234,7 @@
     "goalType": null,
     "activity": "市町村等が実施する、最終処分場の整備を交付金により支援",
     "goal": null,
+    "goalField": "活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -1057,6 +1257,7 @@
     "goalType": null,
     "activity": "市町村等が実施する、廃棄物の発電や熱回収等を行うエネルギー回収型廃棄物処理施設の整備を交付金により支援",
     "goal": null,
+    "goalField": "活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -1079,6 +1280,7 @@
     "goalType": null,
     "activity": "市町村等が実施する、し尿と生活雑排水を併せて処理する個別分散型汚水処理施設である浄化槽の整備を交付金により支援",
     "goal": null,
+    "goalField": "活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -1101,6 +1303,7 @@
     "goalType": null,
     "activity": null,
     "goal": "交付金の活用による廃棄物の資源化を行うマテリアルリサイクル推進施設の整備の着実な実施",
+    "goalField": "活動目標／成果目標",
     "indicator": "廃棄物の資源化を行うマテリアルリサイクル推進施設の整備への支援の実施箇所数",
     "unit": "箇所",
     "direction": null,
@@ -1152,6 +1355,7 @@
     "goalType": null,
     "activity": null,
     "goal": "交付金の活用による最終処分場の整備の着実な実施",
+    "goalField": "活動目標／成果目標",
     "indicator": "最終処分場の整備への支援の実施箇所数",
     "unit": "箇所",
     "direction": null,
@@ -1203,6 +1407,7 @@
     "goalType": null,
     "activity": null,
     "goal": "交付金の活用による廃棄物の発電や熱回収を行うエネルギー回収型廃棄物処理施設の整備の着実な実施",
+    "goalField": "活動目標／成果目標",
     "indicator": "廃棄物の発電や熱回収を行うエネルギー回収型廃棄物処理施設の整備への支援の実施箇所数",
     "unit": "箇所",
     "direction": null,
@@ -1254,6 +1459,7 @@
     "goalType": null,
     "activity": null,
     "goal": "交付金の活用によるし尿と生活雑排水を併せて処理する個別分散型汚水処理施設である浄化槽の整備の着実な実施",
+    "goalField": "活動目標／成果目標",
     "indicator": "し尿と生活雑排水を併せて処理する個別分散型汚水処理施設である浄化槽の整備への支援の実施箇所数",
     "unit": "箇所",
     "direction": null,
@@ -1305,6 +1511,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "令和９年度までにごみのリサイクル率を28%とする。",
+    "goalField": "活動目標／成果目標",
     "indicator": "ごみリサイクル率（％）",
     "unit": "％",
     "direction": "上がると良い指標",
@@ -1358,6 +1565,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "令和５年度から令和９年度に整備されたごみ焼却施設の発電効率の平均値を22%とする。",
+    "goalField": "活動目標／成果目標",
     "indicator": "ごみ焼却施設発電効率（％）",
     "unit": "%",
     "direction": "上がると良い指標",
@@ -1411,6 +1619,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "交付金による浄化槽整備の促進に向けた、市町村実施件数の増加",
+    "goalField": "活動目標／成果目標",
     "indicator": "交付金による浄化槽整備事業を当該年度において新規に開始した市町村数",
     "unit": "箇所",
     "direction": "上がると良い指標",
@@ -1456,6 +1665,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "2030年度までに最終処分量を年間320万トンとする。",
+    "goalField": "活動目標／成果目標",
     "indicator": "最終処分量",
     "unit": "万トン",
     "direction": "下がると良い指標",
@@ -1512,6 +1722,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "2030年度まで最終処分場残余年数を22年分を維持する。",
+    "goalField": "活動目標／成果目標",
     "indicator": "最終処分場残余年数（年）",
     "unit": "年",
     "direction": "上がると良い指標",
@@ -1568,6 +1779,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "2030年度までにごみ焼却施設の廃棄物発電の導入によるCO2排出削減量を157万t-CO2とする。（※目標の最大値で設定）",
+    "goalField": "活動目標／成果目標",
     "indicator": "CO2排出削減量",
     "unit": "t-CO2",
     "direction": "上がると良い指標",
@@ -1624,6 +1836,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "令和9年度までに、浄化槽整備区域内の浄化槽人口普及率を72.5%とする。",
+    "goalField": "活動目標／成果目標",
     "indicator": "浄化槽整備区域内の浄化槽人口普及率（％）",
     "unit": "%",
     "direction": "上がると良い指標",

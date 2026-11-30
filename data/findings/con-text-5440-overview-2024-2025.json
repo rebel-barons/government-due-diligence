@@ -7,7 +7,7 @@
   "category": "consistency",
   "subcategory": "事業の概要の変更 (Narrative Change)",
   "title": "事業の概要の調査項目が変更",
-  "summary": "「監督関連事務にかかるシステム化検討」や「マネー・ローンダリング対策」「海外における監督手法の調査」が消え、「カジノ規制を巡る潜在的課題に関する調査」が加わった。",
+  "summary": "「監督関連事務にかかるシステム化検討」や「マネー・ローンダリング対策」「海外におけるカジノ事業の監督手法の調査」が消え、「カジノ規制を巡る潜在的課題に関する調査」が加わった。",
   "fiscalYears": [
     2024,
     2025
@@ -66,6 +66,6 @@
   },
   "status": "unreviewed",
   "createdAt": "2026-11-30T08:19:54+00:00",
-  "updatedAt": "2026-11-30T08:38:36+00:00",
-  "contentHash": "e9fde2866d7d15b5ded9af5f2cd34a758b3fb48ed3cc1165f9f06329d577e04f"
+  "updatedAt": "2026-11-30T10:30:55+00:00",
+  "contentHash": "4dd1d1b3f85dd97f0d768e1634762ea7893ee47c1f6fd8b1583a1be85d876f82"
 }

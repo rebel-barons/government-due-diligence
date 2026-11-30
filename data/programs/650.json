@@ -457,6 +457,7 @@
     "goalType": null,
     "activity": "・中間貯蔵施設の整備等のための調査・用地の取得・除去土壌等の輸送・中間貯蔵施設の整備・中間貯蔵施設の管理運営・関係住民等の理解醸成を目的とした丁寧な情報提供　など",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -468,7 +469,29 @@
      "documentId": "rs-2024-3-1",
      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
      "records": [
-      9104,
+      9104
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "福島県内市町村に保管されている除染により発生した除去土壌を中間貯蔵施設区域へ搬入",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "中間貯蔵施設区域への搬入量",
+    "unit": "㎥",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
       9105,
       9106,
       9107,
@@ -483,6 +506,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "福島県内市町村の復興",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "除染により発生した除去土壌等が中間貯蔵施設区域への搬入完了した市町村数",
     "unit": "市町村数",
     "direction": "上がると良い指標",
@@ -510,6 +534,7 @@
     "goalType": null,
     "activity": "・中間貯蔵施設の整備等のための調査・用地の取得・除去土壌等の輸送・中間貯蔵施設の整備・中間貯蔵施設の管理運営・関係住民等の理解醸成を目的とした丁寧な情報提供　など",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -521,7 +546,29 @@
      "documentId": "rs-2025-3-1",
      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
      "records": [
-      9127,
+      9127
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "福島県内市町村に保管されている除染により発生した除去土壌を中間貯蔵施設区域へ搬入",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "中間貯蔵施設区域への搬入量",
+    "unit": "㎥",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
       9128,
       9129,
       9130,
@@ -536,6 +583,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "福島県内市町村の復興",
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": "除染により発生した除去土壌等が中間貯蔵施設区域への搬入完了した市町村数",
     "unit": "市町村数",
     "direction": "上がると良い指標",
@@ -563,8 +611,32 @@
     "goalType": null,
     "activity": "・中間貯蔵施設の整備等のための調査\n・用地の取得\n・除去土壌等の輸送\n・中間貯蔵施設の整備\n・中間貯蔵施設の管理運営\n・関係住民等の理解醸成を目的とした丁寧な情報提供　など",
     "goal": null,
+    "goalField": "活動目標／成果目標",
     "indicator": null,
     "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      9372
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "福島県内市町村に保管されている除染により発生した除去土壌を中間貯蔵施設区域へ搬入",
+    "goalField": "活動目標／成果目標",
+    "indicator": "中間貯蔵施設区域への搬入量",
+    "unit": "㎥",
     "direction": null,
     "dataSource": null,
     "qualitativeReason": null,
@@ -600,7 +672,6 @@
      "documentId": "rs-2026-3-1",
      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
      "records": [
-      9372,
       9373,
       9374,
       9375,
@@ -615,6 +686,7 @@
     "goalType": "定量的",
     "activity": null,
     "goal": "福島県内市町村の復興",
+    "goalField": "活動目標／成果目標",
     "indicator": "除染により発生した除去土壌等が中間貯蔵施設区域への搬入完了した市町村数",
     "unit": "市町村数",
     "direction": "上がると良い指標",

@@ -440,24 +440,7 @@
    "from": 2025,
    "to": 2026,
    "removed": [],
-   "added": [
-    {
-     "type": "アウトプット",
-     "indicator": "交付法人数",
-     "goal": "全法人における教育研究活動の安定的、継続的な運営の実施",
-     "unit": "法人",
-     "source": {
-      "documentId": "rs-2026-3-1",
-      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
-      "records": [
-       24852,
-       24853,
-       24854,
-       24855
-      ]
-     }
-    }
-   ],
+   "added": [],
    "targetChanges": []
   }
  ],

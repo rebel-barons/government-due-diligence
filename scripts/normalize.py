@@ -109,7 +109,11 @@ def kpis(rows: list[dict], doc: dict) -> list[dict]:
     groups: dict[str, list[dict]] = defaultdict(list)
     order: list[str] = []
     for r in rows:
-        n = r["アクティビティ・アウトプット・アウトカムの番号"]
+        # One outcome number can carry several indicators (4 rows each:
+        # 目標年度/目標値/実績値/達成率), so group by number, indicator AND goal
+        # (a placeholder indicator "-" can repeat under different goals).
+        n = (r["アクティビティ・アウトプット・アウトカムの番号"], r["活動指標／成果指標"],
+             r.get("活動目標／成果目標", r.get("アクティビティ／活動目標／成果目標")))
         if n not in groups:
             order.append(n)
         groups[n].append(r)
@@ -119,7 +123,9 @@ def kpis(rows: list[dict], doc: dict) -> list[dict]:
         r = g[0]
         goal = r.get("活動目標／成果目標")
         activity = r.get("アクティビティの内容")
+        goal_field = "活動目標／成果目標"
         if "アクティビティ／活動目標／成果目標" in r:  # 2024/2025 layout
+            goal_field = "アクティビティ／活動目標／成果目標"
             merged = r["アクティビティ／活動目標／成果目標"]
             if r["種別（アクティビティ・アウトプット・アウトカム）"] == "アクティビティ":
                 activity, goal = merged, None
@@ -136,13 +142,14 @@ def kpis(rows: list[dict], doc: dict) -> list[dict]:
             if vals:
                 values[kind] = vals
         out.append({
-            "number": n,
+            "number": n[0],
             "type": clean(r["種別（アクティビティ・アウトプット・アウトカム）"]),
             # 2024 sheets say "3.長期", later ones "長期": strip the ordinal prefix
             "period": re.sub(r"^\d+\.", "", clean(r["アウトカムの期間"]) or "") or None,
             "goalType": clean(r["成果目標の種類"]),
             "activity": clean(activity),
             "goal": clean(goal),
+            "goalField": goal_field,
             "indicator": clean(r["活動指標／成果指標"]),
             "unit": clean(r["単位"]),
             "direction": clean(r["改善の上向き／下向き"]),

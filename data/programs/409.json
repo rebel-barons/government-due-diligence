@@ -451,6 +451,7 @@
     "goalType": null,
     "activity": "都道府県警察における現場活動の支援及び災害発生時における防災拠点としての機能維持のため、老朽化する国有施設の新築・建替・改修等整備を行う（中でも現場活動の拠点となる機動隊施設の整備を活動目標として設定）。",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -462,15 +463,81 @@
      "documentId": "rs-2024-3-1",
      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
      "records": [
-      5526,
+      5526
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "令和７年度までに建築年数50年以上経過する機動隊庁舎（８庁舎）整備による老朽化問題の解消",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "左記で条件化した機動隊施設における老朽化対策（建て替え・長寿命化）着手率",
+    "unit": "％",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
       5527,
       5528,
       5529,
-      5530,
+      5530
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "令和７年度までに建築年数50年以上経過する機動隊庁舎（８庁舎）の老朽化対策（建て替え・長寿命化）による耐災害性の強化",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "左記で条件化した対策済機動隊施設における災害時の非稼働数",
+    "unit": "施設",
+    "direction": null,
+    "dataSource": "警察庁長官官房会計課調べ",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
       5531,
       5532,
       5533,
-      5534,
+      5534
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "建築年数50年以上経過する機動隊庁舎の老朽化対策による耐災害性の強化",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "左記で条件化した対策済機動隊施設における災害時の非稼働数",
+    "unit": "施設",
+    "direction": null,
+    "dataSource": "警察庁長官官房会計課調べ成果目標における庁舎数については、概念上、永続的に更新されていく数値であるため、最終年度という概念はなく、該当施設が存続する以上、整備事業として対応していく必要があるため。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2024-3-1",
+     "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+     "records": [
       5535,
       5536,
       5537,
@@ -487,6 +554,7 @@
     "goalType": null,
     "activity": "都道府県警察における現場活動の支援及び災害発生時における防災拠点としての機能維持のため、老朽化する国有施設の新築・建替・改修等整備を行う（中でも現場活動の拠点となる機動隊施設の整備を活動目標として設定）。",
     "goal": null,
+    "goalField": "アクティビティ／活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
@@ -498,15 +566,81 @@
      "documentId": "rs-2025-3-1",
      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
      "records": [
-      5556,
+      5556
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "令和７年度までに建築年数50年以上経過する機動隊庁舎（８庁舎）整備による老朽化問題の解消",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "左記で条件化した機動隊施設における老朽化対策（建て替え・長寿命化）着手率",
+    "unit": "％",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
       5557,
       5558,
       5559,
-      5560,
+      5560
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "令和７年度までに建築年数50年以上経過する機動隊庁舎（８庁舎）の老朽化対策（建て替え・長寿命化）による耐災害性の強化",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "左記で条件化した対策済機動隊施設における災害時の非稼働数",
+    "unit": "施設",
+    "direction": null,
+    "dataSource": "警察庁長官官房会計課調べ",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
       5561,
       5562,
       5563,
-      5564,
+      5564
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "建築年数50年以上経過する機動隊庁舎の老朽化対策による耐災害性の強化",
+    "goalField": "アクティビティ／活動目標／成果目標",
+    "indicator": "左記で条件化した対策済機動隊施設における災害時の非稼働数",
+    "unit": "施設",
+    "direction": null,
+    "dataSource": "警察庁長官官房会計課調べ成果目標における庁舎数については、概念上、永続的に更新されていく数値であるため、最終年度という概念はなく、該当施設が存続する以上、整備事業として対応していく必要があるため。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2025-3-1",
+     "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+     "records": [
       5565,
       5566,
       5567,
@@ -523,13 +657,112 @@
     "goalType": null,
     "activity": "都道府県警察における現場活動の支援及び災害発生時における防災拠点としての機能維持のため、老朽化する国有施設の新築・建替・改修等整備を行う（中でも現場活動の拠点となる機動隊施設の整備を活動目標として設定）。",
     "goal": null,
+    "goalField": "活動目標／成果目標",
     "indicator": null,
     "unit": null,
     "direction": null,
     "dataSource": null,
     "qualitativeReason": null,
     "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      5674
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アクティビティ",
+    "period": null,
+    "goalType": null,
+    "activity": "都道府県警察における現場活動の支援及び災害発生時における防災拠点としての機能維持のため、老朽化する国有施設の新築・建替・改修等整備を行う（中でも管区警察学校等の生活環境の改善を活動目標として設定）。",
+    "goal": null,
+    "goalField": "活動目標／成果目標",
+    "indicator": null,
+    "unit": null,
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {},
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      5675
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトプット",
+    "period": null,
+    "goalType": null,
+    "activity": null,
+    "goal": "令和７年度までに建築年数50年以上経過する機動隊庁舎（８庁舎）整備による老朽化問題の解消",
+    "goalField": "活動目標／成果目標",
+    "indicator": "左記で条件化した機動隊施設における老朽化対策（建て替え・長寿命化）着手率",
+    "unit": "％",
+    "direction": null,
+    "dataSource": null,
+    "qualitativeReason": null,
+    "qualitativeResult": null,
     "values": {
+     "target": {
+      "2021": 25.0,
+      "2022": 25.0,
+      "2023": 37.5,
+      "2024": 50.0,
+      "2025": 50.0,
+      "2026": 0.0
+     },
+     "actual": {
+      "2021": 25.0,
+      "2022": 25.0,
+      "2023": 25.0,
+      "2024": 25.0,
+      "2025": 25.0
+     },
+     "achievement": {
+      "2021": 100.0,
+      "2022": 100.0,
+      "2023": 66.7,
+      "2024": 50.0,
+      "2025": 50.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      5676,
+      5677,
+      5678,
+      5679
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "令和７年度までに建築年数50年以上経過する機動隊庁舎（８庁舎）の老朽化対策（建て替え・長寿命化）による耐災害性の強化",
+    "goalField": "活動目標／成果目標",
+    "indicator": "左記で条件化した対策済機動隊施設における災害時の非稼働数",
+    "unit": "施設",
+    "direction": "上がると良い指標",
+    "dataSource": "警察庁長官官房会計課調べ",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2025": 1.0
+     },
      "target": {
       "2022": 0.0,
       "2023": 0.0,
@@ -542,31 +775,55 @@
       "2023": 0.0,
       "2024": 0.0,
       "2025": 0.0
-     },
-     "achievement": {
-      "2021": 100.0,
-      "2022": 100.0,
-      "2023": 66.7,
-      "2024": 50.0,
-      "2025": 50.0
-     },
-     "targetYear": {
-      "2025": 1.0
      }
     },
     "source": {
      "documentId": "rs-2026-3-1",
      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
      "records": [
-      5674,
-      5676,
-      5677,
-      5678,
-      5679,
       5680,
       5681,
       5682,
-      5683,
+      5683
+     ]
+    }
+   },
+   {
+    "number": "1",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "建築年数50年以上経過する機動隊庁舎の老朽化対策による耐災害性の強化",
+    "goalField": "活動目標／成果目標",
+    "indicator": "左記で条件化した対策済機動隊施設における災害時の非稼働数",
+    "unit": "施設",
+    "direction": "上がると良い指標",
+    "dataSource": "警察庁長官官房会計課調べ\n成果目標における庁舎数については、概念上、永続的に更新されていく数値であるため、最終年度という概念はなく、該当施設が存続する以上、整備事業として対応していく必要があるため。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2025": 1.0
+     },
+     "target": {
+      "2022": 0.0,
+      "2023": 0.0,
+      "2024": 0.0,
+      "2025": 0.0,
+      "2026": 0.0
+     },
+     "actual": {
+      "2022": 0.0,
+      "2023": 0.0,
+      "2024": 0.0,
+      "2025": 0.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
       5684,
       5685,
       5686,
@@ -576,15 +833,91 @@
    },
    {
     "number": "2",
-    "type": "アクティビティ",
+    "type": "アウトカム",
+    "period": "長期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "管区警察学校等の生活環境の改善",
+    "goalField": "活動目標／成果目標",
+    "indicator": "管区警察学校等の生活環境の改善のための整備の完了率",
+    "unit": "%",
+    "direction": "上がると良い指標",
+    "dataSource": "機動隊施設の老朽化対策を引き続き実施するとともに、新たに管区警察学校等の生活環境の改善を推進するため、目標として定めたもの。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "targetYear": {
+      "2034": 1.0
+     },
+     "target": {
+      "2026": 0.0,
+      "2027": 0.0,
+      "2028": 0.0,
+      "2029": 29.0,
+      "2030": 71.0,
+      "2031": 71.0,
+      "2032": 71.0,
+      "2033": 100.0,
+      "2034": 100.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      5688,
+      5689,
+      5690,
+      5691
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アウトプット",
     "period": null,
     "goalType": null,
-    "activity": "都道府県警察における現場活動の支援及び災害発生時における防災拠点としての機能維持のため、老朽化する国有施設の新築・建替・改修等整備を行う（中でも管区警察学校等の生活環境の改善を活動目標として設定）。",
-    "goal": null,
-    "indicator": null,
-    "unit": null,
+    "activity": null,
+    "goal": "管区警察学校等における生活環境の改善に資するための生徒寮の設計を行う。",
+    "goalField": "活動目標／成果目標",
+    "indicator": "管区警察学校等の生活環境の改善をするための設計業務に着手した寮数",
+    "unit": "施設",
     "direction": null,
-    "dataSource": null,
+    "dataSource": "機動隊施設の老朽化対策を引き続き実施するとともに、新たに管区警察学校等の生活環境の改善を推進するため、目標として定めたもの。",
+    "qualitativeReason": null,
+    "qualitativeResult": null,
+    "values": {
+     "target": {
+      "2026": 0.0,
+      "2027": 5.0,
+      "2028": 0.0,
+      "2029": 2.0,
+      "2030": 0.0
+     }
+    },
+    "source": {
+     "documentId": "rs-2026-3-1",
+     "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
+     "records": [
+      5692,
+      5693,
+      5694,
+      5695
+     ]
+    }
+   },
+   {
+    "number": "2",
+    "type": "アウトカム",
+    "period": "短期",
+    "goalType": "定量的",
+    "activity": null,
+    "goal": "管区警察学校等における生活環境の改善に資するための生徒寮の整備を行う。",
+    "goalField": "活動目標／成果目標",
+    "indicator": "管区警察学校等の生活環境の改善をするための工事を着工した寮数",
+    "unit": "施設",
+    "direction": "上がると良い指標",
+    "dataSource": "機動隊施設の老朽化対策を引き続き実施するとともに、新たに管区警察学校等の生活環境の改善を推進するため、目標として定めたもの。",
     "qualitativeReason": null,
     "qualitativeResult": null,
     "values": {
@@ -602,15 +935,6 @@
      "documentId": "rs-2026-3-1",
      "sha256": "26b55074857a9ffd25d81e9f0e4d2b389edd5ee257f3df4a0c0b26e128d03ff9",
      "records": [
-      5675,
-      5688,
-      5689,
-      5690,
-      5691,
-      5692,
-      5693,
-      5694,
-      5695,
       5696,
       5697,
       5698,

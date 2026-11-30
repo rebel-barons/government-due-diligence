@@ -84,3 +84,34 @@ def test_end_year_rule(monkeypatch):
     assert len(out) == 1 and "延長" in out[0]["title"]
     c2 = {"schedule": [s(2024, 2025, True), s(2025, 2030, False), s(2026, 2030, False)]}
     assert len(analyze.rule_end_year({}, c2)) == 1
+
+
+def _kpi_rows(rows):
+    base = {"アクティビティ・アウトプット・アウトカムの番号": "301", "種別（アクティビティ・アウトプット・アウトカム）": "アウトカム",
+            "アウトカムの期間": "", "成果目標の種類": "定量的", "アクティビティの内容": "", "活動目標／成果目標": "G",
+            "単位": "件", "改善の上向き／下向き": "", "成果実績及び目標値の根拠として用いた統計・データ名（出典）": "",
+            "定性的なアウトカム目標を設定している理由": "", "定性的なアウトカムに関する成果実績": ""}
+    out = []
+    for i, (ind, kind, vals) in enumerate(rows, start=1):
+        out.append({**base, "活動指標／成果指標": ind, "目標年度／目標値／実績値／達成率": kind, **vals, "_record": i})
+    return out
+
+
+def test_kpis_split_several_indicators_under_one_number():
+    from normalize import kpis
+    doc = {"documentId": "d", "sha256": "s"}
+    rows = _kpi_rows([("A指標", "目標値", {"2025": "90"}), ("A指標", "実績値", {"2024": "84"}),
+                      ("B指標", "目標値", {"2026": "90"}), ("B指標", "実績値", {"2025": "79"})])
+    out = kpis(rows, doc)
+    assert [k["indicator"] for k in out] == ["A指標", "B指標"]
+    assert out[0]["values"]["target"] == {"2025": 90.0}  # not overwritten by B's rows
+    assert out[1]["values"]["actual"] == {"2025": 79.0}
+
+
+def test_kpi_name_identity():
+    from compare import kpi_name
+    assert kpi_name("ＭＯＣ等の締結数") == kpi_name("MOC等の締結数")
+    assert kpi_name("・可動機数（可動率）") == kpi_name("可動機数（可動率）")
+    assert kpi_name("指標X  ※2026年度より短期アウトカムに変更。") == kpi_name("指標X")
+    assert kpi_name("--") == "" and kpi_name("－") == "" and kpi_name("ー") == ""
+    assert kpi_name("CBPR認証企業数") != kpi_name("APEC CBPR認証取得企業数")

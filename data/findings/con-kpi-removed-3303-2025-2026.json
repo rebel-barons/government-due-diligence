@@ -6,8 +6,8 @@
   "rule": "CON-KPI-REMOVED",
   "category": "consistency",
   "subcategory": "成果指標の削除・入替 (KPI Removal)",
-  "title": "成果指標（アウトカム）2件が2026年度シートで見当たらない",
-  "summary": "2025年度シートにあった成果指標2件が、2026年度シートに同じ名称で存在しない。同年度に追加された成果指標は0件。",
+  "title": "成果指標（アウトカム）4件が2026年度シートで見当たらない",
+  "summary": "2025年度シートにあった成果指標4件が、2026年度シートに同じ名称で存在しない。同年度に追加された成果指標は0件。",
   "fiscalYears": [
     2025,
     2026
@@ -40,6 +40,26 @@
       "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
       "reviewYear": 2025,
       "fiscalYear": 2025,
+      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第51736〜51739行（ヘッダー除くデータ行） 項目「活動指標／成果指標」",
+      "records": [
+        51736,
+        51737,
+        51738,
+        51739
+      ],
+      "field": "活動指標／成果指標",
+      "excerpt": "2025年度シート: 小麦、大豆の作付面積（万ha）",
+      "comparison": "2026年度シートに同名の成果指標なし",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/3-1_RS_2025_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2025-3-1",
+      "documentTitle": "行政事業レビュー 2025年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
       "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第51748〜51751行（ヘッダー除くデータ行） 項目「活動指標／成果指標」",
       "records": [
         51748,
@@ -52,6 +72,26 @@
       "comparison": "2026年度シートに同名の成果指標なし",
       "calculation": null,
       "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/3-1_RS_2025_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2025-3-1",
+      "documentTitle": "行政事業レビュー 2025年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "reviewYear": 2025,
+      "fiscalYear": 2025,
+      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第51752〜51755行（ヘッダー除くデータ行） 項目「活動指標／成果指標」",
+      "records": [
+        51752,
+        51753,
+        51754,
+        51755
+      ],
+      "field": "活動指標／成果指標",
+      "excerpt": "2025年度シート: 小麦・大豆の生産数量（トン）",
+      "comparison": "2026年度シートに同名の成果指標なし",
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
     }
   ],
   "factStatus": "fact",
@@ -61,13 +101,13 @@
     "事業内容の見直しに伴う指標の再設定",
     "目標達成による指標の終了"
   ],
-  "note": "指標の同一性は「種別＋指標名」の完全一致で判定しています。名称が少しでも変わると削除・追加として表示されます。",
+  "note": "指標の同一性は「種別＋指標名」の一致で判定しています（全角・半角、空白、先頭の「・」、「※」以降の注記の違いは同じ指標とみなします）。それ以外で名称が変わると削除・追加として表示されます。",
   "detection": {
     "method": "deterministic-rule",
     "script": "scripts/analyze.py"
   },
   "status": "unreviewed",
   "createdAt": "2026-11-30T08:17:02+00:00",
-  "updatedAt": "2026-11-30T08:38:36+00:00",
-  "contentHash": "eaf181f35ae2731c1e4806f464435cf8ed3417e101d9e37dca6461d4e1c3abdf"
+  "updatedAt": "2026-11-30T10:25:02+00:00",
+  "contentHash": "f983011132873ff65bd23d72178ca6f7cf192959f7fd43ca352e5ced9cd351e0"
 }

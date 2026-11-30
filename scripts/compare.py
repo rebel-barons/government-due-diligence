@@ -11,6 +11,7 @@ from __future__ import annotations
 import difflib
 import json
 import re
+import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -100,16 +101,62 @@ def financial_series(prog: dict) -> tuple[list[dict], list[dict]]:
     return series, restatements
 
 
+def kpi_name(s: str | None) -> str:
+    """Identity of an indicator name across sheets.
+
+    Width (ＭＯＣ/MOC), whitespace, a leading bullet (・) and a trailing
+    explanatory note (※...) do not change which indicator it is.
+    """
+    s = unicodedata.normalize("NFKC", s or "").split("※")[0]
+    s = re.sub(r"\s+", "", s).lstrip("・･")
+    # "-", "--", "－", "ー" etc. are placeholders for "no indicator entered".
+    return "" if re.fullmatch(r"[-－ー―‐ｰ]*", s) else s
+
+
+def kpi_label(k: dict) -> str | None:
+    """The first real name among indicator / goal / activity (placeholders skipped)."""
+    for v in (k["indicator"], k["goal"], k["activity"]):
+        if kpi_name(v):
+            return v
+    return None
+
+
+def kpi_label_field(k: dict) -> str:
+    """Source column of kpi_label(k), for Evidence.field."""
+    if kpi_name(k["indicator"]):
+        return "活動指標／成果指標"
+    if kpi_name(k["goal"]):
+        return k.get("goalField") or "活動目標／成果目標"
+    return "アクティビティの内容"
+
+
 def kpi_key(k: dict) -> str:
-    return f'{k["type"]}|{k["indicator"] or k["goal"] or k["activity"] or ""}'
+    return f'{k["type"]}|{kpi_name(kpi_label(k))}'
+
+
+def keyed(kpis: list[dict]) -> dict[str, dict]:
+    """kpi_key -> kpi; a repeated key within one sheet gets #2, #3... so none is lost."""
+    out: dict[str, dict] = {}
+    for k in kpis:
+        if k["type"] == "アクティビティ":
+            continue
+        if kpi_label(k) is None and not any(k["values"].values()):
+            continue  # an unfilled template row (name is only "-" and no numbers)
+        base = kpi_key(k)
+        key, i = base, 1
+        while key in out:
+            i += 1
+            key = f"{base}#{i}"
+        out[key] = k
+    return out
 
 
 def kpi_changes(prog: dict) -> list[dict]:
     years = sorted(prog["kpis"], key=int)
     out = []
     for a, b in zip(years, years[1:]):
-        ka = {kpi_key(k): k for k in prog["kpis"][a] if k["type"] != "アクティビティ"}
-        kb = {kpi_key(k): k for k in prog["kpis"][b] if k["type"] != "アクティビティ"}
+        ka = keyed(prog["kpis"][a])
+        kb = keyed(prog["kpis"][b])
         removed = [ka[x] for x in ka if x not in kb]
         added = [kb[x] for x in kb if x not in ka]
         target_changes = []
@@ -117,16 +164,16 @@ def kpi_changes(prog: dict) -> list[dict]:
             ta, tb = ka[x]["values"].get("target", {}), kb[x]["values"].get("target", {})
             for yr in sorted(ta.keys() & tb.keys()):
                 if ta[yr] != tb[yr]:
-                    target_changes.append({"kpi": kb[x]["indicator"] or kb[x]["goal"], "unit": kb[x]["unit"], "year": int(yr), "from": ta[yr], "to": tb[yr], "sourceFrom": ka[x]["source"], "sourceTo": kb[x]["source"]})
+                    target_changes.append({"kpi": kpi_label(kb[x]), "unit": kb[x]["unit"], "year": int(yr), "from": ta[yr], "to": tb[yr], "sourceFrom": ka[x]["source"], "sourceTo": kb[x]["source"]})
             for yr in sorted(ta.keys() - tb.keys()):
                 if int(yr) >= int(b) - 1:
-                    target_changes.append({"kpi": kb[x]["indicator"] or kb[x]["goal"], "unit": kb[x]["unit"], "year": int(yr), "from": ta[yr], "to": None, "sourceFrom": ka[x]["source"], "sourceTo": kb[x]["source"]})
+                    target_changes.append({"kpi": kpi_label(kb[x]), "unit": kb[x]["unit"], "year": int(yr), "from": ta[yr], "to": None, "sourceFrom": ka[x]["source"], "sourceTo": kb[x]["source"]})
             if ka[x]["goalType"] != kb[x]["goalType"]:
-                target_changes.append({"kpi": kb[x]["indicator"] or kb[x]["goal"], "goalTypeFrom": ka[x]["goalType"], "goalTypeTo": kb[x]["goalType"], "sourceFrom": ka[x]["source"], "sourceTo": kb[x]["source"]})
+                target_changes.append({"kpi": kpi_label(kb[x]), "goalTypeFrom": ka[x]["goalType"], "goalTypeTo": kb[x]["goalType"], "sourceFrom": ka[x]["source"], "sourceTo": kb[x]["source"]})
         out.append({
             "from": int(a), "to": int(b),
-            "removed": [{"type": k["type"], "indicator": k["indicator"], "goal": k["goal"], "unit": k["unit"], "source": k["source"]} for k in removed],
-            "added": [{"type": k["type"], "indicator": k["indicator"], "goal": k["goal"], "unit": k["unit"], "source": k["source"]} for k in added],
+            "removed": [{"type": k["type"], "indicator": k["indicator"], "goal": k["goal"], "label": kpi_label(k), "labelField": kpi_label_field(k), "unit": k["unit"], "source": k["source"]} for k in removed],
+            "added": [{"type": k["type"], "indicator": k["indicator"], "goal": k["goal"], "label": kpi_label(k), "labelField": kpi_label_field(k), "unit": k["unit"], "source": k["source"]} for k in added],
             "targetChanges": target_changes,
         })
     return out

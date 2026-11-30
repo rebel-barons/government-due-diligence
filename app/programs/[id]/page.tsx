@@ -31,8 +31,11 @@ function Money({ v }: { v: number | null }) {
   return v === null ? <Missing /> : <span title={yenExact(v)}>{m(v)}</span>;
 }
 
+// "-", "--", "－", "ー" are placeholders for "no indicator entered" (same rule as compare.kpi_name).
+const isPlaceholder = (s: string | null) => !s || /^[\s\-－ー―‐ｰ]*$/.test(s);
+
 function kpiLabel(k: KPI) {
-  return k.indicator ?? k.goal ?? k.activity ?? "（名称なし）";
+  return [k.indicator, k.goal, k.activity].find((s) => !isPlaceholder(s)) ?? "（名称なし）";
 }
 
 export default async function ProgramPage({ params }: { params: Promise<{ id: string }> }) {
@@ -163,8 +166,8 @@ export default async function ProgramPage({ params }: { params: Promise<{ id: st
                     <table className="tbl mt-1">
                       <thead><tr><th>種別</th><th>指標</th><th>単位</th><th>目標の種類</th><th>目標値（年度:値）</th><th>実績値（年度:値）</th><th>出典</th></tr></thead>
                       <tbody>
-                        {ks.map((k) => (
-                          <tr key={k.number + kpiLabel(k)}>
+                        {ks.map((k, i) => (
+                          <tr key={k.number + kpiLabel(k) + i}>
                             <td className="whitespace-nowrap text-xs">{k.type}{k.period ? `（${k.period}）` : ""}</td>
                             <td className="max-w-xs">{kpiLabel(k)}</td>
                             <td className="text-xs">{k.unit ?? <Missing />}</td>

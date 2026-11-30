@@ -443,56 +443,7 @@
    "from": 2024,
    "to": 2025,
    "removed": [],
-   "added": [
-    {
-     "type": "アウトプット",
-     "indicator": "対象団体数",
-     "goal": "カード交付事務等に要する経費に対する支援の対象団体数の増加",
-     "unit": "団体",
-     "source": {
-      "documentId": "rs-2025-3-1",
-      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
-      "records": [
-       9959,
-       9960,
-       9961,
-       9962
-      ]
-     }
-    },
-    {
-     "type": "アウトカム",
-     "indicator": "マイナンバーカード申請件数",
-     "goal": "マイナンバーカードの普及",
-     "unit": "人",
-     "source": {
-      "documentId": "rs-2025-3-1",
-      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
-      "records": [
-       9963,
-       9964,
-       9965,
-       9966
-      ]
-     }
-    },
-    {
-     "type": "アウトカム",
-     "indicator": "--",
-     "goal": "デジタル社会の実現",
-     "unit": null,
-     "source": {
-      "documentId": "rs-2025-3-1",
-      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
-      "records": [
-       9967,
-       9968,
-       9969,
-       9970
-      ]
-     }
-    }
-   ],
+   "added": [],
    "targetChanges": []
   },
   {
@@ -503,6 +454,8 @@
      "type": "アウトカム",
      "indicator": "マイナンバーカード申請件数",
      "goal": "マイナンバーカードの普及",
+     "label": "マイナンバーカード申請件数",
+     "labelField": "活動指標／成果指標",
      "unit": "人",
      "source": {
       "documentId": "rs-2025-3-1",
@@ -521,6 +474,8 @@
      "type": "アウトカム",
      "indicator": "マイナンバーカード保有枚数",
      "goal": "マイナンバーカードの普及",
+     "label": "マイナンバーカード保有枚数",
+     "labelField": "活動指標／成果指標",
      "unit": "人",
      "source": {
       "documentId": "rs-2026-3-1",

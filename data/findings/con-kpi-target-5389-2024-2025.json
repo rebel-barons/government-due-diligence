@@ -1,0 +1,72 @@
+{
+  "id": "con-kpi-target-5389-2024-2025",
+  "programId": "5389",
+  "programName": "米軍再編関係経費",
+  "ministry": "防衛省",
+  "rule": "CON-KPI-TARGET",
+  "category": "consistency",
+  "subcategory": "目標値の変更 (Target Revision)",
+  "title": "2025年度シートで同一年度の目標値・目標の種類が1件変更",
+  "summary": "「直接的な財政支援を実施した事業について、米国政府が事業執行に着手した数。」成果目標の種類 定性的→定量的。",
+  "fiscalYears": [
+    2024,
+    2025
+  ],
+  "evidence": [
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2024/rs/3-1_RS_2024_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2024-3-1",
+      "documentTitle": "行政事業レビュー 2024年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+      "reviewYear": 2024,
+      "fiscalYear": null,
+      "location": "3-1_RS_2024_効果発現経路_目標・実績.csv 第78814〜78817行（ヘッダー除くデータ行） 項目「成果目標の種類」",
+      "records": [
+        78814,
+        78815,
+        78816,
+        78817
+      ],
+      "field": "成果目標の種類",
+      "excerpt": "2024年度シート: 定性的",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    },
+    {
+      "sourceUrl": "https://rssystem.go.jp/files/2025/rs/3-1_RS_2025_%E5%8A%B9%E6%9E%9C%E7%99%BA%E7%8F%BE%E7%B5%8C%E8%B7%AF_%E7%9B%AE%E6%A8%99%E3%83%BB%E5%AE%9F%E7%B8%BE.zip",
+      "documentId": "rs-2025-3-1",
+      "documentTitle": "行政事業レビュー 2025年度 3-1 効果発現経路_目標・実績（CSV）",
+      "documentSha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "reviewYear": 2025,
+      "fiscalYear": null,
+      "location": "3-1_RS_2025_効果発現経路_目標・実績.csv 第78626〜78629行（ヘッダー除くデータ行） 項目「成果目標の種類」",
+      "records": [
+        78626,
+        78627,
+        78628,
+        78629
+      ],
+      "field": "成果目標の種類",
+      "excerpt": "2025年度シート: 定量的",
+      "comparison": null,
+      "calculation": null,
+      "commit": "b18c2f6f223d32816f41b22b89c7b91aa7345318"
+    }
+  ],
+  "factStatus": "fact",
+  "question": "同じ年度の目標値（または目標の種類）を変更した理由と、変更前の目標に対する実績評価を示してください。",
+  "possibleExplanations": [
+    "実績や環境変化を踏まえた目標の見直し",
+    "上位計画（閣議決定等）の目標改定への追随",
+    "単位・集計方法の変更"
+  ],
+  "detection": {
+    "method": "deterministic-rule",
+    "script": "scripts/analyze.py"
+  },
+  "status": "unreviewed",
+  "createdAt": "2026-11-30T10:25:02+00:00",
+  "updatedAt": "2026-11-30T10:25:02+00:00",
+  "contentHash": "db97f22cc6c1bba491612edc9c863bd26daecaa5f2c6f6880c6f9d46b776a55e"
+}
