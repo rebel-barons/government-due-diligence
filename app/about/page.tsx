@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 
-export const metadata: Metadata = { title: "この活動について" };
+import { pageMeta } from "@/lib/seo";
+
+export const metadata: Metadata = pageMeta("/about/", "この活動について",
+  "政府の公開資料に財務デューデリジェンスの手法を当てる、独立のオープンソースプロジェクト。特定の政党・政治家・団体を支持も批判もしません。");
 
 const PRINCIPLES: [string, string][] = [
   ["Nonpartisan", "政治的立場に依存しません。対象事業は予算規模だけで機械的に選んでいます。"],

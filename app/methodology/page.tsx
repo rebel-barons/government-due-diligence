@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import { getSelection } from "@/lib/data";
 
-export const metadata: Metadata = { title: "方法論" };
+import { pageMeta } from "@/lib/seo";
+
+export const metadata: Metadata = pageMeta("/methodology/", "方法論",
+  "対象事業の選び方、検出ルールと閾値、AIの使いどころ、原典の示し方。数値の計算はすべて決定論的なコードで行います。");
 
 const RULES: [string, string, string][] = [
   ["FIN-LOW-EXEC", "執行率と予算規模", "直近3決算年度のうち2年度以上で執行率（執行額÷歳出予算現額）が70%未満、かつ当年度当初予算が直近決算年度の当初予算以上、または翌年度要求額が当年度当初予算以上。"],

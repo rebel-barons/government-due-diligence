@@ -3,7 +3,10 @@ import type { Metadata } from "next";
 import { getFindings } from "@/lib/data";
 import FindingTable from "@/components/FindingTable";
 
-export const metadata: Metadata = { title: "検出事項" };
+import { pageMeta } from "@/lib/seo";
+
+export const metadata: Metadata = pageMeta("/findings/", "検出事項",
+  "行政事業レビューシートを年度ごとに突き合わせて見つかった検出事項の一覧。執行率、補正予算への依存、過去の数値の食い違い、成果指標の入れ替えなど。すべて原典（ファイル・行・項目）つき。");
 
 export default function FindingsPage() {
   const rows = getFindings().map(({ id, title, category, subcategory, ministry, programId, programName, fiscalYears, status, factStatus }) =>

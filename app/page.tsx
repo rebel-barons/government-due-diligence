@@ -1,6 +1,7 @@
 import { ShareButtons } from "@/components/Share";
 import Link from "next/link";
-import { getComparison, getDocuments, getFindings, getPrograms } from "@/lib/data";
+import { getComparison, getDocuments, getFindings, getPrograms, REPO_URL } from "@/lib/data";
+import { siteUrl } from "@/lib/seo";
 import { TotalsChart, type TotalRow } from "@/components/charts";
 import { FindingRow } from "@/components/ui";
 
@@ -42,8 +43,27 @@ export default function Home() {
     [findings.length.toLocaleString(), reviewed === 0 ? "検出事項(すべて確認前)" : `検出事項(うち確認済み ${reviewed})`],
   ];
 
+  // Structured data for search engines (schema.org Dataset). Every number comes from the data above.
+  const dataset = {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    name: "行政事業レビュー 検出事項データセット（政府デューデリジェンス）",
+    description: `行政事業レビューシート（${reviewYears.join("・")}年度版）から府省庁ごとに予算規模の大きい${programs.length}事業を選び、予算・執行額・成果指標・文章を年度間で突き合わせた検出事項${findings.length}件。各検出事項に原典（ファイル・行・項目・SHA-256）を付けています。`,
+    url: siteUrl("/"),
+    ...(REPO_URL ? { sameAs: REPO_URL } : {}),
+    creator: { "@type": "Organization", name: "Government Due Diligence（オープンソースプロジェクト）", url: REPO_URL || siteUrl("/") },
+    isBasedOn: "https://rssystem.go.jp/",
+    inLanguage: "ja",
+    isAccessibleForFree: true,
+    spatialCoverage: "日本",
+    temporalCoverage: `${Math.min(...reviewYears)}/${Math.max(...reviewYears)}`,
+    keywords: ["行政事業レビュー", "予算", "執行率", "補正予算", "成果指標", "デューデリジェンス"],
+    ...(REPO_URL ? { distribution: [{ "@type": "DataDownload", encodingFormat: "application/zip", contentUrl: `${REPO_URL}/archive/refs/heads/main.zip` }] } : {}),
+  };
+
   return (
     <div>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(dataset).replace(/</g, "\\u003c") }} />
       <section className="border-b-[3px] border-double border-ink pb-12 pt-8 sm:pt-14">
         <p className="kicker">GOVERNMENT DUE DILIGENCE</p>
         <h1 className="mt-4 font-serif text-[clamp(2.25rem,6vw,4rem)] font-black leading-tight text-ink">

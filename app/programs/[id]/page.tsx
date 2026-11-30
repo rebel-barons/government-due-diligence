@@ -4,6 +4,7 @@ import Link from "next/link";
 import { getComparison, getDocuments, getFindings, getProgram, getPrograms, latestYear } from "@/lib/data";
 import type { DocumentRecord, KPI, SourceRef } from "@/lib/types";
 import { BudgetChart } from "@/components/charts";
+import { clip, pageMeta } from "@/lib/seo";
 import { Diff, FindingRow, Missing } from "@/components/ui";
 import { m, pct, yenExact, yenShort } from "@/lib/format";
 
@@ -13,7 +14,11 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
   const { id } = await params;
-  return { title: getProgram(id).name };
+  const p = getProgram(id);
+  const n = getFindings().filter((f) => f.programId === id && f.status !== "retracted").length;
+  const years = `${Math.min(...p.reviewYears)}〜${Math.max(...p.reviewYears)}`;
+  return pageMeta(`/programs/${id}/`, p.name,
+    clip(`${p.ministry}「${p.name}」の予算・執行額・成果指標を、行政事業レビューシート${years}年度版で突き合わせた結果。検出事項${n}件（原典つき）。`));
 }
 
 function Cite({ src, docs }: { src: SourceRef; docs: Map<string, DocumentRecord> }) {

@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import "./globals.css";
+import { pageMeta, SITE_NAME } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: { default: "政府デューデリジェンス", template: "%s | 政府デューデリジェンス" },
-  description: "すべての税金に、説明を。行政事業レビューを年度ごとに突き合わせ、原典つきで検出事項を公開する独立のオープンソースプロジェクト。",
+  ...pageMeta("/", null, "すべての税金に、説明を。行政事業レビューを年度ごとに突き合わせ、原典つきで検出事項を公開する独立のオープンソースプロジェクト。"),
+  title: { default: SITE_NAME, template: `%s | ${SITE_NAME}` },
 };
 
 const NAV = [

@@ -2,7 +2,10 @@ import type { Metadata } from "next";
 import { getComparison, getFindings, getPrograms, getSelection } from "@/lib/data";
 import ProgramTable, { type ProgramRow } from "@/components/ProgramTable";
 
-export const metadata: Metadata = { title: "事業一覧" };
+import { pageMeta } from "@/lib/seo";
+
+export const metadata: Metadata = pageMeta("/programs/", "事業一覧",
+  "府省庁ごとに予算規模の大きい事業を選び、行政事業レビューシートの予算・執行額・成果指標を年度ごとに比較した一覧。");
 
 export default function ProgramsPage() {
   const findings = getFindings().filter((f) => f.status !== "retracted");

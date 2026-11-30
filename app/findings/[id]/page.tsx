@@ -3,6 +3,7 @@ import Link from "next/link";
 import { getFindings, gitLog, REPO_URL } from "@/lib/data";
 import { CategoryChip, FactChip, StatusChip } from "@/components/ui";
 import { shortDate, jaLabel } from "@/lib/format";
+import { clip, pageMeta } from "@/lib/seo";
 import { ShareButtons } from "@/components/Share";
 import { Comments } from "@/components/Comments";
 
@@ -12,7 +13,10 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
   const { id } = await params;
-  return { title: getFindings().find((f) => f.id === id)?.title ?? id };
+  const f = getFindings().find((x) => x.id === id);
+  if (!f) return { title: id };
+  const status = f.status === "retracted" ? "（取り下げ）" : "";
+  return pageMeta(`/findings/${f.id}/`, `${status}${f.programName}：${f.title}`, clip(`${status}${f.ministry}「${f.programName}」の検出事項。${f.summary}`));
 }
 
 const WHY: Record<string, string> = {

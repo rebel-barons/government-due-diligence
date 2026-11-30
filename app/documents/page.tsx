@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import { getDocuments } from "@/lib/data";
 
-export const metadata: Metadata = { title: "収集済み資料" };
+import { pageMeta } from "@/lib/seo";
+
+export const metadata: Metadata = pageMeta("/documents/", "収集済み資料",
+  "取得した行政事業レビューの原本（CSVのZIP）の一覧。取得元URL、取得日時、SHA-256 を記録し、原本は変更せずに保存しています。");
 
 export default function DocumentsPage() {
   const docs = [...getDocuments()].sort((a, b) => a.documentId.localeCompare(b.documentId, "ja", { numeric: true }) || a.version - b.version);
