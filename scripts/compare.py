@@ -160,7 +160,7 @@ def kpi_changes(prog: dict) -> list[dict]:
         removed = [ka[x] for x in ka if x not in kb]
         added = [kb[x] for x in kb if x not in ka]
         target_changes = []
-        for x in ka.keys() & kb.keys():
+        for x in [x for x in ka if x in kb]:  # sheet order, not set order (reproducible)
             ta, tb = ka[x]["values"].get("target", {}), kb[x]["values"].get("target", {})
             for yr in sorted(ta.keys() & tb.keys()):
                 if ta[yr] != tb[yr]:

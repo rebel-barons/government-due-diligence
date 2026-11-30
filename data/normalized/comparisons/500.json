@@ -406,6 +406,31 @@
       "documentId": "rs-2024-3-1",
       "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
       "records": [
+       7302,
+       7303,
+       7304,
+       7305
+      ]
+     },
+     "sourceTo": {
+      "documentId": "rs-2025-3-1",
+      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
+      "records": [
+       7250,
+       7251,
+       7252,
+       7253
+      ]
+     }
+    },
+    {
+     "kpi": "交付対象項目毎に参照",
+     "goalTypeFrom": "定量的",
+     "goalTypeTo": "定性的",
+     "sourceFrom": {
+      "documentId": "rs-2024-3-1",
+      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
+      "records": [
        7306,
        7307,
        7308,
@@ -445,31 +470,6 @@
        7259,
        7260,
        7261
-      ]
-     }
-    },
-    {
-     "kpi": "交付対象項目毎に参照",
-     "goalTypeFrom": "定量的",
-     "goalTypeTo": "定性的",
-     "sourceFrom": {
-      "documentId": "rs-2024-3-1",
-      "sha256": "d104c7bf573d6f1704f28ded98a6244a7d512e173420285212d05381bb4ca868",
-      "records": [
-       7302,
-       7303,
-       7304,
-       7305
-      ]
-     },
-     "sourceTo": {
-      "documentId": "rs-2025-3-1",
-      "sha256": "bd94115f5fa638fd44dc7b1bd324c6ebe8d35c7f21108b14b861c4cc0635fda6",
-      "records": [
-       7250,
-       7251,
-       7252,
-       7253
       ]
      }
     }
