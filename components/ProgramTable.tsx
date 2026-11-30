@@ -49,7 +49,7 @@ export default function ProgramTable({ rows, years, defaultYear }: { rows: Progr
   return (
     <div>
       <div className="flex flex-wrap items-center gap-2">
-        <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="事業名・ID で検索" className={`${sel} w-56`} />
+        <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="事業名・ID で検索" className={`${sel} w-full sm:w-56`} />
         <select value={ministry} onChange={(e) => setMinistry(e.target.value)} className={sel}>
           <option value="">すべての府省庁</option>
           {ministries.map((x) => <option key={x}>{x}</option>)}
@@ -69,7 +69,25 @@ export default function ProgramTable({ rows, years, defaultYear }: { rows: Progr
         </label>
         <span className="ml-auto text-xs text-slate-500">{shown.length}件</span>
       </div>
-      <div className="mt-3 overflow-x-auto card">
+      <ul className="mt-3 border-b border-rule sm:hidden">
+        {shown.map((r) => {
+          const y = r.byFy[year];
+          return (
+            <li key={r.id} className="border-t border-rule py-4">
+              <div className="text-[11px] text-slate-500">{r.ministry} ・ 事業ID {r.id}</div>
+              <Link href={`/programs/${r.id}/`} className="mt-1 block font-serif font-bold leading-snug text-ink">{r.name}</Link>
+              <dl className="mt-2 grid grid-cols-[1.7fr_1fr_1fr_0.8fr] gap-2 text-[11px] text-slate-500">
+                <div><dt>予算現額</dt><dd className="num text-sm text-ink">{m(y?.total ?? null)}</dd></div>
+                <div><dt>前年度比</dt><dd className="num text-sm text-ink">{p(y?.change ?? null, true)}</dd></div>
+                <div><dt>執行率</dt><dd className="num text-sm text-ink">{p(y?.exec ?? null)}</dd></div>
+                <div><dt>検出事項</dt><dd className="num text-sm text-ink">{r.findings || "—"}</dd></div>
+              </dl>
+            </li>
+          );
+        })}
+      </ul>
+      <p className="mt-2 text-[11px] text-slate-400 sm:hidden">予算現額は百万円。</p>
+      <div className="mt-3 hidden overflow-x-auto border-t border-ink sm:block">
         <table className="tbl">
           <thead>
             <tr>

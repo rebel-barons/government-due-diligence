@@ -108,7 +108,7 @@ export default async function ProgramPage({ params }: { params: Promise<{ id: st
                   <td className="r num">{pct(f.executionRate)}</td>
                   <td className="r num">{f.completed ? <Money v={f.unexecuted} /> : <Missing why="年度途中のため未確定" />}</td>
                   <td className="r num"><Money v={f.nextYearRequest} /></td>
-                  <td><Cite src={f.source} docs={docs} /></td>
+                  <td className="whitespace-nowrap"><Cite src={f.source} docs={docs} /></td>
                 </tr>
               ))}
             </tbody>

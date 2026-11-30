@@ -16,3 +16,4 @@ body { @apply bg-paper text-ink antialiased; }
 .tbl td.r, .tbl th.r { @apply text-right; }
 .chip { @apply inline-block border px-2 py-0.5 text-[11px] leading-none whitespace-nowrap; }
 .link { @apply text-navy-600 underline decoration-navy-200 underline-offset-2 hover:decoration-navy-600; }
+.tbl td.num { white-space: nowrap; }

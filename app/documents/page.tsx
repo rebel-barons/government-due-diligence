@@ -14,7 +14,18 @@ export default function DocumentsPage() {
           ハッシュ値（SHA-256）で原本の同一性を確認できます。
         </p>
       </div>
-      <div className="card overflow-x-auto">
+      <ul className="border-b border-rule sm:hidden">
+        {docs.map((d) => (
+          <li key={d.documentId + d.sha256} className="border-t border-rule py-3 text-xs">
+            <a className="link text-sm" href={d.sourceUrl}>{d.title}</a>
+            <div className="mt-1 text-slate-500">
+              <span className="num">{d.documentId}</span> ・ 第{d.version}版 ・ {(d.bytes / 1024).toLocaleString("ja-JP", { maximumFractionDigits: 0 })} KB ・ 取得 <span className="num">{d.retrievedAt.replace("T", " ").slice(0, 16)}</span> UTC
+            </div>
+            <div className="num mt-1 break-all text-[11px] text-slate-400">SHA-256 {d.sha256}</div>
+          </li>
+        ))}
+      </ul>
+      <div className="hidden overflow-x-auto border-t border-ink sm:block">
         <table className="tbl">
           <thead><tr><th>資料ID</th><th>版</th><th>資料名</th><th>年度</th><th>取得日時 (UTC)</th><th>配信元の更新日時</th><th className="r">サイズ</th><th>SHA-256</th></tr></thead>
           <tbody>
