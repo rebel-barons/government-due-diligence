@@ -65,7 +65,16 @@ def test_low_exec_rule_requires_two_low_years_and_kept_budget(monkeypatch):
     low = {"financialSeries": _series({
         2023: (50, 100, 100, 100, True), 2024: (60, 100, 100, 100, True),
         2025: (90, 100, 100, 100, True), 2026: (None, 100, 100, 120, False)})}
-    assert len(analyze.rule_low_execution({}, low)) == 1
+    out = analyze.rule_low_execution({}, low)
+    assert len(out) == 1
+    assert out[0]["title"] == "直近3年度のうち2年度以上で執行率70%未満、当初予算は維持・増額"
+    req_only = {"financialSeries": _series({
+        2023: (50, 100, 100, 100, True), 2024: (60, 100, 100, 100, True),
+        2025: (90, 100, 100, 100, True), 2026: (None, 100, 90, 120, False)})}
+    assert analyze.rule_low_execution({}, req_only)[0]["title"].endswith("翌年度要求額は当初予算以上")
+    two_years = {"financialSeries": _series({
+        2024: (60, 100, 100, 100, True), 2025: (60, 100, 100, 100, True), 2026: (None, 100, 100, 120, False)})}
+    assert analyze.rule_low_execution({}, two_years) == []
     one_low = {"financialSeries": _series({
         2023: (50, 100, 100, 100, True), 2024: (90, 100, 100, 100, True),
         2025: (90, 100, 100, 100, True), 2026: (None, 100, 100, 120, False)})}

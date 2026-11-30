@@ -116,7 +116,7 @@ def rule_low_execution(p, c):
     done = [s for s in c["financialSeries"] if s["completed"] and s["executionRate"] is not None]
     last3 = done[-3:]
     low = [s for s in last3 if s["executionRate"] < LOW_EXEC_THRESHOLD]
-    if len(last3) < 2 or len(low) < 2:
+    if len(last3) < 3 or len(low) < 2:  # the title says "直近3年度"
         return []
     fy_now = max(s["fiscalYear"] for s in c["financialSeries"])
     cur = next((s for s in c["financialSeries"] if s["fiscalYear"] == fy_now), None)
@@ -145,7 +145,8 @@ def rule_low_execution(p, c):
         "rule": "FIN-LOW-EXEC",
         "category": "financial",
         "subcategory": "執行率と予算規模 (Execution vs. Budget)",
-        "title": f"執行率{LOW_EXEC_THRESHOLD:.0f}%未満が続く一方、予算規模は維持・増額",
+        "title": f"直近3年度のうち2年度以上で執行率{LOW_EXEC_THRESHOLD:.0f}%未満、"
+                 + ("当初予算は維持・増額" if budget_kept else "翌年度要求額は当初予算以上"),
         "summary": f"直近の決算年度の執行率は{rates}。{'。'.join(tail)}。",
         "fiscalYears": sorted({s["fiscalYear"] for s in last3} | {fy_now}),
         "evidence": evidence,

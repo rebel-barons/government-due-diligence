@@ -6,7 +6,7 @@
   "rule": "FIN-LOW-EXEC",
   "category": "financial",
   "subcategory": "執行率と予算規模 (Execution vs. Budget)",
-  "title": "執行率70%未満が続く一方、予算規模は維持・増額",
+  "title": "直近3年度のうち2年度以上で執行率70%未満、当初予算は維持・増額",
   "summary": "直近の決算年度の執行率は2023年度 66.1%、2024年度 59.7%、2025年度 63.6%。2026年度当初予算は95.6億円（2025年度 84.9億円）。2027年度要求額は214.1億円。",
   "fiscalYears": [
     2023,
@@ -98,6 +98,6 @@
   },
   "status": "unreviewed",
   "createdAt": "2026-11-30T08:17:02+00:00",
-  "updatedAt": "2026-11-30T08:38:36+00:00",
-  "contentHash": "7593d1867fc47b67481feac41a2c07e2de6065c88eed397387cad8ecef12b8d3"
+  "updatedAt": "2026-11-30T10:44:55+00:00",
+  "contentHash": "8a35a4f8523c43d7f185fcaa07a5df346214a6365871b468877b49b60e546560"
 }
