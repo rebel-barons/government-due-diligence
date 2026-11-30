@@ -41,7 +41,7 @@
     "method": "deterministic-rule",
     "script": "scripts/analyze.py"
   },
-  "status": "unreviewed",
+  "status": "verified",
   "createdAt": "2026-11-30T08:17:02+00:00",
   "updatedAt": "2026-11-30T08:38:36+00:00",
   "contentHash": "ae9a88d6eaaedb656ad2335c0d192529b9776c8fdbd2d891b70fcc4e3ad69b86"

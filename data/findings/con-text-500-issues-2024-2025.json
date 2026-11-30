@@ -65,7 +65,7 @@
     "method": "deterministic-diff + ai-semantic-review",
     "script": "scripts/analyze.py"
   },
-  "status": "unreviewed",
+  "status": "verified",
   "createdAt": "2026-11-30T08:19:54+00:00",
   "updatedAt": "2026-11-30T08:38:36+00:00",
   "contentHash": "332ffb8b73f6579b0dc68e244abe76480de3a4dcf2675d9d9d01435c648ff4bd"

@@ -106,7 +106,7 @@
     "method": "deterministic-rule",
     "script": "scripts/analyze.py"
   },
-  "status": "unreviewed",
+  "status": "verified",
   "createdAt": "2026-11-30T08:17:02+00:00",
   "updatedAt": "2026-11-30T10:25:02+00:00",
   "contentHash": "e0ad184100f9bbc33aa1dea650f009abc98c468309501134a75b7e5e40fd1744"
