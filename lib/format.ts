@@ -30,19 +30,22 @@ export function pct(v: number | null | undefined, signed = false): string {
 }
 
 export const CATEGORY_LABEL: Record<string, string> = {
-  financial: "財務 Financial DD",
-  consistency: "整合性 Consistency DD",
-  transparency: "透明性 Transparency DD",
+  financial: "財務",
+  consistency: "整合性",
+  transparency: "透明性",
 };
 
 export const STATUS_LABEL: Record<string, string> = {
-  unreviewed: "未レビュー Unreviewed",
-  verified: "確認済み Verified",
-  clarification_required: "説明待ち Clarification required",
-  resolved: "解消 Resolved",
-  retracted: "取り下げ Retracted",
+  unreviewed: "未レビュー",
+  verified: "確認済み",
+  clarification_required: "説明待ち",
+  resolved: "解消",
+  retracted: "取り下げ",
 };
 
 export function shortDate(iso: string): string {
   return iso.slice(0, 10);
 }
+
+/** 表示用: 末尾の英語の括弧書き（例「… (Sunset Change)」）を外す。データ自体は変えない。 */
+export const jaLabel = (s: string) => s.replace(/\s*\([^()]*[A-Za-z][^()]*\)\s*$/, "");

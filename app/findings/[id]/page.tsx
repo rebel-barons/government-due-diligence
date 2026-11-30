@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { getFindings, gitLog, REPO_URL } from "@/lib/data";
 import { CategoryChip, FactChip, StatusChip } from "@/components/ui";
-import { shortDate } from "@/lib/format";
+import { shortDate, jaLabel } from "@/lib/format";
 
 export function generateStaticParams() {
   return getFindings().map((f) => ({ id: f.id }));
@@ -42,22 +42,22 @@ export default async function FindingPage({ params }: { params: Promise<{ id: st
         <p className="text-xs text-slate-500"><Link href="/findings/" className="hover:underline">検出事項</Link> / <span className="num">{f.id}</span></p>
         <div className="mt-2 flex flex-wrap gap-1.5">
           <CategoryChip category={f.category} /><FactChip fact={f.factStatus} /><StatusChip status={f.status} />
-          <span className="chip border-slate-200 text-slate-500">{f.subcategory}</span>
+          <span className="chip border-slate-200 text-slate-500">{jaLabel(f.subcategory)}</span>
         </div>
-        <h1 className="mt-2 text-2xl font-bold text-navy-900">{f.title}</h1>
+        <h1 className="mt-2 font-serif text-2xl font-black leading-snug text-ink sm:text-3xl">{f.title}</h1>
         <p className="mt-1 text-sm text-slate-600">
           <Link href={`/programs/${f.programId}/`} className="link">{f.programName}</Link>（{f.ministry}、予算事業ID {f.programId}）
         </p>
         {f.status === "retracted" && <p className="mt-2 rounded border border-slate-300 bg-slate-50 p-2 text-sm">取り下げ: {f.retractionReason}</p>}
       </div>
 
-      <section>{n(1, "何が変わったか What changed?")}<p className="mt-2 text-sm leading-relaxed">{f.summary}</p></section>
+      <section>{n(1, "何が変わったか")}<p className="mt-2 text-sm leading-relaxed">{f.summary}</p></section>
 
       <section>
-        {n(2, "根拠は何を示しているか What does the evidence show?")}
+        {n(2, "根拠は何を示しているか")}
         <div className="mt-2 space-y-2">
           {f.evidence.map((e, i) => (
-            <div key={i} className="card p-3 text-sm">
+            <div key={i} className="card pt-3 pb-2 text-sm">
               <div className="whitespace-pre-wrap font-mono text-xs text-slate-800">{e.excerpt}</div>
               {e.calculation && <div className="mt-1 text-xs text-navy-700">計算: <span className="num">{e.calculation}</span></div>}
               {e.comparison && <div className="mt-1 text-xs text-slate-600">比較: {e.comparison}</div>}
@@ -71,12 +71,12 @@ export default async function FindingPage({ params }: { params: Promise<{ id: st
       </section>
 
       <section>
-        {n(3, "なぜ重要か Why does it matter?")}
+        {n(3, "なぜ重要か")}
         <p className="mt-2 text-sm">{f.whyItMatters ?? WHY[f.rule]}</p>
       </section>
 
       <section>
-        {n(4, "何が不明か What remains unclear?")}
+        {n(4, "何が不明か")}
         {f.note && <p className="mt-2 text-sm">{f.note}</p>}
         <p className="mt-2 text-sm text-slate-600">公開資料からは理由が確認できません。考えられる合理的な説明（未検証）:</p>
         <ul className="mt-1 list-disc space-y-0.5 pl-5 text-sm">{f.possibleExplanations.map((x) => <li key={x}>{x}</li>)}</ul>
@@ -88,7 +88,7 @@ export default async function FindingPage({ params }: { params: Promise<{ id: st
       </section>
 
       <section>
-        {n(6, "原典資料 Source documents")}
+        {n(6, "原典資料")}
         <ul className="mt-2 space-y-1 text-sm">
           {docs.map((e) => (
             <li key={e.documentId}><a href={e.sourceUrl} className="link">{e.documentTitle}</a> <span className="num text-[11px] text-slate-400">sha256:{e.documentSha256.slice(0, 16)}</span></li>
@@ -97,7 +97,7 @@ export default async function FindingPage({ params }: { params: Promise<{ id: st
       </section>
 
       <section>
-        {n(7, "改訂履歴 Revision history")}
+        {n(7, "改訂履歴")}
         <ul className="mt-2 space-y-1 text-xs text-slate-600">
           <li>作成 {shortDate(f.createdAt)}　最終更新 {shortDate(f.updatedAt)}　検出方法: {f.detection.method}（{f.detection.script}{f.ai ? `、AI: ${f.ai.model} / ${f.ai.promptVersion}` : ""}）</li>
           {history.map((h) => (

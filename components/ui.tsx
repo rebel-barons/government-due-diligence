@@ -3,9 +3,9 @@ import type { DiffLine, Finding } from "@/lib/types";
 import { CATEGORY_LABEL, STATUS_LABEL } from "@/lib/format";
 
 const CAT_STYLE: Record<string, string> = {
-  financial: "border-navy-200 bg-navy-50 text-navy-700",
-  consistency: "border-amber-200 bg-amber-50 text-amber-800",
-  transparency: "border-slate-300 bg-slate-50 text-slate-700",
+  financial: "border-navy-600 bg-navy-600 text-white",
+  consistency: "border-navy-600 text-navy-600",
+  transparency: "border-slate-400 text-slate-600",
 };
 
 export function CategoryChip({ category }: { category: string }) {
@@ -13,14 +13,14 @@ export function CategoryChip({ category }: { category: string }) {
 }
 
 export function StatusChip({ status }: { status: string }) {
-  const style = status === "retracted" ? "border-slate-300 text-slate-400 line-through" : "border-slate-300 text-slate-600";
+  const style = status === "retracted" ? "border-slate-300 text-slate-400 line-through" : "border-transparent px-0 text-slate-500";
   return <span className={`chip ${style}`}>{STATUS_LABEL[status] ?? status}</span>;
 }
 
 export function FactChip({ fact }: { fact: string }) {
   return fact === "fact"
-    ? <span className="chip border-emerald-200 bg-emerald-50 text-emerald-800">確認された事実 Fact</span>
-    : <span className="chip border-violet-200 bg-violet-50 text-violet-800">分析上の疑義 Analysis</span>;
+    ? <span className="chip border-transparent px-0 text-slate-500">確認された事実</span>
+    : <span className="chip border-transparent px-0 text-slate-500">分析上の疑義</span>;
 }
 
 export function Missing({ why = "原資料で空欄（記載なし）" }: { why?: string }) {
@@ -29,7 +29,7 @@ export function Missing({ why = "原資料で空欄（記載なし）" }: { why?
 
 export function Stat({ label, value, sub }: { label: string; value: string; sub?: string }) {
   return (
-    <div className="card p-3">
+    <div className="card pt-3 pb-2">
       <div className="text-[11px] text-slate-500">{label}</div>
       <div className="num mt-1 text-xl font-semibold text-navy-900">{value}</div>
       {sub && <div className="mt-0.5 text-[11px] text-slate-400">{sub}</div>}
@@ -39,7 +39,7 @@ export function Stat({ label, value, sub }: { label: string; value: string; sub?
 
 export function Diff({ lines }: { lines: DiffLine[] }) {
   return (
-    <div className="overflow-x-auto rounded border border-slate-200 bg-white font-mono text-xs leading-relaxed">
+    <div className="overflow-x-auto border border-rule bg-white font-mono text-xs leading-relaxed">
       {lines.map((l, i) => (
         <div
           key={i}
@@ -57,16 +57,25 @@ export function Diff({ lines }: { lines: DiffLine[] }) {
 
 export function FindingRow({ f }: { f: Finding }) {
   return (
-    <li className="border-b border-slate-100 py-3 last:border-0">
-      <div className="flex flex-wrap items-center gap-1.5">
-        <CategoryChip category={f.category} />
-        <FactChip fact={f.factStatus} />
-        <StatusChip status={f.status} />
-        <span className="text-[11px] text-slate-400">{f.fiscalYears.join("・")}年度</span>
+    <li className="grid gap-x-6 gap-y-2 border-t border-rule py-5 sm:grid-cols-[1fr_12rem]">
+      <div className="min-w-0">
+        <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
+          <CategoryChip category={f.category} />
+          <span className="text-xs text-slate-500">
+            {f.ministry} ・ <Link href={`/programs/${f.programId}/`} className="hover:underline">{f.programName}</Link>
+          </span>
+        </div>
+        <Link href={`/findings/${f.id}/`} className="mt-2 block font-serif text-lg font-bold leading-snug text-ink hover:text-navy-600">
+          {f.title}
+        </Link>
+        <p className="mt-1 text-sm leading-relaxed text-slate-600">{f.summary}</p>
       </div>
-      <Link href={`/findings/${f.id}/`} className="mt-1 block font-medium text-navy-800 hover:underline">{f.title}</Link>
-      <div className="mt-0.5 text-xs text-slate-500">
-        <Link href={`/programs/${f.programId}/`} className="hover:underline">{f.programName}</Link>（{f.ministry}）
+      <div className="text-xs leading-relaxed text-slate-500 sm:border-l sm:border-rule sm:pl-4">
+        <div>対象 {f.fiscalYears.join("・")}年度</div>
+        <div className="mt-1 flex flex-wrap gap-x-2">
+          <FactChip fact={f.factStatus} />
+          <StatusChip status={f.status} />
+        </div>
       </div>
     </li>
   );

@@ -73,7 +73,7 @@ export default function ProgramTable({ rows, years, defaultYear }: { rows: Progr
         <table className="tbl">
           <thead>
             <tr>
-              <th>ID</th><th>事業名 Program</th><th>府省庁</th>
+              <th>ID</th><th>事業名</th><th>府省庁</th>
               <th className="r">歳出予算現額<br />(百万円)</th>
               <th className="r">当初予算<br />前年度比</th>
               <th className="r">執行率</th>

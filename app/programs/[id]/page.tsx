@@ -52,21 +52,21 @@ export default async function ProgramPage({ params }: { params: Promise<{ id: st
         <p className="text-xs text-slate-500">
           <Link href="/programs/" className="hover:underline">事業一覧</Link> / 予算事業ID <span className="num">{p.id}</span>
         </p>
-        <h1 className="mt-1 text-2xl font-bold text-navy-900">{p.name}</h1>
+        <h1 className="mt-1 font-serif text-2xl font-black leading-snug text-ink sm:text-3xl">{p.name}</h1>
         <p className="mt-1 text-sm text-slate-600">{s.ministry}{s.bureau ? ` / ${s.bureau}` : ""}　事業区分: {s.category ?? <Missing />}　主要経費: {s.majorExpense ?? <Missing />}</p>
       </div>
 
       <section className="grid gap-4 lg:grid-cols-3">
-        <div className="card p-4 lg:col-span-2">
-          <h2 className="h-section">事業概要 Overview（{ly}年度シート）</h2>
+        <div className="card pt-4 pb-2 lg:col-span-2">
+          <h2 className="h-section">事業概要（{ly}年度シート）</h2>
           <dl className="mt-2 space-y-3 text-sm">
             <div><dt className="text-xs text-slate-500">事業の目的</dt><dd className="whitespace-pre-wrap">{s.purpose ?? <Missing />}</dd></div>
             <div><dt className="text-xs text-slate-500">事業の概要</dt><dd className="whitespace-pre-wrap">{s.overview ?? <Missing />}</dd></div>
           </dl>
           <div className="mt-2"><Cite src={s.source} docs={docs} /></div>
         </div>
-        <div className="card p-4 text-sm">
-          <h2 className="h-section">事業期間 Schedule</h2>
+        <div className="card pt-4 pb-2 text-sm">
+          <h2 className="h-section">事業期間</h2>
           <table className="tbl mt-2">
             <thead><tr><th>シート</th><th>開始</th><th>終了（予定）</th></tr></thead>
             <tbody>
@@ -84,8 +84,8 @@ export default async function ProgramPage({ params }: { params: Promise<{ id: st
         </div>
       </section>
 
-      <section className="card p-4">
-        <h2 className="h-section">予算・執行額の推移 Budget &amp; Expenditure</h2>
+      <section className="card pt-4 pb-2">
+        <h2 className="h-section">予算・執行額の推移</h2>
         <BudgetChart rows={chart} />
         <div className="mt-3 overflow-x-auto">
           <table className="tbl">
@@ -125,19 +125,19 @@ export default async function ProgramPage({ params }: { params: Promise<{ id: st
       </section>
 
       {findings.length > 0 && (
-        <section className="card p-4">
-          <h2 className="h-section">検出事項 DD Findings（{findings.length}件）</h2>
+        <section className="card pt-4 pb-2">
+          <h2 className="h-section">検出事項（{findings.length}件）</h2>
           <ul className="mt-1">{findings.map((f) => <FindingRow key={f.id} f={f} />)}</ul>
         </section>
       )}
 
       <section className="space-y-3">
-        <h2 className="h-section">説明の変遷 Narrative diff</h2>
+        <h2 className="h-section">説明の変遷</h2>
         <p className="text-xs text-slate-500">レビューシートの文章を年度間で比較（文単位の差分。<span className="text-rose-700">−</span> 削除 / <span className="text-emerald-700">+</span> 追加）。</p>
         {c.textChanges.filter((t) => t.changed).length === 0 && <p className="text-sm text-slate-500">3年度とも同一の記載です。</p>}
         {c.textChanges.map((t) =>
           t.changed ? (
-            <details key={`${t.field}-${t.from}`} className="card p-3" open={t.similarity < 0.85}>
+            <details key={`${t.field}-${t.from}`} className="card pt-3 pb-2" open={t.similarity < 0.85}>
               <summary className="cursor-pointer text-sm">
                 <span className="font-medium">{t.label}</span>　{t.from} → {t.to}年度シート
                 <span className="ml-2 text-xs text-slate-500">+{t.added} / −{t.removed}文　類似度 {t.similarity.toFixed(2)}</span>
@@ -148,8 +148,8 @@ export default async function ProgramPage({ params }: { params: Promise<{ id: st
         )}
       </section>
 
-      <section className="card p-4">
-        <h2 className="h-section">成果指標の変遷 KPIs</h2>
+      <section className="card pt-4 pb-2">
+        <h2 className="h-section">成果指標の変遷</h2>
         <div className="mt-2 space-y-4">
           {years.map((y) => {
             const ks = p.kpis[y].filter((k) => k.type !== "アクティビティ");
@@ -182,8 +182,8 @@ export default async function ProgramPage({ params }: { params: Promise<{ id: st
         </div>
       </section>
 
-      <section className="card p-4">
-        <h2 className="h-section">支出先の変遷 Recipients</h2>
+      <section className="card pt-4 pb-2">
+        <h2 className="h-section">支出先の変遷</h2>
         <div className="mt-2 grid gap-4 md:grid-cols-3">
           {years.map((y) => {
             const r = c.recipients[y];
@@ -209,8 +209,8 @@ export default async function ProgramPage({ params }: { params: Promise<{ id: st
         <p className="mt-2 text-[11px] text-slate-400">シェアは同一シート内の支出先合計に対する比率。支出ブロックは階層構造（再委託等）のため、合計は事業の執行額と一致しません。HHI = シェア(%)の二乗和（10,000 = 1者に集中）。</p>
       </section>
 
-      <section className="card p-4">
-        <h2 className="h-section">原典資料 Source documents</h2>
+      <section className="card pt-4 pb-2">
+        <h2 className="h-section">原典資料</h2>
         <ul className="mt-2 space-y-1 text-xs">
           {[...new Set(Object.values(p.sheets).map((x) => x.source.documentId + x.source.sha256)
             .concat(c.financialSeries.map((f) => f.source.documentId + f.source.sha256)))]

@@ -8,7 +8,7 @@ export type FindingLite = {
   programName: string; fiscalYears: number[]; status: string; factStatus: string;
 };
 
-const CAT: Record<string, string> = { financial: "財務 Financial", consistency: "整合性 Consistency", transparency: "透明性 Transparency" };
+const CAT: Record<string, string> = { financial: "財務", consistency: "整合性", transparency: "透明性" };
 const STATUS: Record<string, string> = {
   unreviewed: "未レビュー", verified: "確認済み", clarification_required: "説明待ち", resolved: "解消", retracted: "取り下げ",
 };
@@ -51,9 +51,25 @@ export default function FindingTable({ rows }: { rows: FindingLite[] }) {
         </select>
         <span className="ml-auto text-xs text-slate-500">{shown.length}件</span>
       </div>
-      <div className="mt-3 overflow-x-auto card">
+      <ul className="mt-3 border-b border-rule sm:hidden">
+        {shown.map((r) => (
+          <li key={r.id} className="border-t border-rule py-4">
+            <div className="text-[11px] text-slate-500">
+              {CAT[r.category]} ・ {r.subcategory}
+            </div>
+            <Link href={`/findings/${r.id}/`} className="mt-1 block font-serif font-bold leading-snug text-ink">{r.title}</Link>
+            <div className="mt-1 text-xs text-slate-500">
+              {r.ministry} ・ <Link href={`/programs/${r.programId}/`} className="underline decoration-rule">{r.programName}</Link>
+            </div>
+            <div className="mt-1 text-[11px] text-slate-400">
+              {r.fiscalYears.join("・")}年度 ・ {r.factStatus === "fact" ? "事実" : "分析"} ・ {STATUS[r.status]}
+            </div>
+          </li>
+        ))}
+      </ul>
+      <div className="mt-3 hidden overflow-x-auto border-t border-ink sm:block">
         <table className="tbl">
-          <thead><tr><th>カテゴリー</th><th>検出事項 Finding</th><th>事業</th><th>年度</th><th>区分</th><th>ステータス</th></tr></thead>
+          <thead><tr><th>カテゴリー</th><th>検出事項</th><th>事業</th><th>年度</th><th>区分</th><th>ステータス</th></tr></thead>
           <tbody>
             {shown.map((r) => (
               <tr key={r.id} className="hover:bg-slate-50">

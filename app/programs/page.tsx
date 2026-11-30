@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { getComparison, getFindings, getPrograms, getSelection } from "@/lib/data";
 import ProgramTable, { type ProgramRow } from "@/components/ProgramTable";
 
-export const metadata: Metadata = { title: "事業一覧 Programs" };
+export const metadata: Metadata = { title: "事業一覧" };
 
 export default function ProgramsPage() {
   const findings = getFindings().filter((f) => f.status !== "retracted");
@@ -20,7 +20,7 @@ export default function ProgramsPage() {
   return (
     <div className="space-y-4">
       <div>
-        <h1 className="text-2xl font-bold text-navy-900">事業一覧 <span className="text-base font-normal text-slate-500">Programs</span></h1>
+        <h1 className="h-page">事業一覧</h1>
         <p className="mt-1 text-sm text-slate-600">選定ルール: {sel.rule}（母集団 {sel.universeSize.toLocaleString()}事業）。</p>
       </div>
       <ProgramTable rows={rows} years={ys} defaultYear={ys.find((y) => rows.some((r) => r.byFy[y]?.exec !== null && r.byFy[y]?.exec !== undefined)) ?? ys[0]} />

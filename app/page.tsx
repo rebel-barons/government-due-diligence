@@ -1,15 +1,18 @@
 import Link from "next/link";
 import { getComparison, getDocuments, getFindings, getPrograms } from "@/lib/data";
 import { TotalsChart, type TotalRow } from "@/components/charts";
-import { FindingRow, Stat } from "@/components/ui";
+import { FindingRow } from "@/components/ui";
+
+const CAT_ORDER: Record<string, number> = { financial: 0, consistency: 1, transparency: 2 };
 
 export default function Home() {
   const programs = getPrograms();
   const findings = getFindings().filter((f) => f.status !== "retracted");
   const docs = getDocuments();
-  const open = findings.filter((f) => f.status !== "resolved");
+  const reviewed = findings.filter((f) => f.status !== "unreviewed").length;
   const latest = docs.map((d) => d.lastCheckedAt).sort().at(-1) ?? "";
   const reviewYears = [...new Set(docs.map((d) => d.fiscalYear))].sort();
+  const ministries = new Set(programs.map((p) => p.ministry).filter(Boolean)).size;
 
   const byFy = new Map<number, TotalRow>();
   for (const p of programs) {
@@ -22,46 +25,71 @@ export default function Home() {
     }
   }
   const totals = [...byFy.entries()].sort((a, b) => a[0] - b[0]).map(([, r]) => r);
-  const fys = totals.map((t) => Number(t.fy));
-  const recent = [...findings].sort((a, b) => b.updatedAt.localeCompare(a.updatedAt) || a.id.localeCompare(b.id)).slice(0, 8);
+  const recent = [...findings]
+    .sort(
+      (a, b) =>
+        b.updatedAt.localeCompare(a.updatedAt) ||
+        (CAT_ORDER[a.category] ?? 9) - (CAT_ORDER[b.category] ?? 9) ||
+        a.id.localeCompare(b.id),
+    )
+    .slice(0, 6);
+
+  const facts: [string, string][] = [
+    [programs.length.toLocaleString(), "分析した事業"],
+    [ministries.toLocaleString(), "府省庁"],
+    [reviewYears.length.toLocaleString(), `年度分のレビューシート(${reviewYears.join("・")})`],
+    [findings.length.toLocaleString(), reviewed === 0 ? "検出事項(すべて確認前)" : `検出事項(うち確認済み ${reviewed})`],
+  ];
 
   return (
-    <div className="space-y-8">
-      <section className="border-b border-slate-200 pb-6">
-        <p className="font-mono text-xs uppercase tracking-widest text-navy-400">Government Due Diligence</p>
-        <h1 className="mt-2 text-3xl font-bold tracking-tight text-navy-900 sm:text-4xl">Every yen deserves an explanation.</h1>
-        <p className="mt-1 text-lg text-navy-700">すべての税金に、説明を。</p>
-        <p className="mt-3 max-w-2xl text-sm text-slate-600">
-          AIとオープンデータで、政府の予算・支出・説明を継続的に検証する。民間企業の財務デューデリジェンスの手法を、政府の公開資料に適用します。
+    <div>
+      <section className="border-b-[3px] border-double border-ink pb-12 pt-8 sm:pt-14">
+        <p className="kicker">GOVERNMENT DUE DILIGENCE</p>
+        <h1 className="mt-4 font-serif text-[clamp(2.25rem,6vw,4rem)] font-black leading-tight text-ink">
+          すべての税金に、<br />
+          <span className="hl">説明を。</span>
+        </h1>
+        <p className="mt-6 max-w-2xl text-[15px] leading-loose text-slate-700">
+          企業の買収前に行う財務デューデリジェンスの手法で、国の行政事業レビューを年度ごとに突き合わせています。
+          数字の計算はすべてプログラムで行い、検出事項には必ず原典を付けています。
         </p>
       </section>
 
-      <section className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
-        <Stat label="収集済み資料 Documents" value={docs.length.toLocaleString()} sub="CSV（ZIP）原本" />
-        <Stat label="分析対象事業 Programs" value={programs.length.toLocaleString()} />
-        <Stat label="分析対象年度 Years" value={`${fys[0]}–${fys.at(-1)}`} sub={`レビューシート ${reviewYears.join("・")}年度`} />
-        <Stat label="検出事項 Findings" value={findings.length.toLocaleString()} />
-        <Stat label="未解決 Open" value={open.length.toLocaleString()} sub="未レビュー・説明待ち含む" />
-        <Stat label="最新取得 Last fetched" value={latest.slice(0, 10)} sub={latest.slice(11, 16) + " UTC"} />
+      <div className="grid grid-cols-2 border-b border-ink sm:grid-cols-4">
+        {facts.map(([v, l], i) => (
+          <div
+            key={l}
+            className={[
+              "border-rule py-5",
+              i % 2 === 0 ? "border-r" : "pl-4",
+              i === 3 ? "sm:border-r-0" : "sm:border-r",
+              i === 0 ? "" : "sm:pl-4",
+            ].join(" ")}
+          >
+            <div className="font-serif text-3xl font-bold tabular-nums text-ink sm:text-4xl">{v}</div>
+            <div className="mt-1 text-xs text-slate-500">{l}</div>
+          </div>
+        ))}
+      </div>
+      <p className="mt-2 text-right text-[11px] text-slate-400">原本の最終取得 {latest.slice(0, 10)} {latest.slice(11, 16)} UTC</p>
+
+      <section className="mt-10">
+        <div className="flex items-baseline justify-between">
+          <h2 className="h-section">最近の検出事項</h2>
+          <Link href="/findings/" className="link text-xs">すべて見る({findings.length}件)</Link>
+        </div>
+        <p className="mt-1 text-[13px] text-slate-500">確認前の機械的な検出です。説明がつく場合も多く、不正を示すものではありません。</p>
+        <ul className="mt-4">{recent.map((f) => <FindingRow key={f.id} f={f} />)}</ul>
       </section>
 
-      <div className="grid gap-6 lg:grid-cols-5">
-        <section className="card p-4 lg:col-span-3">
-          <h2 className="h-section">予算規模の推移 Budget trend</h2>
-          <p className="mt-1 text-xs text-slate-500">
-            分析対象{programs.length}事業の当初予算・補正予算の合計（各年度について最新のレビューシートの値）。空欄は合計に含めていません。
-          </p>
-          <TotalsChart rows={totals} />
-          <p className="text-[11px] text-slate-400">各年度で値が記載されている事業数: {totals.map((t) => `${t.fy}年度 ${t.n}`).join(" / ")}</p>
-        </section>
-        <section className="card p-4 lg:col-span-2">
-          <div className="flex items-baseline justify-between">
-            <h2 className="h-section">最新の検出事項 Latest findings</h2>
-            <Link href="/findings/" className="link text-xs">すべて見る</Link>
-          </div>
-          <ul className="mt-1">{recent.map((f) => <FindingRow key={f.id} f={f} />)}</ul>
-        </section>
-      </div>
+      <section className="card mt-12 pt-4">
+        <h2 className="h-section">予算規模の推移</h2>
+        <p className="mt-1 text-xs text-slate-500">
+          分析対象{programs.length}事業の当初予算・補正予算の合計(各年度について最新のレビューシートの値)。空欄は合計に含めていません。
+        </p>
+        <TotalsChart rows={totals} />
+        <p className="text-[11px] text-slate-400">各年度で値が記載されている事業数: {totals.map((t) => `${t.fy}年度 ${t.n}`).join(" / ")}</p>
+      </section>
     </div>
   );
 }
